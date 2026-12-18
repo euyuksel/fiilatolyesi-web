@@ -1,0 +1,1134 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Almanca fiil atölyesi</title>
+<meta name="claude:search" content="Almanca fiil kökleri ve ön ekleri için oyunlaştırılmış bir çalışma uygulaması; arayüz Türkçe, İngilizce, Arapça ve Ukraynaca. Kullanıcı 100 kökü ve 680 ön ekli fiili 10 seviyede öğrenir; kartlar ve alıştırmalarla XP kazanır, seri tutar, kademe atlar, rozet toplar ve durumunu paylaşır. Brezi adlı maskot yol gösterir; renkler ülke bayraklarına veya takım renklerine göre değiştirilebilir. German verbs, trennbare Verben, flashcards, quiz, streak.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600;800&family=Noto+Sans+Arabic:wght@400;600;800&family=Space+Grotesk:wght@500;700&family=IBM+Plex+Sans:wght@400;600&family=Nunito:wght@400;700;800&family=Fredoka:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121110);--ink:light-dark(#161412,#f3efe9);--mut:light-dark(#625c56,#aaa39b);--line:light-dark(#e7e2db,#2e2a26);--card:light-dark(#f6f3ee,#1c1a18);--ok:light-dark(#1d7a46,#4fc184);--bad:light-dark(#c0261c,#ff7a6e);
+ --rc:18px;--rb:10px;--bw:1px;--hf:Archivo,Inter,"Noto Sans Arabic",sans-serif;--bf:Inter,"Noto Sans Arabic",system-ui,sans-serif;--hw:800;
+ --band:#cf2419;--onband:#fff;--navu:#f6b800;--red:light-dark(#cf2419,#e0473c);--onred:#fff;--gold:#f6b800;--sc1:#cf2419;--sc2:#f6b800}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 var(--bf);overflow-x:clip}
+h1,h2,h3,.word{font-family:var(--hf);line-height:1.1;margin:0}
+button{font:inherit;color:inherit;cursor:pointer;min-height:44px;border-radius:var(--rb);border:1px solid var(--line);background:var(--bg);padding:8px 14px}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+[lang=de]{direction:ltr;unicode-bidi:isolate}
+.band{padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lock{width:.9em;height:.9em;vertical-align:-.1em}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--band);color:var(--onband);padding-top:18px}
+.top .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:end;justify-content:space-between}
+.top h1{font-size:clamp(26px,5vw,44px);font-weight:800}
+.hs{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px;font-weight:600}
+.hs b{font-family:var(--hf);font-size:22px}
+.hs span{white-space:nowrap}
+nav{display:flex;gap:2px;margin-top:12px;max-width:1240px;margin-inline:auto;overflow-x:auto}
+nav a{color:var(--onband);text-decoration:none;padding:12px 14px;font-weight:600;border-bottom:4px solid transparent;opacity:.85;white-space:nowrap}
+nav a[aria-current=page]{border-color:var(--navu);opacity:1}
+.flag{display:flex;flex-direction:column;height:9px}.flag i{flex:1}
+</style>
+<header class="band top">
+  <div class="wrap">
+    <h1 id="ttl">Almanca fiil atölyesi</h1>
+    <div class="hs">
+      <span><b id="hx">0</b> XP · <span id="hr"></span></span>
+      <span><span id="hsl"></span> <b id="hst">0</b> <span id="hsd"></span></span>
+      <span><span id="htl"></span> <b id="hd">0</b> / <span id="hg">50</span> XP</span>
+    </div>
+  </div>
+  <nav aria-label="Menu">
+    <a href="#yolum" id="n-yolum"></a><a href="#kesfet" id="n-kesfet"></a><a href="#kartlar" id="n-kartlar"></a><a href="#alistirma" id="n-alistirma"></a><a href="#ayarlar" id="n-ayarlar"></a>
+  </nav>
+</header>
+<div class="flag" id="flag" aria-hidden="true"></div>
+
+<style>
+.rb{border-bottom:1px solid var(--line)}
+.lvls{display:flex;gap:6px;overflow-x:auto;padding-top:12px;padding-bottom:4px}
+.lvls button{flex:none;font-weight:600;font-size:15px;padding:6px 12px}
+.lvls button[aria-pressed=true]{background:var(--red);color:var(--onred);border-color:var(--red)}
+.lvls button.lk{color:var(--mut);border-style:dashed}
+.rootbar{display:grid;grid-template-columns:minmax(140px,240px) minmax(0,1fr);gap:10px;align-items:center;padding-block:10px 12px}
+.rootbar input,.side input{font:inherit;font-size:16px;padding:9px 12px;border:1px solid var(--line);border-radius:var(--rb);background:var(--bg);color:var(--ink);min-height:44px;width:100%}
+@media(max-width:640px){.rootbar{grid-template-columns:minmax(0,1fr)}}
+.roots{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:6px;scrollbar-width:thin}
+.roots button{flex:none;scroll-snap-align:start;display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:8px 12px;min-width:92px}
+.roots button span{font-size:13px;color:var(--mut)}
+.roots button i{display:block;height:4px;width:100%;background:var(--line);border-radius:2px;overflow:hidden}
+.roots button i u{display:block;height:100%;background:var(--gold)}
+.roots button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.roots button[aria-pressed=true] span{color:inherit;opacity:.75}
+.roots .empty{align-self:center;color:var(--mut)}
+</style>
+<div class="band rb" id="rbar">
+  <div class="wrap">
+    <div class="lvls" id="lvls"></div>
+    <div class="rootbar"><input id="rq" type="search" autocomplete="off"><div class="roots" id="roots"></div></div>
+  </div>
+</div>
+
+<style>
+main{padding-block:24px 96px}
+.coach{display:grid;grid-template-columns:minmax(120px,200px) minmax(0,1fr);gap:clamp(12px,3vw,32px);align-items:center;background:var(--card);border-radius:var(--rc);padding:clamp(16px,3vw,32px)}
+@media(max-width:520px){.coach{grid-template-columns:minmax(0,1fr);justify-items:center}.coach .av{width:150px}}
+.bubble{background:var(--bg);border-radius:var(--rc);padding:18px 20px;border:1px solid var(--line)}
+.bubble p{margin:0;font-size:clamp(17px,2.2vw,20px);font-weight:500}
+.bubble .who{font-size:13px;color:var(--mut);font-weight:600;margin-bottom:4px}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.acts .go{background:var(--red);color:var(--onred);border-color:var(--red);font-weight:600}
+.acts .on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.brezi{width:100%;height:auto;display:block;overflow:visible}
+.brezi .bob{animation:bob 2.6s ease-in-out infinite;transform-origin:80px 150px}
+.brezi.cheer .bob{animation:hop .7s ease-in-out 3}
+@keyframes bob{50%{transform:translateY(-4px) scaleY(1.02)}}
+@keyframes hop{50%{transform:translateY(-14px)}}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px;margin-top:16px}
+.st{background:var(--card);border-radius:var(--rc);padding:16px 18px}
+.st small{display:block;color:var(--mut);font-size:14px;font-weight:600}
+.st b{font-family:var(--hf);font-size:30px;line-height:1.15}
+.st .sub{font-size:14px;color:var(--mut)}
+.bar{height:8px;background:var(--line);border-radius:4px;overflow:hidden;margin:8px 0 4px}
+.bar u{display:block;height:100%;background:var(--red)}
+.ring{display:flex;gap:14px;align-items:center}
+.ring svg{width:64px;height:64px;flex:none}
+.sharebar{margin-top:12px}
+h2.sec{font-size:clamp(24px,3.4vw,32px);margin:36px 0 6px}
+p.lead{margin:0 0 14px;color:var(--mut)}
+.path{list-style:none;margin:0;padding:0;position:relative}
+.path::before{content:"";position:absolute;inset-inline-start:23px;top:20px;bottom:20px;width:4px;background:var(--line);border-radius:2px}
+.path li{position:relative;padding-inline-start:64px;margin-bottom:12px}
+.path .dot{position:absolute;inset-inline-start:4px;top:14px;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-family:var(--hf);font-weight:800;background:var(--bg);border:4px solid var(--line);color:var(--mut)}
+.path .op .dot{border-color:var(--red);color:var(--red)}
+.path .cur .dot{background:var(--red);border-color:var(--red);color:var(--onred)}
+.path button{width:100%;text-align:start;display:block;background:var(--card);border:0;border-radius:var(--rc);padding:14px 18px}
+.path .lk button{background:none;border:2px dashed var(--line);color:var(--mut)}
+.path h3{font-size:20px;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline}
+.path h3 span{font-family:var(--bf);font-size:14px;font-weight:600;color:var(--mut)}
+.path p{margin:4px 0 0;font-size:15px}
+.badges{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,180px),1fr));gap:10px}
+.bd{border-radius:var(--rc);padding:12px 14px;background:var(--card);display:flex;gap:10px;align-items:center}
+.bd svg{width:40px;height:40px;flex:none}
+.bd b{display:block;font-size:15px}.bd span{font-size:13px;color:var(--mut)}
+.bd.no{background:none;border:2px dashed var(--line)}.bd.no svg{opacity:.35}
+.log{list-style:none;padding:0;margin:0;font-size:15px}
+.log li{padding:6px 0;border-bottom:1px solid var(--line)}
+.log time{color:var(--mut);font-size:13px;margin-inline-end:8px}
+.share{background:var(--card);border-radius:var(--rc);padding:clamp(16px,3vw,28px);margin-top:16px;display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:20px;align-items:start}
+@media(max-width:700px){.share{grid-template-columns:minmax(0,1fr)}}
+.share img{width:100%;border-radius:var(--rc);display:block;background:var(--line);aspect-ratio:1}
+.share textarea{width:100%;font:inherit;font-size:16px;min-height:110px;padding:10px 12px;border-radius:var(--rb);border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+</style>
+<main class="band">
+<div class="wrap">
+
+<section id="v-yolum" hidden>
+  <div id="coach"></div>
+  <div id="gcard"></div>
+  <div class="stats" id="stats"></div>
+  <div class="sharebar acts"><button class="go" data-act="share" id="shb"></button></div>
+  <div id="sharebox"></div>
+  <h2 class="sec" id="pathH"></h2>
+  <p class="lead" id="pathL"></p>
+  <ol class="path" id="path"></ol>
+  <h2 class="sec" id="badgesH"></h2>
+  <div class="badges" id="badges"></div>
+  <h2 class="sec" id="logH"></h2>
+  <ul class="log" id="log"></ul>
+</section>
+
+<style>
+.sets{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.sets>div{background:var(--card);border-radius:var(--rc);padding:16px 18px}
+.sets .wide{grid-column:1/-1}
+.sets h3{font-size:19px;margin-bottom:10px}
+.sets h4{font-size:14px;color:var(--mut);margin:12px 0 8px;font-weight:600}
+.sets .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.sets button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.sets input[type=time]{font:inherit;font-size:16px;padding:8px 10px;border:1px solid var(--line);border-radius:var(--rb);background:var(--bg);color:var(--ink);min-height:44px}
+.sets label.sw{display:flex;gap:10px;align-items:center;min-height:44px;font-weight:600}
+.sets input[type=checkbox]{width:22px;height:22px;accent-color:var(--red)}
+.note{font-size:14px;color:var(--mut);margin:8px 0 0}
+.rules{margin:0;padding-inline-start:20px;font-size:15px}
+.rules li{margin:3px 0}
+.themes{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}
+.themes button{display:flex;flex-direction:column;align-items:stretch;gap:8px;padding:10px;text-align:start;font-weight:600;font-size:14px}
+.themes button[aria-pressed=true]{background:var(--bg);color:var(--ink);border-color:var(--red);box-shadow:inset 0 0 0 2px var(--red)}
+.themes svg{width:100%;height:auto;border-radius:6px;display:block;border:1px solid var(--line)}
+.langs button{min-width:120px}
+</style>
+<section id="v-ayarlar" hidden>
+  <h2 class="sec" style="margin-top:0" id="setH"></h2>
+  <div class="sets">
+    <div class="wide"><h3 id="gH"></h3><p class="note" id="gNow" style="margin:0 0 10px"></p><div class="goals" id="setg"></div></div>
+    <div><h3 id="langH"></h3><div class="row langs" id="langs"></div></div>
+    <div><h3 id="goalH"></h3><div class="row" id="goals"></div><p class="note" id="goalN"></p></div>
+    <div class="wide"><h3 id="styH"></h3><p class="note" id="styL" style="margin:0 0 10px"></p><div class="styles" id="stys"></div></div>
+    <div class="wide"><h3 id="themeH"></h3><h4 id="flagsH"></h4><div class="themes" id="thF"></div><h4 id="teamsH"></h4><div class="themes" id="thT"></div></div>
+    <div><h3 id="remH"></h3>
+      <label class="sw"><input type="checkbox" id="remon"> <span id="remOnL"></span></label>
+      <div class="row"><label for="remt" id="remtL"></label><input type="time" id="remt" value="19:00"></div>
+      <p class="note" id="remnote"></p></div>
+    <div><h3 id="dataH"></h3><p class="note" id="dataV" style="margin:0 0 8px"></p><div class="acts"><button data-act="checkUpd" id="updB"></button></div><p class="note" id="updN"></p></div>
+    <div><h3 id="rulesH"></h3><ul class="rules" id="rules"></ul><div class="acts"><button id="reset" data-act="reset"></button></div></div>
+  </div>
+</section>
+
+<style>
+.ex{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px;align-items:start}
+@media(max-width:820px){.ex{grid-template-columns:minmax(0,1fr)}}
+.stage{background:var(--card);border-radius:var(--rc);padding:clamp(20px,3vw,36px)}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:99px;border:1px solid var(--line);margin-inline-end:6px}
+.word{font-size:clamp(40px,7vw,76px);font-weight:800;margin:14px 0 6px;overflow-wrap:anywhere}
+.word .pre{color:var(--red);box-shadow:inset 0 -.14em 0 var(--gold)}
+.word i{font-style:normal;color:var(--mut);padding:0 .04em}
+.word small{font-size:.35em;color:var(--mut);font-weight:600;margin-inline-start:.3em}
+.mean{font-size:clamp(20px,2.6vw,26px);font-weight:600;margin:0 0 18px}
+dl{display:grid;grid-template-columns:9em minmax(0,1fr);gap:10px 14px;margin:0}
+dt{color:var(--mut);font-size:14px;padding-top:2px}dd{margin:0}
+mark{background:none;color:var(--red);font-weight:700;box-shadow:inset 0 -.3em 0 color-mix(in srgb,var(--gold) 55%,transparent)}
+@media(max-width:480px){dl{grid-template-columns:minmax(0,1fr)}dt{padding-top:6px}}
+.fan{margin-top:26px;padding-top:18px;border-top:1px solid var(--line)}
+.fan h3{font-size:15px;font-family:var(--bf);font-weight:600;color:var(--mut);margin-bottom:10px}
+.fan div{display:flex;flex-wrap:wrap;gap:6px}
+.fan button{font-weight:600;padding:6px 12px}
+.fan button[aria-pressed=true]{background:var(--red);color:var(--onred);border-color:var(--red)}
+#list{list-style:none;margin:12px 0 0;padding:0;max-height:640px;overflow:auto;border-top:1px solid var(--line)}
+#list button{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:4px 12px;width:100%;text-align:start;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:10px 6px;background:none;border-inline-start:4px solid transparent}
+#list button b{font-weight:600}
+#list button span{color:var(--mut);font-size:15px}
+#list button em{grid-column:1/-1;font-style:normal;font-size:13px;color:var(--mut)}
+#list button[aria-current=true]{background:var(--card);border-inline-start-color:var(--red)}
+#list .k::after{content:" ✓";color:var(--ok)}
+.empty{color:var(--mut);padding:16px 6px}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:32px}
+.rgrid div{border-top:4px solid var(--ink);padding-top:12px}
+.rgrid div:nth-child(2){border-color:var(--red)}
+.rgrid div:nth-child(3){border-color:var(--gold)}
+.rgrid h3{font-size:20px;margin-bottom:8px}
+.rgrid p{margin:4px 0;font-size:15px}
+.rgrid .note{font-size:14px;color:var(--mut)}
+</style>
+<section id="v-kesfet" hidden>
+  <div class="ex">
+    <div class="stage" id="stage"></div>
+    <div class="side">
+      <label for="q" class="tag" style="border:0;padding:0" id="qL"></label>
+      <input id="q" type="search" autocomplete="off">
+      <ul id="list"></ul>
+    </div>
+  </div>
+  <div class="rgrid" id="rgrid"></div>
+</section>
+
+<style>
+.deck{max-width:720px;margin:0 auto;text-align:center}
+.meta{color:var(--mut);font-size:15px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.fc{width:100%;min-height:340px;background:var(--card);border:0;border-radius:var(--rc);padding:clamp(20px,4vw,40px);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px}
+.fc .word{margin:4px 0}
+.fc .back{text-align:start;width:100%;margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}
+.fc .hint{color:var(--mut);font-size:14px}
+.row3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px}
+.row3 .go{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600}
+.keys{color:var(--mut);font-size:13px;margin-top:10px}
+</style>
+<section id="v-kartlar" hidden><div class="deck" id="deck"></div></section>
+
+<style>
+.qz{max-width:760px;margin:0 auto}
+.qz h2{font-size:clamp(26px,4vw,36px);margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 18px}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.big{background:var(--red);color:var(--onred);border-color:var(--red);font-weight:600;padding:10px 22px}
+.qcard{background:var(--card);border-radius:var(--rc);padding:clamp(20px,4vw,36px)}
+.qcard .ask{color:var(--mut);font-size:15px;margin:0}
+.qcard .sent{font-size:clamp(22px,3.4vw,30px);font-weight:600;margin:10px 0 6px}
+.qcard .sent u{text-decoration:none;color:var(--red);border-bottom:3px solid var(--gold);padding:0 .3em}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:20px}
+@media(max-width:520px){.opts{grid-template-columns:minmax(0,1fr)}}
+.opts button{text-align:start;font-size:17px;padding:12px 16px;background:var(--bg)}
+.opts button kbd{font:13px var(--bf);color:var(--mut);margin-inline-end:8px}
+.opts .ok{border-color:var(--ok);box-shadow:inset 0 0 0 2px var(--ok)}
+.opts .no{border-color:var(--bad);box-shadow:inset 0 0 0 2px var(--bad);opacity:.8}
+.fb{margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+.fb strong.y{color:var(--ok)}.fb strong.n{color:var(--bad)}
+.score{font-family:var(--hf);font-size:clamp(56px,10vw,96px);font-weight:800;color:var(--red);line-height:1}
+.wrong{list-style:none;padding:0;margin:14px 0}
+.wrong li{border-bottom:1px solid var(--line);padding:10px 0}
+.wrong li span{color:var(--mut)}
+</style>
+<section id="v-alistirma" hidden><div class="qz" id="qz"></div></section>
+
+</div>
+</main>
+
+<style>
+.mini{position:fixed;inset-inline-end:12px;bottom:max(12px,env(safe-area-inset-bottom,0px));display:flex;align-items:flex-end;gap:8px;z-index:20;pointer-events:none}
+.mini[hidden]{display:none}
+@media(max-width:600px){.mini:not(.talk){display:none}.mini .av{width:56px}}
+.mini .av{width:68px;pointer-events:auto;background:none;border:0;padding:0;min-height:0;border-radius:50%}
+.mini .msg{max-width:min(320px,calc(100vw - 110px));background:var(--bg);border:1px solid var(--line);border-radius:var(--rc);padding:10px 14px;font-size:15px;box-shadow:0 6px 24px rgba(0,0,0,.15);pointer-events:auto;transition:opacity .3s,transform .3s;margin:0}
+.mini .msg[hidden]{display:block;opacity:0;transform:translateY(8px);pointer-events:none}
+.toast{position:fixed;left:50%;top:84px;transform:translateX(-50%);background:var(--gold);color:#161412;font-weight:800;font-family:var(--hf);font-size:20px;padding:6px 16px;border-radius:99px;z-index:30;pointer-events:none;opacity:0}
+.toast.show{animation:pop 1.2s ease-out}
+@keyframes pop{0%{opacity:0;transform:translate(-50%,10px)}15%{opacity:1;transform:translate(-50%,0)}75%{opacity:1}100%{opacity:0;transform:translate(-50%,-14px)}}
+</style>
+<style>
+.onb{position:fixed;inset:0;z-index:50;background:var(--bg);overflow:auto;padding:max(24px,env(safe-area-inset-top,0px)) max(5vw,16px) 32px}
+.onb[hidden]{display:none}
+.onb .wrap{max-width:900px}
+.onb .coach{margin-bottom:18px}
+.goals{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:10px}
+.goals button{text-align:start;display:flex;flex-direction:column;gap:4px;padding:14px 16px;border-radius:var(--rc);background:var(--card);border:2px solid transparent}
+.goals button b{font-family:var(--hf);font-size:22px;font-weight:var(--hw)}
+.goals button span{font-size:14px;color:var(--mut)}
+.goals button.fiil{grid-column:1/-1;background:var(--red);color:var(--onred)}
+.goals button.fiil span{color:inherit;opacity:.85}
+.goals button[aria-pressed=true]{border-color:var(--red)}
+.onb .langs{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.gcard{background:var(--card);border-radius:var(--rc);padding:clamp(16px,3vw,28px);margin-top:16px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px 28px}
+@media(max-width:760px){.gcard{grid-template-columns:minmax(0,1fr)}}
+.gcard h3{font-size:22px;margin-bottom:6px}
+.gcard h4{font-size:14px;color:var(--mut);margin:12px 0 6px;font-weight:600}
+.gcard .cd{font-family:var(--hf);font-size:clamp(26px,4vw,36px);font-weight:var(--hw);color:var(--red);line-height:1.1}
+.gcard input[type=date]{font:inherit;font-size:16px;padding:8px 10px;border:1px solid var(--line);border-radius:var(--rb);background:var(--bg);color:var(--ink);min-height:44px}
+.gcard ul{list-style:none;margin:0;padding:0}
+.gcard .parts li{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px solid var(--line);font-size:15px}
+.gcard .parts li span{color:var(--mut);text-align:end;flex:none;max-width:45%}
+.gcard .gram li label{display:flex;gap:10px;align-items:flex-start;padding:6px 0;min-height:40px;font-size:15px;cursor:pointer}
+.gcard .gram input{width:20px;height:20px;margin-top:2px;accent-color:var(--red);flex:none}
+.gcard .gram .dn{color:var(--mut);text-decoration:line-through}
+.gcard a{color:var(--red);font-weight:600}
+</style>
+<section class="onb" id="onb" hidden aria-modal="true" role="dialog"><div class="wrap"><div id="onbc"></div><div class="goals" id="onbg"></div><div class="langs" id="onbl"></div></div></section>
+<div class="mini" id="mini" hidden><p class="msg" id="minimsg" hidden></p><button class="av" id="miniav" aria-label="Brezi"></button></div>
+<div class="toast" id="toast" aria-live="polite"></div>
+
+<style>
+/* ---------- Stiller (renk temasından bağımsız) ---------- */
+h1,h2,h3{font-weight:var(--hw)}
+html[data-style=keskin]{--rc:0px;--rb:0px;--hf:"Space Grotesk",Inter,"Noto Sans Arabic",sans-serif;--bf:"Space Grotesk",Inter,"Noto Sans Arabic",sans-serif;--hw:700}
+[data-style=keskin] :is(.coach,.st,.stage,.fc,.qcard,.bd,.sets>div,.share){background:var(--bg);border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink)}
+[data-style=keskin] :is(button,.bubble,.tag,.rootbar input,.side input,.path .lk button){border:2px solid var(--ink)}
+[data-style=keskin] .path button{background:var(--bg);border:2px solid var(--ink)}
+[data-style=keskin] :is(.bar,.bar u,.roots i,.roots i u,.path .dot,.tag,.toast,.mini .av,.share img,.themes svg){border-radius:0}
+[data-style=keskin] :is(.word,.score,.top h1){letter-spacing:-.03em}
+[data-style=keskin] :is(.acts .go,.big,.row3 .go){box-shadow:3px 3px 0 var(--ink)}
+[data-style=keskin] :is(.acts .go,.big,.row3 .go):active{transform:translate(3px,3px);box-shadow:none}
+[data-style=keskin] .brezi .bob{animation:none}
+html[data-style=kurumsal]{--rc:8px;--rb:6px;--hf:"IBM Plex Sans",Inter,"Noto Sans Arabic",sans-serif;--bf:"IBM Plex Sans",Inter,"Noto Sans Arabic",sans-serif;--hw:600}
+[data-style=kurumsal] body{background:light-dark(#f3f4f6,#0f1012)}
+[data-style=kurumsal] :is(.coach,.st,.stage,.fc,.qcard,.bd,.sets>div,.share,.path button){background:light-dark(#fff,#1a1b1e);border:1px solid var(--line);box-shadow:0 1px 3px rgba(0,0,0,.06)}
+[data-style=kurumsal] :is(.word,.st b,.score,.hs b){font-weight:600}
+[data-style=kurumsal] .top h1{font-size:clamp(22px,3.4vw,30px)}
+[data-style=kurumsal] .top{padding-top:14px}
+[data-style=kurumsal] :is(.tag,.path .dot){border-radius:4px}
+[data-style=kurumsal] .coach .av{max-width:120px}
+[data-style=kurumsal] .brezi .bob{animation:none}
+[data-style=kurumsal] .bar{height:6px}
+html[data-style=samimi]{--rc:28px;--rb:999px;--hf:Nunito,Inter,"Noto Sans Arabic",sans-serif;--bf:Nunito,Inter,"Noto Sans Arabic",sans-serif;--hw:800}
+[data-style=samimi] :is(.coach,.st,.stage,.fc,.qcard,.bd,.sets>div,.share,.path button){background:color-mix(in srgb,var(--red) 7%,var(--bg));border:0;box-shadow:0 10px 30px color-mix(in srgb,var(--red) 12%,transparent)}
+[data-style=samimi] .bubble{border:0;box-shadow:0 6px 18px rgba(0,0,0,.07)}
+[data-style=samimi] button{border-color:color-mix(in srgb,var(--red) 22%,transparent)}
+[data-style=samimi] :is(.bar,.bar u){border-radius:99px}
+[data-style=samimi] .bar{height:10px}
+[data-style=samimi] .tag{background:color-mix(in srgb,var(--gold) 30%,transparent);border:0}
+[data-style=samimi] .path .lk button{border-radius:var(--rc)}
+html[data-style=oyuncu]{--rc:22px;--rb:16px;--hf:Fredoka,Nunito,"Noto Sans Arabic",sans-serif;--bf:Nunito,Inter,"Noto Sans Arabic",sans-serif;--hw:700}
+[data-style=oyuncu] button{border-width:2px;font-weight:700;box-shadow:0 4px 0 color-mix(in srgb,var(--ink) 20%,transparent);transition:transform .08s,box-shadow .08s}
+[data-style=oyuncu] button:active{transform:translateY(3px);box-shadow:0 1px 0 color-mix(in srgb,var(--ink) 20%,transparent)}
+[data-style=oyuncu] :is(.acts .go,.big,.lvls button[aria-pressed=true],.fan button[aria-pressed=true]){box-shadow:0 5px 0 color-mix(in srgb,var(--red) 55%,#000)}
+[data-style=oyuncu] :is(.coach,.st,.stage,.qcard,.bd,.sets>div,.share,.path button){border:3px solid color-mix(in srgb,var(--ink) 12%,transparent);background:color-mix(in srgb,var(--gold) 14%,var(--bg))}
+[data-style=oyuncu] .fc{background:color-mix(in srgb,var(--gold) 14%,var(--bg));border:3px solid color-mix(in srgb,var(--ink) 12%,transparent)}
+[data-style=oyuncu] .st:nth-child(odd){transform:rotate(-.8deg)}[data-style=oyuncu] .st:nth-child(even){transform:rotate(.8deg)}
+[data-style=oyuncu] .path .dot{transform:rotate(-8deg)}
+[data-style=oyuncu] :is(.bar,.bar u){border-radius:99px}
+[data-style=oyuncu] .bar{height:12px}
+[data-style=oyuncu] .tag{background:var(--gold);color:#161412;border:0}
+[data-style=oyuncu] .brezi .bob{animation-duration:1.3s}
+.styles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.styles button{display:flex;flex-direction:column;align-items:stretch;gap:6px;padding:10px;text-align:start}
+.styles button[aria-pressed=true]{background:var(--bg);color:var(--ink);border-color:var(--red);box-shadow:inset 0 0 0 2px var(--red)}
+.styles .pv{display:flex;align-items:center;gap:8px;height:64px;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
+.styles .pv b{font-size:26px;line-height:1;color:var(--ink)}
+.styles .pv i{flex:1;height:26px;background:var(--red)}
+.styles span{font-size:13px;color:var(--mut);font-weight:400}
+</style>
+<script>
+const L={
+tr:{
+ dir:'ltr',name:'Türkçe',title:'Almanca fiil atölyesi',
+ nav:['Yolum','Keşfet','Kartlar','Alıştırma','Ayarlar'],
+ ranks:['Çırak','Öğrenci','Gezgin','Kâşif','Usta','Uzman','Bilge','Üstat','Şampiyon','Efsane'],
+ hStreak:'Seri',hToday:'Bugün',days:'gün',
+ level:'Seviye',locked:'kilitli',rootSearch:'Açık köklerde ara: fahren, yazmak…',all:'Tümü',allOpen:'Açık tüm seviyeler',
+ noRoot:q=>`Açık seviyelerde “${q}” diye bir kök yok.`,
+ stRank:'Kademe',stStreak:'Seri',stToday:'Bugün',stKnown:'Öğrenilen fiil',goalDone:'Hedef tamam',goalTodo:'XP topla',
+ best:'En iyi',shield:'Kalkan',ofVerbs:n=>`${n} fiilden`,badgesN:n=>`${n} rozet`,toNext:(l,x)=>`Seviye ${l} için ${x} XP daha`,top:'en üst kademe',
+ pathH:'Seviye yolu',pathLead:'En temel fiillerle başla. XP topladıkça kademe atlarsın ve bir sonraki seviye açılır. XP düşerse son açılan seviye yeniden kilitlenir.',
+ opensAt:x=>`${x} XP ile açılır`,learnedN:(k,n)=>`${k}/${n} fiil öğrenildi`,
+ badgesH:'Rozetler',logH:'Son olaylar',noLog:'Henüz olay yok.',
+ shareBtn:'Durumumu paylaş',shareH:'Durumunu paylaş',shareDo:'Paylaş',shareCopy:'Metni kopyala',copied:'Kopyalandı',close:'Kapat',
+ shareNote:'Web sürümünde görseli basılı tutarak kaydedebilir, metni kopyalayabilirsin.',
+ shareText:(r,x,s,k)=>`Almanca fiil atölyesinde ${r} kademesindeyim: ${x} XP, ${s} günlük seri ve ${k} öğrenilmiş fiil. Sen de dene!`,
+ cardXP:'XP',cardStreak:'günlük seri',cardKnown:'fiil öğrenildi',cardLevel:l=>`Seviye ${l}`,
+ setH:'Ayarlar',langH:'Dil',themeH:'Görünüm',flagsH:'Ülke bayrakları',teamsH:'Takım renkleri',
+ goalH:'Günlük hedef',goals:['Hafif','Normal','Yoğun'],goalNote:'Hedefi tamamladığın her gün seri bir artar ve +20 XP bonus alırsın.',
+ remH:'Günlük hatırlatma',remOn:'Her gün hatırlat',remTime:'Saat',
+ remA1:t=>`Her gün ${t} civarında, hedefi henüz tamamlamadıysan Brezi sana bildirim gönderir.`,remA0:'Açarsan, hedefi tamamlamadığın günlerde Brezi seni hatırlatır.',remWeb:'Bildirimler yalnızca Android uygulamasında çalışır. Burada ayarı kaydedebilirsin.',
+ rulesH:'Puan kuralları',rules:['Doğru cevap +10 XP · yeni öğrenilen fiil +5 · günlük tekrar +2','Günlük hedef bonusu +20 · kusursuz alıştırma turu +20','Hedefi tamamlamadığın her gün −50 XP (en fazla 7 gün) ve seri sıfırlanır','7 günlük seri = 1 seri kalkanı (en fazla 2). Kalkan, kaçırılan bir günün cezasını önler.'],
+ reset:'İlerlemeyi sıfırla',resetSure:'Emin misin? Bütün XP ve öğrenilenler silinir',
+ kRoot:'Kök fiil',kSep:'Ayrılabilen',kIns:'Ayrılamayan',root:'kök',
+ dEdat:'Edat + hal',dEx:'Örnek',dTr:'Çevirisi',dPP:'Perfekt',
+ sayVerb:'Fiili dinle',sayEx:'Örneği dinle',known:'Öğrendim ✓',markKnown:'Öğrendim olarak işaretle',fanH:r=>`${r} köküne gelen ön ekler`,
+ searchL:'Açık seviyelerde fiil ya da anlam ara',searchPh:'örn. teilnehmen, katılmak, auf + A',noRes:q=>`Açık seviyelerde “${q}” için sonuç yok.`,loading:'Yükleniyor…',loadFail:'Fiil listesi yüklenemedi. Sayfayı yenilemeyi dene.',
+ rg:[['Ayrılabilen ön ek','Ön ek cümle sonuna gider:','Vurgu ön ekte · Perfekt: an<b>ge</b>kommen'],['Ayrılamayan ön ek','Ön ek fiile yapışık kalır:','Vurgu kökte · Perfekt\'te ge- yok: verstanden'],['İkisi de olabilen','','+ A = Akkusativ, + D = Dativ, jdm = birine, jdn = birini']],
+ cardN:(i,n)=>`Kart ${i} / ${n}`,rootIs:r=>`Kök: ${r}`,cKnown:' · biliyorsun (+2 XP tekrar)',cNew:' · yeni (+5 XP)',hint:'Anlamını düşün, sonra çevir',
+ again:'Tekrar et',flip:'Çevir',hide:'Gizle',got:'Biliyorum',listen:'Dinle',cKeys:'Klavye: boşluk = çevir · ← = tekrar · → = biliyorum',
+ deckDone:'Deste bitti',deckSum:(k,n)=>`Bu destede ${k} / ${n} fiili biliyorsun.`,reshuffle:'Yeniden karıştır',onlyNew:'Sadece öğrenmediklerim',flipAria:'Kartı çevir',
+ qH:'Kendini sına',qIntro:'Her doğru cevap +10 XP. Hepsini bilirsen +20 XP bonus. Yukarıdan bir kök seçersen sorular sadece o kökten gelir.',
+ modes:['Karışık','Anlamı ne?','Hangi ön ek?','Hangi edat?'],qN:n=>`${n} soru`,pool:(p,n)=>`Havuz: ${p} · ${n} fiil`,start:'Başla',
+ result:'Sonuç',roundXP:x=>`bu turda +${x} XP`,review:'Tekrar etmen gerekenler',allRight:'Hepsi doğru, harika!',retry:'Yanlışları tekrar sor',newQ:'Yeni alıştırma',
+ qOf:(i,n)=>`Soru ${i} / ${n}`,right:'Doğru',askM:'Bu fiil ne anlama gelir?',askP:r=>`Hangi fiil bu anlama gelir? Kök: ${r}`,askE:(w,m)=>`Boşluğa hangi edat gelir? (${w}: ${m})`,
+ ok10:'Doğru! +10 XP',wrong:'Yanlış.',next:'Sonraki soru',seeRes:'Sonucu gör',qKeys:'Klavye: 1–4 = seç · Enter = sonraki',
+ who:'Brezi',
+ intro:g=>`Merhaba, ben Brezi! Almanca fiillerde sana yol göstereceğim. En temel 10 fiille başlıyoruz. Her gün ${g} XP topla, serini koru; kademe atladıkça yeni seviyeler açılacak.`,
+ doneMsg:(s,n)=>`Bugünkü hedef tamam, harikasın! Serin ${s} gün. ${n}`,
+ late:(l,p)=>`Gün bitmek üzere! Hedefe ${l} XP kaldı. Tamamlamazsan yarın ${p} XP kaybedersin ve serin sıfırlanır.`,
+ greet:['Günaydın!','Merhaba!','İyi akşamlar!'],
+ normal:(g,l,r,tr,k,n,nx)=>`${g} Bugünkü hedefe ${l} XP kaldı. Sıradaki kök: ${r} (${tr}); ${k}/${n} fiilini biliyorsun. ${nx}`,
+ nxt:(l,x)=>`Seviye ${l} için ${x} XP kaldı.`,allLv:'Bütün seviyeler açık, sen artık bir efsanesin!',
+ dayDone:(b,s,e)=>`Bugünkü hedefi tamamladın! +${b} XP bonus. Serin ${s} gün.${e}`,shieldWon:' Ödül olarak bir seri kalkanı kazandın!',
+ rankUp:(r,l,rs)=>`Tebrikler, artık ${r} kademesindesin! Seviye ${l} açıldı: ${rs} ve diğerleri.`,
+ newBadge:(t,d)=>`Yeni rozet: ${t}! (${d})`,
+ penalty:(m,x,drop)=>`Seni özledim! ${m} gün hedefi tamamlamadık, bu yüzden ${x} XP kaybettik ve serimiz sıfırlandı.${drop} Bugün yeniden başlayalım mı?`,
+ drop:(a,b,l)=>` Kademen ${a} → ${b} oldu, Seviye ${l} yeniden kilitlendi.`,
+ shieldUsed:(u,s)=>`Kalkanın işe yaradı! ${u} gün kaçırdın ama serin korundu (${s} gün). Bugün devam edelim.`,
+ lockedLv:(l,x,y)=>`Seviye ${l} için ${x} XP gerekiyor. ${y} XP daha topla, birlikte açalım!`,
+ wrongMsg:(w,m)=>`Olsun! ${w}: ${m}. Bir dahakine aklında kalır.`,
+ perfect:(o,b)=>`Kusursuz tur! ${o}/${o} doğru, +${b} XP bonus.`,
+ goodRound:(o,n)=>`Güzel tur: ${o}/${n}. Yanlışları bir kez daha sorayım mı?`,
+ weakRound:(o,n)=>`${o}/${n}. Zorlandığın fiilleri önce kartlarla çalışmak iyi gelir.`,
+ a:{cardsStart:'Kartlarla başla',exploreFirst:'Önce keşfet',moreXP:'Biraz daha XP topla',tip:'Bir ipucu ver',quick:'Hızlı alıştırma',cards:'Kartlarla çalış',quiz:'Alıştırma yap',path:'Yoluma bak',newLv:'Yeni seviyeye geç',now:'Hemen alıştırma',badges:'Rozetlerime bak',tip2:'Başka bir ipucu'},
+ log:{day:(b,s)=>`Günlük hedef tamam: +${b} XP bonus, seri ${s} gün`,shield:'Seri kalkanı kazandın',up:(r,l)=>`Kademe atladın: ${r}. Seviye ${l} açıldı`,down:(a,b,l)=>`Kademe düştü: ${a} → ${b}. Seviye ${l} kilitlendi`,miss:(m,x)=>`${m} gün hedef tamamlanmadı: −${x} XP, seri sıfırlandı`,used:u=>`${u} gün için seri kalkanı kullanıldı`,badge:t=>`Rozet kazandın: ${t}`},
+ badges:[['İlk adım','İlk alıştırmanı bitir'],['Kusursuz','Bir alıştırmada hepsini doğru yap'],['3 günlük seri','3 gün üst üste hedefi tamamla'],['Haftanın yıldızı','7 günlük seri'],['Demir irade','30 günlük seri'],['Kalkanlı','Bir seri kalkanı kazan'],['50 fiil','50 fiil öğren'],['200 fiil','200 fiil öğren'],['500 fiil','500 fiil öğren'],['Yola çıktın','Seviye 3\'ü aç'],['Yarı yol','Seviye 5\'i aç'],['Efsane','Seviye 10\'u aç']],
+ tips:['Ayrılabilen ön ek yan cümlede ayrılmaz: …, dass ich früh aufstehe.','Ayrılamayan ön ekli fiiller Perfekt\'te ge- almaz: verstehen → verstanden, bekommen → bekommen.','Ayrılabilen fiilde zu ortaya girer: anzufangen, aufzustehen, mitzukommen.','Edatlı fiillerde soru kelimesi wo(r)- ile kurulur: Worauf wartest du? Wovon träumst du?','Hareket ve yer değiştirme bildiren fiiller Perfekt\'i genelde sein ile kurar: ist angekommen, ist umgezogen.','Bir fiilin edatını tek başına değil, hep örnek cümleyle ezberle: warten auf + A, teilnehmen an + D.','um-, über-, unter-, durch- hem ayrılabilir hem ayrılamaz olabilir. Vurgu ön ekteyse ayrılır: ÜBERsetzen (karşıya geçirmek) ↔ überSETzen (çevirmek).','Kartlarda "Tekrar et" dediğin fiil destenin sonuna gider. Zorlandığın fiiller böylece daha sık karşına çıkar.','Günde 10 dakika, haftada bir saat çalışmaktan daha etkilidir. Seri tutmanın sırrı bu.','Dativ isteyen fiillere dikkat: helfen, danken, gefallen, folgen, zustimmen, widersprechen.'],
+ th:{atolye:'Atölye',de:'Almanya',tr:'Türkiye',ua:'Ukrayna',at:'Avusturya',ch:'İsviçre',sk:'Sarı-Kırmızı',sl:'Sarı-Lacivert',sb:'Siyah-Beyaz',bm:'Bordo-Mavi',yb:'Yeşil-Beyaz'}
+},
+en:{
+ dir:'ltr',name:'English',title:'German verb workshop',
+ nav:['My path','Explore','Cards','Practice','Settings'],
+ ranks:['Apprentice','Student','Traveller','Explorer','Adept','Expert','Sage','Master','Champion','Legend'],
+ hStreak:'Streak',hToday:'Today',days:'days',
+ level:'Level',locked:'locked',rootSearch:'Search open roots: fahren, to write…',all:'All',allOpen:'All open levels',
+ noRoot:q=>`No root “${q}” in the open levels.`,
+ stRank:'Rank',stStreak:'Streak',stToday:'Today',stKnown:'Verbs learned',goalDone:'Goal reached',goalTodo:'Earn XP',
+ best:'Best',shield:'Shields',ofVerbs:n=>`of ${n} verbs`,badgesN:n=>`${n} badges`,toNext:(l,x)=>`${x} XP more for level ${l}`,top:'top rank',
+ pathH:'Level path',pathLead:'Start with the most basic verbs. Earn XP to rank up and unlock the next level. If your XP drops, the last level you unlocked locks again.',
+ opensAt:x=>`unlocks at ${x} XP`,learnedN:(k,n)=>`${k}/${n} verbs learned`,
+ badgesH:'Badges',logH:'Recent events',noLog:'Nothing yet.',
+ shareBtn:'Share my progress',shareH:'Share your progress',shareDo:'Share',shareCopy:'Copy text',copied:'Copied',close:'Close',
+ shareNote:'On the web you can long-press the image to save it, and copy the text.',
+ shareText:(r,x,s,k)=>`I'm a ${r} in the German verb workshop: ${x} XP, a ${s}-day streak and ${k} verbs learned. Give it a try!`,
+ cardXP:'XP',cardStreak:'day streak',cardKnown:'verbs learned',cardLevel:l=>`Level ${l}`,
+ setH:'Settings',langH:'Language',themeH:'Look',flagsH:'Country flags',teamsH:'Team colours',
+ goalH:'Daily goal',goals:['Light','Normal','Intense'],goalNote:'Each day you reach your goal, your streak grows by one and you get a +20 XP bonus.',
+ remH:'Daily reminder',remOn:'Remind me every day',remTime:'Time',
+ remA1:t=>`Every day around ${t}, if you haven't reached your goal yet, Brezi will send you a notification.`,remA0:'Turn it on and Brezi will remind you on days you haven\'t reached your goal.',remWeb:'Notifications only work in the Android app. You can save the setting here.',
+ rulesH:'Scoring rules',rules:['Correct answer +10 XP · new verb learned +5 · daily review +2','Daily goal bonus +20 · perfect practice round +20','Each day you miss your goal: −50 XP (up to 7 days) and your streak resets','7-day streak = 1 streak shield (up to 2). A shield cancels the penalty for one missed day.'],
+ reset:'Reset progress',resetSure:'Are you sure? All XP and learned verbs will be deleted',
+ kRoot:'Base verb',kSep:'Separable',kIns:'Inseparable',root:'root',
+ dEdat:'Preposition + case',dEx:'Example',dTr:'Translation',dPP:'Perfekt',
+ sayVerb:'Hear the verb',sayEx:'Hear the example',known:'Learned ✓',markKnown:'Mark as learned',fanH:r=>`Prefixes on the root ${r}`,
+ searchL:'Search verbs or meanings in open levels',searchPh:'e.g. teilnehmen, take part, auf + A',noRes:q=>`No results for “${q}” in the open levels.`,loading:'Loading…',loadFail:'The verb list could not be loaded. Try reloading the page.',
+ rg:[['Separable prefix','The prefix goes to the end of the clause:','Stress on the prefix · Perfekt: an<b>ge</b>kommen'],['Inseparable prefix','The prefix stays attached to the verb:','Stress on the root · no ge- in the Perfekt: verstanden'],['Can be both','','+ A = Akkusativ, + D = Dativ, jdm = to someone, jdn = someone']],
+ cardN:(i,n)=>`Card ${i} / ${n}`,rootIs:r=>`Root: ${r}`,cKnown:' · known (+2 XP review)',cNew:' · new (+5 XP)',hint:'Think of the meaning, then flip',
+ again:'Again',flip:'Flip',hide:'Hide',got:'I know it',listen:'Listen',cKeys:'Keyboard: space = flip · ← = again · → = I know it',
+ deckDone:'Deck finished',deckSum:(k,n)=>`You know ${k} / ${n} verbs in this deck.`,reshuffle:'Shuffle again',onlyNew:'Only ones I haven\'t learned',flipAria:'Flip card',
+ qH:'Test yourself',qIntro:'Each correct answer +10 XP. Get them all right for a +20 XP bonus. Pick a root above to get questions from that root only.',
+ modes:['Mixed','Meaning?','Which prefix?','Which preposition?'],qN:n=>`${n} questions`,pool:(p,n)=>`Pool: ${p} · ${n} verbs`,start:'Start',
+ result:'Result',roundXP:x=>`+${x} XP this round`,review:'Review these',allRight:'All correct, great!',retry:'Ask the wrong ones again',newQ:'New practice',
+ qOf:(i,n)=>`Question ${i} / ${n}`,right:'Correct',askM:'What does this verb mean?',askP:r=>`Which verb has this meaning? Root: ${r}`,askE:(w,m)=>`Which preposition fills the gap? (${w}: ${m})`,
+ ok10:'Correct! +10 XP',wrong:'Wrong.',next:'Next question',seeRes:'See result',qKeys:'Keyboard: 1–4 = choose · Enter = next',
+ who:'Brezi',
+ intro:g=>`Hi, I'm Brezi! I'll guide you through German verbs. We start with the 10 most basic verbs. Earn ${g} XP every day, keep your streak, and new levels will open as you rank up.`,
+ doneMsg:(s,n)=>`Today's goal is done, you're great! Your streak: ${s} days. ${n}`,
+ late:(l,p)=>`The day is nearly over! ${l} XP left to your goal. If you don't make it, you'll lose ${p} XP tomorrow and your streak resets.`,
+ greet:['Good morning!','Hello!','Good evening!'],
+ normal:(g,l,r,tr,k,n,nx)=>`${g} ${l} XP left to today's goal. Next root: ${r} (${tr}); you know ${k}/${n} of its verbs. ${nx}`,
+ nxt:(l,x)=>`${x} XP to go for level ${l}.`,allLv:'All levels are open, you\'re a legend now!',
+ dayDone:(b,s,e)=>`You reached today's goal! +${b} XP bonus. Your streak: ${s} days.${e}`,shieldWon:' You earned a streak shield as a reward!',
+ rankUp:(r,l,rs)=>`Congratulations, you're now a ${r}! Level ${l} is open: ${rs} and more.`,
+ newBadge:(t,d)=>`New badge: ${t}! (${d})`,
+ penalty:(m,x,drop)=>`I missed you! We didn't reach the goal for ${m} days, so we lost ${x} XP and our streak reset.${drop} Shall we start again today?`,
+ drop:(a,b,l)=>` Your rank went from ${a} to ${b}, and level ${l} is locked again.`,
+ shieldUsed:(u,s)=>`Your shield worked! You missed ${u} day(s) but kept your streak (${s} days). Let's carry on today.`,
+ lockedLv:(l,x,y)=>`Level ${l} needs ${x} XP. Earn ${y} XP more and we'll open it together!`,
+ wrongMsg:(w,m)=>`No problem! ${w}: ${m}. You'll remember it next time.`,
+ perfect:(o,b)=>`Perfect round! ${o}/${o} correct, +${b} XP bonus.`,
+ goodRound:(o,n)=>`Nice round: ${o}/${n}. Shall I ask the wrong ones again?`,
+ weakRound:(o,n)=>`${o}/${n}. It helps to study the tricky verbs with cards first.`,
+ a:{cardsStart:'Start with cards',exploreFirst:'Explore first',moreXP:'Earn some more XP',tip:'Give me a tip',quick:'Quick practice',cards:'Study with cards',quiz:'Practise',path:'See my path',newLv:'Go to the new level',now:'Practise now',badges:'See my badges',tip2:'Another tip'},
+ log:{day:(b,s)=>`Daily goal reached: +${b} XP bonus, ${s}-day streak`,shield:'You earned a streak shield',up:(r,l)=>`Ranked up: ${r}. Level ${l} unlocked`,down:(a,b,l)=>`Rank dropped: ${a} → ${b}. Level ${l} locked`,miss:(m,x)=>`Goal missed for ${m} day(s): −${x} XP, streak reset`,used:u=>`Streak shield used for ${u} day(s)`,badge:t=>`Badge earned: ${t}`},
+ badges:[['First step','Finish your first practice'],['Flawless','Get every answer right in a practice'],['3-day streak','Reach your goal 3 days in a row'],['Star of the week','7-day streak'],['Iron will','30-day streak'],['Shielded','Earn a streak shield'],['50 verbs','Learn 50 verbs'],['200 verbs','Learn 200 verbs'],['500 verbs','Learn 500 verbs'],['On your way','Unlock level 3'],['Halfway','Unlock level 5'],['Legend','Unlock level 10']],
+ tips:['A separable prefix stays attached in a subordinate clause: …, dass ich früh aufstehe.','Verbs with an inseparable prefix take no ge- in the Perfekt: verstehen → verstanden, bekommen → bekommen.','With separable verbs, zu goes in the middle: anzufangen, aufzustehen, mitzukommen.','Questions with prepositional verbs use wo(r)-: Worauf wartest du? Wovon träumst du?','Verbs of movement or change of place usually form the Perfekt with sein: ist angekommen, ist umgezogen.','Learn a verb\'s preposition together with an example sentence: warten auf + A, teilnehmen an + D.','um-, über-, unter-, durch- can be separable or inseparable. If the stress is on the prefix, it separates: ÜBERsetzen (to ferry across) ↔ überSETzen (to translate).','A card you mark "Again" goes to the end of the deck, so tricky verbs come up more often.','Ten minutes a day works better than an hour a week. That\'s the secret of a streak.','Watch out for verbs that take the Dativ: helfen, danken, gefallen, folgen, zustimmen, widersprechen.'],
+ th:{atolye:'Workshop',de:'Germany',tr:'Türkiye',ua:'Ukraine',at:'Austria',ch:'Switzerland',sk:'Yellow-Red',sl:'Yellow-Navy',sb:'Black-White',bm:'Maroon-Blue',yb:'Green-White'}
+},
+ar:{
+ dir:'rtl',name:'العربية',title:'ورشة الأفعال الألمانية',
+ nav:['طريقي','استكشاف','البطاقات','التمرين','الإعدادات'],
+ ranks:['مبتدئ','طالب','رحّالة','مستكشف','ماهر','خبير','حكيم','أستاذ','بطل','أسطورة'],
+ hStreak:'السلسلة',hToday:'اليوم',days:'يوم',
+ level:'المستوى',locked:'مقفل',rootSearch:'ابحث في الجذور المفتوحة: fahren، يكتب…',all:'الكل',allOpen:'كل المستويات المفتوحة',
+ noRoot:q=>`لا يوجد جذر «${q}» في المستويات المفتوحة.`,
+ stRank:'الرتبة',stStreak:'السلسلة',stToday:'اليوم',stKnown:'أفعال تعلّمتها',goalDone:'تحقّق الهدف',goalTodo:'اجمع النقاط',
+ best:'الأفضل',shield:'الدروع',ofVerbs:n=>`من ${n} فعلًا`,badgesN:n=>`${n} شارة`,toNext:(l,x)=>`${x} نقطة إضافية للمستوى ${l}`,top:'أعلى رتبة',
+ pathH:'طريق المستويات',pathLead:'ابدأ بأبسط الأفعال. اجمع نقاط الخبرة لترتقي في الرتبة ويُفتح المستوى التالي. إذا انخفضت نقاطك يُقفل آخر مستوى فتحته من جديد.',
+ opensAt:x=>`يُفتح عند ${x} نقطة`,learnedN:(k,n)=>`تعلّمت ${k}/${n} فعلًا`,
+ badgesH:'الشارات',logH:'آخر الأحداث',noLog:'لا أحداث بعد.',
+ shareBtn:'شارك تقدّمي',shareH:'شارك تقدّمك',shareDo:'مشاركة',shareCopy:'نسخ النص',copied:'تم النسخ',close:'إغلاق',
+ shareNote:'في نسخة الويب يمكنك الضغط مطولًا على الصورة لحفظها ونسخ النص.',
+ shareText:(r,x,s,k)=>`أنا في رتبة ${r} في ورشة الأفعال الألمانية: ${x} نقطة، وسلسلة ${s} أيام، و${k} فعلًا تعلّمته. جرّبها أنت أيضًا!`,
+ cardXP:'نقطة',cardStreak:'أيام متتالية',cardKnown:'فعلًا تعلّمته',cardLevel:l=>`المستوى ${l}`,
+ setH:'الإعدادات',langH:'اللغة',themeH:'المظهر',flagsH:'أعلام الدول',teamsH:'ألوان الفرق',
+ goalH:'الهدف اليومي',goals:['خفيف','عادي','مكثّف'],goalNote:'كل يوم تحقق فيه هدفك تزيد سلسلتك يومًا وتحصل على 20 نقطة إضافية.',
+ remH:'التذكير اليومي',remOn:'ذكّرني كل يوم',remTime:'الساعة',
+ remA1:t=>`كل يوم نحو الساعة ${t}، إن لم تحقق هدفك بعد، سيرسل لك بريزي إشعارًا.`,remA0:'فعّله ليذكّرك بريزي في الأيام التي لم تحقق فيها هدفك.',remWeb:'الإشعارات تعمل في تطبيق أندرويد فقط. يمكنك حفظ الإعداد هنا.',
+ rulesH:'قواعد النقاط',rules:['إجابة صحيحة +10 · فعل جديد +5 · مراجعة يومية +2','مكافأة الهدف اليومي +20 · جولة تمرين بلا أخطاء +20','كل يوم لا تحقق فيه هدفك: −50 نقطة (حتى 7 أيام) وتعود السلسلة إلى الصفر','سلسلة 7 أيام = درع واحد (حتى درعين). الدرع يلغي عقوبة يوم فائت واحد.'],
+ reset:'إعادة ضبط التقدّم',resetSure:'هل أنت متأكد؟ ستُحذف كل النقاط والأفعال المتعلَّمة',
+ kRoot:'فعل أساسي',kSep:'سابقة منفصلة',kIns:'سابقة غير منفصلة',root:'الجذر',
+ dEdat:'حرف الجر + الحالة',dEx:'مثال',dTr:'الترجمة',dPP:'Perfekt',
+ sayVerb:'استمع إلى الفعل',sayEx:'استمع إلى المثال',known:'تعلّمته ✓',markKnown:'علّمه كمتعلَّم',fanH:r=>`السوابق مع الجذر ${r}`,
+ searchL:'ابحث عن فعل أو معنى في المستويات المفتوحة',searchPh:'مثلًا teilnehmen، يشارك، auf + A',noRes:q=>`لا نتائج لـ«${q}» في المستويات المفتوحة.`,loading:'جارٍ التحميل…',loadFail:'تعذّر تحميل قائمة الأفعال. حاول إعادة تحميل الصفحة.',
+ rg:[['السابقة المنفصلة','تنتقل السابقة إلى آخر الجملة:','النبر على السابقة · Perfekt: an<b>ge</b>kommen'],['السابقة غير المنفصلة','تبقى السابقة ملتصقة بالفعل:','النبر على الجذر · لا ge- في Perfekt: verstanden'],['تأتي بالحالتين','','+ A = Akkusativ، + D = Dativ، jdm = لشخص، jdn = شخصًا']],
+ cardN:(i,n)=>`البطاقة ${i} / ${n}`,rootIs:r=>`الجذر: ${r}`,cKnown:' · تعرفه (+2 مراجعة)',cNew:' · جديد (+5)',hint:'فكّر في المعنى ثم اقلب البطاقة',
+ again:'كرّر',flip:'اقلب',hide:'أخفِ',got:'أعرفه',listen:'استمع',cKeys:'لوحة المفاتيح: مسافة = قلب · ← = تكرار · → = أعرفه',
+ deckDone:'انتهت المجموعة',deckSum:(k,n)=>`تعرف ${k} / ${n} من أفعال هذه المجموعة.`,reshuffle:'اخلط من جديد',onlyNew:'غير المتعلَّمة فقط',flipAria:'اقلب البطاقة',
+ qH:'اختبر نفسك',qIntro:'كل إجابة صحيحة +10 نقاط. إن أجبت عن الكل بشكل صحيح تحصل على 20 نقطة إضافية. اختر جذرًا من الأعلى لتأتي الأسئلة منه فقط.',
+ modes:['مختلط','ما المعنى؟','أي سابقة؟','أي حرف جر؟'],qN:n=>`${n} سؤالًا`,pool:(p,n)=>`المجموعة: ${p} · ${n} فعلًا`,start:'ابدأ',
+ result:'النتيجة',roundXP:x=>`+${x} نقطة في هذه الجولة`,review:'ما يجب أن تراجعه',allRight:'كلها صحيحة، رائع!',retry:'أعد الأسئلة الخاطئة',newQ:'تمرين جديد',
+ qOf:(i,n)=>`السؤال ${i} / ${n}`,right:'صحيح',askM:'ما معنى هذا الفعل؟',askP:r=>`أي فعل يحمل هذا المعنى؟ الجذر: ${r}`,askE:(w,m)=>`أي حرف جر يملأ الفراغ؟ (${w}: ${m})`,
+ ok10:'صحيح! +10 نقاط',wrong:'خطأ.',next:'السؤال التالي',seeRes:'اعرض النتيجة',qKeys:'لوحة المفاتيح: 1–4 = اختيار · Enter = التالي',
+ who:'بريزي',
+ intro:g=>`مرحبًا، أنا بريزي! سأرشدك في تعلّم الأفعال الألمانية. نبدأ بأبسط 10 أفعال. اجمع ${g} نقطة كل يوم وحافظ على سلسلتك، وستُفتح مستويات جديدة كلما ارتقيت.`,
+ doneMsg:(s,n)=>`حققت هدف اليوم، أنت رائع! سلسلتك ${s} أيام. ${n}`,
+ late:(l,p)=>`اليوم يوشك أن ينتهي! بقي ${l} نقطة لهدفك. إن لم تحققه ستخسر ${p} نقطة غدًا وتعود سلسلتك إلى الصفر.`,
+ greet:['صباح الخير!','مرحبًا!','مساء الخير!'],
+ normal:(g,l,r,tr,k,n,nx)=>`${g} بقي ${l} نقطة لهدف اليوم. الجذر التالي: ${r} (${tr})؛ تعرف ${k}/${n} من أفعاله. ${nx}`,
+ nxt:(l,x)=>`بقي ${x} نقطة للمستوى ${l}.`,allLv:'كل المستويات مفتوحة، أنت أسطورة الآن!',
+ dayDone:(b,s,e)=>`حققت هدف اليوم! +${b} نقطة إضافية. سلسلتك ${s} أيام.${e}`,shieldWon:' ربحت درع سلسلة مكافأةً لك!',
+ rankUp:(r,l,rs)=>`مبروك، أصبحت في رتبة ${r}! فُتح المستوى ${l}: ${rs} وغيرها.`,
+ newBadge:(t,d)=>`شارة جديدة: ${t}! (${d})`,
+ penalty:(m,x,drop)=>`اشتقت إليك! لم نحقق الهدف ${m} أيام، فخسرنا ${x} نقطة وعادت سلسلتنا إلى الصفر.${drop} هل نبدأ من جديد اليوم؟`,
+ drop:(a,b,l)=>` انخفضت رتبتك من ${a} إلى ${b} وأُقفل المستوى ${l} من جديد.`,
+ shieldUsed:(u,s)=>`نجح درعك! فاتتك ${u} أيام لكن سلسلتك بقيت (${s} أيام). لنكمل اليوم.`,
+ lockedLv:(l,x,y)=>`يحتاج المستوى ${l} إلى ${x} نقطة. اجمع ${y} نقطة أخرى وسنفتحه معًا!`,
+ wrongMsg:(w,m)=>`لا بأس! ${w}: ${m}. ستتذكره في المرة القادمة.`,
+ perfect:(o,b)=>`جولة بلا أخطاء! ${o}/${o} صحيحة، +${b} نقطة إضافية.`,
+ goodRound:(o,n)=>`جولة جيدة: ${o}/${n}. هل أعيد الأسئلة الخاطئة؟`,
+ weakRound:(o,n)=>`${o}/${n}. يفيدك أن تراجع الأفعال الصعبة بالبطاقات أولًا.`,
+ a:{cardsStart:'ابدأ بالبطاقات',exploreFirst:'استكشف أولًا',moreXP:'اجمع نقاطًا أكثر',tip:'أعطني نصيحة',quick:'تمرين سريع',cards:'ادرس بالبطاقات',quiz:'تمرّن',path:'اعرض طريقي',newLv:'انتقل إلى المستوى الجديد',now:'تمرّن الآن',badges:'اعرض شاراتي',tip2:'نصيحة أخرى'},
+ log:{day:(b,s)=>`تحقق الهدف اليومي: +${b} نقطة، سلسلة ${s} أيام`,shield:'ربحت درع سلسلة',up:(r,l)=>`ارتقيت إلى ${r}. فُتح المستوى ${l}`,down:(a,b,l)=>`انخفضت الرتبة: ${a} ← ${b}. أُقفل المستوى ${l}`,miss:(m,x)=>`لم يتحقق الهدف ${m} أيام: −${x} نقطة، عادت السلسلة إلى الصفر`,used:u=>`استُخدم درع السلسلة لـ${u} أيام`,badge:t=>`ربحت شارة: ${t}`},
+ badges:[['الخطوة الأولى','أنهِ أول تمرين لك'],['بلا أخطاء','أجب عن كل أسئلة تمرين بشكل صحيح'],['سلسلة 3 أيام','حقق هدفك 3 أيام متتالية'],['نجم الأسبوع','سلسلة 7 أيام'],['إرادة حديدية','سلسلة 30 يومًا'],['صاحب الدرع','اربح درع سلسلة'],['50 فعلًا','تعلّم 50 فعلًا'],['200 فعل','تعلّم 200 فعل'],['500 فعل','تعلّم 500 فعل'],['انطلقت','افتح المستوى 3'],['منتصف الطريق','افتح المستوى 5'],['أسطورة','افتح المستوى 10']],
+ tips:['السابقة المنفصلة لا تنفصل في الجملة التابعة: …, dass ich früh aufstehe.','الأفعال ذات السوابق غير المنفصلة لا تأخذ ge- في Perfekt: verstehen ← verstanden، bekommen ← bekommen.','في الأفعال ذات السوابق المنفصلة تدخل zu في الوسط: anzufangen، aufzustehen، mitzukommen.','في الأفعال المرتبطة بحرف جر يُكوَّن السؤال بـ wo(r)-: Worauf wartest du? Wovon träumst du?','أفعال الحركة وتغيير المكان تكوّن Perfekt غالبًا مع sein: ist angekommen، ist umgezogen.','احفظ حرف الجر مع جملة مثال دائمًا: warten auf + A، teilnehmen an + D.','um- وüber- وunter- وdurch- قد تكون منفصلة أو غير منفصلة. إذا وقع النبر على السابقة تنفصل: ÜBERsetzen (ينقل إلى الضفة الأخرى) ↔ überSETzen (يترجم).','البطاقة التي تختار لها «كرّر» تذهب إلى آخر المجموعة، فتظهر لك الأفعال الصعبة أكثر.','عشر دقائق يوميًا أنفع من ساعة أسبوعيًا. هذا سرّ الحفاظ على السلسلة.','انتبه للأفعال التي تتطلب Dativ: helfen، danken، gefallen، folgen، zustimmen، widersprechen.'],
+ th:{atolye:'الورشة',de:'ألمانيا',tr:'تركيا',ua:'أوكرانيا',at:'النمسا',ch:'سويسرا',sk:'أصفر-أحمر',sl:'أصفر-كحلي',sb:'أسود-أبيض',bm:'عنابي-أزرق',yb:'أخضر-أبيض'}
+},
+uk:{
+ dir:'ltr',name:'Українська',title:'Майстерня німецьких дієслів',
+ nav:['Мій шлях','Огляд','Картки','Вправи','Налаштування'],
+ ranks:['Новачок','Учень','Мандрівник','Дослідник','Майстер','Експерт','Мудрець','Магістр','Чемпіон','Легенда'],
+ hStreak:'Серія',hToday:'Сьогодні',days:'дн.',
+ level:'Рівень',locked:'закрито',rootSearch:'Пошук у відкритих коренях: fahren, писати…',all:'Усі',allOpen:'Усі відкриті рівні',
+ noRoot:q=>`У відкритих рівнях немає кореня «${q}».`,
+ stRank:'Ранг',stStreak:'Серія',stToday:'Сьогодні',stKnown:'Вивчено дієслів',goalDone:'Мету досягнуто',goalTodo:'Збирай XP',
+ best:'Рекорд',shield:'Щити',ofVerbs:n=>`із ${n} дієслів`,badgesN:n=>`${n} значків`,toNext:(l,x)=>`ще ${x} XP до рівня ${l}`,top:'найвищий ранг',
+ pathH:'Шлях рівнів',pathLead:'Почни з найпростіших дієслів. Збирай XP, щоб підвищити ранг і відкрити наступний рівень. Якщо XP зменшиться, останній відкритий рівень знову закриється.',
+ opensAt:x=>`відкривається з ${x} XP`,learnedN:(k,n)=>`вивчено ${k}/${n} дієслів`,
+ badgesH:'Значки',logH:'Останні події',noLog:'Поки що нічого.',
+ shareBtn:'Поділитися прогресом',shareH:'Поділися прогресом',shareDo:'Поділитися',shareCopy:'Копіювати текст',copied:'Скопійовано',close:'Закрити',
+ shareNote:'У веб-версії зображення можна зберегти довгим натисканням, а текст — скопіювати.',
+ shareText:(r,x,s,k)=>`Мій ранг у Майстерні німецьких дієслів — ${r}: ${x} XP, серія ${s} дн. і ${k} вивчених дієслів. Спробуй і ти!`,
+ cardXP:'XP',cardStreak:'днів поспіль',cardKnown:'дієслів вивчено',cardLevel:l=>`Рівень ${l}`,
+ setH:'Налаштування',langH:'Мова',themeH:'Вигляд',flagsH:'Прапори країн',teamsH:'Кольори команд',
+ goalH:'Щоденна мета',goals:['Легко','Звичайно','Інтенсивно'],goalNote:'Щодня, коли досягаєш мети, серія росте на один день, а ти отримуєш бонус +20 XP.',
+ remH:'Щоденне нагадування',remOn:'Нагадувати щодня',remTime:'Час',
+ remA1:t=>`Щодня близько ${t}, якщо мету ще не досягнуто, Брезі надішле тобі сповіщення.`,remA0:'Увімкни, і Брезі нагадуватиме тобі в дні, коли мету не досягнуто.',remWeb:'Сповіщення працюють лише в Android-застосунку. Тут можна зберегти налаштування.',
+ rulesH:'Правила балів',rules:['Правильна відповідь +10 XP · нове дієслово +5 · щоденне повторення +2','Бонус за щоденну мету +20 · вправа без помилок +20','За кожен день без досягнутої мети −50 XP (до 7 днів), серія обнуляється','Серія 7 днів = 1 щит (максимум 2). Щит скасовує штраф за один пропущений день.'],
+ reset:'Скинути прогрес',resetSure:'Ти впевнений? Усі XP і вивчені дієслова буде видалено',
+ kRoot:'Базове дієслово',kSep:'Відокремлюваний',kIns:'Невідокремлюваний',root:'корінь',
+ dEdat:'Прийменник + відмінок',dEx:'Приклад',dTr:'Переклад',dPP:'Perfekt',
+ sayVerb:'Послухати дієслово',sayEx:'Послухати приклад',known:'Вивчено ✓',markKnown:'Позначити як вивчене',fanH:r=>`Префікси з коренем ${r}`,
+ searchL:'Пошук дієслова чи значення у відкритих рівнях',searchPh:'напр. teilnehmen, брати участь, auf + A',noRes:q=>`У відкритих рівнях немає результатів для «${q}».`,loading:'Завантаження…',loadFail:'Не вдалося завантажити список дієслів. Спробуй оновити сторінку.',
+ rg:[['Відокремлюваний префікс','Префікс іде в кінець речення:','Наголос на префіксі · Perfekt: an<b>ge</b>kommen'],['Невідокремлюваний префікс','Префікс лишається при дієслові:','Наголос на корені · без ge- у Perfekt: verstanden'],['Буває і так, і так','','+ A = Akkusativ, + D = Dativ, jdm = комусь, jdn = когось']],
+ cardN:(i,n)=>`Картка ${i} / ${n}`,rootIs:r=>`Корінь: ${r}`,cKnown:' · знаєш (+2 XP повторення)',cNew:' · нове (+5 XP)',hint:'Згадай значення, потім переверни',
+ again:'Ще раз',flip:'Перевернути',hide:'Сховати',got:'Знаю',listen:'Слухати',cKeys:'Клавіатура: пробіл = перевернути · ← = ще раз · → = знаю',
+ deckDone:'Колоду завершено',deckSum:(k,n)=>`У цій колоді ти знаєш ${k} / ${n} дієслів.`,reshuffle:'Перемішати знову',onlyNew:'Лише невивчені',flipAria:'Перевернути картку',
+ qH:'Перевір себе',qIntro:'Кожна правильна відповідь +10 XP. Якщо все правильно — бонус +20 XP. Обери корінь угорі, щоб питання були лише з нього.',
+ modes:['Змішано','Що означає?','Який префікс?','Який прийменник?'],qN:n=>`${n} питань`,pool:(p,n)=>`Набір: ${p} · ${n} дієслів`,start:'Почати',
+ result:'Результат',roundXP:x=>`+${x} XP за раунд`,review:'Варто повторити',allRight:'Усе правильно, чудово!',retry:'Повторити помилки',newQ:'Нова вправа',
+ qOf:(i,n)=>`Питання ${i} / ${n}`,right:'Правильно',askM:'Що означає це дієслово?',askP:r=>`Яке дієслово має це значення? Корінь: ${r}`,askE:(w,m)=>`Який прийменник пропущено? (${w}: ${m})`,
+ ok10:'Правильно! +10 XP',wrong:'Неправильно.',next:'Наступне питання',seeRes:'Побачити результат',qKeys:'Клавіатура: 1–4 = вибір · Enter = далі',
+ who:'Брезі',
+ intro:g=>`Привіт, я Брезі! Я проведу тебе світом німецьких дієслів. Почнімо з 10 найпростіших. Збирай ${g} XP щодня, тримай серію — і з кожним новим рангом відкриватимуться нові рівні.`,
+ doneMsg:(s,n)=>`Сьогоднішню мету досягнуто, ти молодець! Твоя серія: ${s} дн. ${n}`,
+ late:(l,p)=>`День майже скінчився! До мети лишилося ${l} XP. Якщо не встигнеш, завтра втратиш ${p} XP, а серія обнулиться.`,
+ greet:['Доброго ранку!','Привіт!','Доброго вечора!'],
+ normal:(g,l,r,tr,k,n,nx)=>`${g} До сьогоднішньої мети лишилося ${l} XP. Наступний корінь: ${r} (${tr}); ти знаєш ${k}/${n} його дієслів. ${nx}`,
+ nxt:(l,x)=>`До рівня ${l} лишилося ${x} XP.`,allLv:'Усі рівні відкрито — ти тепер легенда!',
+ dayDone:(b,s,e)=>`Сьогоднішню мету досягнуто! Бонус +${b} XP. Твоя серія: ${s} дн.${e}`,shieldWon:' У нагороду ти отримав щит серії!',
+ rankUp:(r,l,rs)=>`Вітаю, тепер твій ранг — ${r}! Відкрито рівень ${l}: ${rs} та інші.`,
+ newBadge:(t,d)=>`Новий значок: ${t}! (${d})`,
+ penalty:(m,x,drop)=>`Я скучив! ${m} дн. ми не досягали мети, тож утратили ${x} XP, а серія обнулилася.${drop} Почнімо знову сьогодні?`,
+ drop:(a,b,l)=>` Твій ранг знизився з ${a} до ${b}, рівень ${l} знову закрито.`,
+ shieldUsed:(u,s)=>`Щит спрацював! Ти пропустив ${u} дн., але серію збережено (${s} дн.). Продовжимо сьогодні.`,
+ lockedLv:(l,x,y)=>`Для рівня ${l} потрібно ${x} XP. Збери ще ${y} XP — і відкриємо його разом!`,
+ wrongMsg:(w,m)=>`Нічого страшного! ${w}: ${m}. Наступного разу згадаєш.`,
+ perfect:(o,b)=>`Раунд без помилок! ${o}/${o} правильно, бонус +${b} XP.`,
+ goodRound:(o,n)=>`Гарний раунд: ${o}/${n}. Повторити помилки?`,
+ weakRound:(o,n)=>`${o}/${n}. Складні дієслова краще спершу повчити з картками.`,
+ a:{cardsStart:'Почати з карток',exploreFirst:'Спершу огляд',moreXP:'Зібрати ще XP',tip:'Дай пораду',quick:'Швидка вправа',cards:'Учити з картками',quiz:'Виконати вправу',path:'Мій шлях',newLv:'До нового рівня',now:'Вправа зараз',badges:'Мої значки',tip2:'Ще одна порада'},
+ log:{day:(b,s)=>`Щоденну мету досягнуто: +${b} XP, серія ${s} дн.`,shield:'Ти отримав щит серії',up:(r,l)=>`Новий ранг: ${r}. Відкрито рівень ${l}`,down:(a,b,l)=>`Ранг знизився: ${a} → ${b}. Рівень ${l} закрито`,miss:(m,x)=>`Мету не досягнуто ${m} дн.: −${x} XP, серію обнулено`,used:u=>`Щит серії використано за ${u} дн.`,badge:t=>`Отримано значок: ${t}`},
+ badges:[['Перший крок','Заверши першу вправу'],['Без помилок','Дай усі правильні відповіді у вправі'],['Серія 3 дні','Досягай мети 3 дні поспіль'],['Зірка тижня','Серія 7 днів'],['Залізна воля','Серія 30 днів'],['Зі щитом','Отримай щит серії'],['50 дієслів','Вивчи 50 дієслів'],['200 дієслів','Вивчи 200 дієслів'],['500 дієслів','Вивчи 500 дієслів'],['У дорозі','Відкрий рівень 3'],['Півшляху','Відкрий рівень 5'],['Легенда','Відкрий рівень 10']],
+ tips:['У підрядному реченні відокремлюваний префікс не відділяється: …, dass ich früh aufstehe.','Дієслова з невідокремлюваним префіксом не мають ge- у Perfekt: verstehen → verstanden, bekommen → bekommen.','У дієсловах з відокремлюваним префіксом zu стоїть посередині: anzufangen, aufzustehen, mitzukommen.','Питання до дієслів із прийменником утворюють з wo(r)-: Worauf wartest du? Wovon träumst du?','Дієслова руху та зміни місця зазвичай утворюють Perfekt із sein: ist angekommen, ist umgezogen.','Вивчай прийменник дієслова разом із прикладом: warten auf + A, teilnehmen an + D.','um-, über-, unter-, durch- бувають і відокремлювані, і ні. Якщо наголос на префіксі — він відокремлюється: ÜBERsetzen (переправляти) ↔ überSETzen (перекладати).','Картка з позначкою «Ще раз» іде в кінець колоди, тож складні дієслова трапляються частіше.','Десять хвилин щодня діють краще, ніж година на тиждень. У цьому секрет серії.','Зверни увагу на дієслова з Dativ: helfen, danken, gefallen, folgen, zustimmen, widersprechen.'],
+ th:{atolye:'Майстерня',de:'Німеччина',tr:'Туреччина',ua:'Україна',at:'Австрія',ch:'Швейцарія',sk:'Жовто-червоні',sl:'Жовто-сині',sb:'Чорно-білі',bm:'Бордово-блакитні',yb:'Зелено-білі'}
+}};
+Object.assign(L.tr,{styH:'Stil',styLead:'Şekil ve yazı tipi. Renk temasından bağımsız; ikisini istediğin gibi birleştirebilirsin.',sty:{atolye:['Atölye','Dengeli, varsayılan'],keskin:['Keskin','Köşeli, kalın çizgili'],kurumsal:['Kurumsal','Sade ve ölçülü'],samimi:['Samimi','Yumuşak ve yuvarlak'],oyuncu:['Oyuncu','Tombul ve canlı']}});
+Object.assign(L.en,{styH:'Style',styLead:'Shapes and typefaces. Independent of the colour theme, so you can combine them freely.',sty:{atolye:['Workshop','Balanced, default'],keskin:['Sharp','Square, bold lines'],kurumsal:['Corporate','Clean and restrained'],samimi:['Friendly','Soft and rounded'],oyuncu:['Playful','Chunky and lively']}});
+Object.assign(L.ar,{styH:'النمط',styLead:'الأشكال والخطوط. مستقل عن ألوان المظهر، فيمكنك الجمع بينهما كما تشاء.',sty:{atolye:['الورشة','متوازن، افتراضي'],keskin:['حادّ','زوايا حادة وخطوط سميكة'],kurumsal:['رسمي','بسيط ومتّزن'],samimi:['ودود','ناعم ومستدير'],oyuncu:['مرِح','ممتلئ وحيوي']}});
+Object.assign(L.uk,{styH:'Стиль',styLead:'Форми та шрифти. Не залежить від кольорової теми, тож їх можна поєднувати як завгодно.',sty:{atolye:['Майстерня','Збалансований, типовий'],keskin:['Гострий','Кутастий, жирні лінії'],kurumsal:['Діловий','Стриманий і чистий'],samimi:['Дружній','М’який і круглий'],oyuncu:['Ігровий','Пухкий і жвавий']}});
+Object.assign(L.tr,{gQ:'Merhaba, ben Brezi! Başlamadan önce söyle: hedefin ne?',gFiil:'Fiil çalışmak',gFiilD:'100 kök ve 680 fiil; ön ekler ve edatlar',gExam:l=>`telc ${l} sınavı`,gExamD:{A1:'Başlangıç, en temel fiiller',A2:'Temel, günlük hayat',B1:'Orta, bağımsız kullanım',B2:'İyi orta, iş ve okul',C1:'İleri, akademik',C2:'Ustalık'},gH:'Hedef',gChange:'Hedefi değiştir',gNow:g=>`Şu anki hedef: ${g}`,
+ exH:e=>`Hedef: ${e}`,exDate:'Sınav tarihi',daysLeft:n=>n>0?`Sınava ${n} gün kaldı`:n===0?'Sınav bugün, başarılar!':'Sınav tarihi geçti',noDate:'Tarih girersen geri sayım ve plan ona göre ayarlanır.',partsH:'Sınavın bölümleri',passH:'Geçme kuralı',pass:(a,b,c,d)=>`Yazılıda ${b} üzerinden en az ${a}, sözlüde ${d} üzerinden en az ${c} puan; ikisi ayrı ayrı geçilmeli.`,passNone:'Puanlama için resmi telc sayfasına bak.',official:'Resmi telc sayfası',gramH:'Dil bilgisi konuları',gramLead:'Çalıştığın konuyu işaretle. Brezi sıradaki konuyu önerir.',verbCap:n=>`Bu hedef için fiillerde Seviye ${n}'e kadar çalışman yeterli.`,
+ adExam:(n,t)=>`${n} ${t?`Bu haftanın dil bilgisi konusu: ${t}.`:''}`,
+ dataH:'İçerik güncellemeleri',dataVer:v=>`Yüklü içerik sürümü: ${v}`,checkUpd:'Güncellemeleri kontrol et',updChecking:'Kontrol ediliyor…',updNone:'İçerik güncel.',updNew:v=>`Yeni içerik indirildi (${v}). Görmek için uygulamayı yeniden yükle.`,reloadNow:'Şimdi yükle',updWeb:'Web sürümü yeni içeriği bu sayfa güncellendiğinde alır. Android uygulaması internete bağlanınca kendisi indirir.',updFail:'Güncelleme sunucusuna ulaşılamadı. İnternete bağlanınca yeniden dene.'});
+Object.assign(L.en,{gQ:'Hi, I\'m Brezi! Before we start, tell me: what\'s your goal?',gFiil:'Practise verbs',gFiilD:'100 roots and 680 verbs; prefixes and prepositions',gExam:l=>`telc ${l} exam`,gExamD:{A1:'Beginner, the most basic verbs',A2:'Elementary, everyday life',B1:'Intermediate, independent use',B2:'Upper intermediate, work and study',C1:'Advanced, academic',C2:'Mastery'},gH:'Goal',gChange:'Change goal',gNow:g=>`Current goal: ${g}`,
+ exH:e=>`Goal: ${e}`,exDate:'Exam date',daysLeft:n=>n>0?`${n} days until the exam`:n===0?'The exam is today, good luck!':'The exam date has passed',noDate:'Enter a date to get a countdown and a plan that fits it.',partsH:'Parts of the exam',passH:'Pass rule',pass:(a,b,c,d)=>`At least ${a} of ${b} points in the written part and ${c} of ${d} in the oral part; each must be passed separately.`,passNone:'See the official telc page for scoring.',official:'Official telc page',gramH:'Grammar topics',gramLead:'Tick a topic once you have studied it. Brezi suggests the next one.',verbCap:n=>`For this goal, verbs up to level ${n} are enough.`,
+ adExam:(n,t)=>`${n} ${t?`Grammar topic of the week: ${t}.`:''}`,
+ dataH:'Content updates',dataVer:v=>`Installed content version: ${v}`,checkUpd:'Check for updates',updChecking:'Checking…',updNone:'Content is up to date.',updNew:v=>`New content downloaded (${v}). Reload the app to see it.`,reloadNow:'Reload now',updWeb:'The web version gets new content when this page is updated. The Android app downloads it by itself when online.',updFail:'Could not reach the update server. Try again when you are online.'});
+Object.assign(L.ar,{gQ:'مرحبًا، أنا بريزي! قبل أن نبدأ، أخبرني: ما هدفك؟',gFiil:'التدرّب على الأفعال',gFiilD:'100 جذر و680 فعلًا؛ السوابق وحروف الجر',gExam:l=>`امتحان telc ${l}`,gExamD:{A1:'مبتدئ، أبسط الأفعال',A2:'أساسي، الحياة اليومية',B1:'متوسط، استخدام مستقل',B2:'فوق المتوسط، العمل والدراسة',C1:'متقدم، أكاديمي',C2:'إتقان'},gH:'الهدف',gChange:'غيّر الهدف',gNow:g=>`الهدف الحالي: ${g}`,
+ exH:e=>`الهدف: ${e}`,exDate:'تاريخ الامتحان',daysLeft:n=>n>0?`بقي ${n} يومًا على الامتحان`:n===0?'الامتحان اليوم، بالتوفيق!':'مرّ تاريخ الامتحان',noDate:'أدخل التاريخ ليظهر العدّ التنازلي وتتكيّف الخطة معه.',partsH:'أقسام الامتحان',passH:'شرط النجاح',pass:(a,b,c,d)=>`على الأقل ${a} من ${b} نقطة في الكتابي و${c} من ${d} في الشفهي؛ يجب النجاح في كلٍّ منهما على حدة.`,passNone:'راجع صفحة telc الرسمية لمعرفة طريقة التقييم.',official:'صفحة telc الرسمية',gramH:'مواضيع القواعد',gramLead:'ضع علامة على الموضوع بعد دراسته. سيقترح بريزي الموضوع التالي.',verbCap:n=>`لهذا الهدف تكفي الأفعال حتى المستوى ${n}.`,
+ adExam:(n,t)=>`${n} ${t?`موضوع القواعد لهذا الأسبوع: ${t}.`:''}`,
+ dataH:'تحديثات المحتوى',dataVer:v=>`إصدار المحتوى المثبّت: ${v}`,checkUpd:'تحقّق من التحديثات',updChecking:'جارٍ التحقق…',updNone:'المحتوى محدَّث.',updNew:v=>`تم تنزيل محتوى جديد (${v}). أعد تحميل التطبيق لرؤيته.`,reloadNow:'أعد التحميل الآن',updWeb:'تحصل نسخة الويب على المحتوى الجديد عند تحديث هذه الصفحة. أما تطبيق أندرويد فينزّله بنفسه عند الاتصال بالإنترنت.',updFail:'تعذّر الوصول إلى خادم التحديث. حاول مجددًا عند الاتصال بالإنترنت.'});
+Object.assign(L.uk,{gQ:'Привіт, я Брезі! Перш ніж почати, скажи: яка твоя мета?',gFiil:'Вивчати дієслова',gFiilD:'100 коренів і 680 дієслів; префікси та прийменники',gExam:l=>`Іспит telc ${l}`,gExamD:{A1:'Початковий, найпростіші дієслова',A2:'Базовий, повсякдення',B1:'Середній, самостійне користування',B2:'Вище середнього, робота й навчання',C1:'Просунутий, академічний',C2:'Досконалість'},gH:'Мета',gChange:'Змінити мету',gNow:g=>`Поточна мета: ${g}`,
+ exH:e=>`Мета: ${e}`,exDate:'Дата іспиту',daysLeft:n=>n>0?`До іспиту ${n} дн.`:n===0?'Іспит сьогодні, успіху!':'Дата іспиту минула',noDate:'Введи дату — з\'явиться зворотний відлік, а план підлаштується під неї.',partsH:'Частини іспиту',passH:'Умова складання',pass:(a,b,c,d)=>`Щонайменше ${a} з ${b} балів у письмовій частині та ${c} з ${d} в усній; кожну треба скласти окремо.`,passNone:'Оцінювання дивись на офіційній сторінці telc.',official:'Офіційна сторінка telc',gramH:'Теми граматики',gramLead:'Познач тему, коли її опрацюєш. Брезі запропонує наступну.',verbCap:n=>`Для цієї мети достатньо дієслів до рівня ${n}.`,
+ adExam:(n,t)=>`${n} ${t?`Тема граматики тижня: ${t}.`:''}`,
+ dataH:'Оновлення вмісту',dataVer:v=>`Встановлена версія вмісту: ${v}`,checkUpd:'Перевірити оновлення',updChecking:'Перевірка…',updNone:'Вміст актуальний.',updNew:v=>`Завантажено новий вміст (${v}). Перезавантаж застосунок, щоб побачити його.`,reloadNow:'Перезавантажити',updWeb:'Веб-версія отримує новий вміст, коли оновлюється ця сторінка. Android-застосунок завантажує його сам, коли є інтернет.',updFail:'Не вдалося з\'єднатися із сервером оновлень. Спробуй знову, коли буде інтернет.'});
+
+</script>
+<script>
+{
+const getData=()=>Promise.all([fetch('fiiller.json').then(r=>{if(!r.ok)throw 0;return r.json()}),fetch('i18n.json').then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>({})),fetch('goals.json').then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>null),fetch('manifest.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(m=>m.version).catch(()=>'')]);
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+
+/* ---------- Seviyeler ---------- */
+const LEVELS=[
+ 'kommen gehen machen sehen geben nehmen fahren sagen kaufen spielen',
+ 'stehen sprechen fragen hören schreiben lesen lernen warten finden suchen',
+ 'arbeiten bringen denken rufen schlafen bleiben laufen holen zahlen zeigen',
+ 'stellen legen setzen liegen sitzen hängen packen steigen schauen tragen',
+ 'halten ziehen fallen lassen kennen fühlen schicken wählen merken leben',
+ 'schließen laden teilen bauen decken drehen wachsen tauschen ändern melden',
+ 'schlagen werfen brechen schneiden springen treten stoßen heben schalten kehren',
+ 'führen folgen stimmen sorgen rechnen handeln bieten nutzen reichen messen',
+ 'greifen reißen schieben drücken binden leiten richten wenden stecken lehnen',
+ 'weisen raten lösen fassen klären werben sterben zählen bilden fangen'].map(s=>s.split(' '));
+const XPN=[0,300,800,1500,2400,3500,4800,6300,8000,10000];
+const PEN=50,BONUS=20,MAXPEN=7;
+const LV={};LEVELS.forEach((rs,i)=>rs.forEach(r=>LV[r]=i+1));
+
+/* ---------- Temalar ---------- */
+// b: üst bant, o: bant üstü yazı, u: menü çizgisi, r/rd: ana renk (açık/koyu), on: ana renk üstü yazı (açık/koyu), g: vurgu, s: atkı, f: bayrak şeridi, k: bayrak/ takım
+const TH={
+ atolye:{k:'f',b:'#cf2419',o:'#fff',u:'#f6b800',r:'#cf2419',rd:'#e0473c',g:'#f6b800',s:['#cf2419','#f6b800'],f:null},
+ de:{k:'f',b:'#1f1f1f',o:'#fff',u:'#FFCE00',r:'#DD0000',rd:'#ff4d4d',g:'#FFCE00',s:['#1f1f1f','#FFCE00'],f:['#000000','#DD0000','#FFCE00']},
+ tr:{k:'f',b:'#E30A17',o:'#fff',u:'#fff',r:'#E30A17',rd:'#ff4b55',g:'#ffb3b8',s:['#E30A17','#ffffff'],f:['#E30A17','#E30A17','#E30A17'],em:'tr'},
+ ua:{k:'f',b:'#0057B7',o:'#fff',u:'#FFD700',r:'#0057B7',rd:'#5b9cf0',g:'#FFD700',s:['#0057B7','#FFD700'],f:['#0057B7','#FFD700']},
+ at:{k:'f',b:'#C8102E',o:'#fff',u:'#fff',r:'#C8102E',rd:'#ff5a6e',g:'#f3a6b0',s:['#C8102E','#ffffff'],f:['#C8102E','#ffffff','#C8102E']},
+ ch:{k:'f',b:'#DA291C',o:'#fff',u:'#fff',r:'#DA291C',rd:'#ff5a4e',g:'#ffb0aa',s:['#DA291C','#ffffff'],f:['#DA291C','#DA291C','#DA291C'],em:'ch'},
+ sk:{k:'t',b:'#A90432',o:'#fff',u:'#FDB912',r:'#A90432',rd:'#ff5577',g:'#FDB912',s:['#A90432','#FDB912']},
+ sl:{k:'t',b:'#002D72',o:'#fff',u:'#FFED00',r:'#002D72',rd:'#6f9be0',g:'#FFED00',s:['#002D72','#FFED00']},
+ sb:{k:'t',b:'#111111',o:'#fff',u:'#fff',r:'#111111',rd:'#eeeeee',ond:'#111',g:'#bdbdbd',s:['#111111','#ffffff']},
+ bm:{k:'t',b:'#7A1E2E',o:'#fff',u:'#5DADE2',r:'#7A1E2E',rd:'#e0677c',g:'#5DADE2',s:['#7A1E2E','#5DADE2']},
+ yb:{k:'t',b:'#00843D',o:'#fff',u:'#fff',r:'#00843D',rd:'#3fbf7a',g:'#9fe3bd',s:['#00843D','#ffffff']}};
+const STY={
+ atolye:{rc:'12px',rb:'6px',f:'Archivo,sans-serif',w:800,pv:'background:var(--card);border:0',bt:''},
+ keskin:{rc:'0',rb:'0',f:'"Space Grotesk",sans-serif',w:700,pv:'border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink)',bt:'box-shadow:2px 2px 0 var(--ink)'},
+ kurumsal:{rc:'6px',rb:'4px',f:'"IBM Plex Sans",sans-serif',w:600,pv:'box-shadow:0 1px 3px rgba(0,0,0,.08)',bt:'height:20px'},
+ samimi:{rc:'22px',rb:'99px',f:'Nunito,sans-serif',w:800,pv:'border:0;background:color-mix(in srgb,var(--red) 8%,var(--bg))',bt:''},
+ oyuncu:{rc:'16px',rb:'12px',f:'Fredoka,sans-serif',w:700,pv:'border:3px solid color-mix(in srgb,var(--ink) 14%,transparent);background:color-mix(in srgb,var(--gold) 16%,var(--bg))',bt:'box-shadow:0 4px 0 color-mix(in srgb,var(--red) 55%,#000);transform:rotate(-3deg)'}};
+const swatch=(id)=>{const t=TH[id];let s='<svg viewBox="0 0 90 60" aria-hidden="true">';
+ if(t.k==='t'){s+=`<rect width="90" height="60" fill="${t.s[0]}"/><path d="M0 60 L90 0 L90 60Z" fill="${t.s[1]}"/>`}
+ else if(!t.f){s+=`<rect width="90" height="60" fill="${t.b}"/><rect y="44" width="90" height="16" fill="${t.g}"/>`}
+ else{const h=60/t.f.length;s+=t.f.map((c,i)=>`<rect y="${i*h}" width="90" height="${h+.5}" fill="${c}"/>`).join('');
+  if(t.em==='tr')s+='<circle cx="34" cy="30" r="15" fill="#fff"/><circle cx="38" cy="30" r="12" fill="#E30A17"/><path d="M53 30l-9.5 3.1 5.9-8.1v10l-5.9-8.1z" fill="#fff"/>';
+  if(t.em==='ch')s+='<rect x="39" y="14" width="12" height="32" fill="#fff"/><rect x="29" y="24" width="32" height="12" fill="#fff"/>'}
+ return s+'</svg>'};
+
+/* ---------- Veri ---------- */
+const R=[],V=[];let cur,I18N={},GOALS=[],DATAV='';
+const parse=([lines,i18n,goals,ver])=>{I18N=i18n||{};GOALS=(goals&&goals.goals)||[{id:'fiil',maxLvl:10}];DATAV=ver||'';lines.forEach(l=>{
+  if(l[0]==='#'){const[r,tr]=l.slice(1).split('|');cur={r,tr,v:[],lv:LV[r]||10};R.push(cur);return}
+  const[w,m,p,ex,tr,pa,pp]=l.split('|');
+  const name=w.replace(' (sich)','');const sep=name.includes('·');
+  const pre=name===cur.r?'':name.slice(0,name.length-cur.r.length);
+  const o={w,name,m,p,ex,tr,pa:pa==='-'?'':pa,pp,root:cur.r,pre,sep,sich:w.includes('(sich)'),i:V.length};
+  cur.v.push(o);V.push(o);
+});R.sort((a,b)=>a.lv-b.lv||LEVELS[a.lv-1].indexOf(a.r)-LEVELS[b.lv-1].indexOf(b.r))};
+const RB=r=>R.find(x=>x.r===r);
+
+/* ---------- Kalıcı ilerleme ---------- */
+const P0={xp:0,streak:0,best:0,lastDone:'',lastCheck:'',done:[],day:{d:'',xp:0,rev:[]},goal:50,shields:0,shEarned:0,badges:[],rem:{on:false,h:19,m:0},log:[],quizzes:0,perfect:0,maxLvl:1,first:true,lang:'',theme:'atolye',style:'atolye',goalId:'',exDate:'',gram:{}};
+let P;try{P=Object.assign(JSON.parse(JSON.stringify(P0)),JSON.parse(localStorage.getItem('fa-p')||'{}'))}catch(e){P=JSON.parse(JSON.stringify(P0))}
+if(!P.lang){const n=(navigator.language||'tr').slice(0,2);P.lang=L[n]?n:'tr'}
+let KN=[];try{KN=JSON.parse(localStorage.getItem('fa-known')||'[]')}catch(e){}
+const A=window.AndroidApp;
+const aCall=(f,...a)=>{if(A&&A[f])try{A[f](...a)}catch(e){}};
+const saveP=()=>{try{localStorage.setItem('fa-p',JSON.stringify(P))}catch(e){}aCall('setStatus',P.streak,P.lastDone)};
+const saveK=()=>{try{localStorage.setItem('fa-known',JSON.stringify(KN))}catch(e){}};
+const isK=v=>KN.includes(v.w);
+const togK=(v,on)=>{const k=isK(v);if(on===undefined)on=!k;if(on&&!k)KN.push(v.w);if(!on&&k)KN=KN.filter(x=>x!==v.w);saveK()};
+
+/* ---------- Dil ---------- */
+const T=()=>L[P.lang]||L.tr;
+const tx=k=>T()[k]??L.tr[k];
+const M=v=>P.lang==='tr'?v.m:(I18N[P.lang]?.v[v.w]?.[0]??v.m);
+const TRX=v=>P.lang==='tr'?v.tr:(I18N[P.lang]?.v[v.w]?.[1]??v.tr);
+const PX=v=>P.lang==='tr'?v.p:(I18N[P.lang]?.p[v.p]??v.p);
+const RTR=r=>P.lang==='tr'?r.tr:(I18N[P.lang]?.roots[r.r]??r.tr);
+const RN=i=>tx('ranks')[i];
+
+const ds=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const today=()=>ds(new Date());
+const addD=(s,n)=>{const[y,m,d]=s.split('-').map(Number);return ds(new Date(y,m-1,d+n))};
+const LOC={tr:'tr-TR',en:'en-GB',ar:'ar',uk:'uk-UA'};
+const trD=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d).toLocaleDateString(LOC[P.lang]||'tr-TR',{day:'numeric',month:'short'})};
+const rank=(x=P.xp)=>{let r=0;XPN.forEach((t,i)=>{if(x>=t)r=i});return r};
+const GL=()=>GOALS.find(g=>g.id===P.goalId)||GOALS[0]||{id:'fiil',maxLvl:10};
+const MAXL=()=>GL().maxLvl||10;
+const unl=()=>Math.min(rank()+1,MAXL());
+const isExam=()=>!!GL().exam;
+const gName=g=>g.exam?g.exam:tx('gFiil');
+const daysTo=s=>{if(!s)return null;const[y,m,d]=s.split('-').map(Number),t=new Date();return Math.round((new Date(y,m-1,d)-new Date(t.getFullYear(),t.getMonth(),t.getDate()))/864e5)};
+const nextTopic=()=>{const g=GL();if(!g.grammar)return'';const dn=P.gram[g.id]||[];const i=g.grammar.findIndex((_,j)=>!dn.includes(j));return i<0?'':g.grammar[i]};
+const doneToday=()=>P.done.includes(today());
+const dayFix=()=>{if(P.day.d!==today())P.day={d:today(),xp:0,rev:[]}};
+const log=(k,...a)=>{P.log.unshift({d:today(),k,a});P.log=P.log.slice(0,30)};
+const logText=l=>{if(l.t)return l.t;const f=T().log[l.k]??L.tr.log[l.k];if(!f)return'';const a=(l.a||[]).map(x=>x&&typeof x==='object'&&'rk'in x?RN(x.rk):x);return typeof f==='function'?f(...a):f};
+
+/* ---------- Brezi ---------- */
+const FACE={
+ happy:{m:'<path d="M66 106 Q80 120 94 106" fill="none" stroke="#3a1d08" stroke-width="5" stroke-linecap="round"/>',e:'o',b:'',a:'d'},
+ cheer:{m:'<path d="M64 103 Q80 128 96 103 Z" fill="#3a1d08"/><path d="M72 115 Q80 122 88 115 Q80 110 72 115Z" fill="#e8667a"/>',e:'o',b:'',a:'u'},
+ sad:{m:'<path d="M67 116 Q80 105 93 116" fill="none" stroke="#3a1d08" stroke-width="5" stroke-linecap="round"/>',e:'o',b:'<path d="M48 80 L68 71 M112 80 L92 71" stroke="#5a2e0e" stroke-width="5" stroke-linecap="round"/>',a:'d'},
+ worry:{m:'<path d="M70 112 Q75 108 80 112 Q85 116 90 112" fill="none" stroke="#3a1d08" stroke-width="5" stroke-linecap="round"/>',e:'o',b:'<path d="M50 76 L67 72 M110 76 L93 72" stroke="#5a2e0e" stroke-width="5" stroke-linecap="round"/>',a:'d'},
+ think:{m:'<path d="M70 111 L91 108" fill="none" stroke="#3a1d08" stroke-width="5" stroke-linecap="round"/>',e:'u',b:'<path d="M92 72 Q101 66 110 71" fill="none" stroke="#5a2e0e" stroke-width="5" stroke-linecap="round"/>',a:'t'},
+ sleepy:{m:'<ellipse cx="80" cy="112" rx="5" ry="6" fill="#3a1d08"/>',e:'c',b:'',a:'d'}};
+const eyes=t=>t==='c'?'<path d="M50 90 Q60 97 70 90 M90 90 Q100 97 110 90" fill="none" stroke="#3a1d08" stroke-width="5" stroke-linecap="round"/>'
+ :[60,100].map(x=>`<circle cx="${x}" cy="88" r="12" fill="#fff"/><circle cx="${x+1}" cy="${t==='u'?83:89}" r="7" fill="#24140a"/><circle cx="${x+3}" cy="${t==='u'?80:86}" r="2.4" fill="#fff"/>`).join('');
+const arms=t=>t==='u'?'<ellipse cx="20" cy="64" rx="9" ry="16" fill="#d88b35" transform="rotate(-25 20 64)"/><ellipse cx="140" cy="64" rx="9" ry="16" fill="#d88b35" transform="rotate(25 140 64)"/>'
+ :t==='t'?'<ellipse cx="18" cy="112" rx="9" ry="15" fill="#d88b35" transform="rotate(30 18 112)"/><ellipse cx="118" cy="118" rx="9" ry="15" fill="#d88b35" transform="rotate(-60 118 118)"/>'
+ :'<ellipse cx="18" cy="112" rx="9" ry="15" fill="#d88b35" transform="rotate(30 18 112)"/><ellipse cx="142" cy="112" rx="9" ry="15" fill="#d88b35" transform="rotate(-30 142 112)"/>';
+const brezi=(mood='happy',sc)=>{const f=FACE[mood]||FACE.happy,c1=sc?sc[0]:'var(--sc1)',c2=sc?sc[1]:'var(--sc2)';return`<svg class="brezi ${mood}" viewBox="0 0 160 172" role="img" aria-label="Brezi" xmlns="http://www.w3.org/2000/svg"><ellipse cx="80" cy="164" rx="48" ry="7" fill="#000" opacity=".14"/><g class="bob">
+${arms(f.a)}
+<path d="M80 32 C62 6 36 20 58 36 M80 32 C98 6 124 20 102 36" fill="none" stroke="#8a4b17" stroke-width="8" stroke-linecap="round"/>
+<path d="M80 30 C128 30 146 66 146 102 C146 142 116 158 80 158 C44 158 14 142 14 102 C14 66 32 30 80 30Z" fill="#e7a04a"/>
+<path d="M14 102 C14 142 44 158 80 158 C116 158 146 142 146 102 C138 130 112 146 80 146 C48 146 22 130 14 102Z" fill="#c97c2c"/>
+<ellipse cx="54" cy="58" rx="18" ry="9" fill="#f6c98a" transform="rotate(-25 54 58)"/>
+<g fill="#fff"><rect x="74" y="42" width="7" height="4" rx="2"/><rect x="96" y="50" width="6" height="4" rx="2" transform="rotate(20 99 52)"/><rect x="60" y="72" width="5" height="4" rx="2"/><rect x="112" y="70" width="6" height="4" rx="2"/></g>
+<ellipse cx="44" cy="104" rx="9" ry="6" fill="#f08a7a" opacity=".7"/><ellipse cx="116" cy="104" rx="9" ry="6" fill="#f08a7a" opacity=".7"/>
+${eyes(f.e)}${f.b}${f.m}
+<path d="M28 124 Q80 144 132 124 L134 136 Q80 158 26 136Z" fill="${c1}"/><path d="M27 130 Q80 150 133 130" fill="none" stroke="${c2}" stroke-width="3"/>
+<path d="M104 140 L112 164 L124 160 L114 136Z" fill="${c1}"/><path d="M110 152 L120 149" stroke="${c2}" stroke-width="3"/>
+</g></svg>`};
+
+/* ---------- Durum ---------- */
+const VIEWS=['yolum','kesfet','kartlar','alistirma','ayarlar'];
+let S={view:'yolum',lvl:1,root:'kommen',sel:0,q:'',rq:'',deck:null,dk:'',card:0,flip:false,quiz:null,mode:'mix',len:10,msg:null,share:false};
+const lvOpen=r=>(RB(r)?.lv||99)<=unl();
+const pool=()=>S.root==='all'?V.filter(v=>lvOpen(v.root)):V.filter(v=>v.root===S.root);
+const speak=t=>{if(window.AndroidTTS){try{AndroidTTS.speak(t.replace('·',''));return}catch(e){}}try{const u=new SpeechSynthesisUtterance(t.replace('·',''));u.lang='de-DE';u.rate=.9;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}};
+const wordH=v=>`${v.pre?`<span class="pre">${esc(v.pre).replace('·','</span><i>·</i><span class="pre">')}</span>`:''}${esc(v.root)}${v.sich?'<small>sich</small>':''}`;
+const reAt=pa=>new RegExp('(^|[^\\p{L}])('+pa+')(?=[^\\p{L}]|$)','u');
+const markEx=v=>v.pa?esc(v.ex).replace(reAt(v.pa),'$1<mark>$2</mark>'):esc(v.ex);
+const kind=v=>v.pre?(v.sep?tx('kSep'):tx('kIns')):tx('kRoot');
+const LOCK='<svg class="lock" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10V7a5 5 0 0 1 10 0v3" fill="none" stroke="currentColor" stroke-width="2.4"/><rect x="4" y="10" width="16" height="11" rx="2.5" fill="currentColor"/></svg>';
+const detail=v=>`<dl><dt>${tx('dEdat')}</dt><dd><bdi dir="ltr">${esc(PX(v))}</bdi></dd><dt>${tx('dEx')}</dt><dd lang="de">${markEx(v)}</dd><dt>${tx('dTr')}</dt><dd>${esc(TRX(v))}</dd><dt>${tx('dPP')}</dt><dd lang="de">${esc(v.pp)}</dd></dl>`;
+
+/* ---------- Görünüm ve dil uygulama ---------- */
+function applyTheme(){
+  document.documentElement.dataset.style=P.style||'atolye';
+  const t=TH[P.theme]||TH.atolye,s=document.documentElement.style;
+  s.setProperty('--band',t.b);s.setProperty('--onband',t.o);s.setProperty('--navu',t.u);
+  s.setProperty('--red',`light-dark(${t.r},${t.rd})`);s.setProperty('--onred',t.ond?`light-dark(#fff,${t.ond})`:'#fff');
+  s.setProperty('--gold',t.g);s.setProperty('--sc1',t.s[0]);s.setProperty('--sc2',t.s[1]);
+  $('flag').innerHTML=t.f?t.f.map(c=>`<i style="background:${c}"></i>`).join(''):'';$('flag').style.height=t.f?'9px':'0';
+  aCall('setThemeColor',t.b);
+}
+function applyLang(){
+  const d=document.documentElement,t=T();d.lang=P.lang;d.dir=t.dir;document.title=t.title;
+  $('ttl').textContent=t.title;
+  VIEWS.forEach((v,i)=>$('n-'+v).textContent=t.nav[i]);
+  $('hsl').textContent=t.hStreak;$('hsd').textContent=t.days;$('htl').textContent=t.hToday;
+  $('rq').placeholder=t.rootSearch;$('rq').setAttribute('aria-label',t.rootSearch);
+  $('qL').textContent=t.searchL;$('q').placeholder=t.searchPh;
+  $('pathH').textContent=t.pathH;$('pathL').textContent=t.pathLead;$('badgesH').textContent=t.badgesH;$('logH').textContent=t.logH;$('shb').textContent=t.shareBtn;
+  $('setH').textContent=t.setH;$('gH').textContent=t.gH;$('dataH').textContent=t.dataH;$('langH').textContent=t.langH;$('themeH').textContent=t.themeH;$('styH').textContent=t.styH;$('styL').textContent=t.styLead;$('flagsH').textContent=t.flagsH;$('teamsH').textContent=t.teamsH;
+  $('goalH').textContent=t.goalH;$('goalN').textContent=t.goalNote;$('remH').textContent=t.remH;$('remOnL').textContent=t.remOn;$('remtL').textContent=t.remTime;
+  $('rulesH').textContent=t.rulesH;$('rules').innerHTML=t.rules.map(r=>`<li>${esc(r)}</li>`).join('');$('reset').textContent=t.reset;
+  $('miniav').setAttribute('aria-label',t.who);
+  const de=[['ab-, an-, auf-, aus-, bei-, dar-, ein-, fern-, fest-, fort-, her-, hin-, los-, mit-, nach-, vor-, vorbei-, weg-, weiter-, zu-, zurück-, zusammen-','Ich stehe um 7 Uhr <b>auf</b>.'],['be-, emp-, ent-, er-, ge-, miss-, ver-, zer-','Ich <b>verstehe</b> das.'],['durch-, über-, um-, unter-, wider-, wieder-','Er geht gut mit Kindern <b>um</b>. ↔ Wir <b>umgehen</b> das Zentrum.']];
+  $('rgrid').innerHTML=t.rg.map(([h,p,n],i)=>`<div><h3>${esc(h)}</h3><p lang="de">${de[i][0]}</p><p>${esc(p)} <i lang="de">${de[i][1]}</i></p><p class="note">${n}</p></div>`).join('');
+  aCall('setLang',P.lang);
+}
+
+/* ---------- Brezi'nin sözü ---------- */
+let miniT;
+function coach(mood,text,acts=[],pop=true){
+  S.msg={mood,text,acts,ts:Date.now()};
+  if(S.view==='yolum')rCoach();
+  $('miniav').innerHTML=brezi(mood);
+  if(pop&&S.view!=='yolum'){const m=$('minimsg');m.textContent=text;m.hidden=false;$('mini').classList.add('talk');clearTimeout(miniT);miniT=setTimeout(()=>{m.hidden=true;$('mini').classList.remove('talk');$('miniav').innerHTML=brezi('happy')},6500)}
+}
+const ac=(k,...rest)=>[T().a[k]??L.tr.a[k],...rest];
+function advice(){
+  const t=T();dayFix();const left=Math.max(0,P.goal-P.day.xp),h=new Date().getHours(),r=rank();
+  const nx=r<9&&r+2<=MAXL()?t.nxt(r+2,XPN[r+1]-P.xp):t.allLv;
+  if(P.first)return['happy',t.intro(P.goal),[ac('cardsStart','cards','kommen'),ac('exploreFirst','go','kesfet')]];
+  if(doneToday())return['happy',t.doneMsg(P.streak,nx),[ac('moreXP','quiz','all'),ac('tip','tip')]];
+  const rt=R.find(x=>x.lv<=unl()&&x.v.some(v=>!isK(v)))||R[0];const k=rt.v.filter(isK).length;
+  if(h>=21)return['worry',t.late(left,PEN),[ac('quick','quiz','all')]];
+  const g=t.greet[h<12?0:h<18?1:2];
+  const ex=isExam()?' '+t.adExam(P.exDate&&daysTo(P.exDate)!==null?t.daysLeft(daysTo(P.exDate))+'.':'',nextTopic()):'';
+  return[P.day.xp?'happy':'think',t.normal(g,left,rt.r,RTR(rt),k,rt.v.length,nx)+ex,[ac('cards','cards',rt.r),ac('quiz','quiz',rt.r),ac('tip','tip')]];
+}
+const coachAdvice=(pop=false)=>{const[a,b,c]=advice();coach(a,b,c,pop)};
+
+/* ---------- Puan, seri, kademe ---------- */
+function toast(t){const e=$('toast');e.textContent=t;e.classList.remove('show');void e.offsetWidth;e.classList.add('show')}
+function gain(n){
+  dayFix();const r0=rank();P.xp+=n;P.day.xp+=n;toast('+'+n+' XP');P.first=false;
+  if(!doneToday()&&P.day.xp>=P.goal)completeDay();
+  rankCheck(r0);badgeCheck();saveP();rHead();
+}
+function completeDay(){
+  const t=today();P.done.push(t);P.done=P.done.slice(-90);
+  P.streak=P.lastDone===addD(t,-1)?P.streak+1:1;P.lastDone=t;P.best=Math.max(P.best,P.streak);
+  P.xp+=BONUS;P.day.xp+=BONUS;log('day',BONUS,P.streak);
+  let extra='';
+  if(P.streak%7===0&&P.shields<2){P.shields++;P.shEarned++;log('shield');extra=T().shieldWon}
+  coach('cheer',T().dayDone(BONUS,P.streak,extra),[ac('path','go','yolum')]);
+  aCall('setStatus',P.streak,P.lastDone);
+}
+function rankCheck(r0){
+  const r1=rank();
+  if(r1>r0){P.maxLvl=Math.max(P.maxLvl,r1+1);log('up',{rk:r1},r1+1);
+    coach('cheer',T().rankUp(RN(r1),r1+1,LEVELS[r1].slice(0,4).join(', ')),[ac('newLv','lvl',r1+1)])}
+  else if(r1<r0){log('down',{rk:r0},{rk:r1},r0+1);
+    if(S.lvl>r1+1)S.lvl=r1+1;if(S.root!=='all'&&!lvOpen(S.root))S.root=LEVELS[S.lvl-1][0];}
+}
+function checkDays(){
+  const t=today();
+  if(!P.lastCheck){P.lastCheck=addD(t,1);saveP();return null}
+  if(P.lastCheck>=t)return null;
+  const r0=rank();let d=P.lastCheck,miss=0,used=0,g=0;
+  while(d<t&&g++<400){if(!P.done.includes(d)){if(P.shields>0){P.shields--;used++;if(P.lastDone===addD(d,-1))P.lastDone=d}else miss++}d=addD(d,1)}
+  P.lastCheck=t;let msg=null;const tt=T();
+  if(used)log('used',used);
+  if(miss){const pen=Math.min(miss,MAXPEN)*PEN,old=P.xp;P.xp=Math.max(0,P.xp-pen);P.streak=0;
+    log('miss',miss,old-P.xp);
+    const r1=rank();msg=['sad',tt.penalty(miss,old-P.xp,r1<r0?tt.drop(RN(r0),RN(r1),r0+1):''),[ac('now','quiz','all')]]}
+  else if(used)msg=['happy',tt.shieldUsed(used,P.streak),[ac('quiz','quiz','all')]];
+  rankCheck(r0);saveP();return msg;
+}
+const BADGES=[['ilk',()=>P.quizzes>=1],['tam',()=>P.perfect>=1],['s3',()=>P.best>=3],['s7',()=>P.best>=7],['s30',()=>P.best>=30],['kal',()=>P.shEarned>=1],['f50',()=>KN.length>=50],['f200',()=>KN.length>=200],['f500',()=>KN.length>=500],['l3',()=>P.maxLvl>=3],['l5',()=>P.maxLvl>=5],['l10',()=>P.maxLvl>=10]];
+function badgeCheck(){BADGES.forEach(([id,ok],i)=>{if(!P.badges.includes(id)&&ok()){P.badges.push(id);const[t,d]=T().badges[i];log('badge',t);coach('cheer',T().newBadge(t,d),[ac('badges','go','yolum')])}})}
+const medal=(on,i)=>`<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M13 2h6l-3 12zM21 2h6l-5 12z" fill="${on?'var(--red)':'#999'}"/><circle cx="20" cy="25" r="13" fill="${on?'#f6b800':'#bbb'}"/><circle cx="20" cy="25" r="9" fill="none" stroke="#fff" stroke-width="2" opacity=".8"/><text x="20" y="29.5" text-anchor="middle" font-size="12" font-weight="800" font-family="Archivo,sans-serif" fill="#5a3a00">${i}</text></svg>`;
+
+/* ---------- Paylaşma ---------- */
+const shareText=()=>T().shareText(RN(rank()),P.xp,P.streak,KN.length);
+function makeCard(){
+  return new Promise(res=>{
+    const W=1080,c=document.createElement('canvas');c.width=W;c.height=W;const x=c.getContext('2d'),t=TH[P.theme]||TH.atolye,tt=T();
+    const HF=getComputedStyle(document.documentElement).getPropertyValue('--hf')||'Archivo, Inter, sans-serif';const F=(w,s)=>`${w} ${s}px ${HF}`;
+    x.fillStyle=t.b;x.fillRect(0,0,W,W);
+    if(t.f){const h=24/t.f.length;t.f.forEach((col,i)=>{x.fillStyle=col;x.fillRect(0,W-24+i*h,W,h+1)})}
+    x.fillStyle='#fff';x.beginPath();x.roundRect?x.roundRect(60,300,W-120,640,40):x.rect(60,300,W-120,640);x.fill();
+    x.direction=tt.dir;x.textAlign='center';x.fillStyle=t.o;x.font=F(800,58);x.fillText(tt.title,W/2,110);
+    const img=new Image();
+    img.onload=()=>{x.drawImage(img,W/2-150,130,300,322);draw()};img.onerror=draw;
+    img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(brezi('cheer',t.s).replace('class="bob"',''));
+    function draw(){
+      x.textAlign='center';x.direction=tt.dir;
+      x.fillStyle='#161412';x.font=F(800,84);x.fillText(RN(rank()),W/2,560);
+      x.fillStyle='#625c56';x.font=F(600,34);x.fillText(tt.cardLevel(unl())+' · '+trD(today()),W/2,615);
+      const cols=[[P.xp,tt.cardXP],[P.streak,tt.cardStreak],[KN.length,tt.cardKnown]];
+      cols.forEach(([n,l],i)=>{const cx=W/2+(i-1)*300;x.fillStyle=t.r;x.font=F(800,92);x.fillText(String(n),cx,760);x.fillStyle='#625c56';x.font=F(600,30);x.fillText(l,cx,810)});
+      x.fillStyle=t.o;x.font=F(600,34);x.fillText(tt.who+' · '+tt.title,W/2,1010);
+      try{res(c.toDataURL('image/png'))}catch(e){res('')}
+    }
+  });
+}
+async function rShare(){
+  const b=$('sharebox'),tt=T();if(!S.share){b.innerHTML='';return}
+  b.innerHTML=`<div class="share"><img id="shimg" alt=""><div><h3 style="font-size:22px;margin-bottom:10px">${esc(tt.shareH)}</h3><textarea id="shtxt" aria-label="${esc(tt.shareH)}">${esc(shareText())}</textarea><div class="acts"><button class="go" data-act="shareDo">${esc(tt.shareDo)}</button><button data-act="shareCopy" id="shcp">${esc(tt.shareCopy)}</button><button data-act="shareClose">${esc(tt.close)}</button></div>${A?'':`<p class="note">${esc(tt.shareNote)}</p>`}</div></div>`;
+  const u=await makeCard();if($('shimg')){$('shimg').src=u;$('shimg').alt=shareText()}S.card64=u;
+}
+async function doShare(){
+  const text=$('shtxt')?.value||shareText();
+  if(A&&A.share){aCall('share',text,S.card64||'');return}
+  try{if(navigator.share){await navigator.share({title:T().title,text});return}}catch(e){if(e&&e.name==='AbortError')return}
+  copyText();
+}
+async function copyText(){const text=$('shtxt')?.value||shareText();try{await navigator.clipboard.writeText(text);$('shcp').textContent=T().copied}catch(e){$('shtxt')?.select()}}
+
+/* ---------- Çizim ---------- */
+function rHead(){dayFix();$('hx').textContent=P.xp;$('hr').textContent=RN(rank());$('hst').textContent=P.streak;$('hd').textContent=P.day.xp;$('hg').textContent=P.goal}
+function rTop(){
+  rHead();const tt=T();
+  VIEWS.forEach(n=>{$('v-'+n).hidden=S.view!==n;$('n-'+n).setAttribute('aria-current',S.view===n?'page':'false')});
+  const bar=S.view==='kesfet'||S.view==='kartlar'||S.view==='alistirma';
+  $('rbar').hidden=!bar;$('mini').hidden=S.view==='yolum';
+  if(!$('miniav').innerHTML)$('miniav').innerHTML=brezi(S.msg?.mood||'happy');
+  if(!bar)return;
+  const u=unl();
+  $('lvls').innerHTML=LEVELS.slice(0,MAXL()).map((_,i)=>{const n=i+1,lk=n>u;return`<button data-lvl="${n}" class="${lk?'lk':''}" aria-pressed="${S.lvl===n&&S.root!=='all'}" ${lk?`aria-label="${tx('level')} ${n}, ${tx('locked')}"`:''}>${lk?LOCK+' ':''}${tx('level')} ${n}</button>`}).join('');
+  const rq=S.rq.trim().toLocaleLowerCase();
+  const mt=r=>r.r.includes(rq)||RTR(r).toLocaleLowerCase().includes(rq);
+  const all=S.view!=='kesfet'?[{r:'all',tr:tt.allOpen,v:V.filter(v=>lvOpen(v.root)),A:1}]:[];
+  if(S.lvl>MAXL())S.lvl=MAXL();const rs=all.concat(rq?R.filter(r=>r.lv<=u&&mt(r)):R.filter(r=>r.lv===S.lvl));
+  $('roots').innerHTML=rs.map(r=>{const k=r.v.filter(isK).length;return`<button data-root="${r.r}" aria-pressed="${S.root===r.r}"><b ${r.A?'':'lang="de"'}>${r.A?esc(tt.all):esc(r.r)}</b><span>${esc(r.A?r.tr:RTR(r))} · ${k}/${r.v.length}</span><i><u style="width:${k/r.v.length*100}%"></u></i></button>`}).join('')+(rq&&!R.some(r=>r.lv<=u&&mt(r))?`<span class="empty">${esc(tt.noRoot(S.rq))}</span>`:'');
+  if($('rq').value!==S.rq)$('rq').value=S.rq;
+}
+function rCoach(){
+  if(!S.msg)coachAdvice(false);
+  const{mood,text,acts}=S.msg;
+  $('coach').innerHTML=`<div class="coach"><div class="av">${brezi(mood)}</div><div class="bubble"><div class="who">${esc(tx('who'))}</div><p>${esc(text)}</p><div class="acts">${acts.map(([l,a,v],i)=>`<button class="${i===0?'go':''}" data-act="${a}" data-v="${esc(v??'')}">${esc(l)}</button>`).join('')}</div></div></div>`;
+}
+function rYol(){
+  rCoach();dayFix();const t=T();rGoal();
+  const r=rank(),u=r+1,nx=r<9?XPN[r+1]:XPN[9],pc=r<9?(P.xp-XPN[r])/(nx-XPN[r])*100:100;
+  const g=Math.min(1,P.day.xp/P.goal),C=2*Math.PI*26;
+  $('stats').innerHTML=`
+  <div class="st"><small>${t.stRank}</small><b>${esc(RN(r))}</b><div class="bar"><u style="width:${pc}%"></u></div><div class="sub">${P.xp} XP · ${r<9?t.toNext(r+2,nx-P.xp):t.top}</div></div>
+  <div class="st"><small>${t.stStreak}</small><b>${P.streak} ${t.days}</b><div class="sub">${t.best}: ${P.best} · ${t.shield}: ${P.shields}/2</div></div>
+  <div class="st ring"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26" fill="none" stroke="var(--line)" stroke-width="8"/><circle cx="32" cy="32" r="26" fill="none" stroke="${doneToday()?'var(--ok)':'var(--red)'}" stroke-width="8" stroke-linecap="round" stroke-dasharray="${C*g} ${C}" transform="rotate(-90 32 32)"/></svg><div><small>${t.stToday}</small><b>${P.day.xp}/${P.goal}</b><div class="sub">${doneToday()?t.goalDone:t.goalTodo}</div></div></div>
+  <div class="st"><small>${t.stKnown}</small><b>${KN.length}</b><div class="sub">${t.ofVerbs(V.length)} · ${t.badgesN(P.badges.length)}</div></div>`;
+  $('path').innerHTML=LEVELS.slice(0,MAXL()).map((rs,i)=>{const n=i+1,lk=n>u,vs=V.filter(v=>LV[v.root]===n),k=vs.filter(isK).length,cl=lk?'lk':n===u?'cur':'op';
+    return`<li class="${cl}"><span class="dot">${lk?LOCK:n}</span><button data-act="lvl" data-v="${n}"><h3>${t.level} ${n} · ${esc(RN(i))}<span>${lk?t.opensAt(XPN[i]):t.learnedN(k,vs.length)}</span></h3><p lang="de">${rs.join(', ')}</p>${lk?'':`<div class="bar"><u style="width:${k/vs.length*100}%"></u></div>`}</button></li>`}).join('');
+  $('badges').innerHTML=BADGES.map(([id],i)=>{const on=P.badges.includes(id),[bt,bd]=t.badges[i];return`<div class="bd ${on?'':'no'}">${medal(on,i+1)}<div><b>${esc(bt)}</b><span>${esc(bd)}</span></div></div>`}).join('');
+  $('log').innerHTML=P.log.length?P.log.slice(0,8).map(l=>`<li><time>${trD(l.d)}</time>${esc(logText(l))}</li>`).join(''):`<li class="empty">${t.noLog}</li>`;
+  rShare();
+}
+function goalBtns(){const t=T();return GOALS.map(g=>`<button data-goal-id="${g.id}" class="${g.id==='fiil'?'fiil':''}" aria-pressed="${P.goalId===g.id}"><b>${g.id==='fiil'?esc(t.gFiil):esc(t.gExam(g.id))}</b><span>${g.id==='fiil'?esc(t.gFiilD):esc(t.gExamD[g.id]||'')}</span></button>`).join('')}
+function rOnb(){
+  const t=T(),need=!P.goalId||S.chooseGoal;$('onb').hidden=!need;if(!need)return;
+  $('onbc').innerHTML=`<div class="coach"><div class="av">${brezi('happy')}</div><div class="bubble"><div class="who">${esc(t.who)}</div><p>${esc(t.gQ)}</p></div></div>`;
+  $('onbg').innerHTML=goalBtns();
+  $('onbl').innerHTML=Object.keys(L).map(k=>`<button data-lang="${k}" aria-pressed="${P.lang===k}" lang="${k}" dir="${L[k].dir}">${L[k].name}</button>`).join('');
+}
+function rGoal(){
+  const t=T(),g=GL(),b=$('gcard');if(!g.exam){b.innerHTML='';return}
+  const dn=P.gram[g.id]||[],n=daysTo(P.exDate);
+  b.innerHTML=`<div class="gcard"><div><h3>${esc(t.exH(g.exam))}</h3>
+   ${n!==null?`<div class="cd">${esc(t.daysLeft(n))}</div>`:`<p class="note" style="margin:0">${esc(t.noDate)}</p>`}
+   <div class="row" style="display:flex;gap:10px;align-items:center;margin-top:10px"><label for="exd">${esc(t.exDate)}</label><input type="date" id="exd" value="${esc(P.exDate)}"></div>
+   <h4>${esc(t.partsH)}</h4><ul class="parts">${g.parts.map(([a,m])=>`<li><b lang="de">${esc(a)}</b><span>${esc(m)}</span></li>`).join('')}</ul>
+   <h4>${esc(t.passH)}</h4><p style="margin:0;font-size:15px">${esc(g.pass?t.pass(...g.pass):t.passNone)}</p>
+   <p style="margin:10px 0 0;font-size:15px"><a href="${esc(g.url)}" target="_blank" rel="noopener">${esc(t.official)}</a> · ${esc(t.verbCap(g.maxLvl))}</p></div>
+   <div><h4 style="margin-top:0">${esc(t.gramH)} · ${dn.length}/${g.grammar.length}</h4><div class="bar"><u style="width:${dn.length/g.grammar.length*100}%"></u></div><p class="note" style="margin:0 0 6px">${esc(t.gramLead)}</p>
+   <ul class="gram">${g.grammar.map((x,i)=>`<li><label><input type="checkbox" data-gram="${i}" ${dn.includes(i)?'checked':''}><span lang="de" class="${dn.includes(i)?'dn':''}">${esc(x)}</span></label></li>`).join('')}</ul></div></div>`;
+}
+function rSet(){
+  const t=T();
+  $('setg').innerHTML=goalBtns();$('gNow').textContent=t.gNow(GL().id==='fiil'?t.gFiil:GL().exam);
+  $('dataV').textContent=t.dataVer(DATAV||'—');$('updB').textContent=t.checkUpd;$('updB').hidden=!A;if(!A)$('updN').textContent=t.updWeb;
+  $('langs').innerHTML=Object.keys(L).map(k=>`<button data-lang="${k}" aria-pressed="${P.lang===k}" lang="${k}" dir="${L[k].dir}">${L[k].name}</button>`).join('');
+  $('goals').innerHTML=[30,50,80].map((n,i)=>`<button data-goal="${n}" aria-pressed="${P.goal===n}">${t.goals[i]} · ${n} XP</button>`).join('');
+  const th=k=>Object.keys(TH).filter(id=>TH[id].k===k).map(id=>`<button data-theme="${id}" aria-pressed="${P.theme===id}">${swatch(id)}${esc(t.th[id])}</button>`).join('');
+  $('thF').innerHTML=th('f');$('thT').innerHTML=th('t');
+  $('stys').innerHTML=Object.keys(STY).map(id=>{const z=STY[id],[n,d]=t.sty[id];return`<button data-sty="${id}" aria-pressed="${(P.style||'atolye')===id}"><span class="pv" style="border-radius:${z.rc};${z.pv}"><b style="font-family:${z.f};font-weight:${z.w}">Aa</b><i style="border-radius:${z.rb};${z.bt}"></i></span><b>${esc(n)}</b><span>${esc(d)}</span></button>`}).join('');
+  $('remon').checked=!!P.rem.on;$('remt').value=String(P.rem.h).padStart(2,'0')+':'+String(P.rem.m).padStart(2,'0');
+  $('remnote').textContent=A?(P.rem.on?t.remA1($('remt').value):t.remA0):t.remWeb;
+}
+function rExplore(){
+  const t=T();
+  if(S.root==='all'||!lvOpen(S.root))S.root=LEVELS[Math.min(S.lvl,unl())-1][0];
+  let v=V[S.sel];if(!v||(v.root!==S.root&&!S.q)||!lvOpen(v.root)){v=RB(S.root).v[0];S.sel=v.i}
+  const r=RB(v.root);
+  $('stage').innerHTML=`<span class="tag">${kind(v)}</span><span class="tag">${t.level} ${r.lv} · <span lang="de">${esc(v.root)}</span> · ${esc(RTR(r))}</span>
+  <div class="word" lang="de">${wordH(v)}</div><p class="mean">${esc(M(v))}</p>${detail(v)}
+  <div class="acts"><button data-act="say" data-v="${esc(v.name)}">${t.sayVerb}</button><button data-act="say" data-v="${esc(v.ex)}">${t.sayEx}</button><button data-act="know" class="${isK(v)?'on':''}" aria-pressed="${isK(v)}">${isK(v)?t.known:t.markKnown}</button></div>
+  <div class="fan"><h3>${esc(t.fanH(v.root))}</h3><div>${r.v.map(x=>`<button data-sel="${x.i}" aria-pressed="${x.i===v.i}" lang="de">${x.pre?esc(x.pre)+(x.sep?'':'-'):esc(x.root)}${x.sich?' (sich)':''}</button>`).join('')}</div></div>`;
+  const q=S.q.trim().toLocaleLowerCase();
+  const list=q?V.filter(x=>lvOpen(x.root)&&[x.w,x.name.replace('·',''),M(x),PX(x),x.ex,TRX(x)].join(' ').toLocaleLowerCase().includes(q)):r.v;
+  $('list').innerHTML=list.length?list.map(x=>`<li><button data-sel="${x.i}" aria-current="${x.i===v.i}"><b lang="de" class="${isK(x)?'k':''}">${esc(x.w)}</b><span>${esc(M(x))}</span><em><bdi dir="ltr">${esc(PX(x))}</bdi></em></button></li>`).join(''):`<li class="empty">${esc(t.noRes(S.q))}</li>`;
+  if($('q').value!==S.q)$('q').value=S.q;
+}
+function buildDeck(){const p=pool();S.deck=[...shuf(p.filter(v=>!isK(v))),...shuf(p.filter(isK))].map(v=>v.i);S.dk=S.root;S.card=0;S.flip=false}
+function rCards(){
+  const t=T();
+  if(S.root!=='all'&&!lvOpen(S.root))S.root='all';
+  if(!S.deck||S.dk!==S.root)buildDeck();
+  const n=S.deck.length,d=$('deck');
+  if(S.card>=n){const k=pool().filter(isK).length;d.innerHTML=`<div class="fc"><h2>${t.deckDone}</h2><p>${t.deckSum(k,pool().length)}</p><div class="acts"><button class="go" data-act="redeck">${t.reshuffle}</button><button data-act="unknown">${t.onlyNew}</button></div></div>`;return}
+  const v=V[S.deck[S.card]];
+  d.innerHTML=`<div class="meta"><span>${t.cardN(S.card+1,n)}</span><span>${S.root==='all'?t.allOpen:t.rootIs(S.root)}${isK(v)?t.cKnown:t.cNew}</span></div><div class="bar"><u style="width:${S.card/n*100}%"></u></div>
+  <button class="fc" data-act="flip" aria-label="${t.flipAria}"><span class="tag">${kind(v)}</span><div class="word" lang="de">${wordH(v)}</div>
+  ${S.flip?`<p class="mean">${esc(M(v))}</p><div class="back">${detail(v)}</div>`:`<span class="hint">${t.hint}</span>`}</button>
+  <div class="row3"><button data-act="again">${t.again}</button><button data-act="flip">${S.flip?t.hide:t.flip}</button><button class="go" data-act="got">${t.got}</button></div>
+  <div class="acts" style="justify-content:center"><button data-act="say" data-v="${esc(v.name)}">${t.listen}</button></div>
+  <p class="keys">${t.cKeys}</p>`;
+}
+const PRE=['an','auf','aus','bei','für','gegen','in','mit','nach','über','um','von','zu','als','gegenüber','durch','vor','unter'],CON=['im','am','zum','zur','beim','vom','ins','davon','darauf','damit'];
+function mkQ(v,t){
+  let ans,others;const ov=V.filter(x=>lvOpen(x.root));
+  if(t==='anlam'){ans=v.i;others=shuf(ov.filter(x=>M(x)!==M(v))).map(x=>x.i)}
+  else if(t==='onek'){ans=v.w;others=shuf(V.filter(x=>x.root===v.root&&x.w!==v.w)).map(x=>x.w).concat(shuf(ov.filter(x=>x.root!==v.root)).map(x=>x.w))}
+  else{ans=v.pa.toLowerCase();others=shuf((CON.includes(ans)?CON:PRE).filter(x=>x!==ans))}
+  const o=[ans];for(const x of others){if(o.length>3)break;if(!o.includes(x))o.push(x)}
+  return{t,i:v.i,ans,opts:shuf(o),pick:null};
+}
+const optTxt=(q,o)=>q.t==='anlam'?M(V[o]):o;
+function buildQuiz(list){
+  let p=list||pool();if(S.mode==='edat')p=p.filter(v=>v.pa);
+  const n=list?p.length:Math.min(S.len,p.length);
+  const qs=shuf(p).slice(0,n).map(v=>{let t=S.mode;if(t==='mix'){const ts=['anlam','onek'];if(v.pa)ts.push('edat','edat');t=pick(ts)}return mkQ(v,t)});
+  S.quiz={qs,k:0,xp:0,fin:false};
+}
+function rQuiz(){
+  const z=$('qz'),Q=S.quiz,t=T();
+  if(S.root!=='all'&&!lvOpen(S.root))S.root='all';
+  const modes=['mix','anlam','onek','edat'];
+  if(!Q){const pc=pool().filter(v=>S.mode!=='edat'||v.pa).length;z.innerHTML=`<h2>${t.qH}</h2><p>${t.qIntro}</p>
+    <div class="chips" role="group">${modes.map((k,i)=>`<button data-mode="${k}" aria-pressed="${S.mode===k}">${t.modes[i]}</button>`).join('')}</div>
+    <div class="chips" role="group">${[10,20,40].map(n=>`<button data-len="${n}" aria-pressed="${S.len===n}">${t.qN(n)}</button>`).join('')}</div>
+    <p class="keys">${esc(t.pool(S.root==='all'?t.allOpen:S.root,pc))}</p>
+    <button class="big" data-act="start" ${pc?'':'disabled'}>${t.start}</button>`;return}
+  const n=Q.qs.length;
+  if(Q.k>=n){const ok=Q.qs.filter(q=>q.pick===q.ans).length,bad=Q.qs.filter(q=>q.pick!==q.ans);
+    z.innerHTML=`<div class="qcard"><p class="ask">${t.result} · ${t.roundXP(Q.xp)}</p><div class="score">${ok} / ${n}</div><div class="bar"><u style="width:${ok/n*100}%"></u></div>
+    ${bad.length?`<h3 style="font-size:20px;margin-top:14px">${t.review}</h3><ul class="wrong">${bad.map(q=>{const v=V[q.i];return`<li><b lang="de">${esc(v.w)}</b> — ${esc(M(v))}<br><span><bdi dir="ltr">${esc(PX(v))}</bdi> · <span lang="de">${esc(v.ex)}</span></span></li>`}).join('')}</ul>`:`<p>${t.allRight}</p>`}
+    <div class="acts">${bad.length?`<button class="big" data-act="retry">${t.retry}</button>`:''}<button data-act="new">${t.newQ}</button></div></div>`;return}
+  const q=Q.qs[Q.k],v=V[q.i],done=q.pick!==null;
+  const head=q.t==='anlam'?`<p class="ask">${t.askM}</p><div class="word" lang="de">${wordH(v)}</div>`
+    :q.t==='onek'?`<p class="ask">${esc(t.askP(v.root))}</p><p class="sent">“${esc(M(v))}”</p>`
+    :`<p class="ask">${esc(t.askE(v.w,M(v)))}</p><p class="sent" lang="de">${done?markEx(v):esc(v.ex).replace(reAt(v.pa),'$1<u>____</u>')}</p>`;
+  z.innerHTML=`<div class="meta"><span>${t.qOf(Q.k+1,n)}</span><span>${t.right}: ${Q.qs.filter(x=>x.pick!==null&&x.pick===x.ans).length} · +${Q.xp} XP</span></div><div class="bar"><u style="width:${Q.k/n*100}%"></u></div>
+  <div class="qcard">${head}<div class="opts">${q.opts.map((o,j)=>`<button data-opt="${j}" ${done?'disabled':''} class="${done?(o===q.ans?'ok':o===q.pick?'no':''):''}" ${q.t!=='anlam'?'lang="de"':''}><kbd>${j+1}</kbd>${esc(optTxt(q,o))}</button>`).join('')}</div>
+  ${done?`<div class="fb"><strong class="${q.pick===q.ans?'y':'n'}">${q.pick===q.ans?t.ok10:t.wrong}</strong> <b lang="de">${esc(v.w)}</b> = ${esc(M(v))} · <bdi dir="ltr">${esc(PX(v))}</bdi><br><span lang="de">${markEx(v)}</span> — ${esc(TRX(v))}<div class="acts"><button class="big" data-act="next" id="nx">${Q.k+1<n?t.next:t.seeRes}</button><button data-act="say" data-v="${esc(v.ex)}">${t.sayEx}</button></div></div>`:''}</div>
+  <p class="keys">${t.qKeys}</p>`;
+  if(done)$('nx')?.focus();
+}
+function render(){rOnb();rTop();if(S.view==='yolum')rYol();else if(S.view==='kesfet')rExplore();else if(S.view==='kartlar')rCards();else if(S.view==='ayarlar')rSet();else rQuiz()}
+function pickOpt(j){const q=S.quiz?.qs[S.quiz.k];if(!q||q.pick!==null)return;q.pick=q.opts[j];
+  if(q.pick===q.ans){const v=V[q.i];togK(v,true);S.quiz.xp+=10;gain(10)}
+  else if(Math.random()<.5)coach('think',T().wrongMsg(V[q.i].w,M(V[q.i])),[],true);
+  render()}
+function nextQ(){const Q=S.quiz;Q.k++;
+  if(Q.k>=Q.qs.length&&!Q.fin){Q.fin=true;P.quizzes++;const ok=Q.qs.filter(q=>q.pick===q.ans).length,n=Q.qs.length,t=T();
+    if(ok===n&&n>=5){P.perfect++;Q.xp+=BONUS;gain(BONUS);coach('cheer',t.perfect(ok,BONUS))}
+    else coach(ok/n>=.7?'happy':'think',ok/n>=.7?t.goodRound(ok,n):t.weakRound(ok,n));
+    badgeCheck();saveP()}
+  render()}
+function goView(v){if(location.hash!=='#'+v)location.hash=v;else{S.view=v;render()}}
+
+/* ---------- Olaylar ---------- */
+let resetArm=false;
+document.addEventListener('click',e=>{
+  if(e.target.closest('#miniav')){goView('yolum');return}
+  const b=e.target.closest('button');if(!b)return;const d=b.dataset,t=T();
+  if(d.lvl){const n=+d.lvl;if(n>unl()){coach('think',t.lockedLv(n,XPN[n-1],XPN[n-1]-P.xp),[ac('quiz','quiz','all')]);return}
+    S.lvl=n;S.rq='';S.root=LEVELS[n-1][0];if(S.view==='kesfet')S.sel=RB(S.root).v[0].i;render();return}
+  if(d.root){S.root=d.root;S.q='';S.rq='';if(d.root!=='all')S.lvl=RB(d.root).lv;if(S.view==='kesfet')S.sel=RB(d.root).v[0].i;if(S.view==='alistirma'&&S.quiz&&S.quiz.k>=S.quiz.qs.length)S.quiz=null;render();return}
+  if(d.sel){S.sel=+d.sel;S.root=V[S.sel].root;S.lvl=RB(S.root).lv;render();if(innerWidth<820)$('stage').scrollIntoView({block:'start'});return}
+  if(d.mode){S.mode=d.mode;render();return}
+  if(d.len){S.len=+d.len;render();return}
+  if(d.goal){P.goal=+d.goal;dayFix();if(!doneToday()&&P.day.xp>=P.goal){completeDay();badgeCheck()}saveP();S.msg=null;render();return}
+  if(d.lang){P.lang=d.lang;saveP();S.msg=null;applyLang();render();return}
+  if(d.goalId){const was=P.goalId;P.goalId=d.goalId;S.chooseGoal=false;if(S.lvl>MAXL())S.lvl=1;if(S.root!=='all'&&!lvOpen(S.root))S.root=LEVELS[0][0];S.deck=null;S.quiz=null;saveP();S.msg=null;if(!was)goView('yolum');else render();return}
+  if(d.theme){P.theme=d.theme;saveP();applyTheme();render();return}
+  if(d.sty){P.style=d.sty;saveP();applyTheme();render();return}
+  if(d.opt!==undefined){pickOpt(+d.opt);return}
+  const a=d.act,v=d.v;
+  if(a==='say')speak(v);
+  else if(a==='go')goView(v);
+  else if(a==='tip')coach('think',pick(t.tips),[ac('tip2','tip'),ac('quiz','quiz','all')]);
+  else if(a==='cards'){S.root=v||'all';if(v&&v!=='all')S.lvl=RB(v).lv;S.deck=null;goView('kartlar')}
+  else if(a==='quiz'){S.root=v||'all';if(v&&v!=='all')S.lvl=RB(v).lv;buildQuiz();goView('alistirma')}
+  else if(a==='lvl'){const n=+v;if(n>unl()){coach('think',t.lockedLv(n,XPN[n-1],XPN[n-1]-P.xp),[ac('quiz','quiz','all')]);return}S.lvl=n;S.root=LEVELS[n-1][0];S.sel=RB(S.root).v[0].i;goView('kesfet')}
+  else if(a==='know'){togK(V[S.sel]);badgeCheck();saveP();render()}
+  else if(a==='flip'){S.flip=!S.flip;render()}
+  else if(a==='got')cardGot();
+  else if(a==='again')cardAgain();
+  else if(a==='redeck'){buildDeck();render()}
+  else if(a==='unknown'){S.deck=shuf(pool().filter(v=>!isK(v))).map(v=>v.i);S.card=0;S.flip=false;render()}
+  else if(a==='start'){buildQuiz();render()}
+  else if(a==='next')nextQ();
+  else if(a==='retry'){buildQuiz(S.quiz.qs.filter(q=>q.pick!==q.ans).map(q=>V[q.i]));render()}
+  else if(a==='new'){S.quiz=null;render()}
+  else if(a==='share'){S.share=!S.share;rShare();if(S.share)setTimeout(()=>$('sharebox').scrollIntoView({block:'nearest'}),50)}
+  else if(a==='shareClose'){S.share=false;rShare()}
+  else if(a==='shareDo')doShare();
+  else if(a==='shareCopy')copyText();
+  else if(a==='checkUpd'){$('updN').textContent=t.updChecking;aCall('checkUpdate')}
+  else if(a==='reload'){location.reload()}
+  else if(a==='reset'){if(!resetArm){resetArm=true;b.textContent=t.resetSure;b.classList.add('go');setTimeout(()=>{resetArm=false;if(b.isConnected){b.textContent=T().reset;b.classList.remove('go')}},5000);return}
+    const keep={lang:P.lang,theme:P.theme};P=Object.assign(JSON.parse(JSON.stringify(P0)),keep);KN=[];saveK();P.lastCheck=addD(today(),1);saveP();resetArm=false;S.msg=null;S.lvl=1;S.root='kommen';S.deck=null;S.quiz=null;goView('yolum')}
+});
+function cardGot(){const v=V[S.deck[S.card]];dayFix();
+  if(!isK(v)){togK(v,true);gain(5)}else if(!P.day.rev.includes(v.i)){P.day.rev.push(v.i);gain(2)}
+  S.card++;S.flip=false;render()}
+function cardAgain(){S.deck.push(S.deck[S.card]);S.card++;S.flip=false;render()}
+$('q').addEventListener('input',e=>{S.q=e.target.value;rExplore()});
+$('rq').addEventListener('input',e=>{S.rq=e.target.value;rTop()});
+const remSave=()=>{const[h,m]=($('remt').value||'19:00').split(':').map(Number);P.rem={on:$('remon').checked,h:h|0,m:m|0};saveP();aCall('setReminder',P.rem.on,P.rem.h,P.rem.m);rSet()};
+document.addEventListener('change',e=>{const el=e.target;
+  if(el.id==='exd'){P.exDate=el.value||'';saveP();S.msg=null;rYol()}
+  else if(el.dataset&&el.dataset.gram!==undefined){const g=GL().id,i=+el.dataset.gram,a=P.gram[g]||[];P.gram[g]=el.checked?[...new Set([...a,i])]:a.filter(x=>x!==i);saveP();rGoal()}});
+window.onDataUpdated=v=>{const t=T();if($('updN'))$('updN').textContent=v?t.updNew(v):t.updNone;if(v)coach('cheer',t.updNew(v),[[t.reloadNow,'reload']])};
+window.onUpdateFailed=()=>{if($('updN'))$('updN').textContent=T().updFail};
+$('remon').addEventListener('change',remSave);$('remt').addEventListener('change',remSave);
+document.addEventListener('keydown',e=>{
+  if(e.target.matches('input,textarea')||e.metaKey||e.ctrlKey||e.altKey)return;
+  if(S.view==='kartlar'&&S.deck&&S.card<S.deck.length){
+    if(e.key===' '){e.preventDefault();S.flip=!S.flip;render()}
+    else if(e.key==='ArrowRight')cardGot();
+    else if(e.key==='ArrowLeft')cardAgain();
+  }else if(S.view==='alistirma'&&S.quiz){
+    const q=S.quiz.qs[S.quiz.k];if(!q)return;
+    if(/^[1-4]$/.test(e.key))pickOpt(+e.key-1);
+    else if(e.key==='Enter'&&q.pick!==null&&e.target.id!=='nx')nextQ();
+  }
+});
+const route=()=>{const h=location.hash.slice(1);if(VIEWS.includes(h))S.view=h;if(S.view==='yolum'&&(!S.msg||Date.now()-(S.msg.ts||0)>60000))S.msg=null;render()};
+addEventListener('hashchange',route);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&V.length){const m=checkDays();if(m)coach(...m);dayFix();render()}});
+addEventListener('claude:export',e=>e.detail.setRows('#list',V.map(v=>({[tx('level')]:LV[v.root],Verb:v.w,[tx('dEdat')]:PX(v),[tx('dEx')]:v.ex,[tx('dTr')]:TRX(v),Perfekt:v.pp}))));
+applyTheme();applyLang();$('stage').textContent=tx('loading');
+const H=self.claude?.hot;
+H?.snapshot?.(()=>({view:S.view,lvl:S.lvl,root:S.root,sel:S.sel,q:S.q,rq:S.rq,deck:S.deck,dk:S.dk,card:S.card,flip:S.flip,quiz:S.quiz,mode:S.mode,len:S.len}));
+const load=getData().then(parse).catch(()=>{$('stage').textContent=tx('loadFail')});
+const start=d=>{if(d&&typeof d==='object')Object.assign(S,d);load.then(()=>{if(!V.length)return;
+  const m=checkDays();badgeCheck();saveP();
+  aCall('setReminder',!!P.rem.on,P.rem.h,P.rem.m);
+  if(m){S.msg={mood:m[0],text:m[1],acts:m[2],ts:Date.now()};$('miniav').innerHTML=brezi(m[0])}
+  route();if(m&&S.view!=='yolum')coach(...m)})};
+H?.ready?H.ready(start):start(H?.data??{});
+}
+</script>
+</body>
+</html>

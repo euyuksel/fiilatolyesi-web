@@ -1,0 +1,242 @@
+{
+ "goals": [
+  {
+   "id": "fiil",
+   "maxLvl": 10
+  },
+  {
+   "id": "A1",
+   "exam": "telc Deutsch A1 · Start Deutsch 1",
+   "maxLvl": 2,
+   "url": "https://www.telc.net",
+   "parts": [
+    [
+     "Hören",
+     "~20 min"
+    ],
+    [
+     "Lesen",
+     "25 min"
+    ],
+    [
+     "Schreiben",
+     "20 min"
+    ],
+    [
+     "Sprechen",
+     "~15 min"
+    ]
+   ],
+   "pass": null,
+   "grammar": [
+    "Präsens: regelmäßige und unregelmäßige Verben",
+    "sein und haben",
+    "Artikel: der, die, das / ein, eine",
+    "Negation: nicht und kein",
+    "Akkusativ",
+    "W-Fragen und Ja/Nein-Fragen",
+    "Modalverben: können, müssen, wollen, möchten",
+    "Trennbare Verben",
+    "Possessivartikel: mein, dein …",
+    "Imperativ",
+    "Präpositionen der Zeit: am, um, im",
+    "Perfekt (Grundlagen)"
+   ]
+  },
+  {
+   "id": "A2",
+   "exam": "telc Deutsch A2 · Start Deutsch 2",
+   "maxLvl": 4,
+   "url": "https://www.telc.net",
+   "parts": [
+    [
+     "Hören",
+     "~20 min"
+    ],
+    [
+     "Lesen und Schreiben",
+     "50 min"
+    ],
+    [
+     "Sprechen",
+     "~15 min"
+    ]
+   ],
+   "pass": null,
+   "grammar": [
+    "Dativ und Verben mit Dativ",
+    "Wechselpräpositionen: in, an, auf …",
+    "Perfekt mit haben und sein",
+    "Präteritum: sein, haben, Modalverben",
+    "Nebensätze mit weil, dass, wenn",
+    "deshalb und trotzdem",
+    "Komparativ und Superlativ",
+    "Reflexive Verben",
+    "Adjektivdeklination: Nominativ und Akkusativ",
+    "Konjunktiv II: würde, könnte, hätte gern",
+    "Personalpronomen im Dativ",
+    "Indirekte Fragen mit ob und W-Wort"
+   ]
+  },
+  {
+   "id": "B1",
+   "exam": "telc Deutsch B1 · Zertifikat Deutsch",
+   "maxLvl": 7,
+   "url": "https://www.telc.net",
+   "parts": [
+    [
+     "Leseverstehen + Sprachbausteine",
+     "90 min"
+    ],
+    [
+     "Hörverstehen",
+     "~30 min"
+    ],
+    [
+     "Schriftlicher Ausdruck (E-Mail)",
+     "30 min"
+    ],
+    [
+     "Mündliche Prüfung (Paar)",
+     "~15 min"
+    ]
+   ],
+   "pass": [
+    135,
+    225,
+    45,
+    75
+   ],
+   "grammar": [
+    "Adjektivdeklination mit Dativ und Genitiv",
+    "Genitiv; wegen, trotz, statt",
+    "Nebensätze: obwohl, da, falls, als/wenn",
+    "Nebensätze: bevor, während, nachdem, seitdem, indem",
+    "Zweiteilige Konnektoren: entweder … oder, weder … noch, nicht nur … sondern auch",
+    "Infinitiv mit zu; um … zu, ohne … zu, statt … zu; damit",
+    "Konjunktiv II: Wünsche, Ratschläge, irreale Bedingungen",
+    "Passiv Präsens, Präteritum und mit Modalverben",
+    "Präteritum, Plusquamperfekt, Futur",
+    "Relativsätze (auch mit Präposition und was)",
+    "Präpositionaladverbien: wofür, dafür …",
+    "je … desto, lassen, irgend-, Partizip als Adjektiv"
+   ]
+  },
+  {
+   "id": "B2",
+   "exam": "telc Deutsch B2",
+   "maxLvl": 10,
+   "url": "https://www.telc.net",
+   "parts": [
+    [
+     "Leseverstehen + Sprachbausteine",
+     "90 min"
+    ],
+    [
+     "Hörverstehen",
+     "~20 min"
+    ],
+    [
+     "Schriftlicher Ausdruck (halbformelle E-Mail)",
+     "30 min"
+    ],
+    [
+     "Mündlicher Ausdruck: Präsentation, Diskussion, Problemlösung",
+     "~15 min"
+    ]
+   ],
+   "pass": [
+    135,
+    225,
+    45,
+    75
+   ],
+   "grammar": [
+    "Passiv mit Modalverben, Zustandspassiv",
+    "Passiversatz: sich lassen, -bar, sein + zu",
+    "Konjunktiv I: indirekte Rede",
+    "Nominalisierung und Verbalisierung",
+    "Partizipialattribute",
+    "Zweiteilige Konnektoren (erweitert)",
+    "Präpositionen mit Genitiv: aufgrund, innerhalb, trotz …",
+    "n-Deklination",
+    "Modalverben mit subjektiver Bedeutung",
+    "Futur II",
+    "Relativsätze mit wer, was, wo(r)-",
+    "Verben, Nomen und Adjektive mit festen Präpositionen"
+   ]
+  },
+  {
+   "id": "C1",
+   "exam": "telc Deutsch C1",
+   "maxLvl": 10,
+   "url": "https://telc.net/en/language-examinations/certificate-exams/german/telc-german-c1",
+   "parts": [
+    [
+     "Leseverstehen",
+     ""
+    ],
+    [
+     "Hörverstehen",
+     ""
+    ],
+    [
+     "Schriftlicher Ausdruck",
+     ""
+    ],
+    [
+     "Mündlicher Ausdruck",
+     ""
+    ]
+   ],
+   "pass": null,
+   "grammar": [
+    "Nominalstil ↔ Verbalstil umformen",
+    "Erweiterte Partizipialkonstruktionen",
+    "Passiversatzformen (vollständig)",
+    "Konjunktiv I und II in allen Zeiten",
+    "Funktionsverbgefüge: in Frage stellen, zur Verfügung stehen …",
+    "Komplexe Konnektoren: insofern, wohingegen, zumal …",
+    "Modalpartikeln: doch, ja, eben, halt …",
+    "Textkohärenz: Verweiswörter und Satzverknüpfung",
+    "Feste Wendungen und Kollokationen",
+    "Indirekte Rede in Berichten"
+   ]
+  },
+  {
+   "id": "C2",
+   "exam": "telc Deutsch C2",
+   "maxLvl": 10,
+   "url": "https://telc.net/en/language-examinations/certificate-exams/german/telc-german-c2",
+   "parts": [
+    [
+     "Leseverstehen: Textlogik, Detail, implizites Verstehen",
+     ""
+    ],
+    [
+     "Hörverstehen",
+     ""
+    ],
+    [
+     "Schriftlicher Ausdruck",
+     ""
+    ],
+    [
+     "Mündlicher Ausdruck",
+     ""
+    ]
+   ],
+   "pass": null,
+   "grammar": [
+    "Stilebenen und Register",
+    "Idiomatische Wendungen und Redensarten",
+    "Seltene und gehobene Konnektoren",
+    "Implizite Bedeutung und Ironie erkennen",
+    "Komplexe Nominalgruppen",
+    "Nuancen der Redewiedergabe",
+    "Wortbildung: Präfixe, Suffixe, Komposita",
+    "Feinheiten der Satzstellung: Ausklammerung, Topikalisierung"
+   ]
+  }
+ ]
+}
