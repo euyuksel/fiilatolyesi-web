@@ -1,10 +1,11 @@
 {
-  "version": "2026.12.19-1",
+  "version": "2026.12.19-2",
   "minAppVersion": 5,
   "files": [
     "fiiller.json",
     "i18n.json",
-    "goals.json"
+    "goals.json",
+    "grammar.json"
   ],
-  "updated": "2026-12-18"
+  "updated": "2026-12-19"
 }

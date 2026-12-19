@@ -270,6 +270,7 @@ mark{background:none;color:var(--red);font-weight:700;box-shadow:inset 0 -.3em 0
 .wrong li span{color:var(--mut)}
 </style>
 <section id="v-alistirma" hidden><div class="qz" id="qz"></div></section>
+<section id="v-konu" hidden><div class="topic" id="tp"></div></section>
 
 </div>
 </main>
@@ -311,6 +312,22 @@ mark{background:none;color:var(--red);font-weight:700;box-shadow:inset 0 -.3em 0
 .gcard .gram input{width:20px;height:20px;margin-top:2px;accent-color:var(--red);flex:none}
 .gcard .gram .dn{color:var(--mut);text-decoration:line-through}
 .gcard a{color:var(--red);font-weight:600}
+.gcard .gram li.tx{display:flex;align-items:center;gap:10px;padding:6px 0;border-bottom:1px solid var(--line)}
+.gcard .gram li.tx .st{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:700;border:2px solid var(--line);color:var(--mut)}
+.gcard .gram li.tx .st.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.gcard .gram li.tx .nm{flex:1;font-size:15px}
+.gcard .gram li.tx small{display:block;color:var(--mut);font-size:13px}
+.gcard .gram li.tx button{flex:none;min-height:36px;padding:4px 12px;font-size:14px}
+.gcard .gram li.tx button.go{background:var(--red);color:var(--onred);border-color:var(--red);font-weight:600}
+.topic{max-width:820px;margin:0 auto}
+.topic h2{font-size:clamp(24px,4vw,34px);margin:10px 0 4px}
+.topic .rule{background:var(--card);border-radius:var(--rc);padding:clamp(16px,3vw,26px);margin-top:14px}
+.topic .rule ul{margin:0;padding-inline-start:20px}
+.topic .rule li{margin:8px 0}
+.topic .exs{display:flex;flex-direction:column;gap:6px;margin-top:10px}
+.topic .exs button{text-align:start;display:flex;gap:10px;align-items:center;font-size:16px;background:var(--bg)}
+.topic .exs button i{font-style:normal;color:var(--mut);font-size:13px}
+.topic .chip{display:inline-block;font-size:13px;font-weight:700;padding:3px 10px;border-radius:99px;background:var(--ok);color:#fff}
 </style>
 <section class="onb" id="onb" hidden aria-modal="true" role="dialog"><div class="wrap"><div id="onbc"></div><div class="goals" id="onbg"></div><div class="langs" id="onbl"></div></div></section>
 <div class="mini" id="mini" hidden><p class="msg" id="minimsg" hidden></p><button class="av" id="miniav" aria-label="Brezi"></button></div>
@@ -624,11 +641,15 @@ Object.assign(L.uk,{gQ:'Привіт, я Брезі! Перш ніж почат�
  exH:e=>`Мета: ${e}`,exDate:'Дата іспиту',daysLeft:n=>n>0?`До іспиту ${n} дн.`:n===0?'Іспит сьогодні, успіху!':'Дата іспиту минула',noDate:'Введи дату — з\'явиться зворотний відлік, а план підлаштується під неї.',partsH:'Частини іспиту',passH:'Умова складання',pass:(a,b,c,d)=>`Щонайменше ${a} з ${b} балів у письмовій частині та ${c} з ${d} в усній; кожну треба скласти окремо.`,passNone:'Оцінювання дивись на офіційній сторінці telc.',official:'Офіційна сторінка telc',gramH:'Теми граматики',gramLead:'Познач тему, коли її опрацюєш. Брезі запропонує наступну.',verbCap:n=>`Для цієї мети достатньо дієслів до рівня ${n}.`,
  adExam:(n,t)=>`${n} ${t?`Тема граматики тижня: ${t}.`:''}`,
  dataH:'Оновлення вмісту',dataVer:v=>`Встановлена версія вмісту: ${v}`,checkUpd:'Перевірити оновлення',updChecking:'Перевірка…',updNone:'Вміст актуальний.',updNew:v=>`Завантажено новий вміст (${v}). Перезавантаж застосунок, щоб побачити його.`,reloadNow:'Перезавантажити',updWeb:'Веб-версія отримує новий вміст, коли оновлюється ця сторінка. Android-застосунок завантажує його сам, коли є інтернет.',updFail:'Не вдалося з\'єднатися із сервером оновлень. Спробуй знову, коли буде інтернет.'});
+Object.assign(L.tr,{tStudy:'Çalış',tDone:'Tamamlandı',tBest:p=>`En iyi: %${p}`,tRule:'Kural',tEx:'Örnekler',tStart:'Alıştırmaya başla · 10 soru',tAgain:'Yeniden dene',tNeed:'Konuyu tamamlamak için bir turda en az %80 (10 sorudan 8) doğru yap. Her doğru cevap +10 XP.',tBack:'Yoluma dön',tQ:(i,n)=>`Soru ${i} / ${n}`,tWhy:'Kural',tRes:(o,n)=>`${o} / ${n} doğru`,tPass:b=>`Konu tamamlandı! +${b} XP bonus.`,tFail:'%80'+"'e ulaşmadı. Kuralı bir kez daha oku ve yeniden dene.",tAuto:'Alıştırması olan konular, bir turda %80 başarıyla kendiliğinden tamamlanır. Diğerlerini çalışınca işaretleyebilirsin.',tGo:'Konuyu çalış',tComplete:t=>`Harika! "${t}" konusunu tamamladın.`,tNext:'Sonraki konu'});
+Object.assign(L.en,{tStudy:'Study',tDone:'Completed',tBest:p=>`Best: ${p}%`,tRule:'Rule',tEx:'Examples',tStart:'Start practice · 10 questions',tAgain:'Try again',tNeed:'To complete the topic, get at least 80% right in one round (8 of 10). Each correct answer +10 XP.',tBack:'Back to my path',tQ:(i,n)=>`Question ${i} / ${n}`,tWhy:'Rule',tRes:(o,n)=>`${o} / ${n} correct`,tPass:b=>`Topic completed! +${b} XP bonus.`,tFail:'Not 80% yet. Read the rule once more and try again.',tAuto:'Topics with exercises are completed automatically when you score 80% in a round. You can tick the others once you have studied them.',tGo:'Study the topic',tComplete:t=>`Great! You completed "${t}".`,tNext:'Next topic'});
+Object.assign(L.ar,{tStudy:'ادرس',tDone:'مكتمل',tBest:p=>`الأفضل: ${p}%`,tRule:'القاعدة',tEx:'أمثلة',tStart:'ابدأ التمرين · 10 أسئلة',tAgain:'حاول مجددًا',tNeed:'لإكمال الموضوع أجب بشكل صحيح عن 80% على الأقل في جولة واحدة (8 من 10). كل إجابة صحيحة +10 نقاط.',tBack:'العودة إلى طريقي',tQ:(i,n)=>`السؤال ${i} / ${n}`,tWhy:'القاعدة',tRes:(o,n)=>`${o} / ${n} صحيحة`,tPass:b=>`اكتمل الموضوع! +${b} نقطة إضافية.`,tFail:'لم تصل إلى 80% بعد. اقرأ القاعدة مرة أخرى وحاول مجددًا.',tAuto:'المواضيع التي لها تمارين تكتمل تلقائيًا عند تحقيق 80% في جولة. ويمكنك وضع علامة على غيرها بعد دراستها.',tGo:'ادرس الموضوع',tComplete:t=>`رائع! أكملت موضوع «${t}».`,tNext:'الموضوع التالي'});
+Object.assign(L.uk,{tStudy:'Вчити',tDone:'Завершено',tBest:p=>`Найкраще: ${p}%`,tRule:'Правило',tEx:'Приклади',tStart:'Почати вправу · 10 питань',tAgain:'Спробувати знову',tNeed:'Щоб завершити тему, дай щонайменше 80% правильних відповідей за раунд (8 з 10). Кожна правильна відповідь +10 XP.',tBack:'Назад до мого шляху',tQ:(i,n)=>`Питання ${i} / ${n}`,tWhy:'Правило',tRes:(o,n)=>`${o} / ${n} правильно`,tPass:b=>`Тему завершено! Бонус +${b} XP.`,tFail:'Ще не 80%. Перечитай правило і спробуй знову.',tAuto:'Теми з вправами завершуються автоматично, коли ти маєш 80% за раунд. Інші можна позначити після вивчення.',tGo:'Вчити тему',tComplete:t=>`Чудово! Ти завершив тему «${t}».`,tNext:'Наступна тема'});
 
 </script>
 <script>
 {
-const getData=()=>Promise.all([fetch('fiiller.json').then(r=>{if(!r.ok)throw 0;return r.json()}),fetch('i18n.json').then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>({})),fetch('goals.json').then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>null),fetch('manifest.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(m=>m.version).catch(()=>'')]);
+const getData=()=>Promise.all([fetch('fiiller.json').then(r=>{if(!r.ok)throw 0;return r.json()}),fetch('i18n.json').then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>({})),fetch('goals.json').then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>null),fetch('manifest.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(m=>m.version).catch(()=>''),fetch('grammar.json').then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>({}))]);
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -679,8 +700,8 @@ const swatch=(id)=>{const t=TH[id];let s='<svg viewBox="0 0 90 60" aria-hidden="
  return s+'</svg>'};
 
 /* ---------- Veri ---------- */
-const R=[],V=[];let cur,I18N={},GOALS=[],DATAV='';
-const parse=([lines,i18n,goals,ver])=>{I18N=i18n||{};GOALS=(goals&&goals.goals)||[{id:'fiil',maxLvl:10}];DATAV=ver||'';lines.forEach(l=>{
+const R=[],V=[];let cur,I18N={},GOALS=[],DATAV='',GR={};
+const parse=([lines,i18n,goals,ver,gr])=>{I18N=i18n||{};GR=gr||{};GOALS=(goals&&goals.goals)||[{id:'fiil',maxLvl:10}];DATAV=ver||'';lines.forEach(l=>{
   if(l[0]==='#'){const[r,tr]=l.slice(1).split('|');cur={r,tr,v:[],lv:LV[r]||10};R.push(cur);return}
   const[w,m,p,ex,tr,pa,pp]=l.split('|');
   const name=w.replace(' (sich)','');const sep=name.includes('·');
@@ -691,7 +712,7 @@ const parse=([lines,i18n,goals,ver])=>{I18N=i18n||{};GOALS=(goals&&goals.goals)|
 const RB=r=>R.find(x=>x.r===r);
 
 /* ---------- Kalıcı ilerleme ---------- */
-const P0={xp:0,streak:0,best:0,lastDone:'',lastCheck:'',done:[],day:{d:'',xp:0,rev:[]},goal:50,shields:0,shEarned:0,badges:[],rem:{on:false,h:19,m:0},log:[],quizzes:0,perfect:0,maxLvl:1,first:true,lang:'',theme:'atolye',style:'atolye',goalId:'',exDate:'',gram:{}};
+const P0={xp:0,streak:0,best:0,lastDone:'',lastCheck:'',done:[],day:{d:'',xp:0,rev:[]},goal:50,shields:0,shEarned:0,badges:[],rem:{on:false,h:19,m:0},log:[],quizzes:0,perfect:0,maxLvl:1,first:true,lang:'',theme:'atolye',style:'atolye',goalId:'',exDate:'',gram:{},gdone:{}};
 let P;try{P=Object.assign(JSON.parse(JSON.stringify(P0)),JSON.parse(localStorage.getItem('fa-p')||'{}'))}catch(e){P=JSON.parse(JSON.stringify(P0))}
 if(!P.lang){const n=(navigator.language||'tr').slice(0,2);P.lang=L[n]?n:'tr'}
 let KN=[];try{KN=JSON.parse(localStorage.getItem('fa-known')||'[]')}catch(e){}
@@ -723,7 +744,11 @@ const unl=()=>Math.min(rank()+1,MAXL());
 const isExam=()=>!!GL().exam;
 const gName=g=>g.exam?g.exam:tx('gFiil');
 const daysTo=s=>{if(!s)return null;const[y,m,d]=s.split('-').map(Number),t=new Date();return Math.round((new Date(y,m-1,d)-new Date(t.getFullYear(),t.getMonth(),t.getDate()))/864e5)};
-const nextTopic=()=>{const g=GL();if(!g.grammar)return'';const dn=P.gram[g.id]||[];const i=g.grammar.findIndex((_,j)=>!dn.includes(j));return i<0?'':g.grammar[i]};
+const TX=(gid,i)=>GR[gid]&&GR[gid][String(i)];
+const tBest=(gid,i)=>(P.gdone[gid]||{})[i]||0;
+const tDone=(gid,i)=>TX(gid,i)?tBest(gid,i)>=80:(P.gram[gid]||[]).includes(i);
+const nextIdx=()=>{const g=GL();if(!g.grammar)return-1;return g.grammar.findIndex((_,j)=>!tDone(g.id,j))};
+const nextTopic=()=>{const i=nextIdx();return i<0?'':GL().grammar[i]};
 const doneToday=()=>P.done.includes(today());
 const dayFix=()=>{if(P.day.d!==today())P.day={d:today(),xp:0,rev:[]}};
 const log=(k,...a)=>{P.log.unshift({d:today(),k,a});P.log=P.log.slice(0,30)};
@@ -756,7 +781,7 @@ ${eyes(f.e)}${f.b}${f.m}
 </g></svg>`};
 
 /* ---------- Durum ---------- */
-const VIEWS=['yolum','kesfet','kartlar','alistirma','ayarlar'];
+const VIEWS=['yolum','kesfet','kartlar','alistirma','ayarlar','konu'];
 let S={view:'yolum',lvl:1,root:'kommen',sel:0,q:'',rq:'',deck:null,dk:'',card:0,flip:false,quiz:null,mode:'mix',len:10,msg:null,share:false};
 const lvOpen=r=>(RB(r)?.lv||99)<=unl();
 const pool=()=>S.root==='all'?V.filter(v=>lvOpen(v.root)):V.filter(v=>v.root===S.root);
@@ -781,7 +806,7 @@ function applyTheme(){
 function applyLang(){
   const d=document.documentElement,t=T();d.lang=P.lang;d.dir=t.dir;document.title=t.title;
   $('ttl').textContent=t.title;
-  VIEWS.forEach((v,i)=>$('n-'+v).textContent=t.nav[i]);
+  VIEWS.forEach((v,i)=>{if($('n-'+v))$('n-'+v).textContent=t.nav[i]});
   $('hsl').textContent=t.hStreak;$('hsd').textContent=t.days;$('htl').textContent=t.hToday;
   $('rq').placeholder=t.rootSearch;$('rq').setAttribute('aria-label',t.rootSearch);
   $('qL').textContent=t.searchL;$('q').placeholder=t.searchPh;
@@ -813,7 +838,8 @@ function advice(){
   if(h>=21)return['worry',t.late(left,PEN),[ac('quick','quiz','all')]];
   const g=t.greet[h<12?0:h<18?1:2];
   const ex=isExam()?' '+t.adExam(P.exDate&&daysTo(P.exDate)!==null?t.daysLeft(daysTo(P.exDate))+'.':'',nextTopic()):'';
-  return[P.day.xp?'happy':'think',t.normal(g,left,rt.r,RTR(rt),k,rt.v.length,nx)+ex,[ac('cards','cards',rt.r),ac('quiz','quiz',rt.r),ac('tip','tip')]];
+  const ni=isExam()?nextIdx():-1,tA=ni>=0&&TX(GL().id,ni)?[[t.tGo,'topic',ni]]:[];
+  return[P.day.xp?'happy':'think',t.normal(g,left,rt.r,RTR(rt),k,rt.v.length,nx)+ex,[...tA,ac('cards','cards',rt.r),ac('quiz','quiz',rt.r),ac('tip','tip')]];
 }
 const coachAdvice=(pop=false)=>{const[a,b,c]=advice();coach(a,b,c,pop)};
 
@@ -899,7 +925,7 @@ async function copyText(){const text=$('shtxt')?.value||shareText();try{await na
 function rHead(){dayFix();$('hx').textContent=P.xp;$('hr').textContent=RN(rank());$('hst').textContent=P.streak;$('hd').textContent=P.day.xp;$('hg').textContent=P.goal}
 function rTop(){
   rHead();const tt=T();
-  VIEWS.forEach(n=>{$('v-'+n).hidden=S.view!==n;$('n-'+n).setAttribute('aria-current',S.view===n?'page':'false')});
+  VIEWS.forEach(n=>{$('v-'+n).hidden=S.view!==n;const a=$('n-'+n);if(a)a.setAttribute('aria-current',S.view===n||(n==='yolum'&&S.view==='konu')?'page':'false')});
   const bar=S.view==='kesfet'||S.view==='kartlar'||S.view==='alistirma';
   $('rbar').hidden=!bar;$('mini').hidden=S.view==='yolum';
   if(!$('miniav').innerHTML)$('miniav').innerHTML=brezi(S.msg?.mood||'happy');
@@ -942,16 +968,47 @@ function rOnb(){
 }
 function rGoal(){
   const t=T(),g=GL(),b=$('gcard');if(!g.exam){b.innerHTML='';return}
-  const dn=P.gram[g.id]||[],n=daysTo(P.exDate);
+  const n=daysTo(P.exDate),dc=g.grammar.filter((_,i)=>tDone(g.id,i)).length,anyX=g.grammar.some((_,i)=>TX(g.id,i));
   b.innerHTML=`<div class="gcard"><div><h3>${esc(t.exH(g.exam))}</h3>
    ${n!==null?`<div class="cd">${esc(t.daysLeft(n))}</div>`:`<p class="note" style="margin:0">${esc(t.noDate)}</p>`}
    <div class="row" style="display:flex;gap:10px;align-items:center;margin-top:10px"><label for="exd">${esc(t.exDate)}</label><input type="date" id="exd" value="${esc(P.exDate)}"></div>
    <h4>${esc(t.partsH)}</h4><ul class="parts">${g.parts.map(([a,m])=>`<li><b lang="de">${esc(a)}</b><span>${esc(m)}</span></li>`).join('')}</ul>
    <h4>${esc(t.passH)}</h4><p style="margin:0;font-size:15px">${esc(g.pass?t.pass(...g.pass):t.passNone)}</p>
    <p style="margin:10px 0 0;font-size:15px"><a href="${esc(g.url)}" target="_blank" rel="noopener">${esc(t.official)}</a> · ${esc(t.verbCap(g.maxLvl))}</p></div>
-   <div><h4 style="margin-top:0">${esc(t.gramH)} · ${dn.length}/${g.grammar.length}</h4><div class="bar"><u style="width:${dn.length/g.grammar.length*100}%"></u></div><p class="note" style="margin:0 0 6px">${esc(t.gramLead)}</p>
-   <ul class="gram">${g.grammar.map((x,i)=>`<li><label><input type="checkbox" data-gram="${i}" ${dn.includes(i)?'checked':''}><span lang="de" class="${dn.includes(i)?'dn':''}">${esc(x)}</span></label></li>`).join('')}</ul></div></div>`;
+   <div><h4 style="margin-top:0">${esc(t.gramH)} · ${dc}/${g.grammar.length}</h4><div class="bar"><u style="width:${dc/g.grammar.length*100}%"></u></div><p class="note" style="margin:0 0 6px">${esc(anyX?t.tAuto:t.gramLead)}</p>
+   <ul class="gram">${g.grammar.map((x,i)=>{const d=tDone(g.id,i);return TX(g.id,i)
+     ?`<li class="tx"><span class="st ${d?'ok':''}" aria-hidden="true">${d?'✓':i+1}</span><span lang="de" class="nm">${esc(x)}${tBest(g.id,i)&&!d?`<small>${esc(t.tBest(tBest(g.id,i)))}</small>`:''}</span><button data-act="topic" data-v="${i}" class="${d?'':'go'}">${esc(d?t.tDone:t.tStudy)}</button></li>`
+     :`<li><label><input type="checkbox" data-gram="${i}" ${d?'checked':''}><span lang="de" class="${d?'dn':''}">${esc(x)}</span></label></li>`}).join('')}</ul></div></div>`;
 }
+function rTopic(){
+  const t=T(),g=GL(),i=S.topic,X=TX(g.id,i),el=$('tp');
+  if(!X||!g.grammar||g.grammar[i]===undefined){el.innerHTML=`<button data-act="go" data-v="yolum">← ${esc(t.tBack)}</button>`;return}
+  const rules=X.rule[P.lang]||X.rule.tr||X.rule.en,d=tDone(g.id,i),Q=S.tq;
+  let h=`<button data-act="go" data-v="yolum">← ${esc(t.tBack)}</button><p class="note" style="margin:16px 0 0">${esc(g.exam)} · ${i+1}/${g.grammar.length}</p><h2 lang="de">${esc(g.grammar[i])}</h2>${d?`<span class="chip">✓ ${esc(t.tDone)}</span>`:tBest(g.id,i)?`<span class="note">${esc(t.tBest(tBest(g.id,i)))}</span>`:''}`;
+  if(!Q){
+    h+=`<div class="rule"><h3 style="font-size:19px;margin-bottom:6px">${esc(t.tRule)}</h3><ul>${rules.map(r=>`<li>${esc(r)}</li>`).join('')}</ul>
+      <h3 style="font-size:19px;margin:16px 0 4px">${esc(t.tEx)}</h3><div class="exs">${X.ex.map(e=>`<button data-act="say" data-v="${esc(e)}"><span lang="de">${esc(e)}</span><i>${esc(t.listen)}</i></button>`).join('')}</div></div>
+      <p class="note">${esc(t.tNeed)}</p><div class="acts"><button class="big" data-act="tstart">${esc(t.tStart)}</button></div>`;
+  }else if(Q.k>=Q.qs.length){
+    const ok=Q.qs.filter(q=>q.pick===q.ans).length,n=Q.qs.length,pass=ok/n>=.8,ni=nextIdx();
+    h+=`<div class="qcard" style="margin-top:14px"><p class="ask">${esc(t.result)}</p><div class="score">${esc(t.tRes(ok,n))}</div><div class="bar"><u style="width:${ok/n*100}%"></u></div><p>${esc(pass?(Q.bonus?t.tPass(BONUS):t.tDone):t.tFail)}</p>
+     <div class="acts">${!pass?`<button class="big" data-act="tstart">${esc(t.tAgain)}</button>`:''}${pass&&ni>=0&&TX(g.id,ni)?`<button class="big" data-act="topic" data-v="${ni}">${esc(t.tNext)}</button>`:''}<button data-act="tview">${esc(t.tRule)}</button><button data-act="go" data-v="yolum">${esc(t.tBack)}</button></div></div>`;
+  }else{
+    const q=Q.qs[Q.k],done=q.pick!==null,fill=done?esc(q.t).replace('___',`<u>${esc(q.ans)}</u>`):esc(q.t).replace('___','<u>____</u>');
+    h+=`<div class="meta" style="margin-top:14px"><span>${esc(t.tQ(Q.k+1,Q.qs.length))}</span><span>${t.right}: ${Q.qs.filter(x=>x.pick!==null&&x.pick===x.ans).length}</span></div><div class="bar"><u style="width:${Q.k/Q.qs.length*100}%"></u></div>
+     <div class="qcard"><p class="sent" lang="de">${fill}</p><div class="opts">${q.opts.map((o,j)=>`<button data-topt="${j}" ${done?'disabled':''} class="${done?(o===q.ans?'ok':o===q.pick?'no':''):''}" lang="de"><kbd>${'abc'[j]}</kbd>${esc(o)}</button>`).join('')}</div>
+     ${done?`<div class="fb"><strong class="${q.pick===q.ans?'y':'n'}">${q.pick===q.ans?t.ok10:t.wrong}</strong><p style="margin:6px 0 0"><b>${esc(t.tWhy)}:</b> ${esc(rules[q.r]||'')}</p><div class="acts"><button class="big" data-act="tnext" id="tnx">${Q.k+1<Q.qs.length?t.next:t.seeRes}</button><button data-act="say" data-v="${esc(q.t.replace('___',q.ans))}">${t.listen}</button></div></div>`:''}</div>`;
+  }
+  el.innerHTML=h;if(Q&&Q.qs[Q.k]&&Q.qs[Q.k].pick!==null)$('tnx')?.focus();
+}
+function tStart(){const g=GL(),X=TX(g.id,S.topic);if(!X)return;S.tq={qs:shuf(X.q).slice(0,10).map(([t,o,r])=>({t,ans:o[0],opts:shuf(o),r,pick:null})),k:0,bonus:false};render()}
+function tPick(j){const Q=S.tq,q=Q&&Q.qs[Q.k];if(!q||q.pick!==null)return;q.pick=q.opts[j];if(q.pick===q.ans)gain(10);render()}
+function tNext(){const Q=S.tq;Q.k++;
+  if(Q.k>=Q.qs.length&&!Q.fin){Q.fin=true;const g=GL(),i=S.topic,ok=Q.qs.filter(q=>q.pick===q.ans).length,pct=Math.round(ok/Q.qs.length*100),was=tDone(g.id,i);
+    P.gdone[g.id]=P.gdone[g.id]||{};P.gdone[g.id][i]=Math.max(tBest(g.id,i),pct);
+    if(pct>=80&&!was){Q.bonus=true;gain(BONUS);coach('cheer',T().tComplete(g.grammar[i]),[])}
+    saveP()}
+  render()}
 function rSet(){
   const t=T();
   $('setg').innerHTML=goalBtns();$('gNow').textContent=t.gNow(GL().id==='fiil'?t.gFiil:GL().exam);
@@ -1033,7 +1090,7 @@ function rQuiz(){
   <p class="keys">${t.qKeys}</p>`;
   if(done)$('nx')?.focus();
 }
-function render(){rOnb();rTop();if(S.view==='yolum')rYol();else if(S.view==='kesfet')rExplore();else if(S.view==='kartlar')rCards();else if(S.view==='ayarlar')rSet();else rQuiz()}
+function render(){rOnb();rTop();if(S.view==='konu')rTopic();else if(S.view==='yolum')rYol();else if(S.view==='kesfet')rExplore();else if(S.view==='kartlar')rCards();else if(S.view==='ayarlar')rSet();else rQuiz()}
 function pickOpt(j){const q=S.quiz?.qs[S.quiz.k];if(!q||q.pick!==null)return;q.pick=q.opts[j];
   if(q.pick===q.ans){const v=V[q.i];togK(v,true);S.quiz.xp+=10;gain(10)}
   else if(Math.random()<.5)coach('think',T().wrongMsg(V[q.i].w,M(V[q.i])),[],true);
@@ -1063,6 +1120,7 @@ document.addEventListener('click',e=>{
   if(d.theme){P.theme=d.theme;saveP();applyTheme();render();return}
   if(d.sty){P.style=d.sty;saveP();applyTheme();render();return}
   if(d.opt!==undefined){pickOpt(+d.opt);return}
+  if(d.topt!==undefined){tPick(+d.topt);return}
   const a=d.act,v=d.v;
   if(a==='say')speak(v);
   else if(a==='go')goView(v);
@@ -1084,6 +1142,10 @@ document.addEventListener('click',e=>{
   else if(a==='shareClose'){S.share=false;rShare()}
   else if(a==='shareDo')doShare();
   else if(a==='shareCopy')copyText();
+  else if(a==='topic'){S.topic=+v;S.tq=null;if(S.view==='konu')render();else goView('konu')}
+  else if(a==='tstart')tStart();
+  else if(a==='tnext')tNext();
+  else if(a==='tview'){S.tq=null;render()}
   else if(a==='checkUpd'){$('updN').textContent=t.updChecking;aCall('checkUpdate')}
   else if(a==='reload'){location.reload()}
   else if(a==='reset'){if(!resetArm){resetArm=true;b.textContent=t.resetSure;b.classList.add('go');setTimeout(()=>{resetArm=false;if(b.isConnected){b.textContent=T().reset;b.classList.remove('go')}},5000);return}
@@ -1108,6 +1170,7 @@ document.addEventListener('keydown',e=>{
     if(e.key===' '){e.preventDefault();S.flip=!S.flip;render()}
     else if(e.key==='ArrowRight')cardGot();
     else if(e.key==='ArrowLeft')cardAgain();
+  }else if(S.view==='konu'&&S.tq){const q=S.tq.qs[S.tq.k];if(!q)return;const m={a:0,b:1,c:2,'1':0,'2':1,'3':2}[e.key];if(m!==undefined)tPick(m);else if(e.key==='Enter'&&q.pick!==null&&e.target.id!=='tnx')tNext();
   }else if(S.view==='alistirma'&&S.quiz){
     const q=S.quiz.qs[S.quiz.k];if(!q)return;
     if(/^[1-4]$/.test(e.key))pickOpt(+e.key-1);
@@ -1120,7 +1183,7 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden&&V.length)
 addEventListener('claude:export',e=>e.detail.setRows('#list',V.map(v=>({[tx('level')]:LV[v.root],Verb:v.w,[tx('dEdat')]:PX(v),[tx('dEx')]:v.ex,[tx('dTr')]:TRX(v),Perfekt:v.pp}))));
 applyTheme();applyLang();$('stage').textContent=tx('loading');
 const H=self.claude?.hot;
-H?.snapshot?.(()=>({view:S.view,lvl:S.lvl,root:S.root,sel:S.sel,q:S.q,rq:S.rq,deck:S.deck,dk:S.dk,card:S.card,flip:S.flip,quiz:S.quiz,mode:S.mode,len:S.len}));
+H?.snapshot?.(()=>({view:S.view,lvl:S.lvl,root:S.root,sel:S.sel,q:S.q,rq:S.rq,deck:S.deck,dk:S.dk,card:S.card,flip:S.flip,quiz:S.quiz,mode:S.mode,len:S.len,topic:S.topic,tq:S.tq}));
 const load=getData().then(parse).catch(()=>{$('stage').textContent=tx('loadFail')});
 const start=d=>{if(d&&typeof d==='object')Object.assign(S,d);load.then(()=>{if(!V.length)return;
   const m=checkDays();badgeCheck();saveP();
