@@ -229,8 +229,48 @@ mark{background:none;color:var(--red);font-weight:700;box-shadow:inset 0 -.3em 0
 .rgrid h3{font-size:20px;margin-bottom:8px}
 .rgrid p{margin:4px 0;font-size:15px}
 .rgrid .note{font-size:14px;color:var(--mut)}
+#v-kesfet.hubon .ex,#v-kesfet.hubon .rgrid{display:none}
+.hubh{font-size:clamp(24px,4vw,32px);margin:0 0 12px}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;padding:4px;margin:0 0 12px;background:var(--card);border-radius:16px}
+.seg button{border:0;background:none;border-radius:12px;font-weight:700;font-size:14px;line-height:1.2;padding:7px 4px;min-height:48px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-width:0;overflow-wrap:anywhere}
+.seg button small{font-weight:600;font-size:12px;color:var(--mut)}
+.seg button[aria-pressed=true]{background:var(--red);color:var(--onred);border-color:var(--red)}
+.seg button[aria-pressed=true] small{color:inherit;opacity:.8}
+.grp{display:flex;gap:6px;overflow-x:auto;margin:6px 0 12px;padding:2px 2px 6px;scrollbar-width:thin}
+@media(min-width:900px){.grp{flex-wrap:wrap;overflow:visible}}
+.grp button{flex:none;font-size:14px;border-radius:99px;padding:6px 12px;min-height:36px}
+.grp small{color:var(--mut)}
+.grp button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grp button[aria-pressed=true] small{color:inherit;opacity:.75}
+.xq{font:inherit;font-size:16px;padding:10px 14px;border:1px solid var(--line);border-radius:99px;background:var(--bg);color:var(--ink);min-height:46px;width:100%;margin:0 0 14px}
+.hub h3{font-size:18px;margin:16px 0 8px}
+.xl{list-style:none;margin:0 0 18px;padding:0;background:var(--card);border-radius:var(--rc);overflow:hidden}
+.xi{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line)}
+.xi:last-child{border-bottom:0}
+.xm{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.xm b{font-size:18px;overflow-wrap:anywhere}
+.xm small{color:var(--mut);font-size:13px}
+.xt{font-size:15px}
+.xe{all:unset;cursor:pointer;font-size:14px;color:var(--mut);font-style:italic;text-align:start}
+.xb{display:flex;gap:6px;flex:none}
+.xb button{min-height:40px;min-width:40px;padding:0 10px;border-radius:99px}
+.xk[aria-pressed=true]{background:var(--ok);border-color:var(--ok);color:#fff}
+.art{font-weight:800}.art.der{color:light-dark(#1d5fd1,#7fb0ff)}.art.die{color:light-dark(#c2185b,#ff8ab8)}.art.das{color:light-dark(#2e7d32,#7ad48a)}
+.xd{background:var(--card);border-radius:var(--rc);margin:0 0 8px;padding:0 14px}
+.xd summary{display:flex;gap:12px;align-items:center;min-height:54px;cursor:pointer;list-style:none;font-size:17px}
+.xd summary::-webkit-details-marker{display:none}
+.xd .st{flex:none;display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--bg);font-size:12px;font-weight:700;border:1px solid var(--line)}
+.xd .st.ok{background:var(--ok);color:#fff;border-color:var(--ok)}
+.xd[open]{padding-bottom:14px}
+.xd ul{margin:4px 0 12px;padding-inline-start:20px}
+.xd .exs{display:flex;flex-direction:column;gap:6px;margin-bottom:12px}
+.xd .exs button{text-align:start;display:flex;gap:10px;align-items:center;background:var(--bg)}
+.xd .exs i{font-style:normal;color:var(--mut);font-size:13px;margin-inline-start:auto}
+.word.wr{font-size:clamp(24px,5vw,34px);line-height:1.25}
+.qcard>.tag{margin-bottom:8px}
 </style>
 <section id="v-kesfet" hidden>
+  <div class="hub" id="hub" hidden><div id="hubTop"></div><input id="xq" class="xq" type="search" autocomplete="off"><div id="hubBody"></div></div>
   <div class="ex">
     <div class="stage" id="stage"></div>
     <div class="side">
@@ -362,7 +402,7 @@ mark{background:none;color:var(--red);font-weight:700;box-shadow:inset 0 -.3em 0
 @media(max-width:560px){.tour .dots{flex-basis:100%;margin-bottom:2px}.tour .tn{justify-content:flex-end}.tour{grid-template-columns:64px minmax(0,1fr);gap:10px;padding:12px}.tour .av{width:64px}.tour h3{font-size:17px}.tour p{font-size:14.5px}}
 html.touring .mini{display:none}
 html.touring main{padding-bottom:300px}
-.tourhl{outline:3px solid var(--gold);outline-offset:5px;border-radius:var(--rc);scroll-margin-top:14px;animation:thl 1.6s ease-in-out 2}
+.tourhl{outline:3px solid var(--gold);outline-offset:5px;border-radius:var(--rc);scroll-margin-top:100px;animation:thl 1.6s ease-in-out 2}
 @keyframes thl{50%{outline-offset:10px}}
 @media(prefers-reduced-motion:reduce){.tourhl{animation:none}}
 </style>
@@ -542,12 +582,14 @@ tr:{
   e:[[o=>`Hedefin: ${o.x}`,'Harika seçim! Sınava hazırlanırken neler yapabileceğini adım adım göstereyim. İstediğin an «Atla»ya basabilirsin.'],
    ['Sınav kartı','Sınav tarihini girersen kaç gün kaldığını sayarım. Sınavın bölümlerini ve sürelerini de burada görürsün.'],
    ['Gramer konuları',o=>`Bu seviyede ${o.g} gramer konusu var. Her konuda kısa bir kural özeti ve geniş bir soru havuzu bulunur. 30 farklı soruyu doğru çözünce konu tamamlanır ve +20 XP bonus alırsın; yanlış yaptıkların sonraki turda yeniden gelir.`],
-   ['Kelimeler ve kalıp ifadeler',o=>`${o.w} kelime ve ${o.p} kalıp ifade konulara ayrılmış. Bir grubun %80’ini doğru bilince grup tamamlanır; bu da +20 XP bonus.`],
-   ['XP nasıl kazanılır?','Gramer, kelime ve fiil sorularında her doğru cevap +10 XP getirir. Yeni öğrendiğin fiil +5, günlük tekrar +2; günlük hedefi tamamlamak ve kusursuz bir tur ise +20 XP bonus.'],
+   ['Kelimeler ve kalıp ifadeler',o=>`${o.w} kelime ve ${o.p} kalıp ifade konulara ayrılmış. Bir grubun %80’ini alıştırmada doğru bilince grup tamamlanır; bu da +20 XP bonus.`],
+   ['Keşfet: seviye sözlüğün','Bu seviyenin bütün kelimeleri, kalıp ifadeleri ve gramer özetleri burada. Artikeller renkli: der mavi, die pembe, das yeşil. Arama kutusuyla kelime, ifade ya da fiil bulur, hepsini sesli dinlersin.'],
+   ['Kartlar','Kelimeleri ve kalıp ifadeleri kartlarla ezberle. Kartı çevir, sonra «Biliyorum» ya da «Tekrar et» de. Bilmediğin kartlar yeniden gelir.'],
+   ['Alıştırma','Karışık testte gramer, kelime, kalıp ifade ve fiil soruları bir arada gelir; istersen yalnızca birini seçebilirsin. Tur bitince yanlışlarını bir kez daha sorabilirim.'],
+   ['XP nasıl kazanılır?','Her doğru cevap +10 XP. Kartlarda yeni öğrendiğin kelime ya da fiil +5, günlük tekrar +2 XP. Bir konuyu ya da kelime grubunu tamamlamak, günlük hedefe ulaşmak ve kusursuz bir tur ayrıca +20 XP bonus.'],
    ['Seri ve kalkan','Günlük hedefi tamamladığın her gün serin bir artar. Her 7 günlük seri sana bir kalkan kazandırır (en fazla 2). Hedefi kaçırdığın gün kalkanın yoksa 50 XP kaybedersin ve serin sıfırlanır; kalkan bu cezayı bir günlüğüne önler.'],
-   ['Kademe ve fiiller',o=>`XP topladıkça ${o.r0} kademesinden ${o.r9} kademesine yükselirsin. Bu hedefte ${o.l} fiil seviyesi var, toplam ${o.v} fiil; her yeni kademe bir sonrakini açar. Fiilleri Keşfet ve Kartlar bölümlerinde çalışırsın.`],
+   ['Kademeler',o=>`XP topladıkça ${o.r0} kademesinden ${o.r9} kademesine yükselirsin. Her yeni kademe, Keşfet’teki Fiiller bölümünde bir sonraki fiil seviyesini de açar.`],
    ['Rozetler',o=>`${o.b} rozet seni bekliyor. Ortak rozetleri ilk turun, kusursuz turun, serin ve kalkanın için; hedef rozetlerini ${o.lv} gramer konularında ve kelime gruplarında ilerledikçe kazanırsın. Kazandıkların burada renklenir.`],
-   ['Alıştırma','Fiil testleri burada: anlam, ön ek ve edat soruları. Tur bitince yanlışlarını bir kez daha sorabilirim.'],
    ['Ayarlar','Günlük XP hedefini, dili ve görünümü buradan değiştirirsin. Puan kurallarının özeti de burada. Hedefini değiştirsen de ilerlemen kaybolmaz.'],
    ['Hazırsın!','İlk gramer konusuyla başlamaya ne dersin? Her gün biraz çalışırsan sınav gününe hazır olursun.']]},
  bwNew:'Yeni rozet!',bwOk:'Harika!',bwCount:(n,m)=>`${n} / ${m} rozet kazandın`,
@@ -625,12 +667,14 @@ en:{
   e:[[o=>`Your goal: ${o.x}`,'Great choice! Let me show you step by step what you can do to prepare for the exam. You can press “Skip” at any time.'],
    ['Exam card','Enter your exam date and I’ll count the days left. You also see the exam parts and their timing here.'],
    ['Grammar topics',o=>`This level has ${o.g} grammar topics. Each one has a short rule summary and a large question pool. Answer 30 different questions correctly to complete a topic and earn a +20 XP bonus; the ones you got wrong come back in the next round.`],
-   ['Words and phrases',o=>`${o.w} words and ${o.p} phrases are grouped by topic. A group is complete once you know 80% of it, which also earns a +20 XP bonus.`],
-   ['How to earn XP','In grammar, vocabulary and verb questions, each correct answer is +10 XP. A new verb learned is +5, a daily review +2; reaching your daily goal and a perfect round each give a +20 XP bonus.'],
+   ['Words and phrases',o=>`${o.w} words and ${o.p} phrases, sorted by topic. Get 80% of a group right in practice and the group is complete; that is another +20 XP bonus.`],
+   ['Explore: your level dictionary','All the words, phrases and grammar summaries of this level are here. Articles are colour-coded: der blue, die pink, das green. Use the search box to find a word, phrase or verb, and listen to all of them.'],
+   ['Cards','Learn words and phrases with flashcards. Flip a card, then tap «I know it» or «Again». Cards you don’t know come back.'],
+   ['Practice','The mixed test brings grammar, word, phrase and verb questions together; you can also pick just one. After a round I can ask your mistakes once more.'],
+   ['How do you earn XP?','Each correct answer gives +10 XP. A new word or verb learned with cards gives +5, a daily review +2 XP. Completing a topic or word group, reaching your daily goal and a perfect round each give a +20 XP bonus.'],
    ['Streak and shield','Each day you reach your daily goal, your streak grows by one. Every 7-day streak earns you a shield (up to 2). If you miss a day and have no shield, you lose 50 XP and your streak resets; a shield cancels that penalty for one day.'],
-   ['Ranks and verbs',o=>`As you earn XP you rise from ${o.r0} to ${o.r9}. This goal has ${o.l} verb levels, ${o.v} verbs in total; each new rank opens the next one. Study the verbs in Explore and Cards.`],
+   ['Ranks',o=>`As you collect XP you climb from ${o.r0} to ${o.r9}. Each new rank also unlocks the next verb level in the Verbs section of Explore.`],
    ['Badges',o=>`${o.b} badges are waiting for you. You earn the common ones for your first round, a perfect round, your streak and a shield; the goal badges come as you progress through the ${o.lv} grammar topics and word groups. The ones you earn light up here.`],
-   ['Practice','Verb quizzes are here: meanings, prefixes and prepositions. After a round I can ask your wrong answers once more.'],
    ['Settings','Change your daily XP goal, language and look here. You’ll also find a summary of the scoring rules. If you change your goal, your progress is kept.'],
    ['You’re ready!','How about starting with the first grammar topic? A little every day and you’ll be ready on exam day.']]},
  bwNew:'New badge!',bwOk:'Awesome!',bwCount:(n,m)=>`${n} of ${m} badges earned`,
@@ -708,12 +752,14 @@ ar:{
   e:[[o=>`هدفك: ${o.x}`,'اختيار رائع! دعني أريك خطوة بخطوة ما يمكنك فعله للاستعداد للامتحان. يمكنك الضغط على «تخطٍّ» في أي وقت.'],
    ['بطاقة الامتحان','أدخل تاريخ امتحانك وسأحسب الأيام المتبقية. وترى هنا أيضًا أقسام الامتحان ومدّة كل قسم.'],
    ['موضوعات القواعد',o=>`في هذا المستوى ${o.g} موضوعًا في القواعد. لكل موضوع ملخص قصير للقاعدة ومجموعة كبيرة من الأسئلة. يكتمل الموضوع عندما تجيب عن 30 سؤالًا مختلفًا إجابة صحيحة، وتحصل عندها على مكافأة ‎+20 XP‎، والأسئلة التي أخطأت فيها تعود في الجولة التالية.`],
-   ['الكلمات والتعابير',o=>`${o.w} كلمة و${o.p} تعبيرًا مقسّمة حسب الموضوعات. تكتمل المجموعة عندما تعرف 80٪ منها، وتمنحك أيضًا مكافأة ‎+20 XP‎.`],
-   ['كيف تجمع النقاط؟','في أسئلة القواعد والمفردات والأفعال تمنحك كل إجابة صحيحة ‎+10 XP‎. والفعل الجديد ‎+5‎، والمراجعة اليومية ‎+2‎، وتحقيق الهدف اليومي والجولة الكاملة يمنح كلٌّ منهما مكافأة ‎+20 XP‎.'],
+   ['الكلمات والتعابير',o=>`${o.w} كلمة و${o.p} عبارة مقسّمة حسب الموضوع. عندما تجيب بشكل صحيح عن 80٪ من مجموعة في التمارين تكتمل المجموعة، وتحصل على مكافأة +20.`],
+   ['استكشاف: قاموس مستواك','كل كلمات هذا المستوى وعباراته وملخصات قواعده هنا. أدوات التعريف ملوّنة: der أزرق، die وردي، das أخضر. ابحث عن كلمة أو عبارة أو فعل، واستمع إليها كلها.'],
+   ['البطاقات','احفظ الكلمات والعبارات بالبطاقات. اقلب البطاقة ثم اختر «أعرفه» أو «كرّر». البطاقات التي لا تعرفها تعود من جديد.'],
+   ['التمرين','في الاختبار المختلط تأتي أسئلة القواعد والكلمات والعبارات والأفعال معًا، ويمكنك اختيار نوع واحد فقط. بعد الجولة أستطيع أن أعيد عليك أخطاءك.'],
+   ['كيف تكسب النقاط؟','كل إجابة صحيحة +10 نقاط. كل كلمة أو فعل جديد تتعلمه بالبطاقات +5، والمراجعة اليومية +2. إكمال موضوع أو مجموعة كلمات، وبلوغ هدفك اليومي، والجولة الكاملة: لكل منها مكافأة +20.'],
    ['السلسلة والدرع','في كل يوم تحقق فيه هدفك اليومي تزيد سلسلتك يومًا. وكل سلسلة من 7 أيام تمنحك درعًا (حتى درعين). إذا فاتك يوم ولم يكن لديك درع تخسر 50 نقطة وتعود سلسلتك إلى الصفر، أما الدرع فيلغي هذه العقوبة ليوم واحد.'],
-   ['الرتب والأفعال',o=>`كلما جمعت النقاط ترتقي من «${o.r0}» إلى «${o.r9}». في هذا الهدف ${o.l} مستويات للأفعال، و${o.v} فعلًا في المجموع، وكل رتبة جديدة تفتح المستوى التالي. تدرس الأفعال في «استكشاف» و«البطاقات».`],
+   ['الرتب',o=>`كلما جمعت النقاط ترتقي من رتبة ${o.r0} إلى رتبة ${o.r9}. كل رتبة جديدة تفتح أيضًا مستوى الأفعال التالي في قسم الأفعال داخل «استكشاف».`],
    ['الأوسمة',o=>`${o.b} وسامًا في انتظارك. تكسب الأوسمة المشتركة بأول جولة، والجولة الكاملة، والسلسلة، والدرع؛ وتكسب أوسمة الهدف كلما تقدّمت في موضوعات القواعد ومجموعات الكلمات في ${o.lv}. الأوسمة التي تكسبها تتلوّن هنا.`],
-   ['التمرين','هنا اختبارات الأفعال: المعنى والسوابق وحروف الجر. بعد الجولة يمكنني أن أعيد عليك الأسئلة التي أخطأت فيها.'],
    ['الإعدادات','من هنا تغيّر هدفك اليومي واللغة والمظهر، وتجد ملخص قواعد النقاط. وإن غيّرت هدفك لن يضيع تقدّمك.'],
    ['أنت جاهز!','ما رأيك أن نبدأ بأول موضوع في القواعد؟ قليل كل يوم وستكون جاهزًا يوم الامتحان.']]},
  bwNew:'وسام جديد!',bwOk:'رائع!',bwCount:(n,m)=>`حصلت على ${n} من ${m} أوسمة`,
@@ -791,12 +837,14 @@ uk:{
   e:[[o=>`Твоя мета: ${o.x}`,'Чудовий вибір! Покажу крок за кроком, як готуватися до іспиту. Будь-коли можеш натиснути «Пропустити».'],
    ['Картка іспиту','Введи дату іспиту, і я рахуватиму, скільки днів лишилося. Тут же бачиш частини іспиту та їхню тривалість.'],
    ['Граматичні теми',o=>`На цьому рівні ${o.g} граматичних тем. У кожній — коротке пояснення правила й великий набір запитань. Тему завершено, коли правильно відповіси на 30 різних запитань, і тоді отримаєш +20 XP бонусу; помилкові повертаються в наступному раунді.`],
-   ['Слова й вирази',o=>`${o.w} слів і ${o.p} виразів поділено за темами. Групу завершено, коли знаєш 80% її, і це теж дає +20 XP бонусу.`],
-   ['Як заробляти XP','У запитаннях з граматики, лексики й дієслів кожна правильна відповідь дає +10 XP. Нове дієслово +5, щоденне повторення +2; за денну мету й ідеальний раунд — по +20 XP бонусу.'],
+   ['Слова й вирази',o=>`${o.w} слів і ${o.p} фраз, розподілених за темами. Коли на практиці правильно відповіси на 80% групи, група завершена; це ще +20 XP бонусу.`],
+   ['Огляд: словник твого рівня','Тут усі слова, фрази та граматичні підсумки цього рівня. Артиклі кольорові: der синій, die рожевий, das зелений. Знаходь слово, фразу чи дієслово через пошук і слухай їх.'],
+   ['Картки','Вчи слова й фрази за допомогою карток. Переверни картку, потім натисни «Знаю» або «Ще раз». Картки, яких не знаєш, повертаються.'],
+   ['Вправи','У змішаному тесті разом ідуть питання з граматики, слів, фраз і дієслів; можна вибрати й лише одне. Після раунду я можу ще раз запитати твої помилки.'],
+   ['Як заробляти XP?','Кожна правильна відповідь дає +10 XP. Нове слово чи дієслово, вивчене на картках, дає +5, щоденне повторення +2 XP. Завершена тема чи група слів, досягнута щоденна мета та ідеальний раунд дають ще по +20 XP бонусу.'],
    ['Серія і щит','Щодня, коли виконуєш денну мету, серія зростає на один. Кожні 7 днів серії дають щит (максимум 2). Якщо пропустиш день без щита, втратиш 50 XP, а серія обнулиться; щит скасовує цей штраф за один день.'],
-   ['Ранги й дієслова',o=>`Збираючи XP, ти піднімаєшся від «${o.r0}» до «${o.r9}». У цій меті ${o.l} рівнів дієслів, разом ${o.v} дієслів; кожен новий ранг відкриває наступний. Вивчай дієслова в «Огляді» й «Картках».`],
+   ['Ранги',o=>`Збираючи XP, ти піднімаєшся від рангу ${o.r0} до рангу ${o.r9}. Кожен новий ранг також відкриває наступний рівень дієслів у розділі «Дієслова» в Огляді.`],
    ['Нагороди',o=>`На тебе чекають ${o.b} нагород. Спільні отримуєш за перший раунд, ідеальний раунд, серію й щит; нагороди мети — коли просуваєшся в граматичних темах і групах слів ${o.lv}. Здобуті нагороди тут засвічуються.`],
-   ['Вправи','Тут тести з дієслів: значення, префікси й прийменники. Після раунду можу ще раз запитати те, у чому ти помилився.'],
    ['Налаштування','Тут змінюєш денну мету XP, мову й вигляд, а також бачиш правила балів. Якщо зміниш мету, прогрес збережеться.'],
    ['Ти готовий!','Як щодо першої граматичної теми? Потроху щодня — і в день іспиту ти будеш готовий.']]},
  bwNew:'Нова нагорода!',bwOk:'Чудово!',bwCount:(n,m)=>`Здобуто ${n} з ${m} нагород`,
@@ -829,7 +877,7 @@ Object.assign(L.tr,{gQ:'Merhaba, ben Brezi! Başlamadan önce söyle: hedefin ne
  exH:e=>`Hedef: ${e}`,exDate:'Sınav tarihi',daysLeft:n=>n>0?`Sınava ${n} gün kaldı`:n===0?'Sınav bugün, başarılar!':'Sınav tarihi geçti',noDate:'Tarih girersen geri sayım ve plan ona göre ayarlanır.',partsH:'Sınavın bölümleri',passH:'Geçme kuralı',pass:(a,b,c,d)=>`Yazılıda ${b} üzerinden en az ${a}, sözlüde ${d} üzerinden en az ${c} puan; ikisi ayrı ayrı geçilmeli.`,passNone:'Puanlama ayrıntıları için resmî sınav sayfasına bak.',official:'Resmî sınav sayfası',gramH:'Dil bilgisi konuları',gramLead:'Çalıştığın konuyu işaretle. Brezi sıradaki konuyu önerir.',verbCap:n=>`Bu hedef için fiillerde Seviye ${n}’${['','e','ye','e','e','e','ya','ye','e','a','a'][n]||'e'} kadar çalışman yeterli.`,
  adExam:(n,t)=>`${n} ${t?`Bu haftanın dil bilgisi konusu: ${t}.`:''}`,
  dataH:'İçerik güncellemeleri',dataVer:v=>`Yüklü içerik sürümü: ${v}`,checkUpd:'Güncellemeleri kontrol et',updChecking:'Kontrol ediliyor…',updNone:'İçerik güncel.',updNew:v=>`Yeni içerik indirildi (${v}). Görmek için uygulamayı yeniden yükle.`,reloadNow:'Şimdi yükle',updWeb:'Web sürümü yeni içeriği bu sayfa güncellendiğinde alır. Android uygulaması internete bağlanınca kendisi indirir.',updFail:'Güncelleme sunucusuna ulaşılamadı. İnternete bağlanınca yeniden dene.'});
-Object.assign(L.tr,{newLook:'Yeni görünüme geçtik! Brezi artık daha sade ve ferah. Renk temanı Ayarlar → Görünüm bölümünden seçebilirsin.',rwOffer:s=>`Ama ${s} günlük serini kurtarabiliriz: kısa bir reklam izlersen serin ve kaybettiğin XP geri gelir.`,rwShieldB:'Reklam izle, +1 kalkan',rwWait:'Reklam açılıyor…',rwFail:'Reklam şu an hazır değil. Biraz sonra yeniden dene.',rwCancel:'Reklam bitmeden kapatıldı, ödül verilmedi.',rwStreakOk:(s,x)=>`Serin kurtarıldı! ${s} gün devam ediyor ve ${x} XP geri geldi. Bugün hedefi tamamlayıp seriyi büyütelim.`,rwShieldOk:n=>`Bir seri kalkanı kazandın! Şu an ${n}/2 kalkanın var.`,adH:'Reklamlar',adN:'Kişiselleştirilmiş reklam iznini istediğin zaman buradan değiştirebilirsin.',adB:'Reklam gizlilik seçenekleri',exDet:'Sınav ayrıntıları',dtPick:'Tarih seç',exPick:l=>`${l} için hangi sınava gireceksin? İçerik aynı kalır, yalnızca sınav kartı değişir; sonra istediğin zaman değiştirebilirsin.`,exNone:'Henüz bilmiyorum',exNoneD:'Genel seviye kartı; sınavı sonra seçersin',
+Object.assign(L.tr,{xH:l=>`${l} sözlüğü`,xW:'Kelimeler',xR:'Kalıp ifadeler',xG:'Gramer',xV:'Fiiller',xW1:'Kelime',xR1:'Kalıp ifade',xV1:'Fiil',xAll:'Tümü',xSearch:'Kelime, ifade ya da fiil ara',xNoRes:q=>`“${q}” için sonuç yok.`,xKnown:'Öğrendim',xStudy:'Alıştır',xPl:'Çoğul',xLeadW:'Bu seviyenin kelimeleri konulara göre. Dinlemek için 🔊, örneği dinlemek için cümleye dokun; bildiklerini ✓ ile işaretle.',xLeadR:'Yazma ve konuşma bölümleri için hazır ifadeler, duruma göre. Dinle ve bildiklerini işaretle.',xLeadG:'Her konunun kısa kural özeti ve örnekleri. Sınavdan önce göz atmak için ideal; «Alıştır» ile hemen soru çözebilirsin.',mxModes:['Karışık','Gramer','Kelime','Fiil'],mxIntro:'Seviyenin gramer konularından, kelimelerinden, kalıp ifadelerinden ve fiillerinden sorular. Her doğru cevap +10 XP, hepsini bilirsen +20 XP bonus.',newLook:'Yeni görünüme geçtik! Brezi artık daha sade ve ferah. Renk temanı Ayarlar → Görünüm bölümünden seçebilirsin.',rwOffer:s=>`Ama ${s} günlük serini kurtarabiliriz: kısa bir reklam izlersen serin ve kaybettiğin XP geri gelir.`,rwShieldB:'Reklam izle, +1 kalkan',rwWait:'Reklam açılıyor…',rwFail:'Reklam şu an hazır değil. Biraz sonra yeniden dene.',rwCancel:'Reklam bitmeden kapatıldı, ödül verilmedi.',rwStreakOk:(s,x)=>`Serin kurtarıldı! ${s} gün devam ediyor ve ${x} XP geri geldi. Bugün hedefi tamamlayıp seriyi büyütelim.`,rwShieldOk:n=>`Bir seri kalkanı kazandın! Şu an ${n}/2 kalkanın var.`,adH:'Reklamlar',adN:'Kişiselleştirilmiş reklam iznini istediğin zaman buradan değiştirebilirsin.',adB:'Reklam gizlilik seçenekleri',exDet:'Sınav ayrıntıları',dtPick:'Tarih seç',exPick:l=>`${l} için hangi sınava gireceksin? İçerik aynı kalır, yalnızca sınav kartı değişir; sonra istediğin zaman değiştirebilirsin.`,exNone:'Henüz bilmiyorum',exNoneD:'Genel seviye kartı; sınavı sonra seçersin',
  exD:{telc:'telc · Almanya ve dünyada yaygın',goethe:'Goethe-Institut · dünya çapında',osd:'ÖSD · Avusturya ve dünya',dtz:'Almanya · entegrasyon kursunun bitiş sınavı',oif:'Avusturya · oturum ve entegrasyon'},
  exChange:'Sınavı değiştir',exPickB:'Sınav seç',exNoneC:'Henüz bir sınav seçmedin. Çalışma içeriği seviyeye göre; sınavı seçince bölümleri ve süreleri burada görürsün.',
  pass_oifA2:'Bütün alt sınavların geçilmesi ve değerler bölümünün olumlu değerlendirilmesi gerekir.',pass_oifB1:'B1 için konuşmada ve ayrıca okuma-dinlemede ya da yazmada B1 gerekir. Değerler bölümünde 45 puanın en az 25’i alınmalı.',pass_g60:'Toplam puanın en az %60’ı gerekir ve bütün bölümlere girilmelidir.',pass_g60ws:'100 puanın en az 60’ı gerekir: yazılıda 75 üzerinden en az 45, sözlüde 25 üzerinden en az 15.',pass_mod60:'Her modül ayrı değerlendirilir; bir modülü geçmek için en az %60 gerekir.',pass_dtz:'Sonuç A2 ya da B1 olur. B1 için konuşmada ve ayrıca okuma-dinlemede ya da yazmada B1 gerekir.',
@@ -838,7 +886,7 @@ Object.assign(L.en,{gQ:'Hi, I\'m Brezi! Before we start, tell me: what\'s your g
  exH:e=>`Goal: ${e}`,exDate:'Exam date',daysLeft:n=>n>0?`${n} days until the exam`:n===0?'The exam is today, good luck!':'The exam date has passed',noDate:'Enter a date to get a countdown and a plan that fits it.',partsH:'Parts of the exam',passH:'Pass rule',pass:(a,b,c,d)=>`At least ${a} of ${b} points in the written part and ${c} of ${d} in the oral part; each must be passed separately.`,passNone:'See the official exam page for scoring details.',official:'Official exam page',gramH:'Grammar topics',gramLead:'Tick a topic once you have studied it. Brezi suggests the next one.',verbCap:n=>`For this goal, verbs up to level ${n} are enough.`,
  adExam:(n,t)=>`${n} ${t?`Grammar topic of the week: ${t}.`:''}`,
  dataH:'Content updates',dataVer:v=>`Installed content version: ${v}`,checkUpd:'Check for updates',updChecking:'Checking…',updNone:'Content is up to date.',updNew:v=>`New content downloaded (${v}). Reload the app to see it.`,reloadNow:'Reload now',updWeb:'The web version gets new content when this page is updated. The Android app downloads it by itself when online.',updFail:'Could not reach the update server. Try again when you are online.'});
-Object.assign(L.en,{newLook:'We have a new look! Brezi is now cleaner and lighter. You can pick your colour theme in Settings → Look.',rwOffer:s=>`But we can save your ${s}-day streak: watch a short ad and your streak and the lost XP come back.`,rwShieldB:'Watch an ad, +1 shield',rwWait:'Opening the ad…',rwFail:'No ad is ready right now. Please try again in a moment.',rwCancel:'The ad was closed before the end, so no reward was given.',rwStreakOk:(s,x)=>`Streak saved! It continues at ${s} days and ${x} XP is back. Let’s reach today’s goal and grow it.`,rwShieldOk:n=>`You earned a streak shield! You now have ${n}/2 shields.`,adH:'Ads',adN:'You can change your consent for personalised ads here at any time.',adB:'Ad privacy options',exDet:'Exam details',dtPick:'Pick a date',exPick:l=>`Which ${l} exam will you take? The content stays the same, only the exam card changes; you can switch any time.`,exNone:'I don’t know yet',exNoneD:'General level card; choose the exam later',
+Object.assign(L.en,{xH:l=>`${l} dictionary`,xW:'Words',xR:'Phrases',xG:'Grammar',xV:'Verbs',xW1:'Word',xR1:'Phrase',xV1:'Verb',xAll:'All',xSearch:'Search words, phrases or verbs',xNoRes:q=>`No results for “${q}”.`,xKnown:'I know it',xStudy:'Practise',xPl:'Plural',xLeadW:'This level’s words by topic. Tap 🔊 to listen, tap the sentence to hear the example, and tick ✓ the ones you know.',xLeadR:'Ready-made phrases for the writing and speaking parts, by situation. Listen and tick the ones you know.',xLeadG:'A short rule summary and examples for each topic. Ideal for a quick review before the exam; tap «Practise» to answer questions right away.',mxModes:['Mixed','Grammar','Vocabulary','Verbs'],mxIntro:'Questions from this level’s grammar topics, words, phrases and verbs. Each correct answer gives +10 XP; get them all right for a +20 XP bonus.',newLook:'We have a new look! Brezi is now cleaner and lighter. You can pick your colour theme in Settings → Look.',rwOffer:s=>`But we can save your ${s}-day streak: watch a short ad and your streak and the lost XP come back.`,rwShieldB:'Watch an ad, +1 shield',rwWait:'Opening the ad…',rwFail:'No ad is ready right now. Please try again in a moment.',rwCancel:'The ad was closed before the end, so no reward was given.',rwStreakOk:(s,x)=>`Streak saved! It continues at ${s} days and ${x} XP is back. Let’s reach today’s goal and grow it.`,rwShieldOk:n=>`You earned a streak shield! You now have ${n}/2 shields.`,adH:'Ads',adN:'You can change your consent for personalised ads here at any time.',adB:'Ad privacy options',exDet:'Exam details',dtPick:'Pick a date',exPick:l=>`Which ${l} exam will you take? The content stays the same, only the exam card changes; you can switch any time.`,exNone:'I don’t know yet',exNoneD:'General level card; choose the exam later',
  exD:{telc:'telc · widely used in Germany and worldwide',goethe:'Goethe-Institut · worldwide',osd:'ÖSD · Austria and worldwide',dtz:'Germany · final exam of the integration course',oif:'Austria · residence and integration'},
  exChange:'Change exam',exPickB:'Choose exam',exNoneC:'You haven’t chosen an exam yet. The study content follows the level; once you choose an exam, its parts and timing appear here.',
  pass_oifA2:'You must pass all subtests and the values part must be rated positive.',pass_oifB1:'For B1 you need B1 in speaking and also in reading/listening or in writing. In the values part you need at least 25 of 45 points.',pass_g60:'You need at least 60% of the total points and must take all parts.',pass_g60ws:'You need at least 60 of 100 points: at least 45 of 75 in the written part and 15 of 25 in the oral part.',pass_mod60:'Each module is marked separately; you need at least 60% to pass a module.',pass_dtz:'The result is A2 or B1. For B1 you need B1 in speaking and also in reading/listening or in writing.',
@@ -847,7 +895,7 @@ Object.assign(L.ar,{gQ:'مرحبًا، أنا بريزي! قبل أن نبدأ،
  exH:e=>`الهدف: ${e}`,exDate:'تاريخ الامتحان',daysLeft:n=>n>0?`بقي ${n} يومًا على الامتحان`:n===0?'الامتحان اليوم، بالتوفيق!':'مرّ تاريخ الامتحان',noDate:'أدخل التاريخ ليظهر العدّ التنازلي وتتكيّف الخطة معه.',partsH:'أقسام الامتحان',passH:'شرط النجاح',pass:(a,b,c,d)=>`على الأقل ${a} من ${b} نقطة في الكتابي و${c} من ${d} في الشفهي؛ يجب النجاح في كلٍّ منهما على حدة.`,passNone:'راجع صفحة الامتحان الرسمية لتفاصيل التقييم.',official:'صفحة الامتحان الرسمية',gramH:'مواضيع القواعد',gramLead:'ضع علامة على الموضوع بعد دراسته. سيقترح بريزي الموضوع التالي.',verbCap:n=>`لهذا الهدف تكفي الأفعال حتى المستوى ${n}.`,
  adExam:(n,t)=>`${n} ${t?`موضوع القواعد لهذا الأسبوع: ${t}.`:''}`,
  dataH:'تحديثات المحتوى',dataVer:v=>`إصدار المحتوى المثبّت: ${v}`,checkUpd:'تحقّق من التحديثات',updChecking:'جارٍ التحقق…',updNone:'المحتوى محدَّث.',updNew:v=>`تم تنزيل محتوى جديد (${v}). أعد تحميل التطبيق لرؤيته.`,reloadNow:'أعد التحميل الآن',updWeb:'تحصل نسخة الويب على المحتوى الجديد عند تحديث هذه الصفحة. أما تطبيق أندرويد فينزّله بنفسه عند الاتصال بالإنترنت.',updFail:'تعذّر الوصول إلى خادم التحديث. حاول مجددًا عند الاتصال بالإنترنت.'});
-Object.assign(L.ar,{newLook:'لدينا مظهر جديد! أصبح بريزي أبسط وأخف. يمكنك اختيار ألوانك من الإعدادات ← المظهر.',rwOffer:s=>`لكن يمكننا إنقاذ سلسلتك التي دامت ${s} أيام: شاهد إعلانًا قصيرًا فتعود سلسلتك والنقاط التي خسرتها.`,rwShieldB:'شاهد إعلانًا، +1 درع',rwWait:'جارٍ فتح الإعلان…',rwFail:'لا يوجد إعلان جاهز الآن. حاول مرة أخرى بعد قليل.',rwCancel:'أُغلق الإعلان قبل نهايته، فلم تُمنح المكافأة.',rwStreakOk:(s,x)=>`أُنقذت سلسلتك! تستمر عند ${s} أيام وعادت ${x} نقطة. لنحقق هدف اليوم ونزيدها.`,rwShieldOk:n=>`ربحت درع سلسلة! لديك الآن ${n}/2 من الدروع.`,adH:'الإعلانات',adN:'يمكنك تغيير موافقتك على الإعلانات المخصّصة من هنا في أي وقت.',adB:'خيارات خصوصية الإعلانات',exDet:'تفاصيل الامتحان',dtPick:'اختر التاريخ',exPick:l=>`أي امتحان ستقدّم في المستوى ${l}؟ يبقى المحتوى نفسه، وتتغيّر بطاقة الامتحان فقط؛ ويمكنك التغيير متى شئت.`,exNone:'لا أعرف بعد',exNoneD:'بطاقة عامة للمستوى؛ تختار الامتحان لاحقًا',
+Object.assign(L.ar,{xH:l=>`قاموس مستوى ${l}`,xW:'الكلمات',xR:'العبارات',xG:'القواعد',xV:'الأفعال',xW1:'كلمة',xR1:'عبارة',xV1:'فعل',xAll:'الكل',xSearch:'ابحث عن كلمة أو عبارة أو فعل',xNoRes:q=>`لا توجد نتائج لـ «${q}».`,xKnown:'أعرفها',xStudy:'تدرّب',xPl:'الجمع',xLeadW:'كلمات هذا المستوى حسب الموضوع. اضغط 🔊 للاستماع، واضغط الجملة لسماع المثال، وضع ✓ على ما تعرفه.',xLeadR:'عبارات جاهزة لقسمَي الكتابة والمحادثة، حسب الموقف. استمع وضع علامة على ما تعرفه.',xLeadG:'ملخص قصير للقاعدة وأمثلة لكل موضوع. مثالي للمراجعة قبل الامتحان؛ اضغط «تدرّب» لتحل الأسئلة فورًا.',mxModes:['مختلط','القواعد','المفردات','الأفعال'],mxIntro:'أسئلة من مواضيع القواعد والكلمات والعبارات والأفعال في هذا المستوى. كل إجابة صحيحة +10 نقاط، وإن أصبت فيها كلها تحصل على مكافأة +20.',newLook:'لدينا مظهر جديد! أصبح بريزي أبسط وأخف. يمكنك اختيار ألوانك من الإعدادات ← المظهر.',rwOffer:s=>`لكن يمكننا إنقاذ سلسلتك التي دامت ${s} أيام: شاهد إعلانًا قصيرًا فتعود سلسلتك والنقاط التي خسرتها.`,rwShieldB:'شاهد إعلانًا، +1 درع',rwWait:'جارٍ فتح الإعلان…',rwFail:'لا يوجد إعلان جاهز الآن. حاول مرة أخرى بعد قليل.',rwCancel:'أُغلق الإعلان قبل نهايته، فلم تُمنح المكافأة.',rwStreakOk:(s,x)=>`أُنقذت سلسلتك! تستمر عند ${s} أيام وعادت ${x} نقطة. لنحقق هدف اليوم ونزيدها.`,rwShieldOk:n=>`ربحت درع سلسلة! لديك الآن ${n}/2 من الدروع.`,adH:'الإعلانات',adN:'يمكنك تغيير موافقتك على الإعلانات المخصّصة من هنا في أي وقت.',adB:'خيارات خصوصية الإعلانات',exDet:'تفاصيل الامتحان',dtPick:'اختر التاريخ',exPick:l=>`أي امتحان ستقدّم في المستوى ${l}؟ يبقى المحتوى نفسه، وتتغيّر بطاقة الامتحان فقط؛ ويمكنك التغيير متى شئت.`,exNone:'لا أعرف بعد',exNoneD:'بطاقة عامة للمستوى؛ تختار الامتحان لاحقًا',
  exD:{telc:'telc · منتشر في ألمانيا والعالم',goethe:'معهد غوته · في أنحاء العالم',osd:'ÖSD · النمسا والعالم',dtz:'ألمانيا · الامتحان الختامي لدورة الاندماج',oif:'النمسا · الإقامة والاندماج'},
  exChange:'غيّر الامتحان',exPickB:'اختر الامتحان',exNoneC:'لم تختر امتحانًا بعد. المحتوى الدراسي يتبع المستوى؛ وعندما تختار الامتحان تظهر هنا أقسامه ومدّتها.',
  pass_oifA2:'يجب النجاح في كل الاختبارات الفرعية، وأن يُقيَّم قسم القيم إيجابيًا.',pass_oifB1:'للحصول على B1 تحتاج إلى B1 في المحادثة وأيضًا في القراءة والاستماع أو في الكتابة. وفي قسم القيم تحتاج إلى 25 نقطة على الأقل من 45.',pass_g60:'تحتاج إلى 60٪ على الأقل من مجموع النقاط، ويجب أن تقدّم كل الأقسام.',pass_g60ws:'تحتاج إلى 60 نقطة على الأقل من 100: على الأقل 45 من 75 في الجزء الكتابي و15 من 25 في الجزء الشفهي.',pass_mod60:'يُقيَّم كل جزء (Modul) على حدة؛ وللنجاح فيه تحتاج إلى 60٪ على الأقل.',pass_dtz:'النتيجة A2 أو B1. للحصول على B1 تحتاج إلى B1 في المحادثة وأيضًا في القراءة والاستماع أو في الكتابة.',
@@ -856,7 +904,7 @@ Object.assign(L.uk,{gQ:'Привіт, я Брезі! Перш ніж почат�
  exH:e=>`Мета: ${e}`,exDate:'Дата іспиту',daysLeft:n=>n>0?`До іспиту ${n} дн.`:n===0?'Іспит сьогодні, успіху!':'Дата іспиту минула',noDate:'Введи дату — з\'явиться зворотний відлік, а план підлаштується під неї.',partsH:'Частини іспиту',passH:'Умова складання',pass:(a,b,c,d)=>`Щонайменше ${a} з ${b} балів у письмовій частині та ${c} з ${d} в усній; кожну треба скласти окремо.`,passNone:'Деталі оцінювання — на офіційній сторінці іспиту.',official:'Офіційна сторінка іспиту',gramH:'Теми граматики',gramLead:'Познач тему, коли її опрацюєш. Брезі запропонує наступну.',verbCap:n=>`Для цієї мети достатньо дієслів до рівня ${n}.`,
  adExam:(n,t)=>`${n} ${t?`Тема граматики тижня: ${t}.`:''}`,
  dataH:'Оновлення вмісту',dataVer:v=>`Встановлена версія вмісту: ${v}`,checkUpd:'Перевірити оновлення',updChecking:'Перевірка…',updNone:'Вміст актуальний.',updNew:v=>`Завантажено новий вміст (${v}). Перезавантаж застосунок, щоб побачити його.`,reloadNow:'Перезавантажити',updWeb:'Веб-версія отримує новий вміст, коли оновлюється ця сторінка. Android-застосунок завантажує його сам, коли є інтернет.',updFail:'Не вдалося з\'єднатися із сервером оновлень. Спробуй знову, коли буде інтернет.'});
-Object.assign(L.uk,{newLook:'У нас новий вигляд! Brezi тепер чистіший і легший. Кольорову тему можна обрати в Налаштуваннях → Вигляд.',rwOffer:s=>`Але серію з ${s} днів можна врятувати: переглянь коротку рекламу, і серія та втрачені XP повернуться.`,rwShieldB:'Переглянь рекламу, +1 щит',rwWait:'Відкриваю рекламу…',rwFail:'Зараз немає готової реклами. Спробуй трохи згодом.',rwCancel:'Рекламу закрито до кінця, тож нагороди немає.',rwStreakOk:(s,x)=>`Серію врятовано! Вона триває ${s} дн., і ${x} XP повернулися. Виконаймо сьогоднішню мету й подовжимо її.`,rwShieldOk:n=>`Ти отримав щит серії! Тепер у тебе ${n}/2 щитів.`,adH:'Реклама',adN:'Тут можна будь-коли змінити згоду на персоналізовану рекламу.',adB:'Налаштування конфіденційності реклами',exDet:'Деталі іспиту',dtPick:'Обрати дату',exPick:l=>`Який іспит рівня ${l} ти складатимеш? Зміст лишається той самий, змінюється лише картка іспиту; змінити можна будь-коли.`,exNone:'Ще не знаю',exNoneD:'Загальна картка рівня; іспит обереш пізніше',
+Object.assign(L.uk,{xH:l=>`Словник рівня ${l}`,xW:'Слова',xR:'Фрази',xG:'Граматика',xV:'Дієслова',xW1:'Слово',xR1:'Фраза',xV1:'Дієслово',xAll:'Усі',xSearch:'Шукай слово, фразу чи дієслово',xNoRes:q=>`Немає результатів для «${q}».`,xKnown:'Знаю',xStudy:'Практикувати',xPl:'Множина',xLeadW:'Слова цього рівня за темами. Натисни 🔊, щоб послухати, натисни на речення, щоб почути приклад, і познач ✓ ті, що знаєш.',xLeadR:'Готові фрази для письмової та усної частин, за ситуаціями. Слухай і познач ті, що знаєш.',xLeadG:'Короткий підсумок правила й приклади до кожної теми. Ідеально для повторення перед іспитом; натисни «Практикувати», щоб одразу розв’язувати питання.',mxModes:['Змішано','Граматика','Лексика','Дієслова'],mxIntro:'Питання з граматичних тем, слів, фраз і дієслів цього рівня. Кожна правильна відповідь дає +10 XP; якщо все правильно — бонус +20 XP.',newLook:'У нас новий вигляд! Brezi тепер чистіший і легший. Кольорову тему можна обрати в Налаштуваннях → Вигляд.',rwOffer:s=>`Але серію з ${s} днів можна врятувати: переглянь коротку рекламу, і серія та втрачені XP повернуться.`,rwShieldB:'Переглянь рекламу, +1 щит',rwWait:'Відкриваю рекламу…',rwFail:'Зараз немає готової реклами. Спробуй трохи згодом.',rwCancel:'Рекламу закрито до кінця, тож нагороди немає.',rwStreakOk:(s,x)=>`Серію врятовано! Вона триває ${s} дн., і ${x} XP повернулися. Виконаймо сьогоднішню мету й подовжимо її.`,rwShieldOk:n=>`Ти отримав щит серії! Тепер у тебе ${n}/2 щитів.`,adH:'Реклама',adN:'Тут можна будь-коли змінити згоду на персоналізовану рекламу.',adB:'Налаштування конфіденційності реклами',exDet:'Деталі іспиту',dtPick:'Обрати дату',exPick:l=>`Який іспит рівня ${l} ти складатимеш? Зміст лишається той самий, змінюється лише картка іспиту; змінити можна будь-коли.`,exNone:'Ще не знаю',exNoneD:'Загальна картка рівня; іспит обереш пізніше',
  exD:{telc:'telc · поширений у Німеччині й світі',goethe:'Goethe-Institut · по всьому світу',osd:'ÖSD · Австрія і світ',dtz:'Німеччина · підсумковий іспит інтеграційного курсу',oif:'Австрія · проживання й інтеграція'},
  exChange:'Змінити іспит',exPickB:'Обрати іспит',exNoneC:'Ти ще не обрав іспит. Навчальний зміст відповідає рівню; коли обереш іспит, тут з’являться його частини й тривалість.',
  pass_oifA2:'Потрібно скласти всі субтести, а частину про цінності має бути оцінено позитивно.',pass_oifB1:'Для B1 потрібен B1 у говорінні, а також у читанні/аудіюванні або в письмі. У частині про цінності — щонайменше 25 із 45 балів.',pass_g60:'Потрібно щонайменше 60% загальних балів і участь в усіх частинах.',pass_g60ws:'Потрібно щонайменше 60 зі 100 балів: не менше 45 із 75 за письмову частину і 15 із 25 за усну.',pass_mod60:'Кожен модуль оцінюють окремо; щоб скласти модуль, потрібно щонайменше 60%.',pass_dtz:'Результат — A2 або B1. Для B1 потрібен B1 у говорінні, а також у читанні/аудіюванні або в письмі.',
@@ -1003,7 +1051,7 @@ const brezi=(mood='happy')=>`<img class="brezi ${BREZI_IMG[mood]?mood:'happy'}" 
 
 /* ---------- Durum ---------- */
 const VIEWS=['yolum','kesfet','kartlar','alistirma','ayarlar','konu','kelime'];
-let S={view:'yolum',lvl:1,root:'kommen',sel:0,q:'',rq:'',deck:null,dk:'',card:0,flip:false,quiz:null,mode:'mix',len:10,msg:null,share:false};
+let S={xs:'w',xg:'',xq:'',cs:'w',cg:'all',cdk:null,cdkKey:'',cc:0,cf:false,mx:'mix',mq:null,view:'yolum',lvl:1,root:'kommen',sel:0,q:'',rq:'',deck:null,dk:'',card:0,flip:false,quiz:null,mode:'mix',len:10,msg:null,share:false};
 const lvOpen=r=>(RB(r)?.lv||99)<=unl();
 const pool=()=>S.root==='all'?V.filter(v=>lvOpen(v.root)):V.filter(v=>v.root===S.root);
 const speak=t=>{if(window.AndroidTTS){try{AndroidTTS.speak(t.replace('·',''));return}catch(e){}}try{const u=new SpeechSynthesisUtterance(t.replace('·',''));u.lang='de-DE';u.rate=.9;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}};
@@ -1189,7 +1237,7 @@ function rHead(){dayFix();$('hx').textContent=P.xp;$('hr').textContent=RN(rank()
 function rTop(){
   rHead();const tt=T();
   VIEWS.forEach(n=>{$('v-'+n).hidden=S.view!==n;const a=$('n-'+n);if(a)a.setAttribute('aria-current',S.view===n||(n==='yolum'&&(S.view==='konu'||S.view==='kelime'))?'page':'false')});
-  const bar=S.view==='kesfet'||S.view==='kartlar'||S.view==='alistirma';
+  const bar=(S.view==='kesfet'||S.view==='kartlar'||S.view==='alistirma')&&(!isExam()||(S.view==='kesfet'&&S.xs==='v'&&!S.xq.trim())||(S.view==='kartlar'&&S.cs==='v')||(S.view==='alistirma'&&S.mx==='v'));
   $('rbar').hidden=!bar;$('mini').hidden=S.view==='yolum';
   if(!$('miniav').innerHTML)$('miniav').innerHTML=brezi(S.msg?.mood||'happy');
   if(!bar)return;
@@ -1233,7 +1281,7 @@ const fmtD=d=>{try{return new Intl.DateTimeFormat(P.lang||'tr',{day:'numeric',mo
 window.onAdsReady=()=>{if(S.view==='ayarlar')render()};
 /* ---------- Brezi tanıtımı ---------- */
 const TOURF=[{v:'yolum',m:'cheer'},{v:'yolum',el:'#stats',m:'happy'},{v:'yolum',el:'#stats',m:'worry'},{v:'yolum',el:'#path',m:'think'},{v:'yolum',el:'#badges',m:'cheer'},{v:'kesfet',el:'#stage',m:'happy'},{v:'kartlar',el:'#deck',m:'think'},{v:'alistirma',el:'#qz',m:'happy'},{v:'ayarlar',el:'#goals',m:'happy'},{v:'yolum',m:'cheer',end:'cards'}];
-const TOURE=[{v:'yolum',m:'cheer'},{v:'yolum',el:'#gcard .gcard:first-child>div:first-child',m:'happy'},{v:'yolum',el:'#gcard .gcard:first-child>div:nth-child(2)',m:'think'},{v:'yolum',el:'#gcard .gcard:nth-child(2)',m:'happy',voc:1},{v:'yolum',el:'#stats',m:'happy'},{v:'yolum',el:'#stats',m:'worry'},{v:'yolum',el:'#path',m:'think'},{v:'yolum',el:'#badges',m:'cheer'},{v:'alistirma',el:'#qz',m:'happy'},{v:'ayarlar',el:'#setg',m:'happy'},{v:'yolum',m:'cheer',end:'topic'}];
+const TOURE=[{v:'yolum',m:'cheer'},{v:'yolum',el:'#gcard .gcard:first-child>div:first-child',m:'happy'},{v:'yolum',el:'#gcard .gcard:first-child>div:nth-child(2)',m:'think'},{v:'yolum',el:'#gcard .gcard:nth-child(2)',m:'happy',voc:1},{v:'kesfet',el:'#hub',m:'happy'},{v:'kartlar',el:'#deck',m:'think'},{v:'alistirma',el:'#qz',m:'happy'},{v:'yolum',el:'#stats',m:'happy'},{v:'yolum',el:'#stats',m:'worry'},{v:'yolum',el:'#path',m:'think'},{v:'yolum',el:'#badges',m:'cheer'},{v:'ayarlar',el:'#setg',m:'happy'},{v:'yolum',m:'cheer',end:'topic'}];
 function tourStart(){const ex=isExam(),k=ex?'e':'f',g=GL();
   const st=(ex?TOURE:TOURF).map((x,i)=>Object.assign({t:i},x)).filter(x=>!x.voc||VSETS(g.id,'w').length||VSETS(g.id,'r').length);
   S.tour={k,st,i:-1};tourGo(0)}
@@ -1387,6 +1435,8 @@ function rSet(){
   $('remnote').textContent=A?(P.rem.on?t.remA1($('remt').value):t.remA0):t.remWeb;
 }
 function rExplore(){
+  $('hub').hidden=!isExam();$('v-kesfet').classList.remove('hubon');
+  if(isExam()){rHub();if(S.xs!=='v'||S.xq.trim())return}
   const t=T();
   if(S.root==='all'||!lvOpen(S.root))S.root=LEVELS[Math.min(S.lvl,unl())-1][0];
   let v=V[S.sel];if(!v||(v.root!==S.root&&!S.q)||!lvOpen(v.root)){v=RB(S.root).v[0];S.sel=v.i}
@@ -1402,6 +1452,9 @@ function rExplore(){
 }
 function buildDeck(){const p=pool();S.deck=[...shuf(p.filter(v=>!isK(v))),...shuf(p.filter(isK))].map(v=>v.i);S.dk=S.root;S.card=0;S.flip=false}
 function rCards(){
+  if(isExam()){const cs=cardSecs();if(!cs.some(x=>x[0]===S.cs))S.cs=cs[0]?cs[0][0]:'v';if(S.cs!=='v'){rWCards();return}}
+  rCardsV();if(isExam())$('deck').insertAdjacentHTML('afterbegin',cardTop())}
+function rCardsV(){
   const t=T();
   if(S.root!=='all'&&!lvOpen(S.root))S.root='all';
   if(!S.deck||S.dk!==S.root)buildDeck();
@@ -1432,6 +1485,9 @@ function buildQuiz(list){
   S.quiz={qs,k:0,xp:0,fin:false};
 }
 function rQuiz(){
+  if(isExam()&&S.mx!=='v'){rMQuiz();return}
+  rQuizV();if(isExam()&&!S.quiz){const p=$('qz').querySelector('p');if(p)p.insertAdjacentHTML('afterend',segH('mx',S.mx,mxSecs()))}}
+function rQuizV(){
   const z=$('qz'),Q=S.quiz,t=T();
   if(S.root!=='all'&&!lvOpen(S.root))S.root='all';
   const modes=['mix','anlam','onek','edat'];
@@ -1468,6 +1524,133 @@ function nextQ(){const Q=S.quiz;Q.k++;
   render()}
 function goView(v){if(location.hash!=='#'+v)location.hash=v;else{S.view=v;render()}}
 
+/* ---------- Sınav hedefleri: Keşfet sözlüğü, kelime kartları, karışık alıştırma ---------- */
+const XK=(k,it)=>k+':'+VKEY(k,it);
+const wKnown=(k,it)=>!!(P.wk||{})[XK(k,it)];
+const setWK=(key,on)=>{P.wk=P.wk||{};if(on)P.wk[key]=1;else delete P.wk[key]};
+const xItems=(k,grp)=>{const g=GL(),out=[];VSETS(g.id,k).forEach(X=>{if(!grp||grp==='all'||X.id===grp)VIT(k,X).forEach(it=>out.push({k,X,it}))});return out};
+const verbsOpen=()=>V.filter(v=>lvOpen(v.root));
+const artH=it=>it[0]&&it[0]!=='-'?`<span class="art ${esc(it[0])}">${esc(it[0])}</span> `:'';
+const deH=(k,it)=>k==='w'?artH(it)+esc(it[1]):esc(it[0]);
+function segH(name,cur,items){return`<div class="seg" role="group">${items.map(([id,lab,n])=>`<button data-${name}="${id}" aria-pressed="${cur===id}">${esc(lab)}${n!=null?` <small>${n}</small>`:''}</button>`).join('')}</div>`}
+function grpH(name,k,cur){const g=GL(),sets=VSETS(g.id,k),t=T();
+  return`<div class="grp" role="group"><button data-${name}="all" aria-pressed="${cur==='all'}">${esc(t.xAll)} <small>${sets.reduce((a,X)=>a+VIT(k,X).length,0)}</small></button>${sets.map(X=>{const its=VIT(k,X),kn=its.filter(it=>wKnown(k,it)).length;return`<button data-${name}="${X.id}" aria-pressed="${cur===X.id}"><span>${esc(X.n[P.lang]||X.n.tr)}</span> <small>${kn}/${its.length}</small></button>`}).join('')}</div>`}
+const hubSecs=()=>{const g=GL(),t=T(),cw=xItems('w').length,cr=xItems('r').length,cg=(g.grammar||[]).length;
+  return[['w',t.xW,cw],['r',t.xR,cr],['g',t.xG,cg],['v',t.xV,verbsOpen().length]].filter(x=>x[2]>0)};
+function itemLi(k,it){const t=T(),kn=wKnown(k,it),say=k==='w'?VDE(k,it):it[0];
+  return`<li class="xi"><div class="xm"><b lang="de">${deH(k,it)}</b>${k==='w'&&it[2]&&it[2]!=='-'?`<small lang="de">${esc(it[2])}</small>`:''}<span class="xt"><bdi>${esc(VMEAN(k,it))}</bdi></span>${k==='w'&&it[3]?`<button class="xe" data-act="say" data-v="${esc(it[3])}" lang="de" dir="ltr">${esc(it[3])}</button>`:''}</div>
+  <div class="xb"><button data-act="say" data-v="${esc(say)}" aria-label="${esc(t.listen)}" title="${esc(t.listen)}">🔊</button><button class="xk" data-wk="${esc(XK(k,it))}" aria-pressed="${kn}" aria-label="${esc(t.xKnown)}" title="${esc(t.xKnown)}">✓</button></div></li>`}
+function rHub(){const t=T(),g=GL(),secs=hubSecs();
+  if(!secs.some(s=>s[0]===S.xs))S.xs=secs[0]?secs[0][0]:'v';
+  const sec=$('v-kesfet');sec.classList.toggle('hubon',S.xs!=='v'||!!S.xq.trim());
+  $('hubTop').innerHTML=`<h2 class="hubh">${esc(t.xH(g.id))}</h2>${segH('xs',S.xq.trim()?'':S.xs,secs.map(s=>[s[0],s[1],s[2]]))}`;
+  if($('xq').value!==S.xq)$('xq').value=S.xq;$('xq').placeholder=t.xSearch;$('xq').setAttribute('aria-label',t.xSearch);
+  rHubBody()}
+function rHubBody(){const t=T(),g=GL(),q=S.xq.trim().toLocaleLowerCase(),el=$('hubBody');
+  $('v-kesfet').classList.toggle('hubon',S.xs!=='v'||!!q);
+  if(q.length>=2){const m=s=>(s||'').toLocaleLowerCase().includes(q);
+    const W=xItems('w').filter(x=>m(x.it[1])||m(VMEAN('w',x.it))||m(x.it[3])).slice(0,40),Rr=xItems('r').filter(x=>m(x.it[0])||m(VMEAN('r',x.it))).slice(0,30);
+    const Vv=verbsOpen().filter(v=>[v.w,v.name.replace('·',''),M(v)].join(' ').toLocaleLowerCase().includes(q)).slice(0,30);
+    const G=(g.grammar||[]).map((n,i)=>[n,i]).filter(([n])=>m(n));
+    let h='';if(W.length)h+=`<h3>${esc(t.xW)} · ${W.length}</h3><ul class="xl">${W.map(x=>itemLi('w',x.it)).join('')}</ul>`;
+    if(Rr.length)h+=`<h3>${esc(t.xR)} · ${Rr.length}</h3><ul class="xl">${Rr.map(x=>itemLi('r',x.it)).join('')}</ul>`;
+    if(G.length)h+=`<h3>${esc(t.xG)} · ${G.length}</h3><ul class="xl">${G.map(([n,i])=>`<li class="xi"><div class="xm"><b lang="de">${esc(n)}</b></div><div class="xb"><button class="go" data-act="topic" data-v="${i}">${esc(t.xStudy)}</button></div></li>`).join('')}</ul>`;
+    if(Vv.length)h+=`<h3>${esc(t.xV)} · ${Vv.length}</h3><ul class="xl">${Vv.map(v=>`<li class="xi"><div class="xm"><b lang="de">${esc(v.w)}</b><span class="xt"><bdi>${esc(M(v))}</bdi></span><small dir="ltr">${esc(PX(v))}</small></div><div class="xb"><button data-act="say" data-v="${esc(v.name)}" aria-label="${esc(t.listen)}">🔊</button><button data-xv="${v.i}" aria-label="${esc(t.xV)}">›</button></div></li>`).join('')}</ul>`;
+    el.innerHTML=h||`<p class="empty">${esc(t.xNoRes(S.xq))}</p>`;return}
+  if(S.xs==='v'){el.innerHTML='';return}
+  if(S.xs==='g'){const L0=P.lang;
+    el.innerHTML=`<p class="note">${esc(t.xLeadG)}</p><div class="xg">${(g.grammar||[]).map((n,i)=>{const X=TX(g.id,i),rules=X?(X.rule[L0]||X.rule.tr||X.rule.en||[]):[],d=tDone(g.id,i);
+      return`<details class="xd"><summary><span class="st ${d?'ok':''}" aria-hidden="true">${d?'✓':i+1}</span><b lang="de">${esc(n)}</b></summary>${rules.length?`<ul>${rules.map(r=>`<li>${esc(r)}</li>`).join('')}</ul>`:''}${X&&X.ex?`<div class="exs">${X.ex.map(e=>`<button data-act="say" data-v="${esc(e)}"><span lang="de">${esc(e)}</span><i>${esc(t.listen)}</i></button>`).join('')}</div>`:''}${X?`<div class="acts"><button class="go" data-act="topic" data-v="${i}">${esc(t.xStudy)}</button></div>`:''}</details>`}).join('')}</div>`;return}
+  const k=S.xs,sets=VSETS(g.id,k);if(!S.xg||(S.xg!=='all'&&!sets.some(X=>X.id===S.xg)))S.xg=sets[0]?sets[0].id:'all';
+  const its=xItems(k,S.xg);
+  el.innerHTML=`<p class="note">${esc(k==='w'?t.xLeadW:t.xLeadR)}</p>${grpH('xg',k,S.xg)}<ul class="xl">${its.map(x=>itemLi(k,x.it)).join('')}</ul>`}
+
+/* Kartlar: kelime ve ifade destesi */
+function cardSecs(){const t=T();return[['w',t.xW,xItems('w').length],['r',t.xR,xItems('r').length],['v',t.xV,verbsOpen().length]].filter(x=>x[2]>0)}
+function cardTop(){const t=T(),secs=cardSecs();return segH('cs',S.cs,secs)+(S.cs!=='v'?grpH('cg',S.cs,S.cg):'')}
+function buildWDeck(){const its=xItems(S.cs,S.cg);S.cdk=[...shuf(its.filter(x=>!wKnown(x.k,x.it))),...shuf(its.filter(x=>wKnown(x.k,x.it)))];S.cdkKey=GL().id+'|'+S.cs+'|'+S.cg;S.cc=0;S.cf=false}
+function rWCards(){const t=T(),d=$('deck');
+  if(!S.cdk||S.cdkKey!==GL().id+'|'+S.cs+'|'+S.cg)buildWDeck();
+  const n=S.cdk.length;let h=cardTop();
+  if(!n){d.innerHTML=h+`<p class="empty">—</p>`;return}
+  if(S.cc>=n){const kn=xItems(S.cs,S.cg).filter(x=>wKnown(x.k,x.it)).length;d.innerHTML=h+`<div class="fc"><h2>${t.deckDone}</h2><p>${t.deckSum(kn,n)}</p><div class="acts"><button class="go" data-act="wredeck">${t.reshuffle}</button><button data-act="wunknown">${t.onlyNew}</button></div></div>`;return}
+  const x=S.cdk[S.cc],k=x.k,it=x.it,kn=wKnown(k,it),say=k==='w'?VDE(k,it):it[0];
+  d.innerHTML=h+`<div class="meta"><span>${t.cardN(S.cc+1,n)}</span><span>${esc(x.X.n[P.lang]||x.X.n.tr)}${kn?t.cKnown:t.cNew}</span></div><div class="bar"><u style="width:${S.cc/n*100}%"></u></div>
+  <button class="fc" data-act="wflip" aria-label="${t.flipAria}"><span class="tag">${esc(k==='w'?t.xW1:t.xR1)}</span><div class="word${k==='r'?' wr':''}" ${k==='w'?`style="font-size:min(clamp(40px,7vw,76px),calc((min(100vw,720px) - 96px) / ${(Math.max(it[1].length,(it[0]+it[1]).length*.8)*.62).toFixed(2)}))"`:''} lang="de">${deH(k,it)}</div>
+  ${S.cf?`<p class="mean"><bdi>${esc(VMEAN(k,it))}</bdi></p>${k==='w'&&((it[2]&&it[2]!=='-')||it[3])?`<div class="back">${it[2]&&it[2]!=='-'?`<p lang="de">${esc(t.xPl)}: <b>${esc(it[2])}</b></p>`:''}${it[3]?`<p lang="de" dir="ltr"><i>${esc(it[3])}</i></p>`:''}</div>`:''}`:`<span class="hint">${t.hint}</span>`}</button>
+  <div class="row3"><button data-act="wagain">${t.again}</button><button data-act="wflip">${S.cf?t.hide:t.flip}</button><button class="go" data-act="wgot">${t.got}</button></div>
+  <div class="acts" style="justify-content:center"><button data-act="say" data-v="${esc(say)}">${t.listen}</button>${k==='w'&&it[3]&&S.cf?`<button data-act="say" data-v="${esc(it[3])}">${t.sayEx}</button>`:''}</div>
+  <p class="keys kh">${t.cKeys}</p>`}
+function wGot(){const x=S.cdk[S.cc];if(!x)return;dayFix();const key=XK(x.k,x.it);
+  if(!wKnown(x.k,x.it)){setWK(key,true);gain(5)}else if(!P.day.rev.includes(key)){P.day.rev.push(key);gain(2)}
+  S.cc++;S.cf=false;badgeCheck();saveP();render()}
+function wAgain(){const x=S.cdk[S.cc];if(!x)return;S.cdk.push(x);S.cc++;S.cf=false;render()}
+
+/* Alıştırma: gramer + kelime + fiil karışık */
+function mxSecs(){const t=T(),g=GL(),hasG=(g.grammar||[]).some((_,i)=>TX(g.id,i)),hasW=xItems('w').length+xItems('r').length>0;
+  return[['mix',t.mxModes[0]],hasG?['g',t.mxModes[1]]:null,hasW?['w',t.mxModes[2]]:null,['v',t.mxModes[3]]].filter(Boolean)}
+function mqG(n){const g=GL(),ids=(g.grammar||[]).map((_,i)=>i).filter(i=>TX(g.id,i));if(!ids.length||n<=0)return[];
+  const und=shuf(ids.filter(i=>!tDone(g.id,i))),dn=shuf(ids.filter(i=>tDone(g.id,i))),ord=[...und,...dn],per=Math.max(1,Math.ceil(n/ord.length)),out=[];
+  for(const i of ord){if(out.length>=n*2)break;tPickQs(g.id,i,per).forEach(([tq,o,r])=>out.push({src:'g',gi:i,t:tq,ans:o[0],opts:shuf(o),r,pick:null}))}
+  return shuf(out.slice(0,Math.max(n,out.length))).slice(0,n)}
+function mqW(n){const g=GL(),sets=[...VSETS(g.id,'w').map(X=>['w',X]),...VSETS(g.id,'r').map(X=>['r',X])];if(!sets.length||n<=0)return[];
+  const ord=[...shuf(sets.filter(([k,X])=>!vDone(g.id,k,X.id))),...shuf(sets.filter(([k,X])=>vDone(g.id,k,X.id)))],per=Math.max(1,Math.ceil(n/Math.min(ord.length,n))),out=[];
+  for(const [k,X] of ord){if(out.length>=n)break;vPickItems(g.id,k,X.id,per).forEach(it=>out.push(Object.assign(vMakeQ(k,X,it),{src:k,set:X.id})))}
+  return shuf(out).slice(0,n)}
+function mqV(n){const p=verbsOpen();if(!p.length||n<=0)return[];return shuf(p).slice(0,n).map(v=>{const ts=['anlam','onek'];if(v.pa)ts.push('edat');return Object.assign(mkQ(v,pick(ts)),{src:'v'})})}
+function buildMQ(list){const n=S.len,m=S.mx;let qs;
+  if(list)qs=list.map(q=>Object.assign({},q,{pick:null,opts:shuf(q.opts.slice())}));
+  else if(m==='g')qs=mqG(n);else if(m==='w')qs=mqW(n);
+  else{const ng=Math.round(n*.4),nv=Math.max(1,Math.round(n*.2));let a=mqG(ng),b=mqW(n-ng-nv),c=mqV(nv);
+    const miss=n-a.length-b.length-c.length;if(miss>0)b=b.concat(mqW(miss).filter(x=>!b.some(y=>y.it===x.it)));qs=shuf([...a,...b,...c]).slice(0,n)}
+  S.mq={qs,k:0,xp:0,fin:false}}
+function mqPick(j){const Q=S.mq,q=Q&&Q.qs[Q.k];if(!q||q.pick!==null)return;q.pick=q.opts[j];const g=GL(),good=q.pick===q.ans;
+  if(q.src==='g'){const i=q.gi,was=tDone(g.id,i),st=tStat(g.id,i),k=qh(q.t),v=st[k]||[0,0,0];P.gseq=(P.gseq||0)+1;st[k]=[v[0]+(good?1:0),good?1:0,P.gseq];
+    if(!was&&tDone(g.id,i)){P.gdone[g.id]=P.gdone[g.id]||{};P.gdone[g.id][i]=100;gain(BONUS);Q.xp+=BONUS;toast(T().tComplete(g.grammar[i]))}}
+  else if(q.src==='w'||q.src==='r'){const k=q.src,was=vDone(g.id,k,q.set),st=vStat(g.id,k,q.set),key=VKEY(k,q.it),v=st[key]||[0,0,0];P.gseq=(P.gseq||0)+1;st[key]=[v[0]+(good?1:0),good?1:0,P.gseq];
+    if(!was&&vDone(g.id,k,q.set)){gain(BONUS);Q.xp+=BONUS}}
+  else if(good)togK(V[q.i],true);
+  if(good){gain(10);Q.xp+=10}else if(q.src==='v'&&Math.random()<.5)coach('think',T().wrongMsg(V[q.i].w,M(V[q.i])),[],true);
+  saveP();render()}
+function mqNext(){const Q=S.mq;Q.k++;
+  if(Q.k>=Q.qs.length&&!Q.fin){Q.fin=true;P.quizzes++;const ok=Q.qs.filter(q=>q.pick===q.ans).length,n=Q.qs.length,t=T();
+    if(ok===n&&n>=5){P.perfect++;Q.xp+=BONUS;gain(BONUS);coach('cheer',t.perfect(ok,BONUS))}
+    else coach(ok/n>=.7?'happy':'think',ok/n>=.7?t.goodRound(ok,n):t.weakRound(ok,n));
+    badgeCheck();saveP()}
+  render()}
+function mqTag(q){const t=T(),g=GL();return q.src==='g'?`${t.xG} · <span lang="de">${esc(g.grammar[q.gi])}</span>`:q.src==='w'?esc(t.xW1):q.src==='r'?esc(t.xR1):esc(t.xV1)}
+function mqHead(q,done){const t=T(),g=GL();
+  if(q.src==='g')return`<p class="sent" lang="de">${done?esc(q.t).replace('___',`<u>${esc(q.ans)}</u>`):esc(q.t).replace('___','<u>____</u>')}</p>`;
+  if(q.src==='w'||q.src==='r'){const ask=q.ty==='a'?t.vqA:q.ty==='m'?t.vqM:t.vqR,pr=q.ty==='a'?(done?`<u>${esc(q.ans)}</u> `+esc(q.it[1]):`<u>____</u> `+esc(q.it[1])):`<bdi>${esc(q.t)}</bdi>`;
+    return`<p class="ask">${esc(ask)}</p><p class="sent" ${q.ty==='r'?'':'lang="de"'}>${pr}</p>`}
+  const v=V[q.i];return q.t==='anlam'?`<p class="ask">${t.askM}</p><div class="word" lang="de">${wordH(v)}</div>`
+    :q.t==='onek'?`<p class="ask">${esc(t.askP(v.root))}</p><p class="sent">“${esc(M(v))}”</p>`
+    :`<p class="ask">${esc(t.askE(v.w,M(v)))}</p><p class="sent" lang="de">${done?markEx(v):esc(v.ex).replace(reAt(v.pa),'$1<u>____</u>')}</p>`}
+function mqFb(q){const t=T(),g=GL();
+  if(q.src==='g'){const X=TX(g.id,q.gi),rules=X?(X.rule[P.lang]||X.rule.tr||X.rule.en):[];return{h:`<p style="margin:6px 0 0"><b>${esc(t.tWhy)}:</b> ${esc(rules[q.r]||'')}</p>`,say:q.t.replace('___',q.ans)}}
+  if(q.src==='w'||q.src==='r')return{h:vInfo(q.src,q.it),say:q.src==='w'?VDE('w',q.it):q.it[0]};
+  const v=V[q.i];return{h:` <b lang="de">${esc(v.w)}</b> = ${esc(M(v))} · <bdi dir="ltr">${esc(PX(v))}</bdi><br><span lang="de">${markEx(v)}</span> — ${esc(TRX(v))}`,say:v.ex}}
+function mqRev(q){const t=T(),g=GL();
+  if(q.src==='g')return`<b lang="de">${esc(q.t.replace('___',q.ans))}</b><br><span>${esc(g.grammar[q.gi])}</span>`;
+  if(q.src==='w'||q.src==='r')return`<b lang="de">${esc(VDE(q.src,q.it))}</b> — <bdi>${esc(VMEAN(q.src,q.it))}</bdi>`;
+  const v=V[q.i];return`<b lang="de">${esc(v.w)}</b> — ${esc(M(v))}<br><span><bdi dir="ltr">${esc(PX(v))}</bdi> · <span lang="de">${esc(v.ex)}</span></span>`}
+function rMQuiz(){const z=$('qz'),Q=S.mq,t=T();
+  if(!Q){z.innerHTML=`<h2>${t.qH}</h2><p>${esc(t.mxIntro)}</p>${segH('mx',S.mx,mxSecs())}
+    <div class="chips" role="group">${[10,20,40].map(n=>`<button data-len="${n}" aria-pressed="${S.len===n}">${t.qN(n)}</button>`).join('')}</div>
+    <button class="big" data-act="mstart">${t.start}</button>`;return}
+  const n=Q.qs.length;
+  if(!n){S.mq=null;z.innerHTML=`<p class="empty">—</p>`;return}
+  if(Q.k>=n){const ok=Q.qs.filter(q=>q.pick===q.ans).length,bad=Q.qs.filter(q=>q.pick!==q.ans);
+    z.innerHTML=`<div class="qcard"><p class="ask">${t.result} · ${t.roundXP(Q.xp)}</p><div class="score">${ok} / ${n}</div><div class="bar"><u style="width:${ok/n*100}%"></u></div>
+    ${bad.length?`<h3 style="font-size:20px;margin-top:14px">${t.review}</h3><ul class="wrong">${bad.map(q=>`<li>${mqRev(q)}</li>`).join('')}</ul>`:`<p>${t.allRight}</p>`}
+    <div class="acts">${bad.length?`<button class="big" data-act="mretry">${t.retry}</button>`:''}<button data-act="mnew">${t.newQ}</button></div></div>`;return}
+  const q=Q.qs[Q.k],done=q.pick!==null,de=q.src==='g'||((q.src==='w'||q.src==='r')&&q.de)||(q.src==='v'&&q.t!=='anlam'),fb=done?mqFb(q):null;
+  z.innerHTML=`<div class="meta"><span>${t.qOf(Q.k+1,n)}</span><span>${t.right}: ${Q.qs.filter(x=>x.pick!==null&&x.pick===x.ans).length} · +${Q.xp} XP</span></div><div class="bar"><u style="width:${Q.k/n*100}%"></u></div>
+  <div class="qcard"><span class="tag">${mqTag(q)}</span>${mqHead(q,done)}<div class="opts">${q.opts.map((o,j)=>`<button data-mopt="${j}" ${done?'disabled':''} class="${done?(o===q.ans?'ok':o===q.pick?'no':''):''}" ${de?'lang="de"':''}><kbd>${j+1}</kbd><bdi>${esc(q.src==='v'?optTxt(q,o):o)}</bdi></button>`).join('')}</div>
+  ${done?`<div class="fb ${q.pick===q.ans?'fy':'fn'}"><strong class="${q.pick===q.ans?'y':'n'}">${q.pick===q.ans?t.ok10:t.wrong}</strong>${fb.h}<div class="acts"><button class="big" data-act="mnext" id="mnx">${Q.k+1<n?t.next:t.seeRes}</button><button data-act="say" data-v="${esc(fb.say)}">${t.listen}</button></div></div>`:''}</div>
+  <p class="keys kh">${t.qKeys}</p>`;
+  if(done)$('mnx')?.focus()}
+
 /* ---------- Olaylar ---------- */
 let resetArm=false;
 document.addEventListener('click',e=>{
@@ -1483,19 +1666,29 @@ document.addEventListener('click',e=>{
   if(d.len){S.len=+d.len;render();return}
   if(d.goal){P.goal=+d.goal;dayFix();if(!doneToday()&&P.day.xp>=P.goal){completeDay();badgeCheck()}saveP();S.msg=null;render();return}
   if(d.lang){P.lang=d.lang;saveP();S.msg=null;applyLang();render();return}
-  if(d.goalId){const was=P.goalId;P.goalId=d.goalId;S.chooseGoal=false;if(S.lvl>MAXL())S.lvl=1;if(S.root!=='all'&&!lvOpen(S.root))S.root=LEVELS[0][0];S.deck=null;S.quiz=null;saveP();S.msg=null;const tk=isExam()?'e':'f',wantTour=!(P.tourSeen||{})[tk]||!was;if(isExam()&&(GL().exams||[]).length>1&&(P.exam||{})[GL().id]===undefined){S.pickEx=GL().id;S.afterPick=wantTour?'tour':(was?'':'yolum');render();return}if(wantTour){tourStart();return}if(!was)goView('yolum');else render();return}
+  if(d.goalId){const was=P.goalId;P.goalId=d.goalId;S.chooseGoal=false;if(S.lvl>MAXL())S.lvl=1;if(S.root!=='all'&&!lvOpen(S.root))S.root=LEVELS[0][0];S.deck=null;S.quiz=null;S.cdk=null;S.mq=null;S.xg='';S.xs='w';saveP();S.msg=null;const tk=isExam()?'e':'f',wantTour=!(P.tourSeen||{})[tk]||!was;if(isExam()&&(GL().exams||[]).length>1&&(P.exam||{})[GL().id]===undefined){S.pickEx=GL().id;S.afterPick=wantTour?'tour':(was?'':'yolum');render();return}if(wantTour){tourStart();return}if(!was)goView('yolum');else render();return}
   if(d.exam){const id=S.pickEx||GL().id;P.exam=P.exam||{};P.exam[id]=d.exam;saveP();const nx=S.afterPick;S.pickEx=null;S.afterPick='';S.msg=null;
     if(nx==='tour'){tourStart();return}if(nx==='yolum'){goView('yolum');return}render();return}
   if(d.theme){P.theme=d.theme;saveP();applyTheme();render();return}
   if(d.opt!==undefined){pickOpt(+d.opt);hap();return}
+  if(d.mopt!==undefined){mqPick(+d.mopt);hap();return}
+  if(d.xs){S.xs=d.xs;S.xq='';render();scrollTo(0,0);return}
+  if(d.xg){S.xg=d.xg;rHubBody();return}
+  if(d.wk){const on=!(P.wk||{})[d.wk];setWK(d.wk,on);saveP();document.querySelectorAll('[data-wk]').forEach(x=>{if(x.dataset.wk===d.wk)x.setAttribute('aria-pressed',on)});return}
+  if(d.xv){S.sel=+d.xv;S.root=V[S.sel].root;S.lvl=RB(S.root).lv;S.xs='v';S.xq='';render();$('stage').scrollIntoView({block:'start'});return}
+  if(d.cs){S.cs=d.cs;S.cg='all';S.cdk=null;render();return}
+  if(d.cg){S.cg=d.cg;S.cdk=null;render();return}
+  if(d.mx){S.mx=d.mx;S.mq=null;S.quiz=null;render();return}
   if(d.topt!==undefined){tPick(+d.topt);hap();return}
   if(d.vopt!==undefined){vPick(+d.vopt);hap();return}
   const a=d.act,v=d.v;
   if(a==='say')speak(v);
   else if(a==='go')goView(v);
   else if(a==='tip')coach('think',pick(t.tips),[ac('tip2','tip'),ac('quiz','quiz','all')]);
-  else if(a==='cards'){S.root=v||'all';if(v&&v!=='all')S.lvl=RB(v).lv;S.deck=null;goView('kartlar')}
-  else if(a==='quiz'){S.root=v||'all';if(v&&v!=='all')S.lvl=RB(v).lv;buildQuiz();goView('alistirma')}
+  else if(a==='cards'&&isExam()&&(!v||v==='all')){S.cs='w';S.cg='all';S.cdk=null;goView('kartlar')}
+  else if(a==='cards'){if(isExam())S.cs='v';S.root=v||'all';if(v&&v!=='all')S.lvl=RB(v).lv;S.deck=null;goView('kartlar')}
+  else if(a==='quiz'&&isExam()&&(!v||v==='all')){S.mx='mix';buildMQ();goView('alistirma')}
+  else if(a==='quiz'){if(isExam())S.mx='v';S.root=v||'all';if(v&&v!=='all')S.lvl=RB(v).lv;buildQuiz();goView('alistirma')}
   else if(a==='lvl'){const n=+v;if(n>unl()){coach('think',t.lockedLv(n,XPN[n-1],XPN[n-1]-P.xp),[ac('quiz','quiz','all')]);return}S.lvl=n;S.root=LEVELS[n-1][0];S.sel=RB(S.root).v[0].i;goView('kesfet')}
   else if(a==='know'){togK(V[S.sel]);badgeCheck();saveP();render()}
   else if(a==='flip'){S.flip=!S.flip;render()}
@@ -1520,6 +1713,15 @@ document.addEventListener('click',e=>{
   else if(a==='trStart')tourStart();
   else if(a==='topic'){S.topic=+v;S.tq=null;if(S.view==='konu')render();else goView('konu')}
   else if(a==='tstart')tStart();
+  else if(a==='wflip'){S.cf=!S.cf;render()}
+  else if(a==='wgot')wGot();
+  else if(a==='wagain')wAgain();
+  else if(a==='wredeck'){buildWDeck();render()}
+  else if(a==='wunknown'){S.cdk=shuf(xItems(S.cs,S.cg).filter(x=>!wKnown(x.k,x.it)));S.cc=0;S.cf=false;render()}
+  else if(a==='mstart'){buildMQ();render()}
+  else if(a==='mnext')mqNext();
+  else if(a==='mretry'){buildMQ(S.mq.qs.filter(q=>q.pick!==q.ans));render()}
+  else if(a==='mnew'){S.mq=null;render()}
   else if(a==='vtopic'){const[k,id]=v.split(':');S.vk={kind:k,id};S.vq=null;if(S.view==='kelime')render();else goView('kelime');scrollTo(0,0)}
   else if(a==='vstart')vStart();
   else if(a==='vnext')vNext();
@@ -1532,13 +1734,14 @@ document.addEventListener('click',e=>{
   else if(a==='checkUpd'){$('updN').textContent=t.updChecking;aCall('checkUpdate')}
   else if(a==='reload'){location.reload()}
   else if(a==='reset'){if(!resetArm){resetArm=true;b.textContent=t.resetSure;b.classList.add('go');setTimeout(()=>{resetArm=false;if(b.isConnected){b.textContent=T().reset;b.classList.remove('go')}},5000);return}
-    const keep={lang:P.lang,theme:P.theme};P=Object.assign(JSON.parse(JSON.stringify(P0)),keep);KN=[];saveK();P.lastCheck=addD(today(),1);saveP();resetArm=false;S.msg=null;S.lvl=1;S.root='kommen';S.deck=null;S.quiz=null;goView('yolum')}
+    const keep={lang:P.lang,theme:P.theme};P=Object.assign(JSON.parse(JSON.stringify(P0)),keep);KN=[];saveK();P.lastCheck=addD(today(),1);saveP();resetArm=false;S.msg=null;S.lvl=1;S.root='kommen';S.deck=null;S.quiz=null;S.cdk=null;S.mq=null;goView('yolum')}
 });
 function cardGot(){const v=V[S.deck[S.card]];dayFix();
   if(!isK(v)){togK(v,true);gain(5)}else if(!P.day.rev.includes(v.i)){P.day.rev.push(v.i);gain(2)}
   S.card++;S.flip=false;render()}
 function cardAgain(){S.deck.push(S.deck[S.card]);S.card++;S.flip=false;render()}
 $('q').addEventListener('input',e=>{S.q=e.target.value;rExplore()});
+$('xq').addEventListener('input',e=>{S.xq=e.target.value;render()});
 $('rq').addEventListener('input',e=>{S.rq=e.target.value;rTop()});
 const remSave=()=>{const[h,m]=($('remt').value||'19:00').split(':').map(Number);P.rem={on:$('remon').checked,h:h|0,m:m|0};saveP();aCall('setReminder',P.rem.on,P.rem.h,P.rem.m);rSet()};
 document.addEventListener('change',e=>{const el=e.target;
@@ -1551,7 +1754,11 @@ document.addEventListener('keydown',e=>{
   if(!$('bwin').hidden&&(e.key==='Escape'||e.key==='Enter')){e.preventDefault();bwNext();return}
   if(S.tour&&e.key==='Escape'){tourEnd();return}
   if(e.target.matches('input,textarea')||e.metaKey||e.ctrlKey||e.altKey)return;
-  if(S.view==='kartlar'&&S.deck&&S.card<S.deck.length){
+  if(S.view==='kartlar'&&isExam()&&S.cs!=='v'){if(!S.cdk||S.cc>=S.cdk.length)return;
+    if(e.key===' '){e.preventDefault();S.cf=!S.cf;render()}else if(e.key==='ArrowRight')wGot();else if(e.key==='ArrowLeft')wAgain();
+  }else if(S.view==='alistirma'&&isExam()&&S.mx!=='v'){const Q=S.mq,q=Q&&Q.qs[Q.k];if(!q)return;
+    if(/^[1-4]$/.test(e.key))mqPick(+e.key-1);else if(e.key==='Enter'&&q.pick!==null&&e.target.id!=='mnx')mqNext();
+  }else if(S.view==='kartlar'&&S.deck&&S.card<S.deck.length){
     if(e.key===' '){e.preventDefault();S.flip=!S.flip;render()}
     else if(e.key==='ArrowRight')cardGot();
     else if(e.key==='ArrowLeft')cardAgain();
