@@ -122,7 +122,8 @@ p.lead{margin:0 0 14px;color:var(--mut)}
 .bd{border-radius:var(--rc);padding:12px 14px;background:var(--card);display:flex;gap:10px;align-items:center}
 .bd svg{width:40px;height:40px;flex:none}
 .bd b{display:block;font-size:15px}.bd span{font-size:13px;color:var(--mut)}
-.bd.no{background:none;border:2px dashed var(--line)}.bd.no svg{opacity:.35}
+.bd.no{background:none;border:2px dashed var(--line)}.bd.no svg{filter:grayscale(1);opacity:.35}
+.bd svg{width:44px;height:48px}
 .log{list-style:none;padding:0;margin:0;font-size:15px}
 .log li{padding:6px 0;border-bottom:1px solid var(--line)}
 .log time{color:var(--mut);font-size:13px;margin-inline-end:8px}
@@ -172,7 +173,7 @@ p.lead{margin:0 0 14px;color:var(--mut)}
 <section id="v-ayarlar" hidden>
   <h2 class="sec" style="margin-top:0" id="setH"></h2>
   <div class="sets">
-    <div class="wide"><h3 id="gH"></h3><p class="note" id="gNow" style="margin:0 0 10px"></p><div class="goals" id="setg"></div><div class="row" style="margin-top:14px;gap:12px"><button data-act="tour" id="tourB"></button><span class="note" id="tourN2" style="margin:0"></span></div></div>
+    <div class="wide"><h3 id="gH"></h3><p class="note" id="gNow" style="margin:0 0 10px"></p><div class="goals" id="setg"></div><div class="row" style="margin-top:14px;gap:12px"><button data-act="trStart" id="tourB"></button><span class="note" id="tourN2" style="margin:0"></span></div></div>
     <div><h3 id="langH"></h3><div class="row langs" id="langs"></div></div>
     <div><h3 id="goalH"></h3><div class="row" id="goals"></div><p class="note" id="goalN"></p></div>
     <div class="wide"><h3 id="styH"></h3><p class="note" id="styL" style="margin:0 0 10px"></p><div class="styles" id="stys"></div></div>
@@ -355,6 +356,30 @@ html.touring main{padding-bottom:300px}
 @keyframes thl{50%{outline-offset:10px}}
 @media(prefers-reduced-motion:reduce){.tourhl{animation:none}}
 </style>
+<style>
+.bwin{position:fixed;inset:0;z-index:60;background:rgba(10,8,6,.62);display:grid;place-items:center;padding:20px;overflow:hidden;animation:bwf .25s ease-out}
+.bwin[hidden]{display:none}
+.bw{position:relative;background:var(--card);color:var(--ink);border-radius:calc(var(--rc) + 6px);padding:22px 22px 18px;width:min(360px,100%);text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.4);animation:bwup .45s cubic-bezier(.2,1.4,.4,1)}
+.bmed{position:relative;width:150px;height:168px;margin:-74px auto 6px}
+.bmed svg{position:relative;width:150px;height:165px;filter:drop-shadow(0 8px 14px rgba(0,0,0,.3));animation:bwin 1s cubic-bezier(.2,1.5,.35,1) both}
+.rays{position:absolute;inset:-60px;border-radius:50%;background:repeating-conic-gradient(rgba(246,184,0,.55) 0 10deg,transparent 10deg 24deg);-webkit-mask:radial-gradient(circle,#000 25%,transparent 68%);mask:radial-gradient(circle,#000 25%,transparent 68%);animation:bwspin 9s linear infinite,bwf .8s .3s both}
+.bw .kick{margin:0;font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--red)}
+.bw h2{font-size:28px;margin:4px 0 6px}
+.bw .bwd{margin:0;font-size:16px}
+.bw .bwc{margin:8px 0 0;font-size:13px;color:var(--mut)}
+.bwb{display:flex;align-items:flex-end;justify-content:center;gap:12px;margin-top:12px}
+.bwb .av{width:84px}
+.bwb button{min-height:48px;padding:10px 26px;font-size:17px;background:var(--red);color:var(--onred);border-color:var(--red);font-weight:800}
+.conf{position:absolute;inset:0;pointer-events:none}
+.conf i{position:absolute;top:-16px;left:var(--x);width:9px;height:14px;transform:scale(var(--s));animation:bwfall 2.8s var(--d) cubic-bezier(.3,.6,.5,1) both}
+@keyframes bwf{from{opacity:0}}
+@keyframes bwup{from{opacity:0;transform:translateY(40px) scale(.9)}}
+@keyframes bwin{0%{transform:scale(0) rotate(-200deg)}60%{transform:scale(1.18) rotate(12deg)}80%{transform:scale(.95) rotate(-4deg)}100%{transform:none}}
+@keyframes bwspin{to{transform:rotate(360deg)}}
+@keyframes bwfall{0%{transform:translate3d(0,0,0) rotate(0) scale(var(--s));opacity:1}100%{transform:translate3d(30px,105vh,0) rotate(var(--r)) scale(var(--s));opacity:.9}}
+@media(prefers-reduced-motion:reduce){.bw,.bmed svg,.rays,.bwin{animation:none}}
+</style>
+<section class="bwin" id="bwin" hidden role="dialog" aria-modal="true" aria-labelledby="bwT"></section>
 <section class="tour" id="tour" hidden role="dialog" aria-live="polite" aria-labelledby="tourH"></section>
 
 <style>
@@ -466,6 +491,7 @@ tr:{
    ['Alıştırma','Fiil testleri burada: anlam, ön ek ve edat soruları. Tur bitince yanlışlarını bir kez daha sorabilirim.'],
    ['Ayarlar','Günlük XP hedefini, dili ve görünümü buradan değiştirirsin. Puan kurallarının özeti de burada. Hedefini değiştirsen de ilerlemen kaybolmaz.'],
    ['Hazırsın!','İlk gramer konusuyla başlamaya ne dersin? Her gün biraz çalışırsan sınav gününe hazır olursun.']]},
+ bwNew:'Yeni rozet!',bwOk:'Harika!',bwCount:(n,m)=>`${n} / ${m} rozet kazandın`,
  who:'Brezi',
  intro:g=>`Merhaba, ben Brezi! Almanca fiillerde sana yol göstereceğim. En temel 10 fiille başlıyoruz. Her gün ${g} XP topla, serini koru; kademe atladıkça yeni seviyeler açılacak.`,
  doneMsg:(s,n)=>`Bugünkü hedef tamam, harikasın! Serin ${s} gün. ${n}`,
@@ -547,6 +573,7 @@ en:{
    ['Practice','Verb quizzes are here: meanings, prefixes and prepositions. After a round I can ask your wrong answers once more.'],
    ['Settings','Change your daily XP goal, language and look here. You’ll also find a summary of the scoring rules. If you change your goal, your progress is kept.'],
    ['You’re ready!','How about starting with the first grammar topic? A little every day and you’ll be ready on exam day.']]},
+ bwNew:'New badge!',bwOk:'Awesome!',bwCount:(n,m)=>`${n} of ${m} badges earned`,
  who:'Brezi',
  intro:g=>`Hi, I'm Brezi! I'll guide you through German verbs. We start with the 10 most basic verbs. Earn ${g} XP every day, keep your streak, and new levels will open as you rank up.`,
  doneMsg:(s,n)=>`Today's goal is done, you're great! Your streak: ${s} days. ${n}`,
@@ -628,6 +655,7 @@ ar:{
    ['التمرين','هنا اختبارات الأفعال: المعنى والسوابق وحروف الجر. بعد الجولة يمكنني أن أعيد عليك الأسئلة التي أخطأت فيها.'],
    ['الإعدادات','من هنا تغيّر هدفك اليومي واللغة والمظهر، وتجد ملخص قواعد النقاط. وإن غيّرت هدفك لن يضيع تقدّمك.'],
    ['أنت جاهز!','ما رأيك أن نبدأ بأول موضوع في القواعد؟ قليل كل يوم وستكون جاهزًا يوم الامتحان.']]},
+ bwNew:'وسام جديد!',bwOk:'رائع!',bwCount:(n,m)=>`حصلت على ${n} من ${m} أوسمة`,
  who:'بريزي',
  intro:g=>`مرحبًا، أنا بريزي! سأرشدك في تعلّم الأفعال الألمانية. نبدأ بأبسط 10 أفعال. اجمع ${g} نقطة كل يوم وحافظ على سلسلتك، وستُفتح مستويات جديدة كلما ارتقيت.`,
  doneMsg:(s,n)=>`حققت هدف اليوم، أنت رائع! سلسلتك ${s} أيام. ${n}`,
@@ -709,6 +737,7 @@ uk:{
    ['Вправи','Тут тести з дієслів: значення, префікси й прийменники. Після раунду можу ще раз запитати те, у чому ти помилився.'],
    ['Налаштування','Тут змінюєш денну мету XP, мову й вигляд, а також бачиш правила балів. Якщо зміниш мету, прогрес збережеться.'],
    ['Ти готовий!','Як щодо першої граматичної теми? Потроху щодня — і в день іспиту ти будеш готовий.']]},
+ bwNew:'Нова нагорода!',bwOk:'Чудово!',bwCount:(n,m)=>`Здобуто ${n} з ${m} нагород`,
  who:'Брезі',
  intro:g=>`Привіт, я Брезі! Я проведу тебе світом німецьких дієслів. Почнімо з 10 найпростіших. Збирай ${g} XP щодня, тримай серію — і з кожним новим рангом відкриватимуться нові рівні.`,
  doneMsg:(s,n)=>`Сьогоднішню мету досягнуто, ти молодець! Твоя серія: ${s} дн. ${n}`,
@@ -995,8 +1024,20 @@ function checkDays(){
   rankCheck(r0);saveP();return msg;
 }
 const BADGES=[['ilk',()=>P.quizzes>=1],['tam',()=>P.perfect>=1],['s3',()=>P.best>=3],['s7',()=>P.best>=7],['s30',()=>P.best>=30],['kal',()=>P.shEarned>=1],['f50',()=>KN.length>=50],['f200',()=>KN.length>=200],['f500',()=>KN.length>=500],['l3',()=>P.maxLvl>=3],['l5',()=>P.maxLvl>=5],['l10',()=>P.maxLvl>=10]];
-function badgeCheck(){BADGES.forEach(([id,ok],i)=>{if(!P.badges.includes(id)&&ok()){P.badges.push(id);const[t,d]=T().badges[i];log('badge',t);coach('cheer',T().newBadge(t,d),[ac('badges','go','yolum')])}})}
-const medal=(on,i)=>`<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M13 2h6l-3 12zM21 2h6l-5 12z" fill="${on?'var(--red)':'#999'}"/><circle cx="20" cy="25" r="13" fill="${on?'#f6b800':'#bbb'}"/><circle cx="20" cy="25" r="9" fill="none" stroke="#fff" stroke-width="2" opacity=".8"/><text x="20" y="29.5" text-anchor="middle" font-size="12" font-weight="800" font-family="Archivo,sans-serif" fill="#5a3a00">${i}</text></svg>`;
+function badgeCheck(){let n=0;BADGES.forEach(([id,ok],i)=>{if(!P.badges.includes(id)&&ok()){P.badges.push(id);const[t,d]=T().badges[i];log('badge',t);coach('cheer',T().newBadge(t,d),[ac('badges','go','yolum')]);(S.bq=S.bq||[]).push(i);n++}});if(n&&$('bwin').hidden)bwShow()}
+const MED={ilk:'<path d="M12 1h7l-3 13zM21 1h7l-5 13z" fill="#8f1710"/><path d="M14.5 1h3l-2 9zM23 1h3l-2.5 9z" fill="#cf2419" opacity=".8"/><circle cx="20" cy="24.5" r="15" fill="#f2b200"/><circle cx="20" cy="24.5" r="15" fill="none" stroke="#a87a00" stroke-width="1"/><circle cx="20" cy="24.5" r="11.6" fill="#cf2419"/><circle cx="20" cy="24.5" r="11.6" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1"/><g fill="#fff"><ellipse cx="16.3" cy="28" rx="2.6" ry="3.7"/><circle cx="14.6" cy="22.9" r="1.1"/><circle cx="17" cy="22.5" r="1.1"/><ellipse cx="23.7" cy="23.6" rx="2.6" ry="3.7"/><circle cx="22" cy="18.5" r="1.1"/><circle cx="24.4" cy="18.1" r="1.1"/></g>',tam:'<path d="M12 1h7l-3 13zM21 1h7l-5 13z" fill="#7f0f3c"/><path d="M14.5 1h3l-2 9zM23 1h3l-2.5 9z" fill="#c2185b" opacity=".8"/><circle cx="20" cy="24.5" r="15" fill="#f2b200"/><circle cx="20" cy="24.5" r="15" fill="none" stroke="#a87a00" stroke-width="1"/><circle cx="20" cy="24.5" r="11.6" fill="#c2185b"/><circle cx="20" cy="24.5" r="11.6" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1"/><path d="M20.0 15.9L22.1 21.6L28.2 21.8L23.4 25.6L25.1 31.5L20.0 28.1L14.9 31.5L16.6 25.6L11.8 21.8L17.9 21.6z" fill="#fff"/>',s3:'<path d="M12 1h7l-3 13zM21 1h7l-5 13z" fill="#a63d06"/><path d="M14.5 1h3l-2 9zM23 1h3l-2.5 9z" fill="#e8590c" opacity=".8"/><circle cx="20" cy="24.5" r="15" fill="#c77b30"/><circle cx="20" cy="24.5" r="15" fill="none" stroke="#8a5220" stroke-width="1"/><circle cx="20" cy="24.5" r="11.6" fill="#e8590c"/><circle cx="20" cy="24.5" r="11.6" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1"/><path d="M20.4 14.5c.8 3.2 5.6 5.4 5.6 10.6a6 6 0 0 1-12 0c0-3 1.6-4.6 2.8-5.6-.1 2.3 1 3.6 2.3 3.8-1.2-3.2-.4-6.3 1.3-8.8z" fill="#fff"/><path d="M20 23.5c.4 1.6 2.6 2.6 2.6 5a2.6 2.6 0 0 1-5.2 0c0-1.6 1.3-2.6 2.6-5z" fill="#ffd43b"/><rect x="14.9" y="35.2" width="10.2" height="8" rx="4" fill="#fff" stroke="#8a5220" stroke-width="1.2"/><text x="20" y="41.4" text-anchor="middle" font-size="6.6" font-weight="800" font-family="Archivo,Inter,sans-serif" fill="#e8590c">3</text>',s7:'<path d="M12 1h7l-3 13zM21 1h7l-5 13z" fill="#a63d06"/><path d="M14.5 1h3l-2 9zM23 1h3l-2.5 9z" fill="#e8590c" opacity=".8"/><circle cx="20" cy="24.5" r="15" fill="#aab4be"/><circle cx="20" cy="24.5" r="15" fill="none" stroke="#6f7a85" stroke-width="1"/><circle cx="20" cy="24.5" r="11.6" fill="#e8590c"/><circle cx="20" cy="24.5" r="11.6" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1"/><path d="M20.4 14.5c.8 3.2 5.6 5.4 5.6 10.6a6 6 0 0 1-12 0c0-3 1.6-4.6 2.8-5.6-.1 2.3 1 3.6 2.3 3.8-1.2-3.2-.4-6.3 1.3-8.8z" fill="#fff"/><path d="M20 23.5c.4 1.6 2.6 2.6 2.6 5a2.6 2.6 0 0 1-5.2 0c0-1.6 1.3-2.6 2.6-5z" fill="#ffd43b"/><rect x="14.9" y="35.2" width="10.2" height="8" rx="4" fill="#fff" stroke="#6f7a85" stroke-width="1.2"/><text x="20" y="41.4" text-anchor="middle" font-size="6.6" font-weight="800" font-family="Archivo,Inter,sans-serif" fill="#e8590c">7</text>',s30:'<path d="M12 1h7l-3 13zM21 1h7l-5 13z" fill="#a63d06"/><path d="M14.5 1h3l-2 9zM23 1h3l-2.5 9z" fill="#e8590c" opacity=".8"/><circle cx="20" cy="24.5" r="15" fill="#f2b200"/><circle cx="20" cy="24.5" r="15" fill="none" stroke="#a87a00" stroke-width="1"/><circle cx="20" cy="24.5" r="11.6" fill="#e8590c"/><circle cx="20" cy="24.5" r="11.6" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1"/><path d="M20.4 14.5c.8 3.2 5.6 5.4 5.6 10.6a6 6 0 0 1-12 0c0-3 1.6-4.6 2.8-5.6-.1 2.3 1 3.6 2.3 3.8-1.2-3.2-.4-6.3 1.3-8.8z" fill="#fff"/><path d="M20 23.5c.4 1.6 2.6 2.6 2.6 5a2.6 2.6 0 0 1-5.2 0c0-1.6 1.3-2.6 2.6-5z" fill="#ffd43b"/><rect x="12.8" y="35.2" width="14.4" height="8" rx="4" fill="#fff" stroke="#a87a00" stroke-width="1.2"/><text x="20" y="41.4" text-anchor="middle" font-size="6.6" font-weight="800" font-family="Archivo,Inter,sans-serif" fill="#e8590c">30</text>',kal:'<path d="M12 1h7l-3 13zM21 1h7l-5 13z" fill="#0f4c86"/><path d="M14.5 1h3l-2 9zM23 1h3l-2.5 9z" fill="#1971c2" opacity=".8"/><circle cx="20" cy="24.5" r="15" fill="#f2b200"/><circle cx="20" cy="24.5" r="15" fill="none" stroke="#a87a00" stroke-width="1"/><circle cx="20" cy="24.5" r="11.6" fill="#1971c2"/><circle cx="20" cy="24.5" r="11.6" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1"/><path d="M20 14.5l7.5 3v5.6c0 4.8-3.2 8-7.5 9.6-4.3-1.6-7.5-4.8-7.5-9.6v-5.6z" fill="#fff"/><path d="M16.6 24l2.4 2.4 4.6-5" fill="none" stroke="#1971c2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>',f50:'<path d="M12 1h7l-3 13zM21 1h7l-5 13z" fill="#1b5e29"/><path d="M14.5 1h3l-2 9zM23 1h3l-2.5 9z" fill="#2b8a3e" opacity=".8"/><circle cx="20" cy="24.5" r="15" fill="#c77b30"/><circle cx="20" cy="24.5" r="15" fill="none" stroke="#8a5220" stroke-width="1"/><circle cx="20" cy="24.5" r="11.6" fill="#2b8a3e"/><circle cx="20" cy="24.5" r="11.6" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1"/><path d="M11.5 18.2c3.2-1.2 6.2-.8 8.1.9v12.3c-1.9-1.5-4.9-1.9-8.1-.8zM28.5 18.2c-3.2-1.2-6.2-.8-8.1.9v12.3c1.9-1.5 4.9-1.9 8.1-.8z" fill="#fff"/><rect x="12.8" y="35.2" width="14.4" height="8" rx="4" fill="#fff" stroke="#8a5220" stroke-width="1.2"/><text x="20" y="41.4" text-anchor="middle" font-size="6.6" font-weight="800" font-family="Archivo,Inter,sans-serif" fill="#2b8a3e">50</text>',f200:'<path d="M12 1h7l-3 13zM21 1h7l-5 13z" fill="#1b5e29"/><path d="M14.5 1h3l-2 9zM23 1h3l-2.5 9z" fill="#2b8a3e" opacity=".8"/><circle cx="20" cy="24.5" r="15" fill="#aab4be"/><circle cx="20" cy="24.5" r="15" fill="none" stroke="#6f7a85" stroke-width="1"/><circle cx="20" cy="24.5" r="11.6" fill="#2b8a3e"/><circle cx="20" cy="24.5" r="11.6" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1"/><path d="M11.5 18.2c3.2-1.2 6.2-.8 8.1.9v12.3c-1.9-1.5-4.9-1.9-8.1-.8zM28.5 18.2c-3.2-1.2-6.2-.8-8.1.9v12.3c1.9-1.5 4.9-1.9 8.1-.8z" fill="#fff"/><rect x="10.7" y="35.2" width="18.6" height="8" rx="4" fill="#fff" stroke="#6f7a85" stroke-width="1.2"/><text x="20" y="41.4" text-anchor="middle" font-size="6.6" font-weight="800" font-family="Archivo,Inter,sans-serif" fill="#2b8a3e">200</text>',f500:'<path d="M12 1h7l-3 13zM21 1h7l-5 13z" fill="#1b5e29"/><path d="M14.5 1h3l-2 9zM23 1h3l-2.5 9z" fill="#2b8a3e" opacity=".8"/><circle cx="20" cy="24.5" r="15" fill="#f2b200"/><circle cx="20" cy="24.5" r="15" fill="none" stroke="#a87a00" stroke-width="1"/><circle cx="20" cy="24.5" r="11.6" fill="#2b8a3e"/><circle cx="20" cy="24.5" r="11.6" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1"/><path d="M11.5 18.2c3.2-1.2 6.2-.8 8.1.9v12.3c-1.9-1.5-4.9-1.9-8.1-.8zM28.5 18.2c-3.2-1.2-6.2-.8-8.1.9v12.3c1.9-1.5 4.9-1.9 8.1-.8z" fill="#fff"/><rect x="10.7" y="35.2" width="18.6" height="8" rx="4" fill="#fff" stroke="#a87a00" stroke-width="1.2"/><text x="20" y="41.4" text-anchor="middle" font-size="6.6" font-weight="800" font-family="Archivo,Inter,sans-serif" fill="#2b8a3e">500</text>',l3:'<path d="M12 1h7l-3 13zM21 1h7l-5 13z" fill="#45289c"/><path d="M14.5 1h3l-2 9zM23 1h3l-2.5 9z" fill="#6741d9" opacity=".8"/><circle cx="20" cy="24.5" r="15" fill="#c77b30"/><circle cx="20" cy="24.5" r="15" fill="none" stroke="#8a5220" stroke-width="1"/><circle cx="20" cy="24.5" r="11.6" fill="#6741d9"/><circle cx="20" cy="24.5" r="11.6" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1"/><path d="M10.5 31.5l6.3-9.2 3 4.1 3.6-6.6 6.1 11.7z" fill="#fff"/><path d="M23.4 20.2v-6.2" stroke="#fff" stroke-width="1.5"/><path d="M23.4 14l4.4 1.6-4.4 1.6z" fill="#ffd43b"/><rect x="14.9" y="35.2" width="10.2" height="8" rx="4" fill="#fff" stroke="#8a5220" stroke-width="1.2"/><text x="20" y="41.4" text-anchor="middle" font-size="6.6" font-weight="800" font-family="Archivo,Inter,sans-serif" fill="#6741d9">3</text>',l5:'<path d="M12 1h7l-3 13zM21 1h7l-5 13z" fill="#45289c"/><path d="M14.5 1h3l-2 9zM23 1h3l-2.5 9z" fill="#6741d9" opacity=".8"/><circle cx="20" cy="24.5" r="15" fill="#aab4be"/><circle cx="20" cy="24.5" r="15" fill="none" stroke="#6f7a85" stroke-width="1"/><circle cx="20" cy="24.5" r="11.6" fill="#6741d9"/><circle cx="20" cy="24.5" r="11.6" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1"/><path d="M10.5 31.5l6.3-9.2 3 4.1 3.6-6.6 6.1 11.7z" fill="#fff"/><path d="M23.4 20.2v-6.2" stroke="#fff" stroke-width="1.5"/><path d="M23.4 14l4.4 1.6-4.4 1.6z" fill="#ffd43b"/><rect x="14.9" y="35.2" width="10.2" height="8" rx="4" fill="#fff" stroke="#6f7a85" stroke-width="1.2"/><text x="20" y="41.4" text-anchor="middle" font-size="6.6" font-weight="800" font-family="Archivo,Inter,sans-serif" fill="#6741d9">5</text>',l10:'<path d="M12 1h7l-3 13zM21 1h7l-5 13z" fill="#45289c"/><path d="M14.5 1h3l-2 9zM23 1h3l-2.5 9z" fill="#6741d9" opacity=".8"/><circle cx="20" cy="24.5" r="15" fill="#f2b200"/><circle cx="20" cy="24.5" r="15" fill="none" stroke="#a87a00" stroke-width="1"/><circle cx="20" cy="24.5" r="11.6" fill="#6741d9"/><circle cx="20" cy="24.5" r="11.6" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1"/><path d="M12 29.5l-1.2-10.2 5.3 4.3 3.9-7.6 3.9 7.6 5.3-4.3-1.2 10.2z" fill="#fff"/><rect x="12" y="30.6" width="16" height="2.4" rx="1" fill="#fff"/><circle cx="20" cy="25.6" r="1.6" fill="#ffd43b"/><rect x="12.8" y="35.2" width="14.4" height="8" rx="4" fill="#fff" stroke="#a87a00" stroke-width="1.2"/><text x="20" y="41.4" text-anchor="middle" font-size="6.6" font-weight="800" font-family="Archivo,Inter,sans-serif" fill="#6741d9">10</text>'};
+const medal=id=>`<svg viewBox="0 0 40 44" aria-hidden="true">${MED[id]||''}</svg>`;
+/* ---------- Rozet kutlaması ---------- */
+const CONF=['#cf2419','#f6b800','#2b8a3e','#1971c2','#c2185b','#6741d9','#e8590c'];
+function bwShow(){const i=S.bq&&S.bq[0];const box=$('bwin');if(i===undefined){box.hidden=true;box.innerHTML='';return}
+  const t=T(),[bt,bd]=t.badges[i],id=BADGES[i][0],red=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  const cf=red?'':Array.from({length:44},(_,k)=>`<i style="--x:${(Math.random()*100).toFixed(1)}%;--d:${(Math.random()*.9).toFixed(2)}s;--r:${Math.round(Math.random()*720-360)}deg;--s:${(.7+Math.random()*.8).toFixed(2)};background:${CONF[k%CONF.length]};${k%3?'':'border-radius:50%;'}"></i>`).join('');
+  box.innerHTML=`<div class="conf" aria-hidden="true">${cf}</div><div class="bw"><div class="bmed"><div class="rays" aria-hidden="true"></div>${medal(id)}</div>
+   <p class="kick">${esc(t.bwNew)}</p><h2 id="bwT">${esc(bt)}</h2><p class="bwd">${esc(bd)}</p><p class="bwc">${esc(t.bwCount(P.badges.indexOf(id)+1,BADGES.length))}</p>
+   <div class="bwb"><div class="av">${brezi('cheer')}</div><button class="go" data-act="bwok" id="bwok">${esc(t.bwOk)}</button></div></div>`;
+  box.hidden=false;try{if(navigator.vibrate)navigator.vibrate([40,60,120])}catch(e){}setTimeout(()=>{const b=$('bwok');if(b)b.focus()},80)}
+function bwNext(){if(S.bq)S.bq.shift();bwShow()}
+
 
 /* ---------- Paylaşma ---------- */
 const shareText=()=>T().shareText(RN(rank()),P.xp,P.streak,KN.length);
@@ -1069,7 +1110,7 @@ function rYol(){
   <div class="st"><small>${t.stKnown}</small><b>${KN.length}</b><div class="sub">${t.ofVerbs(V.length)} · ${t.badgesN(P.badges.length)}</div></div>`;
   $('path').innerHTML=LEVELS.slice(0,MAXL()).map((rs,i)=>{const n=i+1,lk=n>u,vs=V.filter(v=>LV[v.root]===n),k=vs.filter(isK).length,cl=lk?'lk':n===u?'cur':'op';
     return`<li class="${cl}"><span class="dot">${lk?LOCK:n}</span><button data-act="lvl" data-v="${n}"><h3>${t.level} ${n} · ${esc(RN(i))}<span>${lk?t.opensAt(XPN[i]):t.learnedN(k,vs.length)}</span></h3><p lang="de">${rs.join(', ')}</p>${lk?'':`<div class="bar"><u style="width:${k/vs.length*100}%"></u></div>`}</button></li>`}).join('');
-  $('badges').innerHTML=BADGES.map(([id],i)=>{const on=P.badges.includes(id),[bt,bd]=t.badges[i];return`<div class="bd ${on?'':'no'}">${medal(on,i+1)}<div><b>${esc(bt)}</b><span>${esc(bd)}</span></div></div>`}).join('');
+  $('badges').innerHTML=BADGES.map(([id],i)=>{const on=P.badges.includes(id),[bt,bd]=t.badges[i];return`<div class="bd ${on?'':'no'}">${medal(id)}<div><b>${esc(bt)}</b><span>${esc(bd)}</span></div></div>`}).join('');
   $('log').innerHTML=P.log.length?P.log.slice(0,8).map(l=>`<li><time>${trD(l.d)}</time>${esc(logText(l))}</li>`).join(''):`<li class="empty">${t.noLog}</li>`;
   rShare();
 }
@@ -1091,11 +1132,11 @@ function rTour(){const box=$('tour'),T0=S.tour,on=!!T0&&!S.chooseGoal&&!!P.goalI
   document.querySelectorAll('.tourhl').forEach(e=>e.classList.remove('tourhl'));
   if(!on){box.hidden=true;box.innerHTML='';return}
   const t=T(),tt=t.tour,x=T0.st[T0.i],o=tourArgs(),f=y=>typeof y==='function'?y(o):y,[h,p]=tt[T0.k][x.t],last=T0.i===T0.st.length-1;
-  const endB=x.end==='cards'?`<button class="go" data-act="tend" data-v="cards">${esc(tt.cardsGo)}</button>`:x.end==='topic'&&nextIdx()>=0&&TX(GL().id,nextIdx())?`<button class="go" data-act="tend" data-v="topic">${esc(tt.topicGo)}</button>`:'';
+  const endB=x.end==='cards'?`<button class="go" data-act="trEnd" data-v="cards">${esc(tt.cardsGo)}</button>`:x.end==='topic'&&nextIdx()>=0&&TX(GL().id,nextIdx())?`<button class="go" data-act="trEnd" data-v="topic">${esc(tt.topicGo)}</button>`:'';
   box.innerHTML=`<div class="av">${brezi(x.m)}</div><div><div class="who">${esc(t.who)}</div><h3 id="tourH">${esc(f(h))}</h3><p>${esc(f(p))}</p>
    <div class="tn"><span class="dots" aria-label="${T0.i+1}/${T0.st.length}">${T0.st.map((_,j)=>`<i class="${j===T0.i?'on':''}"></i>`).join('')}</span>
-   ${last?'':`<button class="sk" data-act="tskip">${esc(tt.skip)}</button>`}${T0.i>0?`<button data-act="tback">${esc(tt.back)}</button>`:''}
-   ${last?endB+`<button class="${endB?'':'go'}" data-act="tend">${esc(tt.end)}</button>`:`<button class="go" data-act="tnext" id="tourN">${esc(tt.next)}</button>`}</div></div>`;
+   ${last?'':`<button class="sk" data-act="trSkip">${esc(tt.skip)}</button>`}${T0.i>0?`<button data-act="trBack">${esc(tt.back)}</button>`:''}
+   ${last?endB+`<button class="${endB?'':'go'}" data-act="trEnd">${esc(tt.end)}</button>`:`<button class="go" data-act="trNext" id="tourN">${esc(tt.next)}</button>`}</div></div>`;
   box.hidden=false;
   if(S.view!==x.v)return;
   const el=x.el&&document.querySelector('#v-'+x.v+' '+x.el);
@@ -1345,11 +1386,12 @@ document.addEventListener('click',e=>{
   else if(a==='shareClose'){S.share=false;rShare()}
   else if(a==='shareDo')doShare();
   else if(a==='shareCopy')copyText();
-  else if(a==='tnext')tourGo(S.tour.i+1);
-  else if(a==='tback')tourGo(S.tour.i-1);
-  else if(a==='tskip')tourEnd();
-  else if(a==='tend'){tourEnd();if(v==='cards'){S.root='all';S.deck=null;goView('kartlar')}else if(v==='topic'){S.topic=nextIdx();S.tq=null;goView('konu')}}
-  else if(a==='tour')tourStart();
+  else if(a==='bwok')bwNext();
+  else if(a==='trNext')tourGo(S.tour.i+1);
+  else if(a==='trBack')tourGo(S.tour.i-1);
+  else if(a==='trSkip')tourEnd();
+  else if(a==='trEnd'){tourEnd();if(v==='cards'){S.root='all';S.deck=null;goView('kartlar')}else if(v==='topic'){S.topic=nextIdx();S.tq=null;goView('konu')}}
+  else if(a==='trStart')tourStart();
   else if(a==='topic'){S.topic=+v;S.tq=null;if(S.view==='konu')render();else goView('konu')}
   else if(a==='tstart')tStart();
   else if(a==='vtopic'){const[k,id]=v.split(':');S.vk={kind:k,id};S.vq=null;if(S.view==='kelime')render();else goView('kelime');scrollTo(0,0)}
@@ -1377,6 +1419,7 @@ window.onDataUpdated=v=>{const t=T();if($('updN'))$('updN').textContent=v?t.updN
 window.onUpdateFailed=()=>{if($('updN'))$('updN').textContent=T().updFail};
 $('remon').addEventListener('change',remSave);$('remt').addEventListener('change',remSave);
 document.addEventListener('keydown',e=>{
+  if(!$('bwin').hidden&&(e.key==='Escape'||e.key==='Enter')){e.preventDefault();bwNext();return}
   if(S.tour&&e.key==='Escape'){tourEnd();return}
   if(e.target.matches('input,textarea')||e.metaKey||e.ctrlKey||e.altKey)return;
   if(S.view==='kartlar'&&S.deck&&S.card<S.deck.length){
