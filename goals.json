@@ -605,20 +605,20 @@
    "url": "https://telc.net/en/language-examinations/certificate-exams/german/telc-german-c1",
    "parts": [
     [
-     "Leseverstehen",
-     ""
+     "Leseverstehen + Sprachbausteine",
+     "90 min"
     ],
     [
      "Hörverstehen",
-     ""
+     "~40 min"
     ],
     [
      "Schriftlicher Ausdruck",
-     ""
+     "70 min"
     ],
     [
-     "Mündlicher Ausdruck",
-     ""
+     "Mündlicher Ausdruck (Paar, 20 min Vorbereitung)",
+     "~16 min"
     ]
    ],
    "pass": null,
@@ -640,20 +640,20 @@
      "name": "telc Deutsch C1",
      "parts": [
       [
-       "Leseverstehen",
-       ""
+       "Leseverstehen + Sprachbausteine",
+       "90 min"
       ],
       [
        "Hörverstehen",
-       ""
+       "~40 min"
       ],
       [
        "Schriftlicher Ausdruck",
-       ""
+       "70 min"
       ],
       [
-       "Mündlicher Ausdruck",
-       ""
+       "Mündlicher Ausdruck (Paar, 20 min Vorbereitung)",
+       "~16 min"
       ]
      ],
      "pass": null,
@@ -681,7 +681,7 @@
        "20 min"
       ]
      ],
-     "pass": null,
+     "pass": "mod60",
      "url": "https://www.goethe.de/pruefungen",
      "note": "modular"
     },
@@ -719,23 +719,28 @@
    "url": "https://telc.net/en/language-examinations/certificate-exams/german/telc-german-c2",
    "parts": [
     [
-     "Leseverstehen: Textlogik, Detail, implizites Verstehen",
-     ""
+     "Leseverstehen",
+     "80 min"
     ],
     [
-     "Hörverstehen",
-     ""
+     "Hörverstehen und Schreiben",
+     "60 min"
     ],
     [
      "Schriftlicher Ausdruck",
-     ""
+     "90 min"
     ],
     [
-     "Mündlicher Ausdruck",
-     ""
+     "Mündlicher Ausdruck (Einzel, 20 min Vorbereitung)",
+     "~15 min"
     ]
    ],
-   "pass": null,
+   "pass": [
+    72,
+    120,
+    24,
+    40
+   ],
    "grammar": [
     "Stilebenen und Register",
     "Idiomatische Wendungen und Redensarten",
@@ -752,23 +757,28 @@
      "name": "telc Deutsch C2",
      "parts": [
       [
-       "Leseverstehen: Textlogik, Detail, implizites Verstehen",
-       ""
+       "Leseverstehen",
+       "80 min"
       ],
       [
-       "Hörverstehen",
-       ""
+       "Hörverstehen und Schreiben",
+       "60 min"
       ],
       [
        "Schriftlicher Ausdruck",
-       ""
+       "90 min"
       ],
       [
-       "Mündlicher Ausdruck",
-       ""
+       "Mündlicher Ausdruck (Einzel, 20 min Vorbereitung)",
+       "~15 min"
       ]
      ],
-     "pass": null,
+     "pass": [
+      72,
+      120,
+      24,
+      40
+     ],
      "url": "https://telc.net/en/language-examinations/certificate-exams/german/telc-german-c2",
      "note": null
     },
@@ -793,7 +803,7 @@
        "~15 min"
       ]
      ],
-     "pass": null,
+     "pass": "mod60",
      "url": "https://www.goethe.de/pruefungen",
      "note": "modular"
     },
