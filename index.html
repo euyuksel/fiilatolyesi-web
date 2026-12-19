@@ -439,8 +439,8 @@ h1,h2,h3{font-weight:var(--hw)}
 /* ---------- Modern stil ---------- */
 .ni{display:none}
 .dt{position:relative;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:var(--rb);background:var(--bg);color:var(--ink);font-size:16px;cursor:pointer}
-.dt svg{width:18px;height:18px;flex:none;color:var(--mut)}
-.dt input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;border:0;padding:0}
+input.dt{font:inherit;font-size:16px;font-family:var(--bf);min-width:170px}
+input.dt::-webkit-calendar-picker-indicator{cursor:pointer;opacity:.75}
 .exd>summary{display:none}
 .bar u{transition:width .55s cubic-bezier(.3,1.3,.5,1)}
 @media(hover:none) and (pointer:coarse){.kh{display:none}}
@@ -1328,7 +1328,7 @@ function rGoal(){
   const E=EX(g),pt=E&&(Array.isArray(E.pass)?t.pass(...E.pass):E.pass?(tx('pass_'+E.pass)||t.passNone):t.passNone),nt=E&&E.note?tx('n_'+E.note):'';
   b.innerHTML=`<div class="gcard"><div><h3>${esc(t.exH(exLabel(g)))}</h3>
    ${n!==null?`<div class="cd">${esc(t.daysLeft(n))}</div>`:`<p class="note" style="margin:0">${esc(t.noDate)}</p>`}
-   <div class="row" style="display:flex;gap:10px;align-items:center;margin-top:10px;flex-wrap:wrap"><span id="exdl">${esc(t.exDate)}</span><label class="dt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span>${esc(P.exDate?fmtD(P.exDate):t.dtPick)}</span><input type="date" id="exd" aria-labelledby="exdl" value="${esc(P.exDate)}"></label></div>
+   <div class="row" style="display:flex;gap:10px;align-items:center;margin-top:10px;flex-wrap:wrap"><span id="exdl">${esc(t.exDate)}</span><input type="date" class="dt" id="exd" aria-labelledby="exdl" value="${esc(P.exDate)}" min="2000-01-01" max="2099-12-31">${P.exDate?`<span class="note" style="margin:0">${esc(fmtD(P.exDate))}</span>`:''}</div>
    ${E?`<details class="exd" ${isMod()?'':'open'}><summary>${esc(t.exDet)}</summary><h4>${esc(t.partsH)}</h4><ul class="parts">${E.parts.map(([a,m])=>`<li><b lang="de" dir="ltr">${esc(a)}</b><span dir="ltr">${esc(m)}</span></li>`).join('')}</ul>
    <h4>${esc(t.passH)}</h4><p style="margin:0;font-size:15px">${esc(pt)}</p>${nt?`<p class="note">${esc(nt)}</p>`:''}</details>
    <p style="margin:10px 0 0;font-size:15px"><a href="${esc(E.url)}" target="_blank" rel="noopener">${esc(t.official)}</a> · ${esc(t.verbCap(g.maxLvl))}</p>`
@@ -1750,7 +1750,7 @@ $('xq').addEventListener('input',e=>{S.xq=e.target.value;render()});
 $('rq').addEventListener('input',e=>{S.rq=e.target.value;rTop()});
 const remSave=()=>{const[h,m]=($('remt').value||'19:00').split(':').map(Number);P.rem={on:$('remon').checked,h:h|0,m:m|0};saveP();aCall('setReminder',P.rem.on,P.rem.h,P.rem.m);rSet()};
 document.addEventListener('change',e=>{const el=e.target;
-  if(el.id==='exd'){P.exDate=el.value||'';saveP();S.msg=null;rYol()}
+  if(el.id==='exd'){const v=el.value||'';if(v&&+v.slice(0,4)<2000)return;if(v===P.exDate)return;P.exDate=v;saveP();S.msg=null;rYol()}
   else if(el.dataset&&el.dataset.gram!==undefined){const g=GL().id,i=+el.dataset.gram,a=P.gram[g]||[];P.gram[g]=el.checked?[...new Set([...a,i])]:a.filter(x=>x!==i);saveP();rGoal()}});
 window.onDataUpdated=v=>{const t=T();if($('updN'))$('updN').textContent=v?t.updNew(v):t.updNone;if(v)coach('cheer',t.updNew(v),[[t.reloadNow,'reload']])};
 window.onUpdateFailed=()=>{if($('updN'))$('updN').textContent=T().updFail};
