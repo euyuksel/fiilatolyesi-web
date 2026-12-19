@@ -41,6 +41,100 @@
     "Imperativ",
     "Präpositionen der Zeit: am, um, im",
     "Perfekt (Grundlagen)"
+   ],
+   "exams": [
+    {
+     "id": "telc",
+     "name": "telc Deutsch A1 · Start Deutsch 1",
+     "parts": [
+      [
+       "Hören",
+       "~20 min"
+      ],
+      [
+       "Lesen",
+       "25 min"
+      ],
+      [
+       "Schreiben",
+       "20 min"
+      ],
+      [
+       "Sprechen",
+       "~15 min"
+      ]
+     ],
+     "pass": null,
+     "url": "https://www.telc.net",
+     "note": null
+    },
+    {
+     "id": "goethe",
+     "name": "Goethe-Zertifikat A1: Start Deutsch 1",
+     "parts": [
+      [
+       "Lesen",
+       "25 min"
+      ],
+      [
+       "Hören",
+       "~20 min"
+      ],
+      [
+       "Schreiben",
+       "20 min"
+      ],
+      [
+       "Sprechen (Gruppe)",
+       "~15 min"
+      ]
+     ],
+     "pass": "g60",
+     "url": "https://www.goethe.de/pruefungen",
+     "note": "sd1"
+    },
+    {
+     "id": "osd",
+     "name": "ÖSD Zertifikat A1",
+     "parts": [
+      [
+       "Lesen",
+       "25 min"
+      ],
+      [
+       "Hören",
+       "~10 min"
+      ],
+      [
+       "Schreiben",
+       "20 min"
+      ],
+      [
+       "Sprechen",
+       "~10 min"
+      ]
+     ],
+     "pass": null,
+     "url": "https://www.osd.at",
+     "note": "osd2"
+    },
+    {
+     "id": "oif",
+     "name": "ÖIF A1 – Fit für Österreich",
+     "parts": [
+      [
+       "Schriftlich: Sprachbausteine, Hören, Lesen, Schreiben",
+       "70 min"
+      ],
+      [
+       "Sprechen (Gruppe)",
+       "~20 min"
+      ]
+     ],
+     "pass": null,
+     "url": "https://www.integrationsfonds.at/sprache/pruefungen/pruefungsformate-des-oeif",
+     "note": "oifA1"
+    }
    ]
   },
   {
@@ -76,6 +170,121 @@
     "Konjunktiv II: würde, könnte, hätte gern",
     "Personalpronomen im Dativ",
     "Indirekte Fragen mit ob und W-Wort"
+   ],
+   "exams": [
+    {
+     "id": "telc",
+     "name": "telc Deutsch A2 · Start Deutsch 2",
+     "parts": [
+      [
+       "Hören",
+       "~20 min"
+      ],
+      [
+       "Lesen und Schreiben",
+       "50 min"
+      ],
+      [
+       "Sprechen",
+       "~15 min"
+      ]
+     ],
+     "pass": null,
+     "url": "https://www.telc.net",
+     "note": null
+    },
+    {
+     "id": "goethe",
+     "name": "Goethe-Zertifikat A2",
+     "parts": [
+      [
+       "Lesen",
+       "30 min"
+      ],
+      [
+       "Hören",
+       "30 min"
+      ],
+      [
+       "Schreiben",
+       "30 min"
+      ],
+      [
+       "Sprechen (Paar)",
+       "15 min"
+      ]
+     ],
+     "pass": "g60ws",
+     "url": "https://www.goethe.de/pruefungen",
+     "note": null
+    },
+    {
+     "id": "osd",
+     "name": "ÖSD Zertifikat A2",
+     "parts": [
+      [
+       "Lesen",
+       "30 min"
+      ],
+      [
+       "Hören",
+       "~15 min"
+      ],
+      [
+       "Schreiben",
+       "30 min"
+      ],
+      [
+       "Sprechen (Paar/Einzel)",
+       "~10 min"
+      ]
+     ],
+     "pass": null,
+     "url": "https://www.osd.at",
+     "note": "osd2"
+    },
+    {
+     "id": "dtz",
+     "name": "Deutsch-Test für Zuwanderer (DTZ, A2–B1)",
+     "parts": [
+      [
+       "Hören",
+       "25 min"
+      ],
+      [
+       "Lesen",
+       "45 min"
+      ],
+      [
+       "Schreiben",
+       "30 min"
+      ],
+      [
+       "Sprechen (Paar)",
+       "~15 min"
+      ]
+     ],
+     "pass": "dtz",
+     "url": "https://www.bamf.de",
+     "note": "dtz"
+    },
+    {
+     "id": "oif",
+     "name": "ÖIF A2 Integrationsprüfung",
+     "parts": [
+      [
+       "Schriftlich: Lesen, Hören, Schreiben, Werte- und Orientierungswissen",
+       "120 min"
+      ],
+      [
+       "Sprechen",
+       "~10 min"
+      ]
+     ],
+     "pass": null,
+     "url": "https://www.integrationsfonds.at/sprache/pruefungen/pruefungsformate-des-oeif",
+     "note": "oif"
+    }
    ]
   },
   {
@@ -120,6 +329,130 @@
     "Relativsätze (auch mit Präposition und was)",
     "Präpositionaladverbien: wofür, dafür …",
     "je … desto, lassen, irgend-, Partizip als Adjektiv"
+   ],
+   "exams": [
+    {
+     "id": "telc",
+     "name": "telc Deutsch B1 · Zertifikat Deutsch",
+     "parts": [
+      [
+       "Leseverstehen + Sprachbausteine",
+       "90 min"
+      ],
+      [
+       "Hörverstehen",
+       "~30 min"
+      ],
+      [
+       "Schriftlicher Ausdruck (E-Mail)",
+       "30 min"
+      ],
+      [
+       "Mündliche Prüfung (Paar)",
+       "~15 min"
+      ]
+     ],
+     "pass": [
+      135,
+      225,
+      45,
+      75
+     ],
+     "url": "https://www.telc.net",
+     "note": null
+    },
+    {
+     "id": "goethe",
+     "name": "Goethe-Zertifikat B1",
+     "parts": [
+      [
+       "Lesen",
+       "65 min"
+      ],
+      [
+       "Hören",
+       "40 min"
+      ],
+      [
+       "Schreiben",
+       "60 min"
+      ],
+      [
+       "Sprechen (Paar)",
+       "~15 min"
+      ]
+     ],
+     "pass": "mod60",
+     "url": "https://www.goethe.de/pruefungen",
+     "note": "b1joint"
+    },
+    {
+     "id": "osd",
+     "name": "ÖSD Zertifikat B1",
+     "parts": [
+      [
+       "Lesen",
+       "65 min"
+      ],
+      [
+       "Hören",
+       "40 min"
+      ],
+      [
+       "Schreiben",
+       "60 min"
+      ],
+      [
+       "Sprechen (Paar)",
+       "~15 min"
+      ]
+     ],
+     "pass": null,
+     "url": "https://www.osd.at",
+     "note": "b1joint"
+    },
+    {
+     "id": "dtz",
+     "name": "Deutsch-Test für Zuwanderer (DTZ, A2–B1)",
+     "parts": [
+      [
+       "Hören",
+       "25 min"
+      ],
+      [
+       "Lesen",
+       "45 min"
+      ],
+      [
+       "Schreiben",
+       "30 min"
+      ],
+      [
+       "Sprechen (Paar)",
+       "~15 min"
+      ]
+     ],
+     "pass": "dtz",
+     "url": "https://www.bamf.de",
+     "note": "dtz"
+    },
+    {
+     "id": "oif",
+     "name": "ÖIF B1 Integrationsprüfung",
+     "parts": [
+      [
+       "Schriftlich: Lesen, Hören, Schreiben, Werte- und Orientierungswissen",
+       "140 min"
+      ],
+      [
+       "Sprechen (Paar)",
+       "~16 min"
+      ]
+     ],
+     "pass": null,
+     "url": "https://www.integrationsfonds.at/sprache/pruefungen/pruefungsformate-des-oeif",
+     "note": "oif"
+    }
    ]
   },
   {
@@ -164,6 +497,105 @@
     "Futur II",
     "Relativsätze mit wer, was, wo(r)-",
     "Verben, Nomen und Adjektive mit festen Präpositionen"
+   ],
+   "exams": [
+    {
+     "id": "telc",
+     "name": "telc Deutsch B2",
+     "parts": [
+      [
+       "Leseverstehen + Sprachbausteine",
+       "90 min"
+      ],
+      [
+       "Hörverstehen",
+       "~20 min"
+      ],
+      [
+       "Schriftlicher Ausdruck (halbformelle E-Mail)",
+       "30 min"
+      ],
+      [
+       "Mündlicher Ausdruck: Präsentation, Diskussion, Problemlösung",
+       "~15 min"
+      ]
+     ],
+     "pass": [
+      135,
+      225,
+      45,
+      75
+     ],
+     "url": "https://www.telc.net",
+     "note": null
+    },
+    {
+     "id": "goethe",
+     "name": "Goethe-Zertifikat B2",
+     "parts": [
+      [
+       "Lesen",
+       "65 min"
+      ],
+      [
+       "Hören",
+       "~40 min"
+      ],
+      [
+       "Schreiben",
+       "75 min"
+      ],
+      [
+       "Sprechen (Paar)",
+       "15 min"
+      ]
+     ],
+     "pass": "mod60",
+     "url": "https://www.goethe.de/pruefungen",
+     "note": "modular"
+    },
+    {
+     "id": "osd",
+     "name": "ÖSD Zertifikat B2",
+     "parts": [
+      [
+       "Lesen",
+       "90 min"
+      ],
+      [
+       "Hören",
+       "~30 min"
+      ],
+      [
+       "Schreiben",
+       "90 min"
+      ],
+      [
+       "Sprechen",
+       "15–25 min"
+      ]
+     ],
+     "pass": null,
+     "url": "https://www.osd.at",
+     "note": "osd2"
+    },
+    {
+     "id": "oif",
+     "name": "ÖIF B2 Integrationsprüfung",
+     "parts": [
+      [
+       "Schriftlich: Lesen, Hören, Schreiben, Werte- und Orientierungswissen",
+       "195 min"
+      ],
+      [
+       "Sprechen (Paar)",
+       "~15 min"
+      ]
+     ],
+     "pass": null,
+     "url": "https://www.integrationsfonds.at/sprache/pruefungen/pruefungsformate-des-oeif",
+     "note": "oif"
+    }
    ]
   },
   {
@@ -201,6 +633,83 @@
     "Textkohärenz: Verweiswörter und Satzverknüpfung",
     "Feste Wendungen und Kollokationen",
     "Indirekte Rede in Berichten"
+   ],
+   "exams": [
+    {
+     "id": "telc",
+     "name": "telc Deutsch C1",
+     "parts": [
+      [
+       "Leseverstehen",
+       ""
+      ],
+      [
+       "Hörverstehen",
+       ""
+      ],
+      [
+       "Schriftlicher Ausdruck",
+       ""
+      ],
+      [
+       "Mündlicher Ausdruck",
+       ""
+      ]
+     ],
+     "pass": null,
+     "url": "https://telc.net/en/language-examinations/certificate-exams/german/telc-german-c1",
+     "note": null
+    },
+    {
+     "id": "goethe",
+     "name": "Goethe-Zertifikat C1",
+     "parts": [
+      [
+       "Lesen",
+       "65 min"
+      ],
+      [
+       "Hören",
+       "~40 min"
+      ],
+      [
+       "Schreiben",
+       "75 min"
+      ],
+      [
+       "Sprechen (Paar)",
+       "20 min"
+      ]
+     ],
+     "pass": null,
+     "url": "https://www.goethe.de/pruefungen",
+     "note": "modular"
+    },
+    {
+     "id": "osd",
+     "name": "ÖSD Zertifikat C1",
+     "parts": [
+      [
+       "Lesen",
+       "90 min"
+      ],
+      [
+       "Hören",
+       "~40 min"
+      ],
+      [
+       "Schreiben",
+       "90 min"
+      ],
+      [
+       "Sprechen (Einzel)",
+       "15–20 min"
+      ]
+     ],
+     "pass": null,
+     "url": "https://www.osd.at",
+     "note": "osd2"
+    }
    ]
   },
   {
@@ -236,6 +745,83 @@
     "Nuancen der Redewiedergabe",
     "Wortbildung: Präfixe, Suffixe, Komposita",
     "Feinheiten der Satzstellung: Ausklammerung, Topikalisierung"
+   ],
+   "exams": [
+    {
+     "id": "telc",
+     "name": "telc Deutsch C2",
+     "parts": [
+      [
+       "Leseverstehen: Textlogik, Detail, implizites Verstehen",
+       ""
+      ],
+      [
+       "Hörverstehen",
+       ""
+      ],
+      [
+       "Schriftlicher Ausdruck",
+       ""
+      ],
+      [
+       "Mündlicher Ausdruck",
+       ""
+      ]
+     ],
+     "pass": null,
+     "url": "https://telc.net/en/language-examinations/certificate-exams/german/telc-german-c2",
+     "note": null
+    },
+    {
+     "id": "goethe",
+     "name": "Goethe-Zertifikat C2: Großes Deutsches Sprachdiplom",
+     "parts": [
+      [
+       "Lesen",
+       "80 min"
+      ],
+      [
+       "Hören",
+       "~35 min"
+      ],
+      [
+       "Schreiben",
+       "80 min"
+      ],
+      [
+       "Sprechen (Einzel)",
+       "~15 min"
+      ]
+     ],
+     "pass": null,
+     "url": "https://www.goethe.de/pruefungen",
+     "note": "modular"
+    },
+    {
+     "id": "osd",
+     "name": "ÖSD Zertifikat C2",
+     "parts": [
+      [
+       "Lesen",
+       "90 min"
+      ],
+      [
+       "Hören",
+       "~40 min"
+      ],
+      [
+       "Schreiben",
+       "75 min"
+      ],
+      [
+       "Sprechen (Einzel)",
+       "~20 min"
+      ]
+     ],
+     "pass": null,
+     "url": "https://www.osd.at",
+     "note": "modular"
+    }
    ]
   }
  ]
