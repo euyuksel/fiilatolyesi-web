@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600;800&family=Noto+Sans+Arabic:wght@400;600;800&family=Space+Grotesk:wght@500;700&family=IBM+Plex+Sans:wght@400;600&family=Nunito:wght@400;700;800&family=Fredoka:wght@500;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#121110);--ink:light-dark(#161412,#f3efe9);--mut:light-dark(#625c56,#aaa39b);--line:light-dark(#e7e2db,#2e2a26);--card:light-dark(#f6f3ee,#1c1a18);--ok:light-dark(#1d7a46,#4fc184);--bad:light-dark(#c0261c,#ff7a6e);
+:root{--acc:#f6b800;color-scheme:light dark;--bg:light-dark(#fff,#121110);--ink:light-dark(#161412,#f3efe9);--mut:light-dark(#625c56,#aaa39b);--line:light-dark(#e7e2db,#2e2a26);--card:light-dark(#f6f3ee,#1c1a18);--ok:light-dark(#1d7a46,#4fc184);--bad:light-dark(#c0261c,#ff7a6e);
  --rc:18px;--rb:10px;--bw:1px;--hf:Archivo,Inter,"Noto Sans Arabic",sans-serif;--bf:Inter,"Noto Sans Arabic",system-ui,sans-serif;--hw:800;
  --band:#cf2419;--onband:#fff;--navu:#f6b800;--red:light-dark(#cf2419,#e0473c);--onred:#fff;--gold:#f6b800;--sc1:#cf2419;--sc2:#f6b800}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -169,6 +169,13 @@ p.lead{margin:0 0 14px;color:var(--mut)}
 .themes button{display:flex;flex-direction:column;align-items:stretch;gap:8px;padding:10px;text-align:start;font-weight:600;font-size:14px}
 .themes button[aria-pressed=true]{background:var(--bg);color:var(--ink);border-color:var(--red);box-shadow:inset 0 0 0 2px var(--red)}
 .themes svg{width:100%;height:auto;border-radius:6px;display:block;border:1px solid var(--line)}
+[data-style=modern] :is(#flagsH,#teamsH){display:none}
+[data-style=modern] #thT:empty{display:none}
+[data-style=modern] .themes{display:flex;flex-wrap:wrap;gap:14px 6px}
+[data-style=modern] .themes button{width:74px;min-height:0;padding:4px 0;align-items:center;gap:6px;background:none;border:0;box-shadow:none;font-size:12px;font-weight:600;color:var(--mut);text-align:center;line-height:1.2}
+[data-style=modern] .themes svg{width:48px;height:48px;border-radius:50%;border:0;box-shadow:inset 0 0 0 1px var(--line),0 0 0 1px var(--line);transition:box-shadow .15s}
+[data-style=modern] .themes button[aria-pressed=true]{color:var(--ink);background:none;box-shadow:none}
+[data-style=modern] .themes button[aria-pressed=true] svg{box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--red)}
 .langs button{min-width:120px}
 </style>
 <section id="v-ayarlar" hidden>
@@ -457,7 +464,7 @@ html[data-style=modern]{--rc:22px;--rb:14px;--hf:Inter,system-ui,-apple-system,"
 [data-style=modern] .top h1{font-size:20px;line-height:1.2;max-height:30px;overflow:hidden;transition:max-height .25s,opacity .2s,margin .25s}
 html[data-style=modern].sc .top h1{max-height:0;opacity:0;margin:0}
 [data-style=modern] .hs{gap:6px;font-size:13px;flex-wrap:nowrap}
-[data-style=modern] .hs>span{display:inline-flex;align-items:center;gap:4px;background:color-mix(in srgb,var(--onband) 16%,transparent);border-radius:99px;padding:4px 10px 4px 7px;min-width:0}
+[data-style=modern] .hs>span{display:inline-flex;align-items:center;gap:4px;border-radius:99px;padding:4px 10px 4px 7px;min-width:0}
 @media(max-width:420px){[data-style=modern] #hr{display:none}[data-style=modern] .hs>span:nth-child(1){font-size:0;gap:0}[data-style=modern] .hs>span:nth-child(1)>b,[data-style=modern] .hs>span:nth-child(1)::before{font-size:15px}[data-style=modern] .hs>span:nth-child(1)>b::after{content:' XP';font-size:13px;font-weight:600}}
 [data-style=modern] .hs b{font-size:16px}
 [data-style=modern] .hs>span::before{font-size:15px}
@@ -466,6 +473,15 @@ html[data-style=modern].sc .top h1{max-height:0;opacity:0;margin:0}
 [data-style=modern] .hs>span:nth-child(3)::before{content:'🎯'}
 [data-style=modern] :is(#hsl,#htl){display:none}
 [data-style=modern] .flag{display:none}
+[data-style=modern] .top{background:none;color:var(--ink);box-shadow:none;border-bottom:1px solid var(--line)}
+[data-style=modern] .top::before{content:'';position:absolute;inset:0;z-index:-1;background:color-mix(in srgb,var(--bg) 86%,transparent);-webkit-backdrop-filter:saturate(1.6) blur(14px);backdrop-filter:saturate(1.6) blur(14px)}
+[data-style=modern] .top::after{content:'';position:absolute;left:0;right:0;bottom:-1px;height:3px;background:linear-gradient(90deg,var(--sc1) 0 50%,var(--acc) 50% 100%);opacity:.9}
+[data-style=modern] .top h1{color:var(--ink)}
+[data-style=modern] .hs>span{background:var(--card);color:var(--ink)}
+[data-style=modern] .hs>span:nth-child(2){background:color-mix(in srgb,var(--acc) 22%,var(--card))}
+[data-style=modern] .bar u{background:linear-gradient(90deg,var(--red),color-mix(in srgb,var(--red) 40%,var(--acc)))}
+[data-style=modern] nav a{color:var(--mut)}
+[data-style=modern] nav a[aria-current=page]{color:var(--red)}
 [data-style=modern] .ni{display:block;width:48px;height:30px;padding:3px 12px;border-radius:99px;transition:background .2s}
 @media(max-width:899px){
  [data-style=modern] nav{position:fixed;left:0;right:0;bottom:0;z-index:40;margin:0;max-width:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;padding:6px 4px max(6px,env(safe-area-inset-bottom,0px));background:color-mix(in srgb,var(--bg) 84%,transparent);-webkit-backdrop-filter:saturate(1.6) blur(18px);backdrop-filter:saturate(1.6) blur(18px);border-top:1px solid var(--line);overflow:visible}
@@ -481,7 +497,7 @@ html[data-style=modern].sc .top h1{max-height:0;opacity:0;margin:0}
 @media(min-width:900px){
  [data-style=modern] nav a{display:flex;align-items:center;gap:6px;border-bottom:0;border-radius:99px;padding:6px 14px 6px 6px;margin:4px 0}
  [data-style=modern] nav .ni{width:36px;height:28px;padding:3px 8px}
- [data-style=modern] nav a[aria-current=page]{background:color-mix(in srgb,var(--onband) 18%,transparent)}
+ [data-style=modern] nav a[aria-current=page]{background:color-mix(in srgb,var(--red) 13%,transparent)}
 }
 /* B: soru ekranı */
 [data-style=modern] .opts{grid-template-columns:minmax(0,1fr);gap:12px}
@@ -937,19 +953,19 @@ const PEN=50,BONUS=20,MAXPEN=7;
 const LV={};LEVELS.forEach((rs,i)=>rs.forEach(r=>LV[r]=i+1));
 
 /* ---------- Temalar ---------- */
-// b: üst bant, o: bant üstü yazı, u: menü çizgisi, r/rd: ana renk (açık/koyu), on: ana renk üstü yazı (açık/koyu), g: vurgu, s: atkı, f: bayrak şeridi, k: bayrak/ takım
+// a: ikinci vurgu (Modern), b: üst bant, o: bant üstü yazı, u: menü çizgisi, r/rd: ana renk (açık/koyu), on: ana renk üstü yazı (açık/koyu), g: vurgu, s: atkı, f: bayrak şeridi, k: bayrak/ takım
 const TH={
- atolye:{k:'f',b:'#cf2419',o:'#fff',u:'#f6b800',r:'#cf2419',rd:'#e0473c',g:'#f6b800',s:['#cf2419','#f6b800'],f:null},
- de:{k:'f',b:'#1f1f1f',o:'#fff',u:'#FFCE00',r:'#DD0000',rd:'#ff4d4d',g:'#FFCE00',s:['#1f1f1f','#FFCE00'],f:['#000000','#DD0000','#FFCE00']},
- tr:{k:'f',b:'#E30A17',o:'#fff',u:'#fff',r:'#E30A17',rd:'#ff4b55',g:'#ffb3b8',s:['#E30A17','#ffffff'],f:['#E30A17','#E30A17','#E30A17'],em:'tr'},
- ua:{k:'f',b:'#0057B7',o:'#fff',u:'#FFD700',r:'#0057B7',rd:'#5b9cf0',g:'#FFD700',s:['#0057B7','#FFD700'],f:['#0057B7','#FFD700']},
- at:{k:'f',b:'#C8102E',o:'#fff',u:'#fff',r:'#C8102E',rd:'#ff5a6e',g:'#f3a6b0',s:['#C8102E','#ffffff'],f:['#C8102E','#ffffff','#C8102E']},
- ch:{k:'f',b:'#DA291C',o:'#fff',u:'#fff',r:'#DA291C',rd:'#ff5a4e',g:'#ffb0aa',s:['#DA291C','#ffffff'],f:['#DA291C','#DA291C','#DA291C'],em:'ch'},
- sk:{k:'t',b:'#A90432',o:'#fff',u:'#FDB912',r:'#A90432',rd:'#ff5577',g:'#FDB912',s:['#A90432','#FDB912']},
- sl:{k:'t',b:'#002D72',o:'#fff',u:'#FFED00',r:'#002D72',rd:'#6f9be0',g:'#FFED00',s:['#002D72','#FFED00']},
- sb:{k:'t',b:'#111111',o:'#fff',u:'#fff',r:'#111111',rd:'#eeeeee',ond:'#111',g:'#bdbdbd',s:['#111111','#ffffff']},
- bm:{k:'t',b:'#7A1E2E',o:'#fff',u:'#5DADE2',r:'#7A1E2E',rd:'#e0677c',g:'#5DADE2',s:['#7A1E2E','#5DADE2']},
- yb:{k:'t',b:'#00843D',o:'#fff',u:'#fff',r:'#00843D',rd:'#3fbf7a',g:'#9fe3bd',s:['#00843D','#ffffff']}};
+ atolye:{a:'#f6b800',k:'',b:'#cf2419',o:'#fff',u:'#f6b800',r:'#cf2419',rd:'#e0473c',g:'#f6b800',s:['#cf2419','#f6b800'],f:null},
+ de:{a:'#FFCE00',k:'',b:'#1f1f1f',o:'#fff',u:'#FFCE00',r:'#DD0000',rd:'#ff4d4d',g:'#FFCE00',s:['#1f1f1f','#FFCE00'],f:['#000000','#DD0000','#FFCE00']},
+ tr:{a:'#ffb020',k:'',b:'#E30A17',o:'#fff',u:'#fff',r:'#E30A17',rd:'#ff4b55',g:'#ffb3b8',s:['#E30A17','#ffffff'],f:['#E30A17','#E30A17','#E30A17'],em:'tr'},
+ ua:{a:'#FFD700',k:'',b:'#0057B7',o:'#fff',u:'#FFD700',r:'#0057B7',rd:'#5b9cf0',g:'#FFD700',s:['#0057B7','#FFD700'],f:['#0057B7','#FFD700']},
+ at:{a:'#ffb020',k:'',b:'#C8102E',o:'#fff',u:'#fff',r:'#C8102E',rd:'#ff5a6e',g:'#f3a6b0',s:['#C8102E','#ffffff'],f:['#C8102E','#ffffff','#C8102E']},
+ ch:{a:'#ffb020',k:'',b:'#DA291C',o:'#fff',u:'#fff',r:'#DA291C',rd:'#ff5a4e',g:'#ffb0aa',s:['#DA291C','#ffffff'],f:['#DA291C','#DA291C','#DA291C'],em:'ch'},
+ sk:{a:'#FDB912',k:'',b:'#A90432',o:'#fff',u:'#FDB912',r:'#A90432',rd:'#ff5577',g:'#FDB912',s:['#A90432','#FDB912']},
+ sl:{a:'#FFED00',k:'',b:'#002D72',o:'#fff',u:'#FFED00',r:'#002D72',rd:'#6f9be0',g:'#FFED00',s:['#002D72','#FFED00']},
+ sb:{a:'#ffc400',k:'',b:'#111111',o:'#fff',u:'#fff',r:'#111111',rd:'#eeeeee',ond:'#111',g:'#bdbdbd',s:['#111111','#ffffff']},
+ bm:{a:'#5DADE2',k:'',b:'#7A1E2E',o:'#fff',u:'#5DADE2',r:'#7A1E2E',rd:'#e0677c',g:'#5DADE2',s:['#7A1E2E','#5DADE2']},
+ yb:{a:'#ffc83d',k:'',b:'#00843D',o:'#fff',u:'#fff',r:'#00843D',rd:'#3fbf7a',g:'#9fe3bd',s:['#00843D','#ffffff']}};
 const NAVI={yolum:'<svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 21V4"/><path d="M6 4h11l-2.5 4L17 12H6"/></svg>',kesfet:'<svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg>',kartlar:'<svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="7" width="12" height="14" rx="2"/><path d="M8 3h10a2 2 0 0 1 2 2v12"/></svg>',alistirma:'<svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9.5"/></svg>',ayarlar:'<svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>'};
 const STY={
  atolye:{rc:'12px',rb:'6px',f:'Archivo,sans-serif',w:800,pv:'background:var(--card);border:0',bt:''},
@@ -958,7 +974,7 @@ const STY={
  kurumsal:{rc:'6px',rb:'4px',f:'"IBM Plex Sans",sans-serif',w:600,pv:'box-shadow:0 1px 3px rgba(0,0,0,.08)',bt:'height:20px'},
  samimi:{rc:'22px',rb:'99px',f:'Nunito,sans-serif',w:800,pv:'border:0;background:color-mix(in srgb,var(--red) 8%,var(--bg))',bt:''},
  oyuncu:{rc:'16px',rb:'12px',f:'Fredoka,sans-serif',w:700,pv:'border:3px solid color-mix(in srgb,var(--ink) 14%,transparent);background:color-mix(in srgb,var(--gold) 16%,var(--bg))',bt:'box-shadow:0 4px 0 color-mix(in srgb,var(--red) 55%,#000);transform:rotate(-3deg)'}};
-const swatch=(id)=>{const t=TH[id];let s='<svg viewBox="0 0 90 60" aria-hidden="true">';
+const swatch=(id)=>{const t=TH[id];let s='<svg viewBox="0 0 90 60" preserveAspectRatio="xMidYMid slice" aria-hidden="true">';
  if(t.k==='t'){s+=`<rect width="90" height="60" fill="${t.s[0]}"/><path d="M0 60 L90 0 L90 60Z" fill="${t.s[1]}"/>`}
  else if(!t.f){s+=`<rect width="90" height="60" fill="${t.b}"/><rect y="44" width="90" height="16" fill="${t.g}"/>`}
  else{const h=60/t.f.length;s+=t.f.map((c,i)=>`<rect y="${i*h}" width="90" height="${h+.5}" fill="${c}"/>`).join('');
@@ -1060,10 +1076,16 @@ function applyTheme(){
   const t=TH[P.theme]||TH.atolye,s=document.documentElement.style;
   s.setProperty('--band',t.b);s.setProperty('--onband',t.o);s.setProperty('--navu',t.u);
   s.setProperty('--red',`light-dark(${t.r},${t.rd})`);s.setProperty('--onred',t.ond?`light-dark(#fff,${t.ond})`:'#fff');
-  s.setProperty('--gold',t.g);s.setProperty('--sc1',t.s[0]);s.setProperty('--sc2',t.s[1]);
+  s.setProperty('--gold',t.g);s.setProperty('--acc',t.a||t.g);s.setProperty('--sc1',t.s[0]);s.setProperty('--sc2',t.s[1]);
   $('flag').innerHTML=t.f?t.f.map(c=>`<i style="background:${c}"></i>`).join(''):'';$('flag').style.height=t.f?'9px':'0';
-  aCall('setThemeColor',t.b);
+  syncBars();
 }
+/* Android durum çubuğu: Modern'de sayfa zemini (koyu/açık simgeyle), diğer stillerde tema bandı */
+function syncBars(){const t=TH[P.theme]||TH.atolye;
+  if(isMod()&&A&&A.setBars){const m=getComputedStyle(document.body).backgroundColor.match(/\d+/g)||[255,255,255],[r,g,b]=m.map(Number);
+    const hex='#'+[r,g,b].map(v=>v.toString(16).padStart(2,'0')).join('');aCall('setBars',hex,(r*299+g*587+b*114)/1000>140)}
+  else aCall('setThemeColor',t.b)}
+try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>syncBars())}catch(e){}
 function applyLang(){
   const d=document.documentElement,t=T();d.lang=P.lang;d.dir=t.dir;document.title=t.title;
   $('ttl').textContent=t.title;
@@ -1415,7 +1437,7 @@ function rSet(){
   $('dataV').textContent=t.dataVer(DATAV||'—');$('updB').textContent=t.checkUpd;$('updB').hidden=!A;if(!A)$('updN').textContent=t.updWeb;
   $('langs').innerHTML=Object.keys(L).map(k=>`<button data-lang="${k}" aria-pressed="${P.lang===k}" lang="${k}" dir="${L[k].dir}">${L[k].name}</button>`).join('');
   $('goals').innerHTML=[30,50,80].map((n,i)=>`<button data-goal="${n}" aria-pressed="${P.goal===n}">${t.goals[i]} · ${n} XP</button>`).join('');
-  const th=k=>Object.keys(TH).filter(id=>TH[id].k===k).map(id=>`<button data-theme="${id}" aria-pressed="${P.theme===id}">${swatch(id)}${esc(t.th[id])}</button>`).join('');
+  const th=k=>Object.keys(TH).filter(id=>isMod()?k==='f':TH[id].k===k).map(id=>`<button data-theme="${id}" aria-pressed="${P.theme===id}">${swatch(id)}${esc(t.th[id])}</button>`).join('');
   $('thF').innerHTML=th('f');$('thT').innerHTML=th('t');
   $('stys').innerHTML=Object.keys(STY).map(id=>{const z=STY[id],[n,d]=t.sty[id];return`<button data-sty="${id}" aria-pressed="${(P.style||'atolye')===id}"><span class="pv" style="border-radius:${z.rc};${z.pv}"><b style="font-family:${z.f};font-weight:${z.w}">Aa</b><i style="border-radius:${z.rb};${z.bt}"></i></span><b>${esc(n)}</b><span>${esc(d)}</span></button>`}).join('');
   $('remon').checked=!!P.rem.on;$('remt').value=String(P.rem.h).padStart(2,'0')+':'+String(P.rem.m).padStart(2,'0');
