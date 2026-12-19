@@ -114,7 +114,12 @@
        "~10 min"
       ]
      ],
-     "pass": null,
+     "pass": [
+      38,
+      75,
+      12,
+      25
+     ],
      "url": "https://www.osd.at",
      "note": "osd2"
     },
@@ -239,7 +244,12 @@
        "~10 min"
       ]
      ],
-     "pass": null,
+     "pass": [
+      35,
+      70,
+      10,
+      20
+     ],
      "url": "https://www.osd.at",
      "note": "osd2"
     },
@@ -281,7 +291,7 @@
        "~10 min"
       ]
      ],
-     "pass": null,
+     "pass": "oifA2",
      "url": "https://www.integrationsfonds.at/sprache/pruefungen/pruefungsformate-des-oeif",
      "note": "oif"
     }
@@ -407,7 +417,7 @@
        "~15 min"
       ]
      ],
-     "pass": null,
+     "pass": "mod60",
      "url": "https://www.osd.at",
      "note": "b1joint"
     },
@@ -449,7 +459,7 @@
        "~16 min"
       ]
      ],
-     "pass": null,
+     "pass": "oifB1",
      "url": "https://www.integrationsfonds.at/sprache/pruefungen/pruefungsformate-des-oeif",
      "note": "oif"
     }
@@ -575,7 +585,12 @@
        "15–25 min"
       ]
      ],
-     "pass": null,
+     "pass": [
+      42,
+      70,
+      18,
+      30
+     ],
      "url": "https://www.osd.at",
      "note": "osd2"
     },
@@ -706,7 +721,12 @@
        "15–20 min"
       ]
      ],
-     "pass": null,
+     "pass": [
+      42,
+      70,
+      18,
+      30
+     ],
      "url": "https://www.osd.at",
      "note": "osd2"
     }
@@ -828,7 +848,7 @@
        "~20 min"
       ]
      ],
-     "pass": null,
+     "pass": "mod60",
      "url": "https://www.osd.at",
      "note": "modular"
     }
