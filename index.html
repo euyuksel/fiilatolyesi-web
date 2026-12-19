@@ -299,8 +299,6 @@ mark{background:none;color:var(--red);font-weight:700;box-shadow:inset 0 -.3em 0
 .goals button{text-align:start;display:flex;flex-direction:column;gap:4px;padding:14px 16px;border-radius:var(--rc);background:var(--card);border:2px solid transparent}
 .goals button b{font-family:var(--hf);font-size:22px;font-weight:var(--hw)}
 .goals button span{font-size:14px;color:var(--mut)}
-.goals button.fiil{grid-column:1/-1;background:var(--red);color:var(--onred)}
-.goals button.fiil span{color:inherit;opacity:.85}
 .goals button[aria-pressed=true]{border-color:var(--red)}
 .goals.exams{grid-template-columns:minmax(0,1fr)}
 .goals.exams button b{font-size:19px;overflow-wrap:anywhere}
@@ -1259,7 +1257,7 @@ function rYol(){
   $('log').innerHTML=P.log.length?P.log.slice(0,8).map(l=>`<li><time>${trD(l.d)}</time>${esc(logText(l))}</li>`).join(''):`<li class="empty">${t.noLog}</li>`;
   rShare();
 }
-function goalBtns(){const t=T();return GOALS.map(g=>`<button data-goal-id="${g.id}" class="${g.id==='fiil'?'fiil':''}" aria-pressed="${P.goalId===g.id}"><b>${g.id==='fiil'?esc(t.gFiil):esc(t.gExam(g.id))}</b><span>${g.id==='fiil'?esc(t.gFiilD):esc(t.gExamD[g.id]||'')}</span></button>`).join('')}
+function goalBtns(){const t=T();return [...GOALS.filter(g=>g.id!=='fiil'),...GOALS.filter(g=>g.id==='fiil')].map(g=>`<button data-goal-id="${g.id}" aria-pressed="${P.goalId===g.id}"><b>${g.id==='fiil'?esc(t.gFiil):esc(t.gExam(g.id))}</b><span>${g.id==='fiil'?esc(t.gFiilD):esc(t.gExamD[g.id]||'')}</span></button>`).join('')}
 /* ---------- Modern stil yardımcıları ---------- */
 const isMod=()=>P.style==='modern';
 function hap(){if(!isMod())return;const bad=document.querySelector('.opts .no');try{if(navigator.vibrate)navigator.vibrate(bad?[30,60,30]:14)}catch(e){}}
