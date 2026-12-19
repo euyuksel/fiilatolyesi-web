@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Almanca fiil atölyesi</title>
+<title>Brezi: Almanca</title>
 <meta name="claude:search" content="Almanca fiil kökleri ve ön ekleri için oyunlaştırılmış bir çalışma uygulaması; arayüz Türkçe, İngilizce, Arapça ve Ukraynaca. Kullanıcı 100 kökü ve 680 ön ekli fiili 10 seviyede öğrenir; kartlar ve alıştırmalarla XP kazanır, seri tutar, kademe atlar, rozet toplar ve durumunu paylaşır. Brezi adlı maskot yol gösterir; renkler ülke bayraklarına veya takım renklerine göre değiştirilebilir. German verbs, trennbare Verben, flashcards, quiz, streak.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -42,7 +42,7 @@ nav a[aria-current=page]{border-color:var(--navu);opacity:1}
 </style>
 <header class="band top">
   <div class="wrap">
-    <h1 id="ttl">Almanca fiil atölyesi</h1>
+    <h1 id="ttl">Brezi: Almanca</h1>
     <div class="hs">
       <span><b id="hx">0</b> XP · <span id="hr"></span></span>
       <span><span id="hsl"></span> <b id="hst">0</b> <span id="hsd"></span></span>
@@ -526,7 +526,7 @@ html[data-style=modern].sc .top h1{max-height:0;opacity:0;margin:0}
 <script>
 const L={
 tr:{
- dir:'ltr',name:'Türkçe',title:'Almanca fiil atölyesi',
+ dir:'ltr',name:'Türkçe',title:'Brezi: Almanca',
  nav:['Yolum','Keşfet','Kartlar','Alıştırma','Ayarlar'],
  ranks:['Çırak','Öğrenci','Gezgin','Kâşif','Usta','Uzman','Bilge','Üstat','Şampiyon','Efsane'],
  hStreak:'Seri',hToday:'Bugün',days:'gün',
@@ -539,7 +539,7 @@ tr:{
  badgesH:'Rozetler',logH:'Son olaylar',noLog:'Henüz olay yok.',
  shareBtn:'Durumumu paylaş',shareH:'Durumunu paylaş',shareDo:'Paylaş',shareCopy:'Metni kopyala',copied:'Kopyalandı',close:'Kapat',
  shareNote:'Web sürümünde görseli basılı tutarak kaydedebilir, metni kopyalayabilirsin.',
- shareText:(r,x,s,k)=>`Almanca fiil atölyesinde ${r} kademesindeyim: ${x} XP, ${s} günlük seri ve ${k} öğrenilmiş fiil. Sen de dene!`,
+ shareText:(r,x,s,k)=>`Brezi ile Almanca çalışıyorum: ${r} kademesindeyim, ${x} XP, ${s} günlük seri ve ${k} öğrenilmiş fiil. Sen de dene!`,
  cardXP:'XP',cardStreak:'günlük seri',cardKnown:'fiil öğrenildi',cardLevel:l=>`Seviye ${l}`,
  setH:'Ayarlar',langH:'Dil',themeH:'Görünüm',flagsH:'Ülke bayrakları',teamsH:'Takım renkleri',
  goalH:'Günlük hedef',goals:['Hafif','Normal','Yoğun'],goalNote:'Hedefi tamamladığın her gün seri bir artar ve +20 XP bonus alırsın.',
@@ -609,7 +609,7 @@ tr:{
  th:{atolye:'Atölye',de:'Almanya',tr:'Türkiye',ua:'Ukrayna',at:'Avusturya',ch:'İsviçre',sk:'Sarı-Kırmızı',sl:'Sarı-Lacivert',sb:'Siyah-Beyaz',bm:'Bordo-Mavi',yb:'Yeşil-Beyaz'}
 },
 en:{
- dir:'ltr',name:'English',title:'German verb workshop',
+ dir:'ltr',name:'English',title:'Brezi: German',
  nav:['My path','Explore','Cards','Practice','Settings'],
  ranks:['Apprentice','Student','Traveller','Explorer','Adept','Expert','Sage','Master','Champion','Legend'],
  hStreak:'Streak',hToday:'Today',days:'days',
@@ -622,7 +622,7 @@ en:{
  badgesH:'Badges',logH:'Recent events',noLog:'Nothing yet.',
  shareBtn:'Share my progress',shareH:'Share your progress',shareDo:'Share',shareCopy:'Copy text',copied:'Copied',close:'Close',
  shareNote:'On the web you can long-press the image to save it, and copy the text.',
- shareText:(r,x,s,k)=>`I'm a ${r} in the German verb workshop: ${x} XP, a ${s}-day streak and ${k} verbs learned. Give it a try!`,
+ shareText:(r,x,s,k)=>`I'm learning German with Brezi: rank ${r}, ${x} XP, a ${s}-day streak and ${k} verbs learned. Give it a try!`,
  cardXP:'XP',cardStreak:'day streak',cardKnown:'verbs learned',cardLevel:l=>`Level ${l}`,
  setH:'Settings',langH:'Language',themeH:'Look',flagsH:'Country flags',teamsH:'Team colours',
  goalH:'Daily goal',goals:['Light','Normal','Intense'],goalNote:'Each day you reach your goal, your streak grows by one and you get a +20 XP bonus.',
@@ -692,7 +692,7 @@ en:{
  th:{atolye:'Workshop',de:'Germany',tr:'Türkiye',ua:'Ukraine',at:'Austria',ch:'Switzerland',sk:'Yellow-Red',sl:'Yellow-Navy',sb:'Black-White',bm:'Maroon-Blue',yb:'Green-White'}
 },
 ar:{
- dir:'rtl',name:'العربية',title:'ورشة الأفعال الألمانية',
+ dir:'rtl',name:'العربية',title:'بريزي: الألمانية',
  nav:['طريقي','استكشاف','البطاقات','التمرين','الإعدادات'],
  ranks:['مبتدئ','طالب','رحّالة','مستكشف','ماهر','خبير','حكيم','أستاذ','بطل','أسطورة'],
  hStreak:'السلسلة',hToday:'اليوم',days:'يوم',
@@ -705,7 +705,7 @@ ar:{
  badgesH:'الشارات',logH:'آخر الأحداث',noLog:'لا أحداث بعد.',
  shareBtn:'شارك تقدّمي',shareH:'شارك تقدّمك',shareDo:'مشاركة',shareCopy:'نسخ النص',copied:'تم النسخ',close:'إغلاق',
  shareNote:'في نسخة الويب يمكنك الضغط مطولًا على الصورة لحفظها ونسخ النص.',
- shareText:(r,x,s,k)=>`أنا في رتبة ${r} في ورشة الأفعال الألمانية: ${x} نقطة، وسلسلة ${s} أيام، و${k} فعلًا تعلّمته. جرّبها أنت أيضًا!`,
+ shareText:(r,x,s,k)=>`أتعلّم الألمانية مع بريزي: رتبتي ${r}، و${x} نقطة، وسلسلة ${s} أيام، و${k} فعلًا تعلّمته. جرّبه أنت أيضًا!`,
  cardXP:'نقطة',cardStreak:'أيام متتالية',cardKnown:'فعلًا تعلّمته',cardLevel:l=>`المستوى ${l}`,
  setH:'الإعدادات',langH:'اللغة',themeH:'المظهر',flagsH:'أعلام الدول',teamsH:'ألوان الفرق',
  goalH:'الهدف اليومي',goals:['خفيف','عادي','مكثّف'],goalNote:'كل يوم تحقق فيه هدفك تزيد سلسلتك يومًا وتحصل على 20 نقطة إضافية.',
@@ -775,7 +775,7 @@ ar:{
  th:{atolye:'الورشة',de:'ألمانيا',tr:'تركيا',ua:'أوكرانيا',at:'النمسا',ch:'سويسرا',sk:'أصفر-أحمر',sl:'أصفر-كحلي',sb:'أسود-أبيض',bm:'عنابي-أزرق',yb:'أخضر-أبيض'}
 },
 uk:{
- dir:'ltr',name:'Українська',title:'Майстерня німецьких дієслів',
+ dir:'ltr',name:'Українська',title:'Брезі: німецька',
  nav:['Мій шлях','Огляд','Картки','Вправи','Налаштування'],
  ranks:['Новачок','Учень','Мандрівник','Дослідник','Майстер','Експерт','Мудрець','Магістр','Чемпіон','Легенда'],
  hStreak:'Серія',hToday:'Сьогодні',days:'дн.',
@@ -788,7 +788,7 @@ uk:{
  badgesH:'Значки',logH:'Останні події',noLog:'Поки що нічого.',
  shareBtn:'Поділитися прогресом',shareH:'Поділися прогресом',shareDo:'Поділитися',shareCopy:'Копіювати текст',copied:'Скопійовано',close:'Закрити',
  shareNote:'У веб-версії зображення можна зберегти довгим натисканням, а текст — скопіювати.',
- shareText:(r,x,s,k)=>`Мій ранг у Майстерні німецьких дієслів — ${r}: ${x} XP, серія ${s} дн. і ${k} вивчених дієслів. Спробуй і ти!`,
+ shareText:(r,x,s,k)=>`Я вивчаю німецьку з Брезі: ранг ${r}, ${x} XP, серія ${s} дн. і ${k} вивчених дієслів. Спробуй і ти!`,
  cardXP:'XP',cardStreak:'днів поспіль',cardKnown:'дієслів вивчено',cardLevel:l=>`Рівень ${l}`,
  setH:'Налаштування',langH:'Мова',themeH:'Вигляд',flagsH:'Прапори країн',teamsH:'Кольори команд',
  goalH:'Щоденна мета',goals:['Легко','Звичайно','Інтенсивно'],goalNote:'Щодня, коли досягаєш мети, серія росте на один день, а ти отримуєш бонус +20 XP.',
@@ -1185,7 +1185,7 @@ function makeCard(){
       x.fillStyle='#625c56';x.font=F(600,34);x.fillText(tt.cardLevel(unl())+' · '+trD(today()),W/2,615);
       const cols=[[P.xp,tt.cardXP],[P.streak,tt.cardStreak],[KN.length,tt.cardKnown]];
       cols.forEach(([n,l],i)=>{const cx=W/2+(i-1)*300;x.fillStyle=t.r;x.font=F(800,92);x.fillText(String(n),cx,760);x.fillStyle='#625c56';x.font=F(600,30);x.fillText(l,cx,810)});
-      x.fillStyle=t.o;x.font=F(600,34);x.fillText(tt.who+' · '+tt.title,W/2,1010);
+      x.fillStyle=t.o;x.font=F(600,34);x.fillText(tt.title,W/2,1010);
       try{res(c.toDataURL('image/png'))}catch(e){res('')}
     }
   });
