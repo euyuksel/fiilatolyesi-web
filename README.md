@@ -37,3 +37,5 @@ Kurallar:
 `privacy/` klasöründe uygulamanın gizlilik politikası beş dilde bulunur: Türkçe, İngilizce, Almanca, Arapça ve Ukraynaca. `privacy/index.html` tarayıcının diline göre doğru sayfaya yönlendirir.
 
 GitHub Pages açıkken adres: `https://euyuksel.github.io/fiilatolyesi-web/privacy/`
+
+
