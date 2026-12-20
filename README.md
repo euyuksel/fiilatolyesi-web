@@ -31,3 +31,9 @@ Kurallar:
 ## Web sürümü
 
 İstersen **Settings > Pages** bölümünden `main` dalını yayınla. Web sürümü `https://euyuksel.github.io/fiilatolyesi-web/` adresinden açılır. Bildirimler ve sesli okuma yalnızca Android uygulamasında tam çalışır.
+
+## Gizlilik politikası
+
+`privacy/` klasöründe uygulamanın gizlilik politikası beş dilde bulunur: Türkçe, İngilizce, Almanca, Arapça ve Ukraynaca. `privacy/index.html` tarayıcının diline göre doğru sayfaya yönlendirir.
+
+GitHub Pages açıkken adres: `https://euyuksel.github.io/fiilatolyesi-web/privacy/`
