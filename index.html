@@ -240,6 +240,9 @@ mark{background:none;color:var(--red);font-weight:700;box-shadow:inset 0 -.3em 0
 .grp small{color:var(--mut)}
 .grp button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .grp button[aria-pressed=true] small{color:inherit;opacity:.75}
+.xlow{min-height:36px;font-size:14px;border-radius:99px;padding:6px 14px;margin:2px 0 4px;display:inline-flex;gap:6px;align-items:center}
+.xlow::before{content:"";width:16px;height:16px;border-radius:4px;border:2px solid var(--line);flex:none}
+.xlow[aria-pressed=true]::before{background:var(--red);border-color:var(--red);box-shadow:inset 0 0 0 2px var(--bg)}
 .xq{font:inherit;font-size:16px;padding:10px 14px;border:1px solid var(--line);border-radius:99px;background:var(--bg);color:var(--ink);min-height:46px;width:100%;margin:0 0 14px}
 .hub h3{font-size:18px;margin:16px 0 8px}
 .xl{list-style:none;margin:0 0 18px;padding:0;background:var(--card);border-radius:var(--rc);overflow:hidden}
@@ -921,6 +924,10 @@ Object.assign(L.tr,{vocH:'Kelimeler',redH:'Kalıp ifadeler',vLead:'Sınav konula
 Object.assign(L.en,{vocH:'Vocabulary',redH:'Useful phrases',vLead:'Vocabulary by exam topic, plus fixed phrases for the writing and speaking parts. Words you get wrong come back; know 80% of a group to complete it.',vProg:(n,m)=>`Progress: ${n} / ${m} correct`,vNeed:(m,n)=>`To complete the group, get ${m} of ${n} items right. Each round has 10 questions; items you miss come back in the next round. Each correct answer +10 XP.`,vList:'Word list',rList:'Phrase list',vqM:'What does it mean?',vqR:'Which is the German?',vqA:'Which article is correct?',vComplete:t=>`Great! You completed "${t}".`});
 Object.assign(L.ar,{vocH:'المفردات',redH:'العبارات الجاهزة',vLead:'مفردات حسب مواضيع الامتحان، وعبارات جاهزة لقسمي الكتابة والمحادثة. ما تخطئ فيه يعود إليك؛ اعرف 80% من المجموعة لإكمالها.',vProg:(n,m)=>`التقدّم: ${n} / ${m} صحيحة`,vNeed:(m,n)=>`لإكمال المجموعة أجب بشكل صحيح عن ${m} من ${n}. كل جولة 10 أسئلة، وما تخطئ فيه يعود في الجولة التالية. كل إجابة صحيحة +10 نقاط.`,vList:'قائمة الكلمات',rList:'قائمة العبارات',vqM:'ما المعنى؟',vqR:'ما المقابل بالألمانية؟',vqA:'ما أداة التعريف الصحيحة؟',vComplete:t=>`رائع! أكملت مجموعة «${t}».`});
 Object.assign(L.uk,{vocH:'Слова',redH:'Сталі вирази',vLead:'Слова за темами іспиту та сталі вирази для письма й говоріння. Помилки повертаються; щоб завершити групу, знай 80% слів.',vProg:(n,m)=>`Прогрес: ${n} / ${m} правильно`,vNeed:(m,n)=>`Щоб завершити групу, дай правильну відповідь на ${m} з ${n}. У раунді 10 питань; помилки повертаються в наступному раунді. Кожна правильна відповідь +10 XP.`,vList:'Список слів',rList:'Список виразів',vqM:'Що це означає?',vqR:'Як це німецькою?',vqA:'Який артикль правильний?',vComplete:t=>`Чудово! Ти завершив групу «${t}».`});
+Object.assign(L.tr,{xLow:ls=>`Önceki seviyeleri de göster (${ls.join(', ')})`});
+Object.assign(L.en,{xLow:ls=>`Also show earlier levels (${ls.join(', ')})`});
+Object.assign(L.ar,{xLow:ls=>`اعرض المستويات السابقة أيضًا (${ls.join('، ')})`});
+Object.assign(L.uk,{xLow:ls=>`Показувати й попередні рівні (${ls.join(', ')})`});
 
 </script>
 <script>
@@ -982,7 +989,7 @@ const parse=([lines,i18n,goals,ver,gr,vo,rm])=>{I18N=i18n||{};GR=gr||{};VO=vo||{
 const RB=r=>R.find(x=>x.r===r);
 
 /* ---------- Kalıcı ilerleme ---------- */
-const P0={xp:0,streak:0,best:0,lastDone:'',lastCheck:'',done:[],day:{d:'',xp:0,rev:[]},goal:50,shields:0,shEarned:0,badges:[],rem:{on:false,h:19,m:0},log:[],quizzes:0,perfect:0,maxLvl:1,first:true,lang:'',theme:'atolye',style:'modern',goalId:'',exDate:'',gram:{},gdone:{},gq:{},gseq:0,tourSeen:{}};
+const P0={xp:0,streak:0,best:0,lastDone:'',lastCheck:'',done:[],day:{d:'',xp:0,rev:[]},goal:50,shields:0,shEarned:0,badges:[],rem:{on:false,h:19,m:0},log:[],quizzes:0,perfect:0,maxLvl:1,first:true,lang:'',theme:'atolye',style:'modern',goalId:'',exDate:'',gram:{},gdone:{},gq:{},gseq:0,tourSeen:{},xLow:true};
 let P;try{P=Object.assign(JSON.parse(JSON.stringify(P0)),JSON.parse(localStorage.getItem('fa-p')||'{}'))}catch(e){P=JSON.parse(JSON.stringify(P0))}
 /* Tek stil: Modern. Başka stil kullanan eski kullanıcıya bir kez haber verilir. */
 if(!TH[P.theme])P.theme=THOLD[P.theme]||'atolye';
@@ -1373,6 +1380,14 @@ function tNext(){const Q=S.tq;Q.k++;
 const LGI=()=>Math.max(0,['tr','en','ar','uk'].indexOf(P.lang));
 const VSETS=(gid,k)=>(k==='w'?VO[gid]:RM[gid])||[];
 const VX=(gid,k,id)=>VSETS(gid,k).find(x=>x.id===id);
+/* Keşfet ve Kartlar: isteğe bağlı olarak önceki seviyelerin kelime ve kalıpları da (tekrarsız) */
+const LVORD=['A1','A2','B1','B2','C1','C2'];
+const lowLv=()=>{const i=LVORD.indexOf(GL().id);return i>0?LVORD.slice(0,i).filter(l=>(VO[l]||[]).length||(RM[l]||[]).length):[]};
+const XSETS=k=>{const own=VSETS(GL().id,k),lows=lowLv();if(!P.xLow||!lows.length)return own;
+  const seen=new Set();own.forEach(X=>VIT(k,X).forEach(it=>seen.add(VKEY(k,it))));
+  const low=lows.map(l=>{const its=[];VSETS(l,k).forEach(X=>VIT(k,X).forEach(it=>{const key=VKEY(k,it);if(!seen.has(key)){seen.add(key);its.push(it)}}));
+    const X={id:'L'+l,n:{de:l,tr:l,en:l,ar:l,uk:l}};X[k==='w'?'w':'p']=its;return X}).filter(X=>VIT(k,X).length);
+  return[...own,...low]};
 const VIT=(k,X)=>k==='w'?X.w:X.p;
 const VKEY=(k,it)=>k==='w'?it[1]:it[0];
 const VMEAN=(k,it)=>k==='w'?it[4+LGI()]:it[1+LGI()];
@@ -1532,13 +1547,13 @@ function goView(v){if(location.hash!=='#'+v)location.hash=v;else{S.view=v;render
 const XK=(k,it)=>k+':'+VKEY(k,it);
 const wKnown=(k,it)=>!!(P.wk||{})[XK(k,it)];
 const setWK=(key,on)=>{P.wk=P.wk||{};if(on)P.wk[key]=1;else delete P.wk[key]};
-const xItems=(k,grp)=>{const g=GL(),out=[];VSETS(g.id,k).forEach(X=>{if(!grp||grp==='all'||X.id===grp)VIT(k,X).forEach(it=>out.push({k,X,it}))});return out};
+const xItems=(k,grp)=>{const out=[];XSETS(k).forEach(X=>{if(!grp||grp==='all'||X.id===grp)VIT(k,X).forEach(it=>out.push({k,X,it}))});return out};
 const verbsOpen=()=>V.filter(v=>lvOpen(v.root));
 const artH=it=>it[0]&&it[0]!=='-'?`<span class="art ${esc(it[0])}">${esc(it[0])}</span> `:'';
 const deH=(k,it)=>k==='w'?artH(it)+esc(it[1]):esc(it[0]);
 function segH(name,cur,items){return`<div class="seg" role="group">${items.map(([id,lab,n])=>`<button data-${name}="${id}" aria-pressed="${cur===id}">${esc(lab)}${n!=null?` <small>${n}</small>`:''}</button>`).join('')}</div>`}
-function grpH(name,k,cur){const g=GL(),sets=VSETS(g.id,k),t=T();
-  return`<div class="grp" role="group"><button data-${name}="all" aria-pressed="${cur==='all'}">${esc(t.xAll)} <small>${sets.reduce((a,X)=>a+VIT(k,X).length,0)}</small></button>${sets.map(X=>{const its=VIT(k,X),kn=its.filter(it=>wKnown(k,it)).length;return`<button data-${name}="${X.id}" aria-pressed="${cur===X.id}"><span>${esc(X.n[P.lang]||X.n.tr)}</span> <small>${kn}/${its.length}</small></button>`}).join('')}</div>`}
+function grpH(name,k,cur){const sets=XSETS(k),t=T(),lows=lowLv();
+  return`${lows.length?`<button class="xlow" data-act="xlow" aria-pressed="${!!P.xLow}">${esc(t.xLow(lows))}</button>`:''}<div class="grp" role="group"><button data-${name}="all" aria-pressed="${cur==='all'}">${esc(t.xAll)} <small>${sets.reduce((a,X)=>a+VIT(k,X).length,0)}</small></button>${sets.map(X=>{const its=VIT(k,X),kn=its.filter(it=>wKnown(k,it)).length;return`<button data-${name}="${X.id}" aria-pressed="${cur===X.id}"><span>${esc(X.n[P.lang]||X.n.tr)}</span> <small>${kn}/${its.length}</small></button>`}).join('')}</div>`}
 const hubSecs=()=>{const g=GL(),t=T(),cw=xItems('w').length,cr=xItems('r').length,cg=(g.grammar||[]).length;
   return[['w',t.xW,cw],['r',t.xR,cr],['g',t.xG,cg],['v',t.xV,verbsOpen().length]].filter(x=>x[2]>0)};
 function itemLi(k,it){const t=T(),kn=wKnown(k,it),say=k==='w'?VDE(k,it):it[0];
@@ -1565,7 +1580,7 @@ function rHubBody(){const t=T(),g=GL(),q=S.xq.trim().toLocaleLowerCase(),el=$('h
   if(S.xs==='g'){const L0=P.lang;
     el.innerHTML=`<p class="note">${esc(t.xLeadG)}</p><div class="xg">${(g.grammar||[]).map((n,i)=>{const X=TX(g.id,i),rules=X?(X.rule[L0]||X.rule.tr||X.rule.en||[]):[],d=tDone(g.id,i);
       return`<details class="xd"><summary><span class="st ${d?'ok':''}" aria-hidden="true">${d?'✓':i+1}</span><b lang="de">${esc(n)}</b></summary>${rules.length?`<ul>${rules.map(r=>`<li>${esc(r)}</li>`).join('')}</ul>`:''}${X&&X.ex?`<div class="exs">${X.ex.map(e=>`<button data-act="say" data-v="${esc(e)}"><span lang="de">${esc(e)}</span><i>${esc(t.listen)}</i></button>`).join('')}</div>`:''}${X?`<div class="acts"><button class="go" data-act="topic" data-v="${i}">${esc(t.xStudy)}</button></div>`:''}</details>`}).join('')}</div>`;return}
-  const k=S.xs,sets=VSETS(g.id,k);if(!S.xg||(S.xg!=='all'&&!sets.some(X=>X.id===S.xg)))S.xg=sets[0]?sets[0].id:'all';
+  const k=S.xs,sets=XSETS(k);if(!S.xg||(S.xg!=='all'&&!sets.some(X=>X.id===S.xg)))S.xg=sets[0]?sets[0].id:'all';
   const its=xItems(k,S.xg);
   el.innerHTML=`<p class="note">${esc(k==='w'?t.xLeadW:t.xLeadR)}</p>${grpH('xg',k,S.xg)}<ul class="xl">${its.map(x=>itemLi(k,x.it)).join('')}</ul>`}
 
@@ -1688,6 +1703,7 @@ document.addEventListener('click',e=>{
   const a=d.act,v=d.v;
   if(a==='say')speak(v);
   else if(a==='go')goView(v);
+  else if(a==='xlow'){P.xLow=!P.xLow;S.cdk=null;if(S.cg&&S.cg!=='all'&&!XSETS(S.cs).some(X=>X.id===S.cg))S.cg='all';saveP();render()}
   else if(a==='tip')coach('think',pick(isExam()?t.tipsE:t.tips),[ac('tip2','tip'),ac('quiz','quiz','all')]);
   else if(a==='cards'&&isExam()&&(!v||v==='all')){S.cs='w';S.cg='all';S.cdk=null;goView('kartlar')}
   else if(a==='cards'){if(isExam())S.cs='v';S.root=v||'all';if(v&&v!=='all')S.lvl=RB(v).lv;S.deck=null;goView('kartlar')}
