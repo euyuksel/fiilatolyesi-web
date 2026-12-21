@@ -987,7 +987,7 @@ const P0={xp:0,streak:0,best:0,lastDone:'',lastCheck:'',done:[],day:{d:'',xp:0,r
 let P;try{P=Object.assign(JSON.parse(JSON.stringify(P0)),JSON.parse(localStorage.getItem('fa-p')||'{}'))}catch(e){P=JSON.parse(JSON.stringify(P0))}
 /* Tek stil: Modern. Başka stil kullanan eski kullanıcıya bir kez haber verilir. */
 const NEWLOOK=P.style!=='modern'&&!P.first;P.style='modern';
-if(!P.lang){const n=(navigator.language||'tr').slice(0,2);P.lang=L[n]?n:'tr'}
+if(!P.lang){const n=(navigator.language||'en').slice(0,2);P.lang=L[n]?n:'en'}
 let KN=[];try{KN=JSON.parse(localStorage.getItem('fa-known')||'[]')}catch(e){}
 const A=window.AndroidApp;
 const aCall=(f,...a)=>{if(A&&A[f])try{A[f](...a)}catch(e){}};
