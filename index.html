@@ -245,6 +245,10 @@ mark{background:none;color:var(--red);font-weight:700;box-shadow:inset 0 -.3em 0
 .vmore{display:block;margin:8px auto 0;background:none;border:1px dashed var(--line,#ccc);border-radius:999px;padding:6px 14px;font:inherit;font-size:.9em;cursor:pointer;color:inherit}
 .skv h3{margin:4px 0 0}.skv .kick{margin:0;font-size:13px;color:var(--mut);text-transform:none}
 .skex{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.04em;padding:1px 6px;border-radius:6px;background:var(--red);color:var(--onred);vertical-align:middle}
+.skpool{background:var(--card);border-radius:var(--rc);padding:12px 16px 12px 36px;margin:12px 0;line-height:1.5}.skpool li{margin:3px 0}
+.skz{width:100%;font:inherit;font-size:16px;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:inherit}.skz.ok{border-color:var(--ok);box-shadow:inset 0 0 0 2px var(--ok)}.skz.no{border-color:var(--bad);box-shadow:inset 0 0 0 2px var(--bad)}
+.skright{display:block;margin-top:6px;color:var(--ok);font-weight:600}
+.skgap{white-space:nowrap;color:var(--mut)}.skgap.fill{color:inherit;font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}.skgap.ok{color:var(--ok)}.skgap.no{color:var(--bad)}
 .skback{min-height:36px;border-radius:99px;padding:4px 14px;margin-bottom:10px}
 .sktext{background:var(--card);border-radius:var(--rc);padding:14px 16px;margin:12px 0;line-height:1.6;font-size:17px}.sktext p{margin:0 0 10px}.sktext p:last-child{margin:0}
 .skq{padding-inline-start:22px;margin:14px 0}.skq li{margin-bottom:14px}.skq li p{margin:0 0 8px;font-weight:600}
@@ -967,6 +971,10 @@ Object.assign(L.uk,{xK:'Навички',skLead:'Авторські вправи 
  skScore:(a,n)=>`${a} з ${n} правильно`,skDoneL:'Виконано',skAgain:'Ще раз',skStart:'Почати',skBack:'← До завдань',skPlay:'Слухати',skShowT:'Показати текст',skCheck:'Перевірити',
  skPts:'Охопіть ці пункти:',skWrite:'Напишіть свій текст німецькою тут…',skWords:n=>`${n} слів`,skSpeakTip:'Порада: запишіть себе на телефон і прослухайте.',
  skShowM:'Показати зразок',skHideM:'Сховати зразок',skListenM:'Прослухати зразок',skDone:'Готово'});
+Object.assign(L.tr.skTy,{bausteine:'Boşluk doldurma'});Object.assign(L.tr.skHow,{bausteine:'Metindeki her boşluk için doğru kelimeyi seç.'});L.tr.skPick='— Seç —';
+Object.assign(L.en.skTy,{bausteine:'Gap filling'});Object.assign(L.en.skHow,{bausteine:'Choose the right word for each gap in the text.'});L.en.skPick='— Choose —';
+Object.assign(L.ar.skTy,{bausteine:'ملء الفراغات'});Object.assign(L.ar.skHow,{bausteine:'اختر الكلمة الصحيحة لكل فراغ في النص.'});L.ar.skPick='— اختر —';
+Object.assign(L.uk.skTy,{bausteine:'Заповнення пропусків'});Object.assign(L.uk.skHow,{bausteine:'Виберіть правильне слово для кожного пропуску в тексті.'});L.uk.skPick='— Виберіть —';
 
 </script>
 <script>
@@ -1600,23 +1608,28 @@ function grpH(name,k,cur){const sets=XSETS(k),t=T(),lows=lowLv();
 
 /* ---------- Beceriler: okuma, dinleme, yazma, konuşma ---------- */
 const SKL=()=>SK[GL().id]||[];
-const SKTY=['lesen','hoeren','schreiben','sprechen'],SKDE={lesen:'Lesen',hoeren:'Hören',schreiben:'Schreiben',sprechen:'Sprechen'},SKIC={lesen:'📖',hoeren:'🎧',schreiben:'✍️',sprechen:'🗣️'};
+const SKTY=['lesen','bausteine','hoeren','schreiben','sprechen'],SKDE={lesen:'Lesen',bausteine:'Sprachbausteine',hoeren:'Hören',schreiben:'Schreiben',sprechen:'Sprechen'},SKIC={lesen:'📖',bausteine:'🧩',hoeren:'🎧',schreiben:'✍️',sprechen:'🗣️'};
 const skKey=id=>GL().id+':'+id,skRes=id=>(P.sk||{})[skKey(id)];
 const skAns=q=>q[0]==='rf'?(q[2]==='r'?'richtig':'falsch'):q[2];
+const skLet=i=>String.fromCharCode(97+i);
 function skOpen(id){const X=SKL().find(x=>x.id===id);if(!X)return;S.sk=id;S.ska={};S.skc=false;S.skShow=X.ty!=='hoeren';S.skm=false;S.skp={};
-  S.sko=X.q.map(q=>q[0]==='rf'?['richtig','falsch']:shuf(q.slice(2)));render();const h=$('hubBody');if(h)h.scrollIntoView({block:'start'})}
+  S.sko=X.q.map(q=>q[0]==='rf'?['richtig','falsch']:q[0]==='zu'?X.o:shuf(q.slice(2)));render();const h=$('hubBody');if(h)h.scrollIntoView({block:'start'})}
 function skBody(){const t=T(),X=S.sk&&SKL().find(x=>x.id===S.sk);if(X)return skView(X);
   return`<p class="note">${esc(t.skLead)}</p>`+SKTY.map(y=>{const ex=(EX()||{}).id,xs=SKL().filter(x=>x.ty===y).sort((a,b)=>(b.ex===ex)-(a.ex===ex));if(!xs.length)return'';
     return`<h3><span aria-hidden="true">${SKIC[y]}</span> <span lang="de">${SKDE[y]}</span> · ${esc(t.skTy[y])}</h3><ul class="xl">${xs.map(x=>{const r=skRes(x.id);
       return`<li class="xi"><div class="xm"><b lang="de">${esc(x.n.de)}${x.ex?` <span class="skex">${esc(x.ex.toUpperCase())}</span>`:''}</b><span class="xt"><bdi>${esc(x.n[P.lang]||x.n.en)}</bdi></span>${r!=null?`<small>✓ ${esc(Array.isArray(r)?t.skScore(r[0],r[1]):t.skDoneL)}</small>`:''}</div><div class="xb"><button class="${r!=null?'':'go'}" data-act="skopen" data-v="${x.id}">${esc(r!=null?t.skAgain:t.skStart)}</button></div></li>`}).join('')}</ul>`}).join('')}
 function skView(X){const t=T(),a=S.ska||{},done=S.skc;
-  const de=arr=>`<div class="sktext" lang="de" dir="ltr">${arr.map(p=>`<p>${esc(p)}</p>`).join('')}</div>`;
+  const gapF=x=>X.ty!=='bausteine'?x:x.replace(/\((\d+)\) ______/g,(_,n)=>{const i=n-1,v=a[i],ok=done?(v===skAns(X.q[i])?' ok':' no'):'';return`<span class="skgap${v?' fill':''}${ok}">(${n})&nbsp;${v?esc(v):'______'}</span>`});
+  const de=arr=>`<div class="sktext" lang="de" dir="ltr">${arr.map(p=>`<p>${gapF(esc(p))}</p>`).join('')}</div>`;
   let h=`<div class="skv"><button class="skback" data-act="skback">${esc(t.skBack)}</button>
     <p class="kick"><span aria-hidden="true">${SKIC[X.ty]}</span> <span lang="de">${SKDE[X.ty]}</span> · ${esc(t.skTy[X.ty])}</p><h3 lang="de">${esc(X.n.de)}${X.ex?` <span class="skex">${esc(X.ex.toUpperCase())}</span>`:''}</h3><p class="note">${esc(t.skHow[X.ty])}</p>`;
   if(X.ty==='hoeren')h+=`<div class="acts"><button class="go" data-act="skplay">🔊 ${esc(t.skPlay)}</button>${S.skShow?'':`<button data-act="skshow">${esc(t.skShowT)}</button>`}</div>${S.skShow?de(X.t):''}`;
   else h+=de(X.t);
   if(X.q.length){const ok=X.q.filter((q,i)=>a[i]===skAns(q)).length,all=X.q.every((q,i)=>a[i]!=null);
-    h+=`<ol class="skq" dir="ltr">${X.q.map((q,i)=>{const ans=skAns(q);return`<li><p lang="de" dir="ltr">${esc(q[1])}</p><div class="opts sko">${S.sko[i].map((o,j)=>{const cl=done?(o===ans?'ok':(a[i]===o?'no':'')):'';
+    if(X.o)h+=`<ol class="skpool" type="a" lang="de" dir="ltr">${X.o.map(o=>`<li>${esc(o)}</li>`).join('')}</ol>`;
+    h+=`<ol class="skq" dir="ltr">${X.q.map((q,i)=>{const ans=skAns(q);
+      if(q[0]==='zu'){const cl=done?(a[i]===ans?'ok':'no'):'';return`<li><p lang="de" dir="ltr">${esc(q[1])}</p><select class="skz ${cl}" data-skz="${i}" lang="de" ${done?'disabled':''} aria-label="${esc(q[1])}"><option value="">${esc(t.skPick)}</option>${X.o.map((o,j)=>`<option value="${j}" ${a[i]===o?'selected':''}>${skLet(j)}) ${esc(o)}</option>`).join('')}</select>${done&&a[i]!==ans?`<small class="skright">✓ ${skLet(X.o.indexOf(ans))}) ${esc(ans)}</small>`:''}</li>`}
+      return`<li><p lang="de" dir="ltr">${esc(q[1])}</p><div class="opts sko">${S.sko[i].map((o,j)=>{const cl=done?(o===ans?'ok':(a[i]===o?'no':'')):'';
       return`<button data-act="skans" data-v="${i}:${j}" aria-pressed="${a[i]===o}" class="${cl}" ${done?'disabled':''} lang="de" dir="ltr">${esc(o)}</button>`}).join('')}</div></li>`}).join('')}</ol>`;
     h+=done?`<div class="fb"><p><strong class="${ok===X.q.length?'y':'n'}">${esc(t.skScore(ok,X.q.length))}</strong></p><div class="acts"><button class="go" data-act="skopen" data-v="${X.id}">${esc(t.skAgain)}</button><button data-act="skback">${esc(t.skBack)}</button></div></div>`
       :`<div class="acts"><button class="go" data-act="skcheck" ${all?'':'disabled'}>${esc(t.skCheck)}</button></div>`}
@@ -1849,6 +1862,7 @@ $('q').addEventListener('input',e=>{S.q=e.target.value;rExplore()});
 $('xq').addEventListener('input',e=>{S.xq=e.target.value;render()});
 document.addEventListener('input',e=>{const el=e.target;if(el.id==='skw'){P.skw=P.skw||{};P.skw[skKey(S.sk)]=el.value;const c=$('skwc');if(c)c.textContent=T().skWords(wc(el.value));clearTimeout(S.skwT);S.skwT=setTimeout(saveP,600)}
   else if(el.dataset&&el.dataset.skp!=null){S.skp[+el.dataset.skp]=el.checked}});
+document.addEventListener('change',e=>{const el=e.target;if(el.dataset&&el.dataset.skz!=null&&!S.skc){const X=SKL().find(x=>x.id===S.sk);if(!X)return;S.ska[+el.dataset.skz]=el.value===''?undefined:X.o[+el.value];if(el.value==='')delete S.ska[+el.dataset.skz];render()}});
 $('rq').addEventListener('input',e=>{S.rq=e.target.value;rTop()});
 const remSave=()=>{const[h,m]=($('remt').value||'19:00').split(':').map(Number);P.rem={on:$('remon').checked,h:h|0,m:m|0};saveP();aCall('setReminder',P.rem.on,P.rem.h,P.rem.m);rSet()};
 document.addEventListener('change',e=>{const el=e.target;

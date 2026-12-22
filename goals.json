@@ -1735,6 +1735,59 @@
      "Ich kann das Buch am Mittwoch nach der Arbeit kaufen. Und schreibst du die Karte? — Ja, das mache ich gern."
     ],
     "ex": "dtz"
+   },
+   {
+    "id": "a2z1",
+    "ty": "lesen",
+    "n": {
+     "de": "Anzeigen: Wer findet was?",
+     "tr": "İlanlar: Kim neyi bulur?",
+     "en": "Adverts: who finds what?",
+     "ar": "إعلانات: من يجد ماذا؟",
+     "uk": "Оголошення: хто що знайде?"
+    },
+    "t": [
+     "Lesen Sie die Situationen 1–5 und die Anzeigen a–g. Welche Anzeige passt zu welcher Situation? Zwei Anzeigen brauchen Sie nicht."
+    ],
+    "q": [
+     [
+      "zu",
+      "Ihr Fahrrad ist kaputt, und Sie brauchen es schnell wieder.",
+      "Fahrradladen Pedal: Reparaturen in 24 Stunden, auch samstags"
+     ],
+     [
+      "zu",
+      "Sie haben eine neue Wohnung und suchen einen billigen Schrank.",
+      "Möbelbörse: gebrauchte Möbel günstig – wir liefern auch"
+     ],
+     [
+      "zu",
+      "Sie sind 40 Jahre alt und möchten endlich schwimmen lernen.",
+      "Hallenbad am Park: Schwimmkurse für Erwachsene"
+     ],
+     [
+      "zu",
+      "Sie brauchen heute noch Fotos für eine Bewerbung.",
+      "Copyshop Druckfix: Bewerbungsfotos und Kopien ohne Termin"
+     ],
+     [
+      "zu",
+      "Ihre Tochter ist zwei Jahre alt und braucht einen Betreuungsplatz.",
+      "Kita Sonnenschein: freie Plätze für Kinder von 1 bis 3 Jahren"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Sprachschule Lingua: Abendkurse Spanisch und Italienisch, Beginn jeden Monat",
+     "Fahrradladen Pedal: Reparaturen in 24 Stunden, auch samstags",
+     "Kita Sonnenschein: freie Plätze für Kinder von 1 bis 3 Jahren",
+     "Möbelbörse: gebrauchte Möbel günstig – wir liefern auch",
+     "Hallenbad am Park: Schwimmkurse für Erwachsene",
+     "Copyshop Druckfix: Bewerbungsfotos und Kopien ohne Termin",
+     "Restaurant Olive: Mittagsmenü für 9,50 Euro, Montag bis Freitag"
+    ],
+    "ex": "telc"
    }
   ],
   "B1": [
@@ -2217,6 +2270,242 @@
      "Wichtig ist mir, dass die Schule in der Nähe ist und dass wir nette Nachbarn haben. Ein Balkon wäre auch schön, aber das ist kein Muss."
     ],
     "ex": "dtz"
+   },
+   {
+    "id": "b1z1",
+    "ty": "lesen",
+    "n": {
+     "de": "Leseverstehen: Überschriften zuordnen",
+     "tr": "Okuma: Başlıkları eşleştirmek",
+     "en": "Reading: matching headlines",
+     "ar": "القراءة: مطابقة العناوين",
+     "uk": "Читання: добір заголовків"
+    },
+    "t": [
+     "Lesen Sie die Überschriften a–h und die Texte 1–5. Welche Überschrift passt zu welchem Text? Drei Überschriften bleiben übrig."
+    ],
+    "q": [
+     [
+      "zu",
+      "In der Innenstadt öffnet am Samstag eine neue Bibliothek. Neben Büchern gibt es dort Computerplätze, einen Raum für Hausaufgaben und ein kleines Café. Der Ausweis ist für Kinder kostenlos.",
+      "Mehr als nur Bücher"
+     ],
+     [
+      "zu",
+      "Weil immer mehr Menschen mit dem Rad zur Arbeit fahren, baut die Stadt am Hauptbahnhof ein Parkhaus für 800 Fahrräder. Es soll im Frühjahr fertig sein.",
+      "Platz für Pendler auf zwei Rädern"
+     ],
+     [
+      "zu",
+      "Eine Umfrage zeigt: Fast die Hälfte der Jugendlichen schläft unter der Woche weniger als sieben Stunden. Fachleute raten, abends das Handy früher wegzulegen.",
+      "Zu wenig Schlaf bei Jugendlichen"
+     ],
+     [
+      "zu",
+      "Nach dem starken Regen der letzten Tage sind mehrere Straßen im Süden der Stadt überflutet. Die Feuerwehr bittet die Anwohner, ihre Keller nicht zu betreten.",
+      "Wasser in Straßen und Kellern"
+     ],
+     [
+      "zu",
+      "Die Bäckerei Hofmann findet seit zwei Jahren keine Auszubildenden mehr. Jetzt bietet sie Schülerinnen und Schülern ein Praktikum in den Ferien an.",
+      "Handwerksbetrieb sucht junge Leute"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Mehr als nur Bücher",
+     "Platz für Pendler auf zwei Rädern",
+     "Zu wenig Schlaf bei Jugendlichen",
+     "Wasser in Straßen und Kellern",
+     "Handwerksbetrieb sucht junge Leute",
+     "Neue Buslinie zum Flughafen",
+     "Bäckereien erhöhen die Preise",
+     "Sportverein feiert Jubiläum"
+    ],
+    "ex": "telc"
+   },
+   {
+    "id": "b1b1",
+    "ty": "bausteine",
+    "n": {
+     "de": "Sprachbausteine 1: E-Mail an die Kursleiterin",
+     "tr": "Dil yapıları 1: Kurs öğretmenine e-posta",
+     "en": "Language elements 1: email to the teacher",
+     "ar": "عناصر لغوية 1: رسالة إلى المعلّمة",
+     "uk": "Мовні елементи 1: лист викладачці"
+    },
+    "t": [
+     "Liebe Frau Brandt,",
+     "ich schreibe Ihnen, (1) ______ ich nächste Woche leider nicht am Kurs teilnehmen kann. Meine Firma schickt mich (2) ______ fünf Tage nach Hamburg, (3) ______ ich an einer Schulung teilnehmen muss. Ich ärgere mich sehr (4) ______, denn ich möchte die Prüfung im Mai unbedingt bestehen.",
+     "Könnten Sie mir bitte sagen, (5) ______ Kapitel wir in dieser Zeit behandeln? Dann kann ich die Aufgaben im Hotel machen. Wenn es möglich ist, (6) ______ ich die Hausaufgaben gern per E-Mail schicken. Außerdem wollte ich fragen, (7) ______ es im Juni noch einen Vorbereitungskurs gibt. Ich interessiere mich (8) ______ einen Kurs am Wochenende.",
+     "Vielen Dank (9) ______ und viele Grüße",
+     "(10) ______ Natalia Kowalski"
+    ],
+    "q": [
+     [
+      "mc",
+      "Lücke 1",
+      "weil",
+      "denn",
+      "deshalb"
+     ],
+     [
+      "mc",
+      "Lücke 2",
+      "für",
+      "seit",
+      "vor"
+     ],
+     [
+      "mc",
+      "Lücke 3",
+      "wo",
+      "wohin",
+      "wann"
+     ],
+     [
+      "mc",
+      "Lücke 4",
+      "darüber",
+      "davon",
+      "dafür"
+     ],
+     [
+      "mc",
+      "Lücke 5",
+      "welche",
+      "welcher",
+      "welches"
+     ],
+     [
+      "mc",
+      "Lücke 6",
+      "würde",
+      "wurde",
+      "werde"
+     ],
+     [
+      "mc",
+      "Lücke 7",
+      "ob",
+      "wenn",
+      "dass"
+     ],
+     [
+      "mc",
+      "Lücke 8",
+      "für",
+      "auf",
+      "an"
+     ],
+     [
+      "mc",
+      "Lücke 9",
+      "im Voraus",
+      "vorher",
+      "voraus"
+     ],
+     [
+      "mc",
+      "Lücke 10",
+      "Ihre",
+      "Ihr",
+      "Ihren"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telc"
+   },
+   {
+    "id": "b1b2",
+    "ty": "bausteine",
+    "n": {
+     "de": "Sprachbausteine 2: Brief an die Stadt",
+     "tr": "Dil yapıları 2: Belediyeye mektup",
+     "en": "Language elements 2: letter to the city",
+     "ar": "عناصر لغوية 2: رسالة إلى البلدية",
+     "uk": "Мовні елементи 2: лист до міста"
+    },
+    "t": [
+     "Sehr geehrte Damen und Herren,",
+     "ich wende mich heute mit einem (1) ______ an Sie, das (2) ______ Familien in unserem Viertel betrifft. Der Spielplatz in der Lindenstraße ist (3) ______ über einem Jahr in einem schlechten Zustand. Die Schaukel ist kaputt, und an der Rutsche fehlen Teile, sodass sie für kleine Kinder inzwischen (4) ______ ist.",
+     "Wir haben uns (5) ______ zweimal an das Bauamt gewandt, (6) ______ bis heute ist nichts passiert. Im (7) ______ Sommer hat sich sogar ein Junge leicht verletzt. Ich möchte Sie deshalb bitten, den Spielplatz bald zu reparieren, (8) ______ die Kinder wieder sicher spielen können. Wir Eltern würden auch (9) ______ mithelfen, zum Beispiel beim Streichen der Bänke. (10) ______ Sie uns mitteilen, wann mit einer Reparatur zu rechnen ist?",
+     "Mit freundlichen Grüßen, Familie Okafor"
+    ],
+    "q": [
+     [
+      "zu",
+      "Lücke 1",
+      "Problem"
+     ],
+     [
+      "zu",
+      "Lücke 2",
+      "viele"
+     ],
+     [
+      "zu",
+      "Lücke 3",
+      "seit"
+     ],
+     [
+      "zu",
+      "Lücke 4",
+      "gefährlich"
+     ],
+     [
+      "zu",
+      "Lücke 5",
+      "bereits"
+     ],
+     [
+      "zu",
+      "Lücke 6",
+      "aber"
+     ],
+     [
+      "zu",
+      "Lücke 7",
+      "letzten"
+     ],
+     [
+      "zu",
+      "Lücke 8",
+      "damit"
+     ],
+     [
+      "zu",
+      "Lücke 9",
+      "gern"
+     ],
+     [
+      "zu",
+      "Lücke 10",
+      "Könnten"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "aber",
+     "bereits",
+     "damit",
+     "gefährlich",
+     "gern",
+     "Grund",
+     "Könnten",
+     "letzten",
+     "nach",
+     "obwohl",
+     "Problem",
+     "seit",
+     "sowie",
+     "viele",
+     "worden"
+    ],
+    "ex": "telc"
    }
   ],
   "B2": [
@@ -2731,6 +3020,256 @@
      "Allerdings ist er teuer, und ohne Grundkenntnisse ist man schnell überfordert. Der Unterricht bietet dagegen eine solide grammatische Grundlage, aber oft zu wenig Gelegenheit zum Sprechen.",
      "Meiner Ansicht nach ist eine Kombination ideal: zuerst eine Grundlage im Kurs und dann ein Aufenthalt im Land. Vielen Dank fürs Zuhören – ich freue mich auf Ihre Fragen."
     ]
+   },
+   {
+    "id": "b2z1",
+    "ty": "lesen",
+    "n": {
+     "de": "Leseverstehen: Überschriften zuordnen",
+     "tr": "Okuma: Başlıkları eşleştirmek",
+     "en": "Reading: matching headlines",
+     "ar": "القراءة: مطابقة العناوين",
+     "uk": "Читання: добір заголовків"
+    },
+    "t": [
+     "Lesen Sie die Überschriften a–h und die Texte 1–5. Welche Überschrift passt am besten zu welchem Text? Drei Überschriften bleiben übrig."
+    ],
+    "q": [
+     [
+      "zu",
+      "Forschende haben herausgefunden, dass Pflanzen in Städten früher blühen als auf dem Land. Grund ist vermutlich die höhere Temperatur durch Beton und Asphalt.",
+      "Die Stadt beschleunigt den Frühling"
+     ],
+     [
+      "zu",
+      "Immer mehr Unternehmen verzichten bei Bewerbungen auf ein Foto und Angaben zum Alter. Sie wollen verhindern, dass Vorurteile die Auswahl beeinflussen.",
+      "Anonyme Bewerbungen auf dem Vormarsch"
+     ],
+     [
+      "zu",
+      "Eine Langzeitstudie zeigt, dass Menschen, die sich regelmäßig ehrenamtlich engagieren, im Alter seltener unter Einsamkeit leiden. Entscheidend sei weniger die Art der Tätigkeit als ihre Regelmäßigkeit.",
+      "Engagement schützt vor Einsamkeit"
+     ],
+     [
+      "zu",
+      "Der Verkauf von E-Books stagniert seit drei Jahren, während gedruckte Bücher wieder leicht zulegen. Besonders junge Leserinnen und Leser greifen zum Papier.",
+      "Comeback des gedruckten Buches"
+     ],
+     [
+      "zu",
+      "Weil die Wartezeiten bei Fachärzten immer länger werden, testet eine Krankenkasse Videosprechstunden für Erstgespräche. Die Rückmeldungen sind bisher überwiegend positiv.",
+      "Arztbesuch per Bildschirm"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Die Stadt beschleunigt den Frühling",
+     "Anonyme Bewerbungen auf dem Vormarsch",
+     "Engagement schützt vor Einsamkeit",
+     "Comeback des gedruckten Buches",
+     "Arztbesuch per Bildschirm",
+     "Studie: Stadtbewohner sind gesünder",
+     "Verlage senken die Preise für E-Books",
+     "Krankenkassen erhöhen ihre Beiträge"
+    ],
+    "ex": "telc"
+   },
+   {
+    "id": "b2b1",
+    "ty": "bausteine",
+    "n": {
+     "de": "Sprachbausteine 1: Anfrage an einen Lieferanten",
+     "tr": "Dil yapıları 1: Tedarikçiye soru",
+     "en": "Language elements 1: enquiry to a supplier",
+     "ar": "عناصر لغوية 1: استفسار إلى مورّد",
+     "uk": "Мовні елементи 1: запит постачальнику"
+    },
+    "t": [
+     "Sehr geehrte Frau Albrecht,",
+     "vielen Dank für Ihr Angebot, (1) ______ ich gestern erhalten habe. Grundsätzlich sind wir an einer Zusammenarbeit sehr (2) ______. Bevor wir uns (3) ______, hätten wir jedoch noch einige Fragen.",
+     "(4) ______ möchten wir wissen, ob der genannte Preis auch die Wartung der Geräte (5) ______. (6) ______ wäre es für uns wichtig zu erfahren, (7) ______ Sie für die Lieferung benötigen würden. Da unser aktueller Vertrag Ende März (8) ______, müsste die Umstellung spätestens (9) ______ Mitte März abgeschlossen sein.",
+     "Wir wären Ihnen dankbar, (10) ______ Sie uns bis Ende der Woche antworten (11) ______. Für Rückfragen stehe ich Ihnen gern (12) ______.",
+     "Mit freundlichen Grüßen",
+     "Markus Feld"
+    ],
+    "q": [
+     [
+      "mc",
+      "Lücke 1",
+      "das",
+      "dem",
+      "den"
+     ],
+     [
+      "mc",
+      "Lücke 2",
+      "interessiert",
+      "interessant",
+      "Interesse"
+     ],
+     [
+      "mc",
+      "Lücke 3",
+      "entscheiden",
+      "entschieden",
+      "entscheidend"
+     ],
+     [
+      "mc",
+      "Lücke 4",
+      "Zum einen",
+      "Zum Teil",
+      "Zum Schluss"
+     ],
+     [
+      "mc",
+      "Lücke 5",
+      "umfasst",
+      "umfassen",
+      "umfassend"
+     ],
+     [
+      "mc",
+      "Lücke 6",
+      "Zum anderen",
+      "Anderenfalls",
+      "Im Gegenteil"
+     ],
+     [
+      "mc",
+      "Lücke 7",
+      "wie lange",
+      "wie oft",
+      "wie viel"
+     ],
+     [
+      "mc",
+      "Lücke 8",
+      "ausläuft",
+      "ausfällt",
+      "auffällt"
+     ],
+     [
+      "mc",
+      "Lücke 9",
+      "bis",
+      "ab",
+      "seit"
+     ],
+     [
+      "mc",
+      "Lücke 10",
+      "wenn",
+      "ob",
+      "dass"
+     ],
+     [
+      "mc",
+      "Lücke 11",
+      "könnten",
+      "konnten",
+      "gekonnt"
+     ],
+     [
+      "mc",
+      "Lücke 12",
+      "zur Verfügung",
+      "zur Hand",
+      "zum Dienst"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telc"
+   },
+   {
+    "id": "b2b2",
+    "ty": "bausteine",
+    "n": {
+     "de": "Sprachbausteine 2: Lastenräder in der Stadt",
+     "tr": "Dil yapıları 2: Şehirde yük bisikletleri",
+     "en": "Language elements 2: cargo bikes in town",
+     "ar": "عناصر لغوية 2: دراجات الشحن في المدينة",
+     "uk": "Мовні елементи 2: вантажні велосипеди в місті"
+    },
+    "t": [
+     "Lastenräder sind in deutschen Großstädten (1) ______ häufiger zu sehen als noch vor fünf Jahren. Wurden sie (2) ______ hauptsächlich von Familien genutzt, setzen (3) ______ auch Handwerksbetriebe und Lieferdienste auf die Räder. Ein Grund dafür ist die finanzielle (4) ______, die viele Kommunen anbieten.",
+     "Manche Haushalte schaffen sich (5) ______ eines zweiten Autos ein Lastenrad an. Die (6) ______ ist (7) ______ nicht billig: Ein gutes Modell mit Elektromotor, (8) ______ von einem bekannten Hersteller, kostet schnell mehr als 5.000 Euro.",
+     "Kritik kommt (9) ______ von Fußgängerverbänden. Die Räder werden häufig auf Gehwegen abgestellt, (10) ______ dort für Kinderwagen und Rollstühle wenig Platz bleibt."
+    ],
+    "q": [
+     [
+      "zu",
+      "Lücke 1",
+      "deutlich"
+     ],
+     [
+      "zu",
+      "Lücke 2",
+      "bisher"
+     ],
+     [
+      "zu",
+      "Lücke 3",
+      "inzwischen"
+     ],
+     [
+      "zu",
+      "Lücke 4",
+      "Förderung"
+     ],
+     [
+      "zu",
+      "Lücke 5",
+      "statt"
+     ],
+     [
+      "zu",
+      "Lücke 6",
+      "Anschaffung"
+     ],
+     [
+      "zu",
+      "Lücke 7",
+      "allerdings"
+     ],
+     [
+      "zu",
+      "Lücke 8",
+      "beispielsweise"
+     ],
+     [
+      "zu",
+      "Lücke 9",
+      "vor allem"
+     ],
+     [
+      "zu",
+      "Lücke 10",
+      "weshalb"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "allerdings",
+     "Anschaffung",
+     "beispielsweise",
+     "bisher",
+     "deutlich",
+     "eher",
+     "Förderung",
+     "hingegen",
+     "insgesamt",
+     "inzwischen",
+     "kaum",
+     "obwohl",
+     "statt",
+     "vor allem",
+     "weshalb"
+    ],
+    "ex": "telc"
    }
   ],
   "C1": [
@@ -3114,6 +3653,118 @@
      "Da gebe ich Ihnen recht: Ein Verbot allein löst das Problem nicht. Wichtig wäre auch, Ernährung in der Schule stärker zu thematisieren.",
      "Könnten wir uns darauf einigen, dass Werbung zumindest zu Zeiten und auf Plattformen eingeschränkt wird, die vor allem Kinder nutzen, und dass gleichzeitig die Aufklärung verbessert wird?"
     ]
+   },
+   {
+    "id": "c1b1",
+    "ty": "bausteine",
+    "n": {
+     "de": "Sprachbausteine: Soziale Medien und Meinung",
+     "tr": "Dil yapıları: Sosyal medya ve kamuoyu",
+     "en": "Language elements: social media and opinion",
+     "ar": "عناصر لغوية: وسائل التواصل والرأي",
+     "uk": "Мовні елементи: соцмережі й думка"
+    },
+    "t": [
+     "Die Frage, (1) ______ soziale Medien das politische Meinungsklima verändern, beschäftigt die Forschung seit Jahren. (2) ______ frühe Studien vor allem die Gefahr sogenannter Filterblasen betonten, zeichnen neuere Untersuchungen ein differenzierteres Bild. (3) ______ sind die meisten Nutzerinnen und Nutzer durchaus mit Meinungen konfrontiert, die (4) ______ ihren eigenen abweichen.",
+     "Problematisch sei (5) ______ die Art und Weise, (6) ______ solche Inhalte präsentiert werden: Zugespitzte Beiträge erzielen (7) ______ mehr Aufmerksamkeit als sachliche, (8) ______ die Polarisierung verstärken könne. Plattformbetreiber stehen daher (9) ______ in der Kritik.",
+     "(10) ______ gesetzliche Vorgaben hier Abhilfe schaffen, ist jedoch umstritten. Kritiker (11) ______, dass staatliche Eingriffe die Meinungsfreiheit (12) ______ könnten, ohne das eigentliche Problem (13) ______."
+    ],
+    "q": [
+     [
+      "mc",
+      "Lücke 1",
+      "inwieweit",
+      "soweit",
+      "sofern"
+     ],
+     [
+      "mc",
+      "Lücke 2",
+      "Während",
+      "Indem",
+      "Damit"
+     ],
+     [
+      "mc",
+      "Lücke 3",
+      "Demnach",
+      "Danach",
+      "Dennoch"
+     ],
+     [
+      "mc",
+      "Lücke 4",
+      "von",
+      "vom",
+      "zu"
+     ],
+     [
+      "mc",
+      "Lücke 5",
+      "vielmehr",
+      "weniger",
+      "zuvor"
+     ],
+     [
+      "mc",
+      "Lücke 6",
+      "in der",
+      "in die",
+      "mit dem"
+     ],
+     [
+      "mc",
+      "Lücke 7",
+      "erheblich",
+      "erheblicher",
+      "erhebliche"
+     ],
+     [
+      "mc",
+      "Lücke 8",
+      "was",
+      "das",
+      "welches"
+     ],
+     [
+      "mc",
+      "Lücke 9",
+      "zunehmend",
+      "zunehmende",
+      "zunahm"
+     ],
+     [
+      "mc",
+      "Lücke 10",
+      "Ob",
+      "Wenn",
+      "Falls"
+     ],
+     [
+      "mc",
+      "Lücke 11",
+      "befürchten",
+      "fürchten sich",
+      "befürchtet"
+     ],
+     [
+      "mc",
+      "Lücke 12",
+      "beeinträchtigen",
+      "beeinträchtigt",
+      "beeinträchtigend"
+     ],
+     [
+      "mc",
+      "Lücke 13",
+      "zu lösen",
+      "lösen",
+      "gelöst"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telc"
    }
   ],
   "C2": [
