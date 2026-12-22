@@ -6527,6 +6527,1446 @@
      "Und die Genehmigung von der Stadt? — Darum kümmere ich mich nächste Woche. Kannst du einen Plan für das Aufräumen machen? — Klar, ich frage, wer am Sonntagmorgen hilft."
     ],
     "ex": "telc,probe"
+   },
+   {
+    "id": "u1l1",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 1 · Kleinanzeigen",
+     "tr": "Okuma 1 · Küçük ilanlar",
+     "en": "Reading 1 · Small ads",
+     "ar": "القراءة 1 · إعلانات صغيرة",
+     "uk": "Читання 1 · Дрібні оголошення"
+    },
+    "t": [
+     "Lesen Sie die Situationen 1–5 und die Anzeigen a–h. Welche Anzeige passt? Für eine Situation gibt es keine passende Anzeige; wählen Sie dann x."
+    ],
+    "q": [
+     [
+      "zu",
+      "Sie suchen eine Arbeit am Abend.",
+      "Reinigungsfirma sucht Mitarbeiter (m/w/d) für Büros, ab 17 Uhr"
+     ],
+     [
+      "zu",
+      "Sie möchten sich gut auf Ihre Deutschprüfung vorbereiten.",
+      "Nachhilfe Deutsch für Erwachsene: Vorbereitung auf Prüfungen, abends"
+     ],
+     [
+      "zu",
+      "Ihr Kind braucht ein Fahrrad, aber Sie haben wenig Geld.",
+      "Fahrradladen Speiche: gebrauchte Kinderräder ab 40 €"
+     ],
+     [
+      "zu",
+      "Sie möchten lernen, wie man eine Bewerbung am Computer schreibt.",
+      "Computerkurs: Bewerbungen am PC schreiben, kostenlos für Arbeitsuchende"
+     ],
+     [
+      "zu",
+      "Sie suchen einen Kinderarzt für Ihre Tochter.",
+      "x – keine passende Anzeige"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Fahrradladen Speiche: gebrauchte Kinderräder ab 40 €",
+     "Nachhilfe Deutsch für Erwachsene: Vorbereitung auf Prüfungen, abends",
+     "Reinigungsfirma sucht Mitarbeiter (m/w/d) für Büros, ab 17 Uhr",
+     "Zahnarztpraxis Dr. Lang: neue Patienten willkommen, auch samstags",
+     "Kochkurs „Schnelle Familienküche“ mit Kinderbetreuung während des Kurses",
+     "Wohnung zu vermieten: 3 Zimmer, Balkon, in der Nähe der Grundschule",
+     "Flohmarkt im Hof der Gesamtschule, jeden ersten Sonntag",
+     "Computerkurs: Bewerbungen am PC schreiben, kostenlos für Arbeitsuchende",
+     "x – keine passende Anzeige"
+    ],
+    "ex": "telcab,probe"
+   },
+   {
+    "id": "u1l2",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 2 · Kurzer Text",
+     "tr": "Okuma 2 · Kısa metin",
+     "en": "Reading 2 · Short text",
+     "ar": "القراءة 2 · نص قصير",
+     "uk": "Читання 2 · Короткий текст"
+    },
+    "t": [
+     "Lesen Sie den Text und lösen Sie die Aufgaben 6–9.",
+     "Schwimmen lernen – nie zu spät! Das Hallenbad Süd bietet ab dem 5. März einen Schwimmkurs für erwachsene Nichtschwimmer an. Der Kurs findet zehnmal statt, immer mittwochs von 19 bis 20 Uhr. Zwei erfahrene Trainerinnen leiten ihn; eine Gruppe hat höchstens acht Teilnehmende.",
+     "Der Kurs kostet 90 Euro, der Eintritt ins Bad ist inklusive. Für Frauen gibt es zusätzlich einen eigenen Kurs am Samstagvormittag, bei dem nur weibliches Personal anwesend ist. Anmeldung an der Kasse des Hallenbads oder online. Bitte bringen Sie eine Badekappe mit."
+    ],
+    "q": [
+     [
+      "rf",
+      "Der Kurs ist für Erwachsene, die noch nicht schwimmen können.",
+      "r"
+     ],
+     [
+      "mc",
+      "Wie oft findet der Kurs statt?",
+      "zehnmal",
+      "jeden Tag",
+      "achtmal"
+     ],
+     [
+      "mc",
+      "Was ist im Preis enthalten?",
+      "der Eintritt ins Bad",
+      "eine Badekappe",
+      "ein Badeanzug"
+     ],
+     [
+      "mc",
+      "Was gibt es am Samstag?",
+      "einen Kurs nur für Frauen",
+      "einen Kurs für Kinder",
+      "freien Eintritt"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telcab,probe"
+   },
+   {
+    "id": "u1l3",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 3 · E-Mails und Betreffzeilen",
+     "tr": "Okuma 3 · E-postalar ve konu satırları",
+     "en": "Reading 3 · Emails and subject lines",
+     "ar": "القراءة 3 · رسائل وعناوينها",
+     "uk": "Читання 3 · Листи й теми"
+    },
+    "t": [
+     "Lesen Sie die E-Mails 10–13 und die Betreffzeilen a–f. Welche Betreffzeile passt zu welcher E-Mail? Zwei Betreffzeilen bleiben übrig."
+    ],
+    "q": [
+     [
+      "zu",
+      "Hallo Tanja, leider muss ich unser Treffen am Freitag absagen. Mein Sohn ist krank, und ich bleibe bei ihm zu Hause. Können wir uns nächste Woche sehen? Liebe Grüße, Ömer",
+      "Absage für Freitag"
+     ],
+     [
+      "zu",
+      "Sehr geehrter Herr Kovač, vielen Dank für Ihre Unterlagen. Wir möchten Sie gern kennenlernen und laden Sie am Dienstag um 10 Uhr zu einem Gespräch in unser Lager ein. Mit freundlichen Grüßen, Firma Transnord",
+      "Ihre Bewerbung als Lagerhelfer"
+     ],
+     [
+      "zu",
+      "Sehr geehrte Frau Weber, in Ihrer letzten Abrechnung haben wir den Betrag für Mai leider zweimal berechnet. Wir bitten um Entschuldigung und überweisen Ihnen 45 Euro zurück. Ihr Kundenservice",
+      "Fehler in Ihrer Rechnung"
+     ],
+     [
+      "zu",
+      "Liebe Nachbarinnen und Nachbarn, am Samstag, den 12. Juli, feiern wir ab 15 Uhr im Hof. Jeder bringt etwas zu essen mit, für Getränke sorgt die Hausverwaltung. Wir freuen uns auf Sie!",
+      "Einladung zum Sommerfest"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Termin für die Wohnungsübergabe",
+     "Absage für Freitag",
+     "Fehler in Ihrer Rechnung",
+     "Einladung zum Sommerfest",
+     "Ihre Bewerbung als Lagerhelfer",
+     "Neue Öffnungszeiten"
+    ],
+    "ex": "telcab,probe"
+   },
+   {
+    "id": "u1l4",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 4 · Längerer Text",
+     "tr": "Okuma 4 · Uzun metin",
+     "en": "Reading 4 · Longer text",
+     "ar": "القراءة 4 · نص أطول",
+     "uk": "Читання 4 · Довший текст"
+    },
+    "t": [
+     "Lesen Sie den Text und die Aufgaben 14–18. Welche Lösung passt am besten?",
+     "Im Café „Miteinander“ in Bielefeld arbeiten zwölf Menschen, sieben von ihnen haben eine Behinderung. Die Idee hatte Sandra Kolb, deren Bruder das Down-Syndrom hat. „Er wollte unbedingt arbeiten, aber er fand keine Stelle“, erzählt sie. „Da habe ich gedacht: Dann gründe ich eben selbst einen Betrieb.“",
+     "Bevor das Café vor vier Jahren eröffnete, bekamen alle Mitarbeitenden eine dreimonatige Schulung. Sie lernten, Kaffee zu kochen, Gäste zu bedienen und die Kasse zu benutzen. Jede Person übernimmt die Aufgaben, die zu ihr passen. Paul, Kolbs Bruder, backt zum Beispiel jeden Morgen die Kuchen – das ist inzwischen sein Lieblingsjob.",
+     "Am Anfang waren manche Gäste unsicher, erzählt Kolb. „Wenn eine Bestellung etwas länger gedauert hat, haben sich einige beschwert.“ Heute kommen viele Stammgäste gerade wegen der freundlichen Atmosphäre. Auf der Speisekarte steht deshalb auch der Satz: „Bei uns dauert es manchmal etwas länger – dafür mit einem Lächeln.“",
+     "Finanziell ist das Café auf Hilfe angewiesen. Einen Teil der Löhne bezahlt der Staat, außerdem unterstützt eine Stiftung das Projekt. Im nächsten Jahr soll in Detmold ein zweites Café nach demselben Modell eröffnen."
+    ],
+    "q": [
+     [
+      "mc",
+      "Warum hat Sandra Kolb das Café gegründet?",
+      "weil ihr Bruder keine Arbeit fand",
+      "weil sie selbst arbeitslos war",
+      "weil sie Kuchen verkaufen wollte"
+     ],
+     [
+      "mc",
+      "Was passierte vor der Eröffnung?",
+      "Alle Mitarbeitenden wurden geschult.",
+      "Das Café wurde umgebaut.",
+      "Sandra Kolb machte eine Ausbildung."
+     ],
+     [
+      "mc",
+      "Welche Aufgabe hat Paul?",
+      "Er backt die Kuchen.",
+      "Er arbeitet an der Kasse.",
+      "Er bedient die Gäste."
+     ],
+     [
+      "mc",
+      "Wie reagieren die Gäste heute?",
+      "Viele kommen gern wegen der Atmosphäre.",
+      "Viele beschweren sich über lange Wartezeiten.",
+      "Es kommen nur wenige Gäste."
+     ],
+     [
+      "mc",
+      "Wie wird das Café finanziert?",
+      "auch mit Geld vom Staat und von einer Stiftung",
+      "nur durch die Gäste",
+      "durch Spenden der Mitarbeitenden"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telcab,probe"
+   },
+   {
+    "id": "u1b1",
+    "ty": "bausteine",
+    "n": {
+     "de": "Sprachbausteine Teil 1 · Lückentext",
+     "tr": "Dil yapıları 1 · Boşluklu metin",
+     "en": "Language elements 1 · Gap text",
+     "ar": "عناصر لغوية 1 · نص بفراغات",
+     "uk": "Мовні елементи 1 · Текст із пропусками"
+    },
+    "t": [
+     "Lesen Sie die E-Mail und wählen Sie für jede Lücke das passende Wort.",
+     "Liebe Frau Hoffmann,",
+     "vielen Dank (1) ______ Ihre Hilfe beim Umzug (2) ______ Woche! Ohne Sie (3) ______ wir das nie so schnell geschafft. Unsere neue Wohnung ist größer (4) ______ die alte, und die Kinder haben jetzt endlich (5) ______ Zimmer. Nur die Küche ist noch nicht fertig, (6) ______ der Elektriker erst nächste Woche kommt.",
+     "Wir möchten Sie gern zum Essen (7) ______. (8) ______ Sie am Sonntag Zeit? Dann koche ich etwas (9) ______ meiner Heimat für Sie. Bitte sagen Sie mir (10) ______, ob es Ihnen passt.",
+     "Herzliche Grüße, Ihre Mariam"
+    ],
+    "q": [
+     [
+      "mc",
+      "Lücke 1",
+      "für",
+      "über",
+      "an"
+     ],
+     [
+      "mc",
+      "Lücke 2",
+      "letzte",
+      "letzten",
+      "letzter"
+     ],
+     [
+      "mc",
+      "Lücke 3",
+      "hätten",
+      "haben",
+      "hatten"
+     ],
+     [
+      "mc",
+      "Lücke 4",
+      "als",
+      "wie",
+      "dann"
+     ],
+     [
+      "mc",
+      "Lücke 5",
+      "ein eigenes",
+      "eine eigene",
+      "einen eigenen"
+     ],
+     [
+      "mc",
+      "Lücke 6",
+      "weil",
+      "denn",
+      "deshalb"
+     ],
+     [
+      "mc",
+      "Lücke 7",
+      "einladen",
+      "eingeladen",
+      "lädt ein"
+     ],
+     [
+      "mc",
+      "Lücke 8",
+      "Hätten",
+      "Hatten",
+      "Gehabt"
+     ],
+     [
+      "mc",
+      "Lücke 9",
+      "aus",
+      "von",
+      "bei"
+     ],
+     [
+      "mc",
+      "Lücke 10",
+      "Bescheid",
+      "Meinung",
+      "Antwort"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telcab,probe"
+   },
+   {
+    "id": "u1b2",
+    "ty": "lesen",
+    "n": {
+     "de": "Sprachbausteine Teil 2 · E-Mail verstehen",
+     "tr": "Dil yapıları 2 · E-postayı anlamak",
+     "en": "Language elements 2 · Understanding an email",
+     "ar": "عناصر لغوية 2 · فهم رسالة",
+     "uk": "Мовні елементи 2 · Розуміння листа"
+    },
+    "t": [
+     "Lesen Sie die E-Mail und lösen Sie die Aufgaben.",
+     "Liebe Kursteilnehmende, am nächsten Montag fällt der Unterricht aus, weil ich auf einer Fortbildung bin. Wir holen die Stunden am Freitag, den 14., von 9 bis 12 Uhr nach. Bitte bringen Sie dann Ihre Hausaufgaben aus Kapitel 6 mit. Wer am Freitag nicht kann, schreibt mir bitte bis Mittwoch. Viele Grüße, Ingrid Hahn"
+    ],
+    "q": [
+     [
+      "rf",
+      "Am Montag findet kein Unterricht statt.",
+      "r"
+     ],
+     [
+      "mc",
+      "Was sollen Teilnehmende tun, die am Freitag keine Zeit haben?",
+      "der Kursleiterin bis Mittwoch schreiben",
+      "am Montag kommen",
+      "die Hausaufgaben per E-Mail schicken"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telcab,probe"
+   },
+   {
+    "id": "u1b3",
+    "ty": "schreiben",
+    "n": {
+     "de": "Sprachbausteine Teil 3 · E-Mail beantworten",
+     "tr": "Dil yapıları 3 · E-postaya cevap",
+     "en": "Language elements 3 · Replying to an email",
+     "ar": "عناصر لغوية 3 · الرد على رسالة",
+     "uk": "Мовні елементи 3 · Відповідь на лист"
+    },
+    "t": [
+     "Ihre Freundin Julia schreibt Ihnen: „Hallo! Ich ziehe am Samstag um und brauche Hilfe. Kannst du kommen? Wann hättest du Zeit? Und kannst du vielleicht dein Auto mitbringen? Liebe Grüße, Julia“ Antworten Sie Julia. Beantworten Sie alle drei Fragen genau und schreiben Sie Anrede und Gruß."
+    ],
+    "q": [],
+    "p": [
+     "Können Sie helfen?",
+     "Wann haben Sie Zeit?",
+     "Können Sie Ihr Auto mitbringen?"
+    ],
+    "m": [
+     "Liebe Julia,",
+     "natürlich helfe ich dir gern beim Umzug! Am Samstag habe ich ab 10 Uhr Zeit, vorher muss ich meine Tochter zum Schwimmkurs bringen. Bis zum Abend kann ich bleiben. Mein Auto bringe ich gern mit, es ist zwar klein, aber für Kartons reicht es. Soll ich auch etwas zu essen mitbringen?",
+     "Bis Samstag und liebe Grüße",
+     "Selin"
+    ],
+    "ex": "telcab,probe"
+   },
+   {
+    "id": "u1h1",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 1 · Alltagsgespräch",
+     "tr": "Dinleme 1 · Gündelik konuşma",
+     "en": "Listening 1 · Everyday conversation",
+     "ar": "الاستماع 1 · حديث يومي",
+     "uk": "Слухання 1 · Повсякденна розмова"
+    },
+    "t": [
+     "Nina, wollen wir diese Woche mal zusammen ins Kino gehen? — Gern, aber die Woche ist ziemlich voll. Am Montag habe ich abends meinen Deutschkurs. — Und Dienstag? — Dienstag geht leider auch nicht, da muss ich zum Zahnarzt, und danach bin ich bestimmt müde.",
+     "Okay. Mittwoch? — Am Mittwoch ist Elternabend in der Schule von meinem Sohn. Und am Donnerstag besuche ich wie jede Woche meine Oma im Altenheim. — Dann bleibt nur Freitag. — Ja, Freitag passt! Da gehe ich normalerweise zum Sport, aber das kann ich ausfallen lassen. Also Kino am Freitag! — Super, ich kaufe die Karten."
+    ],
+    "q": [
+     [
+      "zu",
+      "Was macht Nina diese Woche? Montag",
+      "Deutschkurs"
+     ],
+     [
+      "zu",
+      "Dienstag",
+      "Zahnarzt"
+     ],
+     [
+      "zu",
+      "Mittwoch",
+      "Elternabend"
+     ],
+     [
+      "zu",
+      "Donnerstag",
+      "Oma besuchen"
+     ],
+     [
+      "zu",
+      "Freitag",
+      "Kino"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Deutschkurs",
+     "Zahnarzt",
+     "Elternabend",
+     "Oma besuchen",
+     "Kino",
+     "Sport",
+     "Einkaufen",
+     "lange arbeiten"
+    ],
+    "ex": "telcab,probe"
+   },
+   {
+    "id": "u1h2",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 2 · Gespräch im Beruf",
+     "tr": "Dinleme 2 · İş yerinde konuşma",
+     "en": "Listening 2 · Conversation at work",
+     "ar": "الاستماع 2 · حديث في العمل",
+     "uk": "Слухання 2 · Розмова на роботі"
+    },
+    "t": [
+     "Guten Morgen, Herr Demir, schön, dass Sie da sind. Ich bin Frau Lenz, Ihre Teamleiterin. — Guten Morgen! Ich freue mich auf die Arbeit. — Heute zeige ich Ihnen erst einmal das Lager. Die Arbeitskleidung bekommen Sie gleich bei Herrn Fischer im Büro. Ihre Sicherheitsschuhe müssen Sie leider selbst kaufen, aber die Firma gibt Ihnen 50 Euro dazu.",
+     "In Ordnung. Wie sind die Arbeitszeiten? — In der ersten Woche arbeiten Sie in der Frühschicht, von 6 bis 14 Uhr. Ab nächster Woche wechseln Sie jede Woche zwischen Früh- und Spätschicht. — Und die Pause? — Sie haben eine halbe Stunde Mittagspause. Kaffee und Wasser gibt es kostenlos im Pausenraum. Ach, und am Donnerstag haben Sie eine Schulung für den Gabelstapler."
+    ],
+    "q": [
+     [
+      "rf",
+      "Frau Lenz ist die Vorgesetzte von Herrn Demir.",
+      "r"
+     ],
+     [
+      "rf",
+      "Die Sicherheitsschuhe bekommt Herr Demir kostenlos.",
+      "f"
+     ],
+     [
+      "rf",
+      "In der ersten Woche arbeitet Herr Demir am Morgen.",
+      "r"
+     ],
+     [
+      "rf",
+      "Herr Demir arbeitet immer in der Spätschicht.",
+      "f"
+     ],
+     [
+      "rf",
+      "Am Donnerstag lernt er, den Gabelstapler zu fahren.",
+      "r"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telcab,probe,einmal"
+   },
+   {
+    "id": "u1h3",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 3 · Ansagen",
+     "tr": "Dinleme 3 · Anonslar",
+     "en": "Listening 3 · Announcements",
+     "ar": "الاستماع 3 · إعلانات",
+     "uk": "Слухання 3 · Оголошення"
+    },
+    "t": [
+     "Nummer 1. Liebe Fahrgäste, wegen eines Notarzteinsatzes hat unser Zug etwa 15 Minuten Verspätung. Ihre Anschlusszüge in Hannover werden voraussichtlich erreicht.",
+     "Nummer 2. Achtung, liebe Kunden: Heute an unserer Käsetheke – jedes zweite Stück Käse kostet nur die Hälfte.",
+     "Nummer 3. Sie sind verbunden mit der Hausarztpraxis Doktor Weiß. Rezepte können Sie ab sofort auch per E-Mail bestellen. Abholen können Sie sie ab dem nächsten Werktag.",
+     "Nummer 4. Das Rathaus ist am Freitag wegen einer Betriebsversammlung geschlossen. Termine an diesem Tag werden auf Montag verschoben.",
+     "Nummer 5. Der Elternabend der Klasse 4a findet nicht im Klassenraum, sondern in der Aula statt. Beginn ist wie geplant um 19 Uhr."
+    ],
+    "q": [
+     [
+      "rf",
+      "Nummer 1: Die Fahrgäste verpassen ihre Anschlusszüge.",
+      "f"
+     ],
+     [
+      "rf",
+      "Nummer 2: An der Käsetheke gibt es heute ein Angebot.",
+      "r"
+     ],
+     [
+      "rf",
+      "Nummer 3: Man kann Rezepte jetzt per E-Mail bestellen.",
+      "r"
+     ],
+     [
+      "rf",
+      "Nummer 4: Termine am Freitag finden stattdessen am Montag statt.",
+      "r"
+     ],
+     [
+      "rf",
+      "Nummer 5: Der Elternabend beginnt später als geplant.",
+      "f"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telcab,probe"
+   },
+   {
+    "id": "u1h4",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 4 · Meinungen",
+     "tr": "Dinleme 4 · Görüşler",
+     "en": "Listening 4 · Opinions",
+     "ar": "الاستماع 4 · آراء",
+     "uk": "Слухання 4 · Думки"
+    },
+    "t": [
+     "Thema: Wie wichtig ist Pünktlichkeit?",
+     "Person 1, Herr Okafor: Bei der Arbeit bin ich immer pünktlich, da bin ich streng mit mir. Aber privat sehe ich das locker – wenn ich bei Freunden zehn Minuten später komme, ist das kein Problem.",
+     "Person 2, Frau Wagner: Ich warte nicht gern. Wenn jemand ohne Nachricht eine halbe Stunde zu spät kommt, finde ich das unhöflich.",
+     "Person 3, Frau Ali: In meinem Heimatland war Pünktlichkeit nicht so wichtig. Hier in Deutschland musste ich mich erst daran gewöhnen, dass ein Termin um neun wirklich um neun beginnt.",
+     "Person 4, Herr Schulz: Ich komme oft zu spät, weil die Busse bei uns so unzuverlässig sind. Dafür kann ich doch nichts.",
+     "Person 5, Frau Lee: Ich bin lieber zu früh als zu spät. Meistens bin ich zehn Minuten vor dem Termin da und trinke noch einen Kaffee."
+    ],
+    "q": [
+     [
+      "zu",
+      "Person 1 (Herr Okafor)",
+      "Im Beruf ist Pünktlichkeit wichtiger als in der Freizeit."
+     ],
+     [
+      "zu",
+      "Person 2 (Frau Wagner)",
+      "Zu spät kommen, ohne Bescheid zu sagen, ist unhöflich."
+     ],
+     [
+      "zu",
+      "Person 3 (Frau Ali)",
+      "An die deutsche Pünktlichkeit musste ich mich gewöhnen."
+     ],
+     [
+      "zu",
+      "Person 4 (Herr Schulz)",
+      "Verspätungen haben oft Gründe, für die man nichts kann."
+     ],
+     [
+      "zu",
+      "Person 5 (Frau Lee)",
+      "Ich plane vor Terminen immer etwas Zeit ein."
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Im Beruf ist Pünktlichkeit wichtiger als in der Freizeit.",
+     "Zu spät kommen, ohne Bescheid zu sagen, ist unhöflich.",
+     "An die deutsche Pünktlichkeit musste ich mich gewöhnen.",
+     "Verspätungen haben oft Gründe, für die man nichts kann.",
+     "Ich plane vor Terminen immer etwas Zeit ein.",
+     "Pünktlichkeit ist heute nicht mehr wichtig.",
+     "Ich trage nie eine Uhr.",
+     "Wer zu spät kommt, sollte etwas bezahlen."
+    ],
+    "ex": "telcab,probe,einmal"
+   },
+   {
+    "id": "u1h5",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 5 · Telefonnotizen",
+     "tr": "Dinleme 5 · Telefon notları",
+     "en": "Listening 5 · Phone notes",
+     "ar": "الاستماع 5 · ملاحظات هاتفية",
+     "uk": "Слухання 5 · Телефонні нотатки"
+    },
+    "t": [
+     "Nachricht 1. Hallo, hier ist Doris vom Elternverein. Das Treffen zum Sommerfest ist nicht am Dienstag, sondern am Donnerstag. Bitte komm um sieben in die Schulbibliothek.",
+     "Nachricht 2. Guten Tag, hier spricht Frau Kühn von der Wohnungsbaugesellschaft. Der Handwerker kommt am Mittwoch, um die Heizung zu reparieren. Rufen Sie mich bitte bis morgen Mittag zurück, unter der Nummer 4 5 7 8 1 2.",
+     "Nachricht 3. Hi, hier ist Jonas. Morgen hat Lukas Geburtstag. Wir schenken ihm einen Fußball. Kannst du fünf Euro dazugeben?",
+     "Nachricht 4. Hallo, hier ist die Autowerkstatt Brandt. Ihr Auto ist fertig. Sie können es bis Samstag um 13 Uhr abholen.",
+     "Nachricht 5. Guten Tag, hier ist die Stadtbücherei. Das Buch, das Sie bestellt haben, ist da. Wir legen es bis Freitag für Sie zurück."
+    ],
+    "q": [
+     [
+      "nt",
+      "Doris, Elternverein – Treffen Sommerfest. Wo?",
+      "Schulbibliothek;Bibliothek"
+     ],
+     [
+      "nt",
+      "Frau Kühn, Wohnungsbaugesellschaft – Rückruf. Nummer?",
+      "457812"
+     ],
+     [
+      "nt",
+      "Jonas – Geburtstag Lukas. Was schenken?",
+      "Fußball;Fussball;Ball"
+     ],
+     [
+      "nt",
+      "Autowerkstatt Brandt – Auto abholen. Bis wann?",
+      "Samstag;Sa13"
+     ],
+     [
+      "nt",
+      "Stadtbücherei – liegt zur Abholung bereit. Was?",
+      "Buch"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telcab,probe"
+   },
+   {
+    "id": "u1s1",
+    "ty": "schreiben",
+    "n": {
+     "de": "Schreiben · Kurznachricht",
+     "tr": "Yazma · Kısa mesaj",
+     "en": "Writing · Short message",
+     "ar": "الكتابة · رسالة قصيرة",
+     "uk": "Письмо · Коротке повідомлення"
+    },
+    "t": [
+     "Ihre Kollegin Svenja schreibt Ihnen: „Wollen wir am Wochenende zusammen ins Schwimmbad gehen? Wann hast du Zeit?“ Antworten Sie Svenja. Schreiben Sie mehr als ein Wort."
+    ],
+    "q": [],
+    "p": [
+     "Antwort auf die Frage",
+     "Ein Satz mehr, zum Beispiel ein Vorschlag"
+    ],
+    "m": [
+     "Hallo Svenja, gute Idee! Am Samstag habe ich ab 14 Uhr Zeit. Sollen wir uns vor dem Eingang treffen? Liebe Grüße, Nadia"
+    ],
+    "ex": "telcab,probe"
+   },
+   {
+    "id": "u1k1",
+    "ty": "sprechen",
+    "n": {
+     "de": "Sprechen Teil 1 · Sich vorstellen",
+     "tr": "Konuşma 1 · Kendini tanıtmak",
+     "en": "Speaking 1 · Introducing yourself",
+     "ar": "المحادثة 1 · التعريف بالنفس",
+     "uk": "Говоріння 1 · Розповідь про себе"
+    },
+    "t": [
+     "Stellen Sie sich vor (etwa eineinhalb Minuten). Danach stellt Ihnen die Prüferin noch einige Fragen zu dem, was Sie erzählt haben."
+    ],
+    "q": [],
+    "p": [
+     "Name, Land, Wohnort",
+     "Sprachen",
+     "Familie",
+     "Beruf",
+     "Hobby"
+    ],
+    "m": [
+     "Ich heiße Tran Thi Mai und komme aus Vietnam. Seit vier Jahren wohne ich in Nürnberg. Ich spreche Vietnamesisch, ein bisschen Englisch und Deutsch.",
+     "Ich bin verheiratet und habe eine Tochter, sie ist sechs Jahre alt und geht in die erste Klasse.",
+     "Ich arbeite als Altenpflegehelferin in einem Seniorenheim. Die Arbeit ist anstrengend, aber sie gefällt mir, weil ich gern mit Menschen arbeite.",
+     "In meiner Freizeit koche ich gern und gehe mit meiner Familie spazieren. Am Wochenende treffen wir oft Freunde aus Vietnam."
+    ],
+    "ex": "telcab,probe"
+   },
+   {
+    "id": "u1k2",
+    "ty": "sprechen",
+    "n": {
+     "de": "Sprechen Teil 2 · Gemeinsam etwas planen",
+     "tr": "Konuşma 2 · Birlikte planlamak",
+     "en": "Speaking 2 · Planning together",
+     "ar": "المحادثة 2 · التخطيط معًا",
+     "uk": "Говоріння 2 · Спільне планування"
+    },
+    "t": [
+     "Ihre Kursleiterin verlässt die Schule. Sie und Ihr Partner möchten für sie eine kleine Abschiedsfeier im Kurs organisieren. Bringen Sie Ideen ein, begründen Sie sie und reagieren Sie auf die Vorschläge Ihres Partners."
+    ],
+    "q": [],
+    "p": [
+     "Wann feiern wir?",
+     "Essen und Getränke",
+     "Geschenk",
+     "Wer macht was?"
+    ],
+    "m": [
+     "Ich schlage vor, dass wir am letzten Kurstag feiern, in der Pause. Dann sind alle da. — Gute Idee, aber die Pause ist nur fünfzehn Minuten. Vielleicht die letzte Stunde?",
+     "Stimmt. Und jeder bringt etwas zu essen aus seinem Land mit. — Ja, das passt gut zu unserem internationalen Kurs.",
+     "Was schenken wir ihr? — Wie wäre es mit einem Fotobuch mit Bildern von uns allen? Das ist persönlich. — Super, ich mache die Fotos.",
+     "Dann sammle ich das Geld und kaufe Blumen. — Einverstanden!"
+    ],
+    "ex": "telcab,probe"
+   },
+   {
+    "id": "u1k3",
+    "ty": "sprechen",
+    "n": {
+     "de": "Sprechen Teil 3 · Meinung begründen",
+     "tr": "Konuşma 3 · Görüşünü gerekçelendirmek",
+     "en": "Speaking 3 · Giving reasons for your opinion",
+     "ar": "المحادثة 3 · تعليل الرأي",
+     "uk": "Говоріння 3 · Обґрунтування думки"
+    },
+    "t": [
+     "Sprechen Sie mit Ihrem Partner über die Frage: „Zur Arbeit lieber mit dem Bus oder mit dem Fahrrad?“ Sagen Sie Ihre Meinung, begründen Sie sie mit Beispielen und reagieren Sie auf Ihren Partner."
+    ],
+    "q": [],
+    "p": [
+     "Ihre Meinung",
+     "Gründe und Beispiele",
+     "Reaktion auf Ihren Partner"
+    ],
+    "m": [
+     "Ich fahre lieber mit dem Fahrrad zur Arbeit. Erstens ist es gesund, und zweitens spare ich Geld für das Ticket. Außerdem stehe ich nie im Stau.",
+     "Du sagst, dass der Bus bequemer ist, besonders im Winter. Da hast du recht, bei Schnee nehme ich auch den Bus.",
+     "Aber normalerweise brauche ich mit dem Rad nur fünfzehn Minuten, mit dem Bus fast eine halbe Stunde, weil ich umsteigen muss. Deshalb bleibe ich beim Fahrrad."
+    ],
+    "ex": "telcab,probe"
+   },
+   {
+    "id": "u2l1",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 1 · Kleinanzeigen",
+     "tr": "Okuma 1 · Küçük ilanlar",
+     "en": "Reading 1 · Small ads",
+     "ar": "القراءة 1 · إعلانات صغيرة",
+     "uk": "Читання 1 · Дрібні оголошення"
+    },
+    "t": [
+     "Lesen Sie die Situationen 1–5 und die Anzeigen a–h. Welche Anzeige passt? Für eine Situation gibt es keine passende Anzeige; wählen Sie dann x."
+    ],
+    "q": [
+     [
+      "zu",
+      "Sie möchten am Wochenende ein bisschen Geld verdienen.",
+      "Minijob in der Bäckerei: samstags 6 bis 12 Uhr"
+     ],
+     [
+      "zu",
+      "Ihre Waschmaschine ist kaputt, und eine neue ist zu teuer.",
+      "Gebrauchte Waschmaschine, zwei Jahre alt, 120 €, nur Abholung"
+     ],
+     [
+      "zu",
+      "Sie haben nie Fahrrad fahren gelernt und möchten es jetzt lernen.",
+      "Fahrradkurs für Frauen: Radfahren lernen in kleinen Gruppen"
+     ],
+     [
+      "zu",
+      "Sie möchten Sport machen, aber Ihr Baby muss mitkommen.",
+      "Fitnessstudio Aktiv: Probetraining gratis, vormittags mit Kinderbetreuung"
+     ],
+     [
+      "zu",
+      "Sie suchen ab sofort einen Kitaplatz für Ihren Sohn.",
+      "x – keine passende Anzeige"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Kita Sonnenblume: freie Plätze ab September, Kinder von 1 bis 6 Jahren",
+     "Gebrauchte Waschmaschine, zwei Jahre alt, 120 €, nur Abholung",
+     "Minijob in der Bäckerei: samstags 6 bis 12 Uhr",
+     "Handyreparatur: neues Display in 30 Minuten",
+     "Fahrradkurs für Frauen: Radfahren lernen in kleinen Gruppen",
+     "Englisch für Anfänger: dienstags abends",
+     "Rechtsberatung für Mieter: Termin nötig, für Mitglieder kostenlos",
+     "Fitnessstudio Aktiv: Probetraining gratis, vormittags mit Kinderbetreuung",
+     "x – keine passende Anzeige"
+    ],
+    "ex": "telcab,probe"
+   },
+   {
+    "id": "u2l2",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 2 · Kurzer Text",
+     "tr": "Okuma 2 · Kısa metin",
+     "en": "Reading 2 · Short text",
+     "ar": "القراءة 2 · نص قصير",
+     "uk": "Читання 2 · Короткий текст"
+    },
+    "t": [
+     "Lesen Sie den Text und lösen Sie die Aufgaben 6–9.",
+     "Lernhilfe für Erwachsene. Die Stadtbibliothek bietet ab Oktober jeden Dienstag und Donnerstag von 17 bis 19 Uhr eine kostenlose Lernhilfe für Erwachsene an. Ehrenamtliche Helferinnen und Helfer unterstützen beim Lesen und Schreiben von Briefen, beim Ausfüllen von Formularen und bei Fragen zum Deutschkurs.",
+     "Eine Anmeldung ist nicht nötig. Wer Hilfe bei einem bestimmten Formular braucht, sollte es mitbringen. Kinder können in dieser Zeit in der Kinderecke spielen, ein Elternteil muss aber auf sie aufpassen. Für den Besuch braucht man keinen Bibliotheksausweis."
+    ],
+    "q": [
+     [
+      "rf",
+      "Für die Lernhilfe muss man sich anmelden.",
+      "f"
+     ],
+     [
+      "mc",
+      "Wobei helfen die Ehrenamtlichen?",
+      "beim Ausfüllen von Formularen",
+      "bei der Kinderbetreuung",
+      "bei der Wohnungssuche"
+     ],
+     [
+      "mc",
+      "Was soll man mitbringen?",
+      "das Formular, bei dem man Hilfe braucht",
+      "einen Bibliotheksausweis",
+      "Geld für die Stunde"
+     ],
+     [
+      "mc",
+      "Was gilt für Kinder?",
+      "Sie dürfen spielen, wenn ein Elternteil aufpasst.",
+      "Sie dürfen nicht mitkommen.",
+      "Die Helfer betreuen sie."
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telcab,probe"
+   },
+   {
+    "id": "u2l3",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 3 · E-Mails und Betreffzeilen",
+     "tr": "Okuma 3 · E-postalar ve konu satırları",
+     "en": "Reading 3 · Emails and subject lines",
+     "ar": "القراءة 3 · رسائل وعناوينها",
+     "uk": "Читання 3 · Листи й теми"
+    },
+    "t": [
+     "Lesen Sie die E-Mails 10–13 und die Betreffzeilen a–f. Welche Betreffzeile passt zu welcher E-Mail? Zwei Betreffzeilen bleiben übrig."
+    ],
+    "q": [
+     [
+      "zu",
+      "Sehr geehrte Frau Ivanova, für die Bearbeitung Ihres Wohngeldantrags benötigen wir noch Ihre Lohnabrechnungen der letzten drei Monate. Bitte schicken Sie sie uns bis zum 30. April. Ihre Wohngeldstelle",
+      "Rückfrage zu Ihrem Antrag"
+     ],
+     [
+      "zu",
+      "Hallo Herr Braun, ich kann heute leider nicht zur Arbeit kommen, ich habe hohes Fieber. Die Bescheinigung vom Arzt schicke ich Ihnen morgen. Viele Grüße, Dariusz",
+      "Krankmeldung"
+     ],
+     [
+      "zu",
+      "Guten Tag, ich habe Ihre Anzeige gelesen. Ist die Zweizimmerwohnung in der Gartenstraße noch zu haben? Ich würde sie gern besichtigen. Mit freundlichen Grüßen, Amal Saleh",
+      "Wohnung noch frei?"
+     ],
+     [
+      "zu",
+      "Liebe Eltern, unser nächstes Treffen ist am Donnerstag um 18 Uhr in Raum 12. Wir sprechen über den Ausflug im Juni. Bitte bringen Sie Ihre Ideen mit! Ihre Elternvertreterin Petra",
+      "Treffen der Elterngruppe"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Krankmeldung",
+     "Ihr Paket ist unterwegs",
+     "Treffen der Elterngruppe",
+     "Rückfrage zu Ihrem Antrag",
+     "Wohnung noch frei?",
+     "Zahnarzttermin verschoben"
+    ],
+    "ex": "telcab,probe"
+   },
+   {
+    "id": "u2l4",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 4 · Längerer Text",
+     "tr": "Okuma 4 · Uzun metin",
+     "en": "Reading 4 · Longer text",
+     "ar": "القراءة 4 · نص أطول",
+     "uk": "Читання 4 · Довший текст"
+    },
+    "t": [
+     "Lesen Sie den Text und die Aufgaben 14–18. Welche Lösung passt am besten?",
+     "Als Olga Bondarenko vor drei Jahren nach Deutschland kam, hätte sie nie gedacht, dass sie einmal einen Linienbus durch Dortmund fahren würde. In der Ukraine hatte sie als Buchhalterin gearbeitet. „Mein Abschluss wurde hier aber nicht anerkannt, und ich wollte nicht jahrelang warten“, erzählt die 38-Jährige.",
+     "Im Jobcenter hörte sie von einem Programm der Verkehrsbetriebe: Die Firma bezahlt den Busführerschein und einen Deutschkurs mit Fachwortschatz, wenn man danach mindestens zwei Jahre dort arbeitet. Olga meldete sich sofort an. Die Ausbildung dauerte sieben Monate. „Am schwierigsten war die Theorieprüfung, weil die Fragen voller Fachwörter waren.“",
+     "Seit einem Jahr fährt sie nun selbst. Am meisten gefällt ihr der Kontakt mit den Fahrgästen, besonders mit den älteren Menschen, die sie inzwischen jeden Morgen grüßen. Weniger schön sind die Schichten am Wochenende und in der Nacht. Ihre Tochter, die zur Schule geht, wird dann von einer Nachbarin betreut.",
+     "Für die Zukunft hat Olga schon Pläne: Sie möchte eine Weiterbildung machen und später als Ausbilderin neue Fahrerinnen und Fahrer begleiten."
+    ],
+    "q": [
+     [
+      "mc",
+      "Was war Olga in der Ukraine von Beruf?",
+      "Buchhalterin",
+      "Busfahrerin",
+      "Lehrerin"
+     ],
+     [
+      "mc",
+      "Warum arbeitet sie nicht mehr als Buchhalterin?",
+      "Ihr Abschluss wurde nicht anerkannt.",
+      "Sie fand die Arbeit langweilig.",
+      "Sie wollte draußen arbeiten."
+     ],
+     [
+      "mc",
+      "Was bezahlt die Firma?",
+      "den Führerschein und einen Deutschkurs",
+      "eine Wohnung",
+      "die Kinderbetreuung"
+     ],
+     [
+      "mc",
+      "Was fand Olga in der Ausbildung besonders schwer?",
+      "die Theorieprüfung",
+      "das Fahren in der Stadt",
+      "die Arbeit in der Nacht"
+     ],
+     [
+      "mc",
+      "Was möchte Olga in Zukunft machen?",
+      "neue Fahrerinnen und Fahrer ausbilden",
+      "in die Ukraine zurückgehen",
+      "wieder als Buchhalterin arbeiten"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telcab,probe"
+   },
+   {
+    "id": "u2b1",
+    "ty": "bausteine",
+    "n": {
+     "de": "Sprachbausteine Teil 1 · Lückentext",
+     "tr": "Dil yapıları 1 · Boşluklu metin",
+     "en": "Language elements 1 · Gap text",
+     "ar": "عناصر لغوية 1 · نص بفراغات",
+     "uk": "Мовні елементи 1 · Текст із пропусками"
+    },
+    "t": [
+     "Lesen Sie die E-Mail und wählen Sie für jede Lücke das passende Wort.",
+     "Hallo Lisa,",
+     "wie (1) ______ es dir? Ich schreibe dir, (2) ______ ich am Samstag meinen Geburtstag feiere und dich gern einladen möchte. Die Party beginnt (3) ______ 19 Uhr bei mir zu Hause. Kannst du vielleicht einen Salat (4) ______? Ich koche Suppe und backe einen Kuchen, (5) ______ alle lieben.",
+     "Außerdem kommen ein paar Kollegen (6) ______ meiner Firma. Ich glaube, (7) ______ wirst sie mögen. Bitte sag mir bis Donnerstag, (8) ______ du kommen kannst. Ich (9) ______ mich sehr freuen!",
+     "(10) ______ Grüße, Aylin"
+    ],
+    "q": [
+     [
+      "mc",
+      "Lücke 1",
+      "geht",
+      "gehst",
+      "gehen"
+     ],
+     [
+      "mc",
+      "Lücke 2",
+      "weil",
+      "dass",
+      "wenn"
+     ],
+     [
+      "mc",
+      "Lücke 3",
+      "um",
+      "am",
+      "im"
+     ],
+     [
+      "mc",
+      "Lücke 4",
+      "mitbringen",
+      "mitgebracht",
+      "bringst mit"
+     ],
+     [
+      "mc",
+      "Lücke 5",
+      "den",
+      "der",
+      "dem"
+     ],
+     [
+      "mc",
+      "Lücke 6",
+      "aus",
+      "von",
+      "bei"
+     ],
+     [
+      "mc",
+      "Lücke 7",
+      "du",
+      "dich",
+      "dir"
+     ],
+     [
+      "mc",
+      "Lücke 8",
+      "ob",
+      "dass",
+      "wenn"
+     ],
+     [
+      "mc",
+      "Lücke 9",
+      "würde",
+      "wurde",
+      "wäre"
+     ],
+     [
+      "mc",
+      "Lücke 10",
+      "Viele",
+      "Vielen",
+      "Vieler"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telcab,probe"
+   },
+   {
+    "id": "u2b2",
+    "ty": "lesen",
+    "n": {
+     "de": "Sprachbausteine Teil 2 · E-Mail verstehen",
+     "tr": "Dil yapıları 2 · E-postayı anlamak",
+     "en": "Language elements 2 · Understanding an email",
+     "ar": "عناصر لغوية 2 · فهم رسالة",
+     "uk": "Мовні елементи 2 · Розуміння листа"
+    },
+    "t": [
+     "Lesen Sie die E-Mail und lösen Sie die Aufgaben.",
+     "Sehr geehrte Eltern, wegen eines Wasserschadens bleibt die Turnhalle bis zu den Herbstferien geschlossen. Der Sportunterricht findet in dieser Zeit draußen auf dem Sportplatz statt, bei Regen im Klassenraum. Bitte geben Sie Ihrem Kind jeden Tag Sportkleidung und feste Schuhe mit, die auch schmutzig werden dürfen. Mit freundlichen Grüßen, die Schulleitung"
+    ],
+    "q": [
+     [
+      "rf",
+      "Die Turnhalle ist bis zu den Herbstferien geschlossen.",
+      "r"
+     ],
+     [
+      "mc",
+      "Wo findet der Sportunterricht bei Regen statt?",
+      "im Klassenraum",
+      "in der Turnhalle",
+      "auf dem Sportplatz"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telcab,probe"
+   },
+   {
+    "id": "u2b3",
+    "ty": "schreiben",
+    "n": {
+     "de": "Sprachbausteine Teil 3 · E-Mail beantworten",
+     "tr": "Dil yapıları 3 · E-postaya cevap",
+     "en": "Language elements 3 · Replying to an email",
+     "ar": "عناصر لغوية 3 · الرد على رسالة",
+     "uk": "Мовні елементи 3 · Відповідь на лист"
+    },
+    "t": [
+     "Ihr Nachbar, Herr Kraus, schreibt Ihnen: „Guten Tag! Ich fahre nächste Woche für zehn Tage in den Urlaub. Könnten Sie meine Post aus dem Briefkasten nehmen? Haben Sie auch Zeit, zweimal die Blumen zu gießen? Und wann kann ich Ihnen den Schlüssel bringen? Viele Grüße, Walter Kraus“ Antworten Sie Herrn Kraus. Beantworten Sie alle drei Fragen genau und schreiben Sie Anrede und Gruß."
+    ],
+    "q": [],
+    "p": [
+     "Post aus dem Briefkasten nehmen?",
+     "Blumen gießen?",
+     "Wann kann er den Schlüssel bringen?"
+    ],
+    "m": [
+     "Lieber Herr Kraus,",
+     "das mache ich gern! Ich nehme jeden Tag Ihre Post aus dem Briefkasten und lege sie auf Ihren Küchentisch. Die Blumen gieße ich am Montag und am Donnerstag, dann sind sie bestimmt gut versorgt. Den Schlüssel können Sie mir am Freitagabend nach 18 Uhr bringen, dann bin ich zu Hause.",
+     "Schönen Urlaub und viele Grüße",
+     "Ihre Elif Arslan"
+    ],
+    "ex": "telcab,probe"
+   },
+   {
+    "id": "u2h1",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 1 · Alltagsgespräch",
+     "tr": "Dinleme 1 · Gündelik konuşma",
+     "en": "Listening 1 · Everyday conversation",
+     "ar": "الاستماع 1 · حديث يومي",
+     "uk": "Слухання 1 · Повсякденна розмова"
+    },
+    "t": [
+     "Sag mal, Felix, für das Picknick am Sonntag – weißt du schon, wer was mitbringt? — Ja, ich habe mit allen gesprochen. Anna macht ihren berühmten Kartoffelsalat. — Lecker. Und Ben? — Ben kümmert sich um die Getränke, er hat ja ein Auto.",
+     "Carla wollte eigentlich einen Kuchen backen, aber ihr Backofen ist kaputt. Deshalb bringt sie Obst mit. — Und wer backt dann den Kuchen? — Das macht David. Und Eva hat gesagt, sie bringt Decken für alle mit, damit wir auf der Wiese sitzen können. — Und wir? — Wir kaufen Brot und nehmen die Musikbox mit."
+    ],
+    "q": [
+     [
+      "zu",
+      "Was bringt wer zum Picknick mit? Anna",
+      "Salat"
+     ],
+     [
+      "zu",
+      "Ben",
+      "Getränke"
+     ],
+     [
+      "zu",
+      "Carla",
+      "Obst"
+     ],
+     [
+      "zu",
+      "David",
+      "Kuchen"
+     ],
+     [
+      "zu",
+      "Eva",
+      "Decken"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Salat",
+     "Getränke",
+     "Obst",
+     "Kuchen",
+     "Decken",
+     "Brot",
+     "Musikbox",
+     "Grill"
+    ],
+    "ex": "telcab,probe"
+   },
+   {
+    "id": "u2h2",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 2 · Gespräch im Beruf",
+     "tr": "Dinleme 2 · İş yerinde konuşma",
+     "en": "Listening 2 · Conversation at work",
+     "ar": "الاستماع 2 · حديث في العمل",
+     "uk": "Слухання 2 · Розмова на роботі"
+    },
+    "t": [
+     "Personalabteilung, Schneider. — Guten Tag, Frau Schneider, hier ist Ivan Petrov aus der Montage. Ich möchte im August drei Wochen Urlaub nehmen. — Moment, ich schaue nach. Sie haben noch 18 Urlaubstage. Drei Wochen sind 15 Tage, das geht also.",
+     "Prima. Muss ich einen Antrag schreiben? — Ja, bitte füllen Sie das Formular im Intranet aus. Ihr Abteilungsleiter muss es auch unterschreiben. — Gut. Und wann bekomme ich eine Antwort? — Normalerweise innerhalb einer Woche. Im August sind aber viele Kollegen im Urlaub. Sprechen Sie deshalb am besten vorher mit Ihrem Team. — Mache ich. Vielen Dank!"
+    ],
+    "q": [
+     [
+      "rf",
+      "Herr Petrov arbeitet in der Personalabteilung.",
+      "f"
+     ],
+     [
+      "rf",
+      "Herr Petrov hat genug Urlaubstage für drei Wochen.",
+      "r"
+     ],
+     [
+      "rf",
+      "Den Antrag muss auch sein Abteilungsleiter unterschreiben.",
+      "r"
+     ],
+     [
+      "rf",
+      "Eine Antwort bekommt er meistens erst nach einem Monat.",
+      "f"
+     ],
+     [
+      "rf",
+      "Frau Schneider rät ihm, mit seinen Kollegen zu sprechen.",
+      "r"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telcab,probe,einmal"
+   },
+   {
+    "id": "u2h3",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 3 · Ansagen",
+     "tr": "Dinleme 3 · Anonslar",
+     "en": "Listening 3 · Announcements",
+     "ar": "الاستماع 3 · إعلانات",
+     "uk": "Слухання 3 · Оголошення"
+    },
+    "t": [
+     "Nummer 1. Sehr geehrte Kunden, unser Parkhaus ist heute wegen Bauarbeiten geschlossen. Bitte parken Sie auf dem Parkplatz hinter dem Gebäude.",
+     "Nummer 2. Hier ist die Mailbox der Tierarztpraxis Neumann. In Notfällen erreichen Sie uns auch am Wochenende unter der Nummer auf unserer Internetseite.",
+     "Nummer 3. Achtung: Die Fähre zur Insel fährt heute wegen Sturm nicht. Bitte informieren Sie sich morgen früh, ob sie wieder fährt.",
+     "Nummer 4. Liebe Eltern, der Unterricht beginnt am Montag erst zur zweiten Stunde, weil die Lehrkräfte eine Konferenz haben.",
+     "Nummer 5. Willkommen im Möbelhaus Nord. Unser Restaurant im ersten Stock bietet heute für Kinder ein kostenloses Mittagessen an."
+    ],
+    "q": [
+     [
+      "rf",
+      "Nummer 1: Das Parkhaus ist heute geöffnet.",
+      "f"
+     ],
+     [
+      "rf",
+      "Nummer 2: Die Tierarztpraxis hilft auch am Wochenende in Notfällen.",
+      "r"
+     ],
+     [
+      "rf",
+      "Nummer 3: Die Fähre fährt heute nicht.",
+      "r"
+     ],
+     [
+      "rf",
+      "Nummer 4: Am Montag fällt die erste Stunde aus.",
+      "r"
+     ],
+     [
+      "rf",
+      "Nummer 5: Das Mittagessen ist heute für alle Gäste kostenlos.",
+      "f"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telcab,probe"
+   },
+   {
+    "id": "u2h4",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 4 · Meinungen",
+     "tr": "Dinleme 4 · Görüşler",
+     "en": "Listening 4 · Opinions",
+     "ar": "الاستماع 4 · آراء",
+     "uk": "Слухання 4 · Думки"
+    },
+    "t": [
+     "Thema: Termine beim Amt nur noch online – gut oder schlecht?",
+     "Person 1, Herr Hassan: Früher habe ich stundenlang im Bürgerbüro gewartet. Jetzt buche ich online einen Termin und bin nach zehn Minuten fertig. Das ist viel besser.",
+     "Person 2, Frau Becker: Meine Mutter ist 80 und hat kein Internet. Für sie ist das neue System sehr schwierig, sie braucht immer meine Hilfe.",
+     "Person 3, Frau Nowak: Das Problem ist, dass es kaum freie Termine gibt. Ich musste fünf Wochen auf einen Termin für meinen Pass warten.",
+     "Person 4, Herr Diallo: Ich finde gut, dass man vieles inzwischen ganz online erledigen kann, zum Beispiel die Ummeldung. Dafür muss ich gar nicht mehr hingehen.",
+     "Person 5, Frau Kim: Am Telefon erreicht man beim Amt niemanden mehr. Ich würde lieber wieder anrufen können, statt alles im Internet zu machen."
+    ],
+    "q": [
+     [
+      "zu",
+      "Person 1 (Herr Hassan)",
+      "Mit einem Online-Termin spart man viel Wartezeit."
+     ],
+     [
+      "zu",
+      "Person 2 (Frau Becker)",
+      "Für ältere Menschen ohne Internet ist das System schwer."
+     ],
+     [
+      "zu",
+      "Person 3 (Frau Nowak)",
+      "Man muss oft lange auf einen Termin warten."
+     ],
+     [
+      "zu",
+      "Person 4 (Herr Diallo)",
+      "Manche Dinge kann man ganz ohne Besuch im Amt erledigen."
+     ],
+     [
+      "zu",
+      "Person 5 (Frau Kim)",
+      "Man sollte das Amt wieder telefonisch erreichen können."
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Mit einem Online-Termin spart man viel Wartezeit.",
+     "Für ältere Menschen ohne Internet ist das System schwer.",
+     "Man muss oft lange auf einen Termin warten.",
+     "Manche Dinge kann man ganz ohne Besuch im Amt erledigen.",
+     "Man sollte das Amt wieder telefonisch erreichen können.",
+     "Die Ämter sollten am Wochenende öffnen.",
+     "Online-Termine kosten zu viel Geld.",
+     "Im Bürgerbüro sind die Mitarbeiter unfreundlich."
+    ],
+    "ex": "telcab,probe,einmal"
+   },
+   {
+    "id": "u2h5",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 5 · Telefonnotizen",
+     "tr": "Dinleme 5 · Telefon notları",
+     "en": "Listening 5 · Phone notes",
+     "ar": "الاستماع 5 · ملاحظات هاتفية",
+     "uk": "Слухання 5 · Телефонні нотатки"
+    },
+    "t": [
+     "Nachricht 1. Hallo, hier ist Sven. Das Fußballtraining ist morgen nicht auf dem Sportplatz, sondern in der Halle am Park.",
+     "Nachricht 2. Guten Tag, hier ist die Praxis Doktor Roth. Ihr Termin ist nicht am Montag, sondern am Dienstag um 10 Uhr.",
+     "Nachricht 3. Hi, hier ist Maja. Für das Geschenk für Frau Bauer sammeln wir Geld. Wir kaufen ihr eine Pflanze.",
+     "Nachricht 4. Hallo, hier ist das Reisebüro Sonne. Bitte schicken Sie uns bis Mittwoch eine Kopie Ihres Reisepasses.",
+     "Nachricht 5. Guten Tag, hier ist Frau Weiß von der Hausverwaltung. Bitte rufen Sie mich zurück, meine Nummer ist 3 8 2 6 4 9."
+    ],
+    "q": [
+     [
+      "nt",
+      "Sven – Fußballtraining morgen. Wo?",
+      "Halle"
+     ],
+     [
+      "nt",
+      "Praxis Dr. Roth – Termin. Wann?",
+      "Dienstag;Di10"
+     ],
+     [
+      "nt",
+      "Maja – Geschenk für Frau Bauer. Was?",
+      "Pflanze;Blume"
+     ],
+     [
+      "nt",
+      "Reisebüro Sonne – Kopie Reisepass. Bis wann?",
+      "Mittwoch"
+     ],
+     [
+      "nt",
+      "Frau Weiß, Hausverwaltung – Rückruf. Nummer?",
+      "382649"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telcab,probe"
+   },
+   {
+    "id": "u2s1",
+    "ty": "schreiben",
+    "n": {
+     "de": "Schreiben · Kurznachricht",
+     "tr": "Yazma · Kısa mesaj",
+     "en": "Writing · Short message",
+     "ar": "الكتابة · رسالة قصيرة",
+     "uk": "Письмо · Коротке повідомлення"
+    },
+    "t": [
+     "Ihr Freund Marco schreibt Ihnen: „Ich habe zwei Karten für das Konzert am Freitag. Kommst du mit? Wo wollen wir uns treffen?“ Antworten Sie Marco. Schreiben Sie mehr als ein Wort."
+    ],
+    "q": [],
+    "p": [
+     "Antwort auf die Frage",
+     "Ein Satz mehr, zum Beispiel ein Treffpunkt oder eine Uhrzeit"
+    ],
+    "m": [
+     "Hallo Marco, sehr gern, danke! Wollen wir uns um halb acht vor dem Hauptbahnhof treffen? Dann können wir zusammen hinfahren. Bis Freitag, Arash"
+    ],
+    "ex": "telcab,probe"
+   },
+   {
+    "id": "u2k1",
+    "ty": "sprechen",
+    "n": {
+     "de": "Sprechen Teil 1 · Sich vorstellen",
+     "tr": "Konuşma 1 · Kendini tanıtmak",
+     "en": "Speaking 1 · Introducing yourself",
+     "ar": "المحادثة 1 · التعريف بالنفس",
+     "uk": "Говоріння 1 · Розповідь про себе"
+    },
+    "t": [
+     "Stellen Sie sich vor (etwa eineinhalb Minuten). Danach stellt Ihnen der Prüfer noch einige Fragen zu dem, was Sie erzählt haben."
+    ],
+    "q": [],
+    "p": [
+     "Name, Land, Wohnort",
+     "Sprachen",
+     "Familie",
+     "Beruf",
+     "Hobby"
+    ],
+    "m": [
+     "Mein Name ist Ahmed Yousef. Ich komme aus dem Sudan und wohne seit fünf Jahren in Bremen. Ich spreche Arabisch, Englisch und Deutsch.",
+     "Ich lebe mit meiner Frau und unseren drei Kindern zusammen. Mein ältester Sohn macht gerade eine Ausbildung als Mechatroniker.",
+     "Ich arbeite als Busfahrer bei den Bremer Verkehrsbetrieben. Vorher war ich im Sudan Lehrer für Mathematik.",
+     "In meiner Freizeit spiele ich Schach und helfe in einem Verein, wo Kinder Hausaufgabenhilfe bekommen."
+    ],
+    "ex": "telcab,probe"
+   },
+   {
+    "id": "u2k2",
+    "ty": "sprechen",
+    "n": {
+     "de": "Sprechen Teil 2 · Gemeinsam etwas planen",
+     "tr": "Konuşma 2 · Birlikte planlamak",
+     "en": "Speaking 2 · Planning together",
+     "ar": "المحادثة 2 · التخطيط معًا",
+     "uk": "Говоріння 2 · Спільне планування"
+    },
+    "t": [
+     "Ein Kollege hat bald seinen 60. Geburtstag. Sie und Ihr Partner möchten mit dem Team eine Überraschung für ihn vorbereiten. Bringen Sie Ideen ein, begründen Sie sie und reagieren Sie auf die Vorschläge Ihres Partners."
+    ],
+    "q": [],
+    "p": [
+     "Was für eine Überraschung?",
+     "Wann und wo?",
+     "Geschenk",
+     "Wer macht was?"
+    ],
+    "m": [
+     "Wie wäre es mit einem gemeinsamen Frühstück im Büro? Da können alle mitmachen. — Gute Idee, er frühstückt sowieso immer spät.",
+     "Am besten am Freitag vor seinem Geburtstag, im Besprechungsraum. — Ja, und wir dekorieren den Raum vorher mit Luftballons.",
+     "Was schenken wir ihm? Er spielt doch gern Golf. — Dann vielleicht einen Gutschein für einen Golfkurs? — Super Idee.",
+     "Ich sammle das Geld und kaufe den Gutschein. Kannst du das Frühstück organisieren? — Klar, ich mache eine Liste, wer was mitbringt."
+    ],
+    "ex": "telcab,probe"
+   },
+   {
+    "id": "u2k3",
+    "ty": "sprechen",
+    "n": {
+     "de": "Sprechen Teil 3 · Meinung begründen",
+     "tr": "Konuşma 3 · Görüşünü gerekçelendirmek",
+     "en": "Speaking 3 · Giving reasons for your opinion",
+     "ar": "المحادثة 3 · تعليل الرأي",
+     "uk": "Говоріння 3 · Обґрунтування думки"
+    },
+    "t": [
+     "Sprechen Sie mit Ihrem Partner über die Frage: „Lieber in der Stadt oder auf dem Land wohnen?“ Sagen Sie Ihre Meinung, begründen Sie sie mit Beispielen und reagieren Sie auf Ihren Partner."
+    ],
+    "q": [],
+    "p": [
+     "Ihre Meinung",
+     "Gründe und Beispiele",
+     "Reaktion auf Ihren Partner"
+    ],
+    "m": [
+     "Ich wohne lieber in der Stadt. Hier ist alles in der Nähe: die Schule, der Arzt und die Geschäfte. Außerdem fahren die Busse oft, ich brauche kein Auto.",
+     "Du findest, dass es auf dem Land ruhiger und gesünder ist. Das stimmt, und für Kinder ist ein Garten natürlich schön.",
+     "Aber auf dem Land gibt es oft wenig Arbeit, und man fährt zu allem mit dem Auto. Deshalb ist die Stadt für meine Familie die bessere Wahl."
+    ],
+    "ex": "telcab,probe"
    }
   ],
   "B2": [
@@ -8445,6 +9885,126 @@
     ],
     "ex": "dtz",
     "tl": "B1"
+   },
+   {
+    "id": "tabm1",
+    "n": {
+     "de": "telc Deutsch A2·B1 · Übungssatz 1",
+     "tr": "telc A2·B1 · Deneme seti 1",
+     "en": "telc A2·B1 · Practice set 1",
+     "ar": "telc A2·B1 · المجموعة التجريبية 1",
+     "uk": "telc A2·B1 · Пробний комплект 1"
+    },
+    "s": [
+     {
+      "ty": "lesen",
+      "min": 45,
+      "ids": [
+       "u1l1",
+       "u1l2",
+       "u1l3",
+       "u1l4"
+      ]
+     },
+     {
+      "ty": "bausteine",
+      "min": 35,
+      "ids": [
+       "u1b1",
+       "u1b2",
+       "u1b3"
+      ]
+     },
+     {
+      "ty": "hoeren",
+      "min": 35,
+      "ids": [
+       "u1h1",
+       "u1h2",
+       "u1h3",
+       "u1h4",
+       "u1h5"
+      ]
+     },
+     {
+      "ty": "schreiben",
+      "min": 10,
+      "ids": [
+       "u1s1"
+      ]
+     },
+     {
+      "ty": "sprechen",
+      "min": 15,
+      "ids": [
+       "u1k1",
+       "u1k2",
+       "u1k3"
+      ]
+     }
+    ],
+    "ex": "telcab",
+    "tl": "B1"
+   },
+   {
+    "id": "tabm2",
+    "n": {
+     "de": "telc Deutsch A2·B1 · Übungssatz 2",
+     "tr": "telc A2·B1 · Deneme seti 2",
+     "en": "telc A2·B1 · Practice set 2",
+     "ar": "telc A2·B1 · المجموعة التجريبية 2",
+     "uk": "telc A2·B1 · Пробний комплект 2"
+    },
+    "s": [
+     {
+      "ty": "lesen",
+      "min": 45,
+      "ids": [
+       "u2l1",
+       "u2l2",
+       "u2l3",
+       "u2l4"
+      ]
+     },
+     {
+      "ty": "bausteine",
+      "min": 35,
+      "ids": [
+       "u2b1",
+       "u2b2",
+       "u2b3"
+      ]
+     },
+     {
+      "ty": "hoeren",
+      "min": 35,
+      "ids": [
+       "u2h1",
+       "u2h2",
+       "u2h3",
+       "u2h4",
+       "u2h5"
+      ]
+     },
+     {
+      "ty": "schreiben",
+      "min": 10,
+      "ids": [
+       "u2s1"
+      ]
+     },
+     {
+      "ty": "sprechen",
+      "min": 15,
+      "ids": [
+       "u2k1",
+       "u2k2",
+       "u2k3"
+      ]
+     }
+    ],
+    "ex": "telcab",
+    "tl": "B1"
    }
   ],
   "B1": [
@@ -8844,6 +10404,126 @@
      }
     ],
     "ex": "telc",
+    "tl": "B1"
+   },
+   {
+    "id": "tabm1",
+    "n": {
+     "de": "telc Deutsch A2·B1 · Übungssatz 1",
+     "tr": "telc A2·B1 · Deneme seti 1",
+     "en": "telc A2·B1 · Practice set 1",
+     "ar": "telc A2·B1 · المجموعة التجريبية 1",
+     "uk": "telc A2·B1 · Пробний комплект 1"
+    },
+    "s": [
+     {
+      "ty": "lesen",
+      "min": 45,
+      "ids": [
+       "u1l1",
+       "u1l2",
+       "u1l3",
+       "u1l4"
+      ]
+     },
+     {
+      "ty": "bausteine",
+      "min": 35,
+      "ids": [
+       "u1b1",
+       "u1b2",
+       "u1b3"
+      ]
+     },
+     {
+      "ty": "hoeren",
+      "min": 35,
+      "ids": [
+       "u1h1",
+       "u1h2",
+       "u1h3",
+       "u1h4",
+       "u1h5"
+      ]
+     },
+     {
+      "ty": "schreiben",
+      "min": 10,
+      "ids": [
+       "u1s1"
+      ]
+     },
+     {
+      "ty": "sprechen",
+      "min": 15,
+      "ids": [
+       "u1k1",
+       "u1k2",
+       "u1k3"
+      ]
+     }
+    ],
+    "ex": "telcab",
+    "tl": "B1"
+   },
+   {
+    "id": "tabm2",
+    "n": {
+     "de": "telc Deutsch A2·B1 · Übungssatz 2",
+     "tr": "telc A2·B1 · Deneme seti 2",
+     "en": "telc A2·B1 · Practice set 2",
+     "ar": "telc A2·B1 · المجموعة التجريبية 2",
+     "uk": "telc A2·B1 · Пробний комплект 2"
+    },
+    "s": [
+     {
+      "ty": "lesen",
+      "min": 45,
+      "ids": [
+       "u2l1",
+       "u2l2",
+       "u2l3",
+       "u2l4"
+      ]
+     },
+     {
+      "ty": "bausteine",
+      "min": 35,
+      "ids": [
+       "u2b1",
+       "u2b2",
+       "u2b3"
+      ]
+     },
+     {
+      "ty": "hoeren",
+      "min": 35,
+      "ids": [
+       "u2h1",
+       "u2h2",
+       "u2h3",
+       "u2h4",
+       "u2h5"
+      ]
+     },
+     {
+      "ty": "schreiben",
+      "min": 10,
+      "ids": [
+       "u2s1"
+      ]
+     },
+     {
+      "ty": "sprechen",
+      "min": 15,
+      "ids": [
+       "u2k1",
+       "u2k2",
+       "u2k3"
+      ]
+     }
+    ],
+    "ex": "telcab",
     "tl": "B1"
    }
   ],

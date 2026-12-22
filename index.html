@@ -247,6 +247,7 @@ mark{background:none;color:var(--red);font-weight:700;box-shadow:inset 0 -.3em 0
 .skex{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.04em;padding:1px 6px;border-radius:6px;background:var(--red);color:var(--onred);vertical-align:middle}
 .skpool{background:var(--card);border-radius:var(--rc);padding:12px 16px 12px 36px;margin:12px 0;line-height:1.5}.skpool li{margin:3px 0}
 .skz{width:100%;font:inherit;font-size:16px;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:inherit}.skz.ok{border-color:var(--ok);box-shadow:inset 0 0 0 2px var(--ok)}.skz.no{border-color:var(--bad);box-shadow:inset 0 0 0 2px var(--bad)}
+.sknt{font-size:17px}
 .skright{display:block;margin-top:6px;color:var(--ok);font-weight:600}
 .skgap{white-space:nowrap;color:var(--mut)}.skgap.fill{color:inherit;font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}.skgap.ok{color:var(--ok)}.skgap.no{color:var(--bad)}
 .mkbox{margin-bottom:8px}.mkbox h3{margin-top:0}
@@ -1024,6 +1025,11 @@ Object.assign(L.tr,{mkNeedRate:n=>`Sonucu görmek için önce tüm ölçütleri 
 Object.assign(L.en,{mkNeedRate:n=>`Rate every criterion first to see the result (${n} missing).`,skNeedAll:n=>`Answer every question to check (${n} missing).`});
 Object.assign(L.ar,{mkNeedRate:n=>`قيّم كل المعايير أولًا لعرض النتيجة (ناقص ${n}).`,skNeedAll:n=>`أجب عن كل الأسئلة للتحقق (ناقص ${n}).`});
 Object.assign(L.uk,{mkNeedRate:n=>`Щоб побачити результат, спершу оцініть усі критерії (бракує ${n}).`,skNeedAll:n=>`Щоб перевірити, дайте відповідь на всі запитання (бракує ${n}).`});
+L.tr.skNtPh='Notunu yaz…';L.en.skNtPh='Write your note…';L.ar.skNtPh='اكتب ملاحظتك…';L.uk.skNtPh='Напишіть нотатку…';
+L.tr.mkHowH=n=>n>1?'Önce soruları oku, sonra dinle. Metni en fazla iki kez dinleyebilirsin.':'Önce soruları oku, sonra dinle. Bu metni yalnızca bir kez dinleyebilirsin.';
+L.en.mkHowH=n=>n>1?'Read the questions first, then listen. You can play the text at most twice.':'Read the questions first, then listen. You can play this text only once.';
+L.ar.mkHowH=n=>n>1?'اقرأ الأسئلة أولًا ثم استمع. يمكنك تشغيل النص مرتين على الأكثر.':'اقرأ الأسئلة أولًا ثم استمع. يمكنك تشغيل هذا النص مرة واحدة فقط.';
+L.uk.mkHowH=n=>n>1?'Спершу прочитайте запитання, потім слухайте. Текст можна прослухати щонайбільше двічі.':'Спершу прочитайте запитання, потім слухайте. Цей текст можна прослухати лише один раз.';
 
 </script>
 <script>
@@ -1661,7 +1667,9 @@ const SKTY=['lesen','bausteine','hoeren','schreiben','sprechen'],SKDE={lesen:'Le
 const skKey=id=>GL().id+':'+id,skRes=id=>(P.sk||{})[skKey(id)];
 const skTags=x=>(x.ex||'').split(',').filter(Boolean),SKEXL={telc:'TELC',telcab:'telc A2·B1',dtz:'DTZ',goethe:'Goethe',osd:'ÖSD'},SKMETA=['probe','einmal'],skVis=x=>!skTags(x).includes('probe'),skLim=X=>skTags(X).includes('einmal')?1:2,skBadge=x=>{const tg=skTags(x).filter(k=>!SKMETA.includes(k)),ex=(EX()||{}).id;if(!tg.length)return'';const k=tg.includes(ex)?ex:tg[0];return` <span class="skex">${esc(SKEXL[k]||k.toUpperCase())}</span>`};
 const skAns=q=>q[0]==='rf'?(q[2]==='r'?'richtig':'falsch'):q[0]==='jn'?(q[2]==='j'?'Ja':'Nein'):q[2];
-const skOpts=(X,q)=>q[0]==='rf'?['richtig','falsch']:q[0]==='jn'?['Ja','Nein']:q[0]==='zu'?X.o:shuf(q.slice(2));
+const skNorm=v=>String(v||'').toLocaleLowerCase('de').replace(/ß/g,'ss').replace(/[^\p{L}\p{N}]+/gu,'');
+const skOk=(q,v)=>q[0]==='nt'?(v!=null&&skNorm(v)!==''&&q[2].split(';').some(x=>skNorm(v).includes(skNorm(x)))):v===skAns(q);
+const skOpts=(X,q)=>q[0]==='nt'?[]:q[0]==='rf'?['richtig','falsch']:q[0]==='jn'?['Ja','Nein']:q[0]==='zu'?X.o:shuf(q.slice(2));
 const skFind=id=>SKL().find(x=>x.id===id)||(P.mock&&skX(P.mock.tl||P.mock.L,id));
 const skLet=i=>String.fromCharCode(97+i);
 function skOpen(id){const X=SKL().find(x=>x.id===id);if(!X)return;S.sk=id;S.ska={};S.skc=false;S.skWarn=false;S.skShow=X.ty!=='hoeren';S.skm=false;S.skp={};S.skr={};S.mkRev=false;
@@ -1675,13 +1683,14 @@ function skView(X,mk){const t=T(),a=S.ska||{},done=S.skc,MA=mk&&P.mock.ans[X.id]
   const gapF=x=>X.ty!=='bausteine'?x:x.replace(/\((\d+)\) ______/g,(_,n)=>{const i=n-1,v=a[i],ok=done?(v===skAns(X.q[i])?' ok':' no'):'';return`<span class="skgap${v?' fill':''}${ok}">(${n})&nbsp;${v?esc(v):'______'}</span>`});
   const de=arr=>`<div class="sktext" lang="de" dir="ltr">${arr.map(p=>`<p>${gapF(esc(p))}</p>`).join('')}</div>`;
   let h=`<div class="skv">${mk?'':`<button class="skback" data-act="skback">${esc(S.mkRev?t.mkBackRes:t.skBack)}</button>`}
-    <p class="kick"><span aria-hidden="true">${SKIC[X.ty]}</span> <span lang="de">${SKDE[X.ty]}</span> · ${esc(t.skTy[X.ty])}</p><h3 lang="de">${esc(X.n.de)}${skBadge(X)}</h3><p class="note">${esc(t.skHow[X.ty])}</p>`;
+    <p class="kick"><span aria-hidden="true">${SKIC[X.ty]}</span> <span lang="de">${SKDE[X.ty]}</span> · ${esc(t.skTy[X.ty])}</p><h3 lang="de">${esc(X.n.de)}${skBadge(X)}</h3><p class="note">${esc(mk&&X.ty==='hoeren'?t.mkHowH(skLim(X)):t.skHow[X.ty])}</p>`;
   if(X.ty==='hoeren'&&mk){const left=skLim(X)-(MA.p||0);h+=`<div class="acts"><button class="go" data-act="skplay" ${left>0?'':'disabled'}>🔊 ${esc(t.mkPlays(left))}</button></div>`}
   else if(X.ty==='hoeren')h+=`<div class="acts"><button class="go" data-act="skplay">🔊 ${esc(t.skPlay)}</button>${S.skShow?'':`<button data-act="skshow">${esc(t.skShowT)}</button>`}</div>${S.skShow?de(X.t):''}`;
   else h+=de(X.t);
-  if(X.q.length){const ok=X.q.filter((q,i)=>a[i]===skAns(q)).length,all=X.q.every((q,i)=>a[i]!=null);
+  if(X.q.length){const ok=X.q.filter((q,i)=>skOk(q,a[i])).length,all=X.q.every((q,i)=>a[i]!=null);
     if(X.o)h+=`<ol class="skpool" type="a" lang="de" dir="ltr">${X.o.map(o=>`<li>${esc(o)}</li>`).join('')}</ol>`;
     h+=`<ol class="skq" dir="ltr">${X.q.map((q,i)=>{const ans=skAns(q);
+      if(q[0]==='nt'){const v=a[i]||'',okc=done?(skOk(q,v)?'ok':'no'):'';return`<li><p lang="de" dir="ltr">${esc(q[1])}</p><input class="sknt skz ${okc}" data-sknt="${i}" lang="de" dir="ltr" autocomplete="off" spellcheck="false" value="${esc(v)}" placeholder="${esc(t.skNtPh)}" aria-label="${esc(q[1])}" ${done?'disabled':''}>${done&&!skOk(q,v)?`<small class="skright">✓ ${esc(q[2].split(';')[0])}</small>`:''}</li>`}
       if(q[0]==='zu'){const cl=done?(a[i]===ans?'ok':'no'):'';return`<li><p lang="de" dir="ltr">${esc(q[1])}</p><select class="skz ${cl}" data-skz="${i}" lang="de" ${done?'disabled':''} aria-label="${esc(q[1])}"><option value="">${esc(t.skPick)}</option>${X.o.map((o,j)=>`<option value="${j}" ${a[i]===o?'selected':''}>${skLet(j)}) ${esc(o)}</option>`).join('')}</select>${done&&a[i]!==ans?`<small class="skright">✓ ${skLet(X.o.indexOf(ans))}) ${esc(ans)}</small>`:''}</li>`}
       return`<li><p lang="de" dir="ltr">${esc(q[1])}</p><div class="opts sko">${S.sko[i].map((o,j)=>{const cl=done?(o===ans?'ok':(a[i]===o?'no':'')):'';
       return`<button data-act="skans" data-v="${i}:${j}" aria-pressed="${a[i]===o}" class="${cl}" ${done?'disabled':''} lang="de" dir="ltr">${esc(o)}</button>`}).join('')}</div></li>`}).join('')}</ol>`;
@@ -1717,7 +1726,7 @@ function mkStart(id){const L=GL().id,D=MKL().find(x=>x.id===id);if(!D)return;con
   D.s.forEach(sec=>sec.ids.forEach(i=>{const X=skX(tl,i);ans[i]={a:{},o:X.q.map(q=>skOpts(X,q)),p:0,w:''}}));
   P.mock={id,L,tl,si:0,ti:0,ph:'run',ends:Date.now()+D.s[0].min*60000,ans,rub:{}};S.sk=null;S.mkq=false;saveP();render();scrollTo(0,0)}
 function mkNextSec(){const M=P.mock,D=mkDef(M);speechStop();M.si++;M.ti=0;S.mkq=false;
-  if(M.si>=D.s.length){S.sk=null;M.ph=D.s.some(x=>x.ty==='schreiben'||x.ty==='sprechen')?'rate':'done';if(M.ph==='done')mkFinish();M.ends=0}else M.ends=Date.now()+D.s[M.si].min*60000;saveP()}
+  if(M.si>=D.s.length){S.sk=null;M.ph=mkProd(M).length?'rate':'done';if(M.ph==='done')mkFinish();M.ends=0}else M.ends=Date.now()+D.s[M.si].min*60000;saveP()}
 const mmss=ms=>{const s=Math.max(0,Math.ceil(ms/1000));return`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`};
 function mkRun(M){const t=T(),D=mkDef(M),sec=D.s[M.si],id=sec.ids[M.ti],X=skX(M.tl||M.L,id),A=M.ans[id];
   S.sk=id;S.ska=A.a;S.sko=A.o;S.skc=false;S.skShow=false;S.skp=S.skp||{};S.mkRev=false;
@@ -1727,7 +1736,7 @@ function mkRun(M){const t=T(),D=mkDef(M),sec=D.s[M.si],id=sec.ids[M.ti],X=skX(M.
   h+=`<div class="acts mknav"><span class="mkt mkt2"><b class="mkTv">${mmss(M.ends-Date.now())}</b></span>${M.ti>0?`<button data-act="mkprev">${esc(t.mkPrev)}</button>`:''}<button class="go" data-act="mknext">${esc(last?(M.si===D.s.length-1?t.mkEnd:t.mkEndSec):t.mkNext)}</button></div>
     <p class="mkquit"><button data-act="mkquit">${esc(S.mkq?t.mkQuitSure:t.mkQuit)}</button></p>`;
   return h}
-const mkProd=M=>mkDef(M).s.filter(x=>x.ty==='schreiben'||x.ty==='sprechen').flatMap(x=>x.ids);
+const mkProd=M=>mkDef(M).s.flatMap(x=>x.ids).filter(i=>{const X=skX(M.tl||M.L,i);return X&&(X.ty==='schreiben'||X.ty==='sprechen')});
 function mkRate(M){const t=T(),ids=mkProd(M),ok=ids.every(i=>rbAll(skX(M.tl||M.L,i),M.rub[i]||{}));
   return`<div class="skv"><h3>${esc(t.mkRateH)}</h3><p class="note">${esc(t.mkRateLead)}</p>${ids.map(i=>{const X=skX(M.tl||M.L,i),w=M.ans[i].w;
     return`<section class="mkr"><p class="kick"><span aria-hidden="true">${SKIC[X.ty]}</span> <span lang="de">${SKDE[X.ty]}</span></p><h4 lang="de">${esc(X.n.de)}</h4>
@@ -1736,7 +1745,7 @@ function mkRate(M){const t=T(),ids=mkProd(M),ok=ids.every(i=>rbAll(skX(M.tl||M.L
     ${rbHtml(X,'m',M.rub[i],X.ty==='schreiben'?w:null)}</section>`}).join('')}
     ${S.mkWarn&&!ok?`<p class="skwarn" role="alert">${esc(t.mkNeedRate(ids.reduce((a,i)=>a+RBC[skX(M.tl||M.L,i).ty].filter(c=>(M.rub[i]||{})[c]==null).length,0)))}</p>`:''}<div class="acts"><button class="go" data-act="mkres">${esc(t.mkResult)}</button></div><p class="mkquit"><button data-act="mkquit">${esc(S.mkq?t.mkQuitSure:t.mkQuit)}</button></p></div>`}
 function mkScores(M){const D=mkDef(M);return D.s.map(sec=>{let a=0,n=0;sec.ids.forEach(i=>{const X=skX(M.tl||M.L,i);
-    if(X.q.length){n+=X.q.length;a+=X.q.filter((q,j)=>M.ans[i].a[j]===skAns(q)).length}else{n+=rbMax(X);a+=rbSum(X,M.rub[i]||{})}});
+    if(X.q.length){n+=X.q.length;a+=X.q.filter((q,j)=>skOk(q,M.ans[i].a[j])).length}else{n+=rbMax(X);a+=rbSum(X,M.rub[i]||{})}});
   return{ty:sec.ty,a,n,pct:n?Math.round(a/n*100):0}})}
 function mkFinish(){const M=P.mock,sc=mkScores(M),tot=Math.round(sc.reduce((x,s)=>x+s.pct,0)/sc.length);M.sc=sc;M.tot=tot;M.ph='done';
   P.mkr=P.mkr||{};P.mkr[M.L+':'+M.id]={tot,sc:sc.map(s=>s.pct)};gain(30)}
@@ -1744,7 +1753,7 @@ function mkDone(M){const t=T(),D=mkDef(M),sc=M.sc||mkScores(M);
   return`<div class="skv"><h3>${esc(t.mkResH)} · ${esc(D.n[P.lang]||D.n.en)}</h3>
   <div class="mkres">${sc.map(s=>`<div class="mks"><p><span><span aria-hidden="true">${SKIC[s.ty]}</span> <span lang="de">${SKDE[s.ty]}</span></span><b class="${s.pct>=60?'y':'n'}">${s.pct}%</b></p><div class="bar"><u style="width:${s.pct}%"></u></div><small>${esc(s.pct>=60?t.mkOk:t.mkLow)}</small></div>`).join('')}
   <p class="mktot">${esc(t.mkTotal)}: <b>${M.tot}%</b></p></div><p class="note">${esc(t.mkPass)}</p>
-  <h4>${esc(t.mkReview)}</h4><ul class="xl">${D.s.flatMap(sec=>sec.ids).map(i=>{const X=skX(M.tl||M.L,i);if(!X.q.length)return'';const ok=X.q.filter((q,j)=>M.ans[i].a[j]===skAns(q)).length;
+  <h4>${esc(t.mkReview)}</h4><ul class="xl">${D.s.flatMap(sec=>sec.ids).map(i=>{const X=skX(M.tl||M.L,i);if(!X.q.length)return'';const ok=X.q.filter((q,j)=>skOk(q,M.ans[i].a[j])).length;
     return`<li class="xi"><div class="xm"><b lang="de">${esc(X.n.de)}</b><small>${esc(t.skScore(ok,X.q.length))}</small></div><div class="xb"><button data-act="mkrev" data-v="${i}">${esc(t.mkSee)}</button></div></li>`}).join('')}</ul>
   <div class="acts"><button class="go" data-act="mkclose">${esc(t.mkClose)}</button></div></div>`}
 setInterval(()=>{const M=P.mock;if(!M||M.ph!=='run')return;const left=M.ends-Date.now();
@@ -1918,7 +1927,7 @@ document.addEventListener('click',e=>{
   else if(a==='skshow'){S.skShow=true;render()}
   else if(a==='skmodel'){S.skm=!S.skm;render()}
   else if(a==='skans'){const[i,j]=v.split(':').map(Number);if(S.skc)return;S.ska[i]=S.sko[i][j];if(mkCur())saveP();render()}
-  else if(a==='skcheck'){const X=skFind(S.sk);if(!X)return;if(X.q.some((q,i)=>S.ska[i]==null)){S.skWarn=true;render();const li=[...document.querySelectorAll('.skq > li')].find((l,i)=>S.ska[i]==null);if(li)li.scrollIntoView({block:'center'});return}S.skWarn=false;const ok=X.q.filter((q,i)=>S.ska[i]===skAns(q)).length;S.skc=true;S.skShow=true;
+  else if(a==='skcheck'){const X=skFind(S.sk);if(!X)return;if(X.q.some((q,i)=>S.ska[i]==null)){S.skWarn=true;render();const li=[...document.querySelectorAll('.skq > li')].find((l,i)=>S.ska[i]==null);if(li)li.scrollIntoView({block:'center'});return}S.skWarn=false;const ok=X.q.filter((q,i)=>skOk(q,S.ska[i])).length;S.skc=true;S.skShow=true;
     P.sk=P.sk||{};const k=skKey(X.id),o=P.sk[k];if(!Array.isArray(o)||ok>=o[0])P.sk[k]=[ok,X.q.length];if(ok)gain(5*ok);else saveP();render()}
   else if(a==='skdone'){const X=skFind(S.sk);if(!X)return;P.sk=P.sk||{};const first=P.sk[skKey(X.id)]==null;P.sk[skKey(X.id)]=rbAll(X,S.skr||{})?[rbSum(X,S.skr),rbMax(X),'r']:1;if(first)gain(20);else saveP();S.sk=null;speechStop();render()}
   else if(a==='vmore'){S.vAll=S.vAll||{};S.vAll[v]=!S.vAll[v];render()}
@@ -1981,7 +1990,8 @@ function cardGot(){const v=V[S.deck[S.card]];dayFix();
 function cardAgain(){S.deck.push(S.deck[S.card]);S.card++;S.flip=false;render()}
 $('q').addEventListener('input',e=>{S.q=e.target.value;rExplore()});
 $('xq').addEventListener('input',e=>{S.xq=e.target.value;render()});
-document.addEventListener('input',e=>{const el=e.target;if(el.id==='skw'){const M=mkCur(),X=skFind(S.sk);if(M&&M.ph==='run')M.ans[S.sk].w=el.value;else{P.skw=P.skw||{};P.skw[skKey(S.sk)]=el.value}const c=$('skwc'),tg=X?skTarget(X):0;if(c)c.textContent=tg?T().rbWords(wc(el.value),tg):T().skWords(wc(el.value));clearTimeout(S.skwT);S.skwT=setTimeout(saveP,600)}
+document.addEventListener('input',e=>{const el=e.target;if(el.dataset&&el.dataset.sknt!=null&&!S.skc){const v=el.value;if(v.trim())S.ska[+el.dataset.sknt]=v;else delete S.ska[+el.dataset.sknt];if(mkCur()){clearTimeout(S.skwT);S.skwT=setTimeout(saveP,600)}return}
+  if(el.id==='skw'){const M=mkCur(),X=skFind(S.sk);if(M&&M.ph==='run')M.ans[S.sk].w=el.value;else{P.skw=P.skw||{};P.skw[skKey(S.sk)]=el.value}const c=$('skwc'),tg=X?skTarget(X):0;if(c)c.textContent=tg?T().rbWords(wc(el.value),tg):T().skWords(wc(el.value));clearTimeout(S.skwT);S.skwT=setTimeout(saveP,600)}
   else if(el.dataset&&el.dataset.skp!=null){S.skp[+el.dataset.skp]=el.checked}});
 document.addEventListener('change',e=>{const el=e.target;if(el.dataset&&el.dataset.skz!=null&&!S.skc){const X=skFind(S.sk);if(!X)return;S.ska[+el.dataset.skz]=el.value===''?undefined:X.o[+el.value];if(el.value==='')delete S.ska[+el.dataset.skz];if(mkCur())saveP();render()}});
 $('rq').addEventListener('input',e=>{S.rq=e.target.value;rTop()});
