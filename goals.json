@@ -1031,7 +1031,8 @@
      ]
     ],
     "p": [],
-    "m": []
+    "m": [],
+    "au": "a1h1.a31bd8616661.mp3"
    },
    {
     "id": "a1h2",
@@ -1065,7 +1066,8 @@
      ]
     ],
     "p": [],
-    "m": []
+    "m": [],
+    "au": "a1h2.043385a5684d.mp3"
    },
    {
     "id": "a1s1",
@@ -1238,7 +1240,8 @@
      ]
     ],
     "p": [],
-    "m": []
+    "m": [],
+    "au": "a1h3.62ccd1aecc67.mp3"
    },
    {
     "id": "a1h4",
@@ -1276,7 +1279,8 @@
      ]
     ],
     "p": [],
-    "m": []
+    "m": [],
+    "au": "a1h4.0dceea5213ac.mp3"
    },
    {
     "id": "a1s2",
@@ -1474,7 +1478,8 @@
      ]
     ],
     "p": [],
-    "m": []
+    "m": [],
+    "au": "a2h1.372cf76a3a62.mp3"
    },
    {
     "id": "a2h2",
@@ -1508,7 +1513,8 @@
      ]
     ],
     "p": [],
-    "m": []
+    "m": [],
+    "au": "a2h2.eb6bd6e076b9.mp3"
    },
    {
     "id": "a2s1",
@@ -1675,7 +1681,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "dtz"
+    "ex": "dtz",
+    "au": "a2h3.0e21886fa5b0.mp3"
    },
    {
     "id": "a2h4",
@@ -1714,7 +1721,8 @@
      ]
     ],
     "p": [],
-    "m": []
+    "m": [],
+    "au": "a2h4.078f90c89942.mp3"
    },
    {
     "id": "a2s2",
@@ -2123,7 +2131,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "goethe,probe"
+    "ex": "goethe,probe",
+    "au": "ga1h1.ad38e02d5475.mp3"
    },
    {
     "id": "ga1h2",
@@ -2179,7 +2188,8 @@
      "Blumen",
      "Parfüm"
     ],
-    "ex": "goethe,probe,einmal"
+    "ex": "goethe,probe,einmal",
+    "au": "ga1h2.ec22c5f012ca.mp3"
    },
    {
     "id": "ga1h3",
@@ -2237,7 +2247,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "goethe,probe"
+    "ex": "goethe,probe",
+    "au": "ga1h3.2edda74db780.mp3"
    },
    {
     "id": "ga1h4",
@@ -2283,7 +2294,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "goethe,probe"
+    "ex": "goethe,probe",
+    "au": "ga1h4.3a8dbe354128.mp3"
    },
    {
     "id": "ga1s1",
@@ -2693,7 +2705,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "goethe,probe"
+    "ex": "goethe,probe",
+    "au": "ga2h1.7b6e70d18286.mp3"
    },
    {
     "id": "ga2h2",
@@ -2749,7 +2762,8 @@
      "Besprechungsraum",
      "Kopierraum"
     ],
-    "ex": "goethe,probe,einmal"
+    "ex": "goethe,probe,einmal",
+    "au": "ga2h2.ccf3e928f8ae.mp3"
    },
    {
     "id": "ga2h3",
@@ -2807,7 +2821,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "goethe,probe"
+    "ex": "goethe,probe",
+    "au": "ga2h3.c71faf68328c.mp3"
    },
    {
     "id": "ga2h4",
@@ -2852,7 +2867,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "goethe,probe"
+    "ex": "goethe,probe",
+    "au": "ga2h4.1f29d087c509.mp3"
    },
    {
     "id": "ga2s1",
@@ -3032,7 +3048,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "telc,probe"
+    "ex": "telc,probe",
+    "au": "ta1h1.f36fb615db23.mp3"
    },
    {
     "id": "ta1h2",
@@ -3090,7 +3107,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "telc,probe,einmal"
+    "ex": "telc,probe,einmal",
+    "au": "ta1h2.00e38ba04c80.mp3"
    },
    {
     "id": "ta1h3",
@@ -3146,7 +3164,8 @@
      "in der Bank",
      "am Flughafen"
     ],
-    "ex": "telc,probe"
+    "ex": "telc,probe",
+    "au": "ta1h3.89baac900e20.mp3"
    },
    {
     "id": "ta1l1",
@@ -3504,7 +3523,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "telc,probe"
+    "ex": "telc,probe",
+    "au": "ta2h1.129b47f5f41c.mp3"
    },
    {
     "id": "ta2h2",
@@ -3562,7 +3582,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "telc,probe,einmal"
+    "ex": "telc,probe,einmal",
+    "au": "ta2h2.ac41cfb603e9.mp3"
    },
    {
     "id": "ta2h3",
@@ -3618,7 +3639,8 @@
      "auf einem Campingplatz",
      "in der Türkei"
     ],
-    "ex": "telc,probe"
+    "ex": "telc,probe",
+    "au": "ta2h3.3fa3cdb60df8.mp3"
    },
    {
     "id": "ta2l1",
@@ -4072,7 +4094,8 @@
      ]
     ],
     "p": [],
-    "m": []
+    "m": [],
+    "au": "b1h1.6bf684c76539.mp3"
    },
    {
     "id": "b1h2",
@@ -4111,7 +4134,8 @@
      ]
     ],
     "p": [],
-    "m": []
+    "m": [],
+    "au": "b1h2.11518a80883f.mp3"
    },
    {
     "id": "b1s1",
@@ -4293,7 +4317,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "dtz,telcab"
+    "ex": "dtz,telcab",
+    "au": "b1h3.9ff90ec0cddc.mp3"
    },
    {
     "id": "b1h4",
@@ -4332,7 +4357,8 @@
      ]
     ],
     "p": [],
-    "m": []
+    "m": [],
+    "au": "b1h4.9829885e6a11.mp3"
    },
    {
     "id": "b1s2",
@@ -4696,7 +4722,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "dtz,probe,einmal"
+    "ex": "dtz,probe,einmal",
+    "au": "d1h1.503fac2dfccb.mp3"
    },
    {
     "id": "d1h2",
@@ -4754,7 +4781,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "dtz,probe,einmal"
+    "ex": "dtz,probe,einmal",
+    "au": "d1h2.df5b0acf7f1d.mp3"
    },
    {
     "id": "d1h3",
@@ -4824,7 +4852,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "dtz,probe,einmal"
+    "ex": "dtz,probe,einmal",
+    "au": "d1h3.ab24ab409f50.mp3"
    },
    {
     "id": "d1h4",
@@ -4869,7 +4898,8 @@
      "Die Schule sollte Hausarbeit unterrichten.",
      "Eltern sollten im Haushalt nicht helfen."
     ],
-    "ex": "dtz,probe,einmal"
+    "ex": "dtz,probe,einmal",
+    "au": "d1h4.53674531f50d.mp3"
    },
    {
     "id": "d1l1",
@@ -5300,7 +5330,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "dtz,probe,einmal"
+    "ex": "dtz,probe,einmal",
+    "au": "d2h1.400796d36211.mp3"
    },
    {
     "id": "d2h2",
@@ -5358,7 +5389,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "dtz,probe,einmal"
+    "ex": "dtz,probe,einmal",
+    "au": "d2h2.baa1a38903f5.mp3"
    },
    {
     "id": "d2h3",
@@ -5428,7 +5460,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "dtz,probe,einmal"
+    "ex": "dtz,probe,einmal",
+    "au": "d2h3.93d505c197fd.mp3"
    },
    {
     "id": "d2h4",
@@ -5473,7 +5506,8 @@
      "Busse sind zu teuer.",
      "Ein Auto ist für Familien mit Kindern nötig."
     ],
-    "ex": "dtz,probe,einmal"
+    "ex": "dtz,probe,einmal",
+    "au": "d2h4.0ce05ce305a0.mp3"
    },
    {
     "id": "d2l1",
@@ -6226,7 +6260,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "goethe,osd,probe"
+    "ex": "goethe,osd,probe",
+    "au": "g1h1.d9c71afdd898.mp3"
    },
    {
     "id": "g1h2",
@@ -6283,7 +6318,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "goethe,osd,probe,einmal"
+    "ex": "goethe,osd,probe,einmal",
+    "au": "g1h2.0b90026d119b.mp3"
    },
    {
     "id": "g1h3",
@@ -6339,7 +6375,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "goethe,osd,probe,einmal"
+    "ex": "goethe,osd,probe,einmal",
+    "au": "g1h3.0244c4b1a894.mp3"
    },
    {
     "id": "g1h4",
@@ -6408,7 +6445,8 @@
      "Frau Demir",
      "Herr Vogt"
     ],
-    "ex": "goethe,osd,probe"
+    "ex": "goethe,osd,probe",
+    "au": "g1h4.9604a03f3d20.mp3"
    },
    {
     "id": "g1s1",
@@ -6941,7 +6979,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "goethe,osd,probe"
+    "ex": "goethe,osd,probe",
+    "au": "g2h1.020635dce59f.mp3"
    },
    {
     "id": "g2h2",
@@ -6999,7 +7038,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "goethe,osd,probe,einmal"
+    "ex": "goethe,osd,probe,einmal",
+    "au": "g2h2.abd8e226a373.mp3"
    },
    {
     "id": "g2h3",
@@ -7055,7 +7095,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "goethe,osd,probe,einmal"
+    "ex": "goethe,osd,probe,einmal",
+    "au": "g2h3.3b7abc91038c.mp3"
    },
    {
     "id": "g2h4",
@@ -7123,7 +7164,8 @@
      "Herr Albers",
      "Frau Nguyen"
     ],
-    "ex": "goethe,osd,probe"
+    "ex": "goethe,osd,probe",
+    "au": "g2h4.d25de659ff02.mp3"
    },
    {
     "id": "g2s1",
@@ -7713,7 +7755,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "telc,probe,einmal"
+    "ex": "telc,probe,einmal",
+    "au": "t1h1.7129c726a505.mp3"
    },
    {
     "id": "t1h2",
@@ -7787,7 +7830,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "telc,probe"
+    "ex": "telc,probe",
+    "au": "t1h2.1452e509483f.mp3"
    },
    {
     "id": "t1h3",
@@ -7835,7 +7879,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "telc,probe"
+    "ex": "telc,probe",
+    "au": "t1h3.20886c8bdfe7.mp3"
    },
    {
     "id": "t1s1",
@@ -8372,7 +8417,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "telc,probe,einmal"
+    "ex": "telc,probe,einmal",
+    "au": "t2h1.e92c0d86d5d0.mp3"
    },
    {
     "id": "t2h2",
@@ -8446,7 +8492,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "telc,probe"
+    "ex": "telc,probe",
+    "au": "t2h2.9279a1f619dc.mp3"
    },
    {
     "id": "t2h3",
@@ -8494,7 +8541,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "telc,probe"
+    "ex": "telc,probe",
+    "au": "t2h3.cf65377ede4e.mp3"
    },
    {
     "id": "t2s1",
@@ -9023,7 +9071,8 @@
      "Einkaufen",
      "lange arbeiten"
     ],
-    "ex": "telcab,probe"
+    "ex": "telcab,probe",
+    "au": "u1h1.bdfd3e03920f.mp3"
    },
    {
     "id": "u1h2",
@@ -9068,7 +9117,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "telcab,probe,einmal"
+    "ex": "telcab,probe,einmal",
+    "au": "u1h2.6ac69b328171.mp3"
    },
    {
     "id": "u1h3",
@@ -9116,7 +9166,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "telcab,probe"
+    "ex": "telcab,probe",
+    "au": "u1h3.1f7f65296789.mp3"
    },
    {
     "id": "u1h4",
@@ -9175,7 +9226,8 @@
      "Ich trage nie eine Uhr.",
      "Wer zu spät kommt, sollte etwas bezahlen."
     ],
-    "ex": "telcab,probe,einmal"
+    "ex": "telcab,probe,einmal",
+    "au": "u1h4.7e2474d9dd67.mp3"
    },
    {
     "id": "u1h5",
@@ -9223,7 +9275,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "telcab,probe"
+    "ex": "telcab,probe",
+    "au": "u1h5.a9ba121bdd15.mp3"
    },
    {
     "id": "u1s1",
@@ -9743,7 +9796,8 @@
      "Musikbox",
      "Grill"
     ],
-    "ex": "telcab,probe"
+    "ex": "telcab,probe",
+    "au": "u2h1.ced283f559db.mp3"
    },
    {
     "id": "u2h2",
@@ -9788,7 +9842,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "telcab,probe,einmal"
+    "ex": "telcab,probe,einmal",
+    "au": "u2h2.92ce0c24458b.mp3"
    },
    {
     "id": "u2h3",
@@ -9836,7 +9891,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "telcab,probe"
+    "ex": "telcab,probe",
+    "au": "u2h3.edf2eaa69c92.mp3"
    },
    {
     "id": "u2h4",
@@ -9895,7 +9951,8 @@
      "Online-Termine kosten zu viel Geld.",
      "Im Bürgerbüro sind die Mitarbeiter unfreundlich."
     ],
-    "ex": "telcab,probe,einmal"
+    "ex": "telcab,probe,einmal",
+    "au": "u2h4.f5645aa57a6f.mp3"
    },
    {
     "id": "u2h5",
@@ -9943,7 +10000,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "telcab,probe"
+    "ex": "telcab,probe",
+    "au": "u2h5.489638ecbae1.mp3"
    },
    {
     "id": "u2s1",
@@ -10194,7 +10252,8 @@
      ]
     ],
     "p": [],
-    "m": []
+    "m": [],
+    "au": "b2h1.6705ee3e8e23.mp3"
    },
    {
     "id": "b2h2",
@@ -10242,7 +10301,8 @@
      ]
     ],
     "p": [],
-    "m": []
+    "m": [],
+    "au": "b2h2.d27ab4978b51.mp3"
    },
    {
     "id": "b2s1",
@@ -10439,7 +10499,8 @@
      ]
     ],
     "p": [],
-    "m": []
+    "m": [],
+    "au": "b2h3.15e948804ee5.mp3"
    },
    {
     "id": "b2h4",
@@ -10478,7 +10539,8 @@
      ]
     ],
     "p": [],
-    "m": []
+    "m": [],
+    "au": "b2h4.0f9bbb72e616.mp3"
    },
    {
     "id": "b2s2",
@@ -11202,7 +11264,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "goethe,probe,einmal"
+    "ex": "goethe,probe,einmal",
+    "au": "go1h1.8c9cca709571.mp3"
    },
    {
     "id": "go1h2",
@@ -11267,7 +11330,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "goethe,probe"
+    "ex": "goethe,probe",
+    "au": "go1h2.193eeec31d2d.mp3"
    },
    {
     "id": "go1h3",
@@ -11325,7 +11389,8 @@
      "Herr Krämer",
      "Frau Yıldız"
     ],
-    "ex": "goethe,probe,einmal"
+    "ex": "goethe,probe,einmal",
+    "au": "go1h3.6acbbb976109.mp3"
    },
    {
     "id": "go1h4",
@@ -11404,7 +11469,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "goethe,probe"
+    "ex": "goethe,probe",
+    "au": "go1h4.a854f66fa662.mp3"
    },
    {
     "id": "go1s1",
@@ -11908,7 +11974,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "goethe,probe,einmal"
+    "ex": "goethe,probe,einmal",
+    "au": "go2h1.8feb1661b0b1.mp3"
    },
    {
     "id": "go2h2",
@@ -11973,7 +12040,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "goethe,probe"
+    "ex": "goethe,probe",
+    "au": "go2h2.e3eee0ac8d8e.mp3"
    },
    {
     "id": "go2h3",
@@ -12031,7 +12099,8 @@
      "Frau Kessler",
      "Herr Polat"
     ],
-    "ex": "goethe,probe,einmal"
+    "ex": "goethe,probe,einmal",
+    "au": "go2h3.4e3210cf0580.mp3"
    },
    {
     "id": "go2h4",
@@ -12110,7 +12179,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "goethe,probe"
+    "ex": "goethe,probe",
+    "au": "go2h4.f0330ad97c97.mp3"
    },
    {
     "id": "go2s1",
@@ -12661,7 +12731,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "telc,probe,einmal"
+    "ex": "telc,probe,einmal",
+    "au": "tc1h1.cc045d79fba4.mp3"
    },
    {
     "id": "tc1h2",
@@ -12736,7 +12807,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "telc,probe"
+    "ex": "telc,probe",
+    "au": "tc1h2.e8194ebdad41.mp3"
    },
    {
     "id": "tc1h3",
@@ -12785,7 +12857,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "telc,probe,einmal"
+    "ex": "telc,probe,einmal",
+    "au": "tc1h3.fc2386a42b52.mp3"
    },
    {
     "id": "tc1s1",
@@ -13335,7 +13408,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "telc,probe,einmal"
+    "ex": "telc,probe,einmal",
+    "au": "tc2h1.1a6e4a2d028e.mp3"
    },
    {
     "id": "tc2h2",
@@ -13410,7 +13484,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "telc,probe"
+    "ex": "telc,probe",
+    "au": "tc2h2.68e527c77a5d.mp3"
    },
    {
     "id": "tc2h3",
@@ -13459,7 +13534,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "telc,probe,einmal"
+    "ex": "telc,probe,einmal",
+    "au": "tc2h3.62ece128406a.mp3"
    },
    {
     "id": "tc2s1",
@@ -13759,7 +13835,8 @@
      ]
     ],
     "p": [],
-    "m": []
+    "m": [],
+    "au": "c1h1.5d00e9dc54c1.mp3"
    },
    {
     "id": "c1h2",
@@ -13807,7 +13884,8 @@
      ]
     ],
     "p": [],
-    "m": []
+    "m": [],
+    "au": "c1h2.8dfb9ac00cae.mp3"
    },
    {
     "id": "c1h3",
@@ -13846,7 +13924,8 @@
      ]
     ],
     "p": [],
-    "m": []
+    "m": [],
+    "au": "c1h3.86a9678b3e28.mp3"
    },
    {
     "id": "c1s1",
@@ -14426,7 +14505,8 @@
      "Buch b: Zuhause im Ungewissen",
      "Buch c: Das Gedächtnis der Dinge"
     ],
-    "ex": "goethe,probe,einmal"
+    "ex": "goethe,probe,einmal",
+    "au": "gz1h1.9ac9710dc868.mp3"
    },
    {
     "id": "gz1h2",
@@ -14501,7 +14581,8 @@
      "stimmt nicht",
      "dazu wird nichts gesagt"
     ],
-    "ex": "goethe,probe"
+    "ex": "goethe,probe",
+    "au": "gz1h2.2ea403be95d0.mp3"
    },
    {
     "id": "gz1h3",
@@ -14580,7 +14661,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "goethe,probe,einmal"
+    "ex": "goethe,probe,einmal",
+    "au": "gz1h3.45259ada08d8.mp3"
    },
    {
     "id": "gz1h4",
@@ -14653,7 +14735,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "goethe,probe"
+    "ex": "goethe,probe",
+    "au": "gz1h4.2f8585a6079a.mp3"
    },
    {
     "id": "gz1s1",
@@ -15126,7 +15209,8 @@
      "Ausstellung b: Arbeit am Fluss",
      "Ausstellung c: Fremde Gärten"
     ],
-    "ex": "goethe,probe,einmal"
+    "ex": "goethe,probe,einmal",
+    "au": "gz2h1.09f31e1b42c6.mp3"
    },
    {
     "id": "gz2h2",
@@ -15201,7 +15285,8 @@
      "stimmt nicht",
      "dazu wird nichts gesagt"
     ],
-    "ex": "goethe,probe"
+    "ex": "goethe,probe",
+    "au": "gz2h2.5dc7287db596.mp3"
    },
    {
     "id": "gz2h3",
@@ -15280,7 +15365,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "goethe,probe,einmal"
+    "ex": "goethe,probe,einmal",
+    "au": "gz2h3.e573d8788549.mp3"
    },
    {
     "id": "gz2h4",
@@ -15353,7 +15439,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "goethe,probe"
+    "ex": "goethe,probe",
+    "au": "gz2h4.279fe5d63a36.mp3"
    },
    {
     "id": "gz2s1",
@@ -15965,7 +16052,8 @@
      "Ich bereue, nicht ins Wohnheim gezogen zu sein.",
      "Meine Eltern bezahlen meine Wohnung vollständig."
     ],
-    "ex": "telc,probe,einmal"
+    "ex": "telc,probe,einmal",
+    "au": "hs1h1.923b1e7bb831.mp3"
    },
    {
     "id": "hs1h2",
@@ -16059,7 +16147,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "telc,probe,einmal"
+    "ex": "telc,probe,einmal",
+    "au": "hs1h2.fb57a5086924.mp3"
    },
    {
     "id": "hs1h3",
@@ -16134,7 +16223,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "telc,probe,einmal"
+    "ex": "telc,probe,einmal",
+    "au": "hs1h3.8d1fffaccdb9.mp3"
    },
    {
     "id": "hs1s1",
@@ -16722,7 +16812,8 @@
      "Ich verdiene mehr als meine Eltern.",
      "Mein Job wird von der Hochschule vermittelt."
     ],
-    "ex": "telc,probe,einmal"
+    "ex": "telc,probe,einmal",
+    "au": "hs2h1.25d6e385fd82.mp3"
    },
    {
     "id": "hs2h2",
@@ -16816,7 +16907,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "telc,probe,einmal"
+    "ex": "telc,probe,einmal",
+    "au": "hs2h2.9e4621995be7.mp3"
    },
    {
     "id": "hs2h3",
@@ -16890,7 +16982,8 @@
     ],
     "p": [],
     "m": [],
-    "ex": "telc,probe,einmal"
+    "ex": "telc,probe,einmal",
+    "au": "hs2h3.6feb3a5a9c2f.mp3"
    },
    {
     "id": "hs2s1",
@@ -17164,7 +17257,8 @@
      ]
     ],
     "p": [],
-    "m": []
+    "m": [],
+    "au": "c2h1.39c58f8eb611.mp3"
    },
    {
     "id": "c2h2",
@@ -17204,7 +17298,8 @@
      ]
     ],
     "p": [],
-    "m": []
+    "m": [],
+    "au": "c2h2.4d38e996b1c6.mp3"
    },
    {
     "id": "c2h3",
@@ -17251,7 +17346,8 @@
      ]
     ],
     "p": [],
-    "m": []
+    "m": [],
+    "au": "c2h3.39986086d416.mp3"
    },
    {
     "id": "c2s1",
