@@ -10814,6 +10814,2767 @@
      "weshalb"
     ],
     "ex": "telc"
+   },
+   {
+    "id": "go1l1",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 1 · Meinungen von vier Personen",
+     "tr": "Okuma 1 · Dört kişinin görüşleri",
+     "en": "Reading 1 · Four people's views",
+     "ar": "القراءة 1 · آراء أربعة أشخاص",
+     "uk": "Читання 1 · Думки чотирьох людей"
+    },
+    "t": [
+     "Sie lesen in einem Magazin Beiträge zum Thema „Im Urlaub erreichbar sein?“. Lesen Sie die Aussagen 1 bis 9. Welche Person sagt das? Jede Person kann mehrmals gewählt werden.",
+     "Marta, Projektmanagerin: Ich habe lange geglaubt, dass ich im Urlaub jeden Morgen meine E-Mails lesen muss, weil sonst im Büro alles zusammenbricht. Letztes Jahr hat mein Handy am ersten Urlaubstag den Geist aufgegeben – und siehe da: Die Firma existiert noch. Seitdem richte ich eine Abwesenheitsnotiz ein und nenne eine Vertretung. Mein Chef war anfangs skeptisch, inzwischen macht er es selbst so.",
+     "Jonas, selbstständiger Grafiker: Als Selbstständiger kann ich mir völlige Funkstille kaum leisten. Wenn ein Kunde zwei Wochen keine Antwort bekommt, sucht er sich jemand anderen. Ich habe deshalb eine feste Regel: eine halbe Stunde am Tag, und zwar abends, wenn die Familie schon schläft. Das ist ein Kompromiss – auch wenn meine Frau das anders sieht.",
+     "Herr Weiß, Personalleiter: In unserem Unternehmen haben wir vor zwei Jahren eine Vereinbarung getroffen: Im Urlaub werden keine dienstlichen E-Mails weitergeleitet, und Anrufe sind nur in echten Notfällen erlaubt. Was ein Notfall ist, haben wir genau festgelegt. Die Zahl der Krankmeldungen nach dem Urlaub ist seitdem gesunken. Natürlich gab es Führungskräfte, die sich anfangs schwergetan haben.",
+     "Frau Celik, Ärztin: In meinem Beruf geht es oft um Menschenleben, trotzdem bin ich im Urlaub nicht erreichbar. Dafür gibt es Kolleginnen, die mich vertreten. Ich halte nichts davon, ständig verfügbar zu sein, denn Erholung ist auch eine Frage der Patientensicherheit: Wer erschöpft ist, macht Fehler. Allerdings verstehe ich, dass das in kleinen Betrieben schwieriger umzusetzen ist."
+    ],
+    "q": [
+     [
+      "zu",
+      "Wer hat durch einen Zufall gemerkt, dass es auch ohne ständige Erreichbarkeit geht?",
+      "Marta"
+     ],
+     [
+      "zu",
+      "Wer befürchtet, ohne Erreichbarkeit Aufträge zu verlieren?",
+      "Jonas"
+     ],
+     [
+      "zu",
+      "Wer berichtet von einer verbindlichen Regel für alle Beschäftigten?",
+      "Herr Weiß"
+     ],
+     [
+      "zu",
+      "Wer sieht in ausreichender Erholung einen Schutz vor Fehlern?",
+      "Frau Celik"
+     ],
+     [
+      "zu",
+      "Bei wem ist jemand aus der Familie mit der Lösung nicht zufrieden?",
+      "Jonas"
+     ],
+     [
+      "zu",
+      "Wer erzählt, dass ein Vorgesetzter seine Haltung geändert hat?",
+      "Marta"
+     ],
+     [
+      "zu",
+      "Wer nennt eine positive Folge für die Gesundheit der Mitarbeitenden?",
+      "Herr Weiß"
+     ],
+     [
+      "zu",
+      "Wer räumt ein, dass die eigene Lösung nicht überall möglich ist?",
+      "Frau Celik"
+     ],
+     [
+      "zu",
+      "Wer legt eine feste Tageszeit für berufliche Nachrichten fest?",
+      "Jonas"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Marta",
+     "Jonas",
+     "Herr Weiß",
+     "Frau Celik"
+    ],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "go1l2",
+    "ty": "bausteine",
+    "n": {
+     "de": "Lesen Teil 2 · Sätze in einen Artikel einfügen",
+     "tr": "Okuma 2 · Makaleye cümle yerleştirme",
+     "en": "Reading 2 · Sentences into an article",
+     "ar": "القراءة 2 · إدراج جمل في مقال",
+     "uk": "Читання 2 · Речення в статтю"
+    },
+    "t": [
+     "Lesen Sie den Artikel. Welche Sätze a bis h passen in die Lücken 1 bis 6? Zwei Sätze passen nicht.",
+     "In Bielefeld hat vor einem Jahr ein ungewöhnliches Wohnprojekt seine Türen geöffnet: In einem ehemaligen Bürogebäude leben heute Studierende, Familien und Rentnerinnen unter einem Dach. (1) ______ Die Idee stammt von einer Gruppe älterer Menschen, die im Alter nicht allein leben wollten.",
+     "Damit das Zusammenleben funktioniert, gibt es einmal im Monat eine Hausversammlung. (2) ______ Konflikte bleiben natürlich nicht aus. Besonders am Anfang gab es Streit darüber, wie laut es abends im Treppenhaus sein darf.",
+     "Inzwischen überwiegen die Vorteile deutlich. Die jüngeren Bewohner kaufen für die älteren ein, wenn diese krank sind. (3) ______ Eine Studentin erzählt, dass sie von ihrer 80-jährigen Nachbarin mehr über Geschichte gelernt habe als im Seminar.",
+     "Finanziell ist das Projekt allerdings nicht ganz einfach. (4) ______ Ohne einen Kredit der städtischen Sparkasse wäre das Haus nicht fertig geworden.",
+     "Das Interesse ist groß: Auf der Warteliste stehen mehr als hundert Menschen. (5) ______ Die Bewohner haben bereits angeboten, ihre Erfahrungen weiterzugeben. (6) ______"
+    ],
+    "q": [
+     [
+      "zu",
+      "Lücke 1",
+      "Jede Partei hat eine eigene Wohnung, doch Küche, Garten und ein großer Gemeinschaftsraum werden geteilt."
+     ],
+     [
+      "zu",
+      "Lücke 2",
+      "Dort wird alles besprochen, vom Putzplan bis zur Frage, wer im Garten welches Beet bekommt."
+     ],
+     [
+      "zu",
+      "Lücke 3",
+      "Im Gegenzug betreuen die Rentnerinnen nachmittags die Kinder, wenn die Eltern arbeiten."
+     ],
+     [
+      "zu",
+      "Lücke 4",
+      "Die Mieten liegen zwar unter dem Durchschnitt der Stadt, doch der Umbau des Gebäudes war teurer als geplant."
+     ],
+     [
+      "zu",
+      "Lücke 5",
+      "Die Stadt überlegt deshalb, ein zweites Gebäude für ein ähnliches Projekt zur Verfügung zu stellen."
+     ],
+     [
+      "zu",
+      "Lücke 6",
+      "Denn eines haben sie gelernt: Ohne klare Regeln wird aus Gemeinschaft schnell Chaos."
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Jede Partei hat eine eigene Wohnung, doch Küche, Garten und ein großer Gemeinschaftsraum werden geteilt.",
+     "Dort wird alles besprochen, vom Putzplan bis zur Frage, wer im Garten welches Beet bekommt.",
+     "Im Gegenzug betreuen die Rentnerinnen nachmittags die Kinder, wenn die Eltern arbeiten.",
+     "Die Mieten liegen zwar unter dem Durchschnitt der Stadt, doch der Umbau des Gebäudes war teurer als geplant.",
+     "Die Stadt überlegt deshalb, ein zweites Gebäude für ein ähnliches Projekt zur Verfügung zu stellen.",
+     "Denn eines haben sie gelernt: Ohne klare Regeln wird aus Gemeinschaft schnell Chaos.",
+     "Die meisten Bewohner sind deshalb nach wenigen Monaten wieder ausgezogen.",
+     "Ein Auto besitzt im ganzen Haus niemand mehr."
+    ],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "go1l3",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 3 · Zeitungsartikel",
+     "tr": "Okuma 3 · Gazete makalesi",
+     "en": "Reading 3 · Newspaper article",
+     "ar": "القراءة 3 · مقال صحفي",
+     "uk": "Читання 3 · Газетна стаття"
+    },
+    "t": [
+     "Lesen Sie den Text und die Aufgaben. Wählen Sie die richtige Lösung.",
+     "Auf dem Dach eines Berliner Kaufhauses summt es: Seit drei Jahren stehen dort sechs Bienenvölker. Betreut werden sie von Lena Hartmann, die eigentlich Lehrerin ist und die Imkerei als Hobby begonnen hat. Dass Bienen in der Stadt gut zurechtkommen, überrascht viele. Tatsächlich finden sie in Parks, Gärten und auf Balkonen oft eine größere Vielfalt an Blüten als auf dem Land, wo riesige Felder mit nur einer Pflanzenart dominieren.",
+     "Der Honig, den Hartmann jedes Jahr erntet, wird im Kaufhaus verkauft und ist meist nach wenigen Wochen vergriffen. Den Erlös spendet sie an ein Projekt, das Schulgärten anlegt. Reich werden möchte sie mit den Bienen nicht: „Mir geht es darum, Menschen zu zeigen, wie viel Natur es mitten in der Stadt gibt.“",
+     "Doch nicht alle sehen den Trend zur Stadtimkerei positiv. Naturschützer warnen, dass zu viele Honigbienen den Wildbienen das Futter streitig machen könnten, von denen viele Arten bereits gefährdet sind. Hartmann nimmt diese Kritik ernst. Sie hat deshalb auf dem Dach zusätzlich Blumenkästen mit heimischen Pflanzen aufgestellt und berät Interessierte, bevor sie sich ein eigenes Volk anschaffen.",
+     "Wer selbst Imker werden möchte, sollte sich nach ihrer Erfahrung zunächst einem Verein anschließen. Dort lerne man nicht nur den Umgang mit den Tieren, sondern auch, welche Krankheiten auftreten können und welche Regeln für die Bienenhaltung in der Stadt gelten."
+    ],
+    "q": [
+     [
+      "mc",
+      "Was erfährt man über Lena Hartmann?",
+      "Sie imkert in ihrer Freizeit.",
+      "Sie ist hauptberuflich Imkerin.",
+      "Sie arbeitet im Kaufhaus."
+     ],
+     [
+      "mc",
+      "Warum finden Bienen in der Stadt oft genug Nahrung?",
+      "Es gibt dort viele verschiedene Pflanzen.",
+      "Die Temperaturen sind höher.",
+      "Es gibt weniger andere Insekten."
+     ],
+     [
+      "mc",
+      "Was passiert mit dem Geld aus dem Honigverkauf?",
+      "Es geht an ein Projekt für Schulgärten.",
+      "Hartmann finanziert damit ihre Bienen.",
+      "Das Kaufhaus behält es."
+     ],
+     [
+      "mc",
+      "Welche Sorge äußern Naturschützer?",
+      "Wildbienen könnten weniger Nahrung finden.",
+      "Honigbienen könnten Menschen stechen.",
+      "Der Honig könnte verschmutzt sein."
+     ],
+     [
+      "mc",
+      "Wie reagiert Hartmann auf die Kritik?",
+      "Sie sorgt für zusätzliche Futterpflanzen.",
+      "Sie reduziert die Zahl ihrer Völker.",
+      "Sie hält die Kritik für übertrieben."
+     ],
+     [
+      "mc",
+      "Was empfiehlt Hartmann Anfängern?",
+      "zuerst Mitglied in einem Verein zu werden",
+      "sofort ein eigenes Volk zu kaufen",
+      "einen Kurs an der Universität zu besuchen"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "go1l4",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 4 · Leserbriefe",
+     "tr": "Okuma 4 · Okur mektupları",
+     "en": "Reading 4 · Readers' letters",
+     "ar": "القراءة 4 · رسائل القرّاء",
+     "uk": "Читання 4 · Листи читачів"
+    },
+    "t": [
+     "Sie lesen in einer Zeitschrift Leserbriefe zur Frage, ob es erlaubt sein sollte, Lebensmittel aus den Abfallcontainern von Supermärkten zu holen. Welcher Brief a bis h passt zu welcher Aussage? Zwei Briefe passen nicht."
+    ],
+    "q": [
+     [
+      "zu",
+      "Wer Lebensmittel aus Containern holt, sollte nicht bestraft werden.",
+      "Sven: Wer Lebensmittel aus dem Müll eines Supermarkts holt, schadet niemandem. Dass man dafür bestraft werden kann, ist absurd."
+     ],
+     [
+      "zu",
+      "Es geht auch um das Recht auf Eigentum.",
+      "Ingrid: Ich verstehe die Motivation, aber das Gelände eines Supermarkts ist Privatbesitz. Wer dort ohne Erlaubnis Tonnen öffnet, verletzt Regeln, die für alle gelten."
+     ],
+     [
+      "zu",
+      "Eine Abgabepflicht würde das Problem lösen.",
+      "Tarek: Statt über Strafen zu diskutieren, sollte man die Märkte verpflichten, genießbare Ware abzugeben. Dann gäbe es nichts mehr aus dem Container zu holen."
+     ],
+     [
+      "zu",
+      "Händler fürchten rechtliche Folgen.",
+      "Herr Brandt: Als Filialleiter muss ich an die Haftung denken. Wenn jemand krank wird, weil er abgelaufenen Joghurt aus unserer Tonne gegessen hat, stehen wir am Ende in der Verantwortung."
+     ],
+     [
+      "zu",
+      "Verschwendung beginnt schon auf dem Feld.",
+      "Olga: Mir fehlt in der Debatte der Blick auf die Landwirtschaft. Dort wird schon vor dem Supermarkt ein großer Teil der Ernte aussortiert, weil das Gemüse nicht schön genug ist."
+     ],
+     [
+      "zu",
+      "Aufklärung wirkt mehr als Vorschriften.",
+      "Kevin: Bildung wäre der bessere Weg. Wenn Kinder schon in der Schule lernen, dass das Haltbarkeitsdatum kein Wegwerfdatum ist, ändert sich langfristig mehr als durch jedes Gesetz."
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Sven: Wer Lebensmittel aus dem Müll eines Supermarkts holt, schadet niemandem. Dass man dafür bestraft werden kann, ist absurd.",
+     "Ingrid: Ich verstehe die Motivation, aber das Gelände eines Supermarkts ist Privatbesitz. Wer dort ohne Erlaubnis Tonnen öffnet, verletzt Regeln, die für alle gelten.",
+     "Tarek: Statt über Strafen zu diskutieren, sollte man die Märkte verpflichten, genießbare Ware abzugeben. Dann gäbe es nichts mehr aus dem Container zu holen.",
+     "Paula: Ich habe selbst schon Lebensmittel aus Containern geholt und dabei kaum etwas Verdorbenes gefunden. Das zeigt, wie viel unnötig weggeworfen wird.",
+     "Herr Brandt: Als Filialleiter muss ich an die Haftung denken. Wenn jemand krank wird, weil er abgelaufenen Joghurt aus unserer Tonne gegessen hat, stehen wir am Ende in der Verantwortung.",
+     "Mia: Viele Läden schließen ihre Container inzwischen ab. Das löst kein Problem, sondern versteckt es nur.",
+     "Olga: Mir fehlt in der Debatte der Blick auf die Landwirtschaft. Dort wird schon vor dem Supermarkt ein großer Teil der Ernte aussortiert, weil das Gemüse nicht schön genug ist.",
+     "Kevin: Bildung wäre der bessere Weg. Wenn Kinder schon in der Schule lernen, dass das Haltbarkeitsdatum kein Wegwerfdatum ist, ändert sich langfristig mehr als durch jedes Gesetz."
+    ],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "go1l5",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 5 · Hausordnung",
+     "tr": "Okuma 5 · Kurallar",
+     "en": "Reading 5 · House rules",
+     "ar": "القراءة 5 · قواعد",
+     "uk": "Читання 5 · Правила"
+    },
+    "t": [
+     "Sie lesen die Hausordnung eines Coworking-Spaces. Welche Überschrift a bis h passt zu welchem Abschnitt? Fünf Überschriften passen nicht."
+    ],
+    "q": [
+     [
+      "zu",
+      "Mitglieder erhalten eine persönliche Zugangskarte, die nicht an Dritte weitergegeben werden darf. Gäste müssen sich am Empfang anmelden und dürfen sich nur in Begleitung eines Mitglieds in den Arbeitsbereichen aufhalten.",
+      "Zugang und Besuch"
+     ],
+     [
+      "zu",
+      "Die Besprechungsräume können über die App für höchstens drei Stunden pro Tag reserviert werden. Wer eine Reservierung nicht wahrnehmen kann, muss sie spätestens zwei Stunden vorher stornieren, da sonst eine Gebühr anfällt.",
+      "Buchung von Räumen"
+     ],
+     [
+      "zu",
+      "In den offenen Arbeitsbereichen sind Telefonate nur in gedämpfter Lautstärke gestattet. Für längere Gespräche stehen die schallgeschützten Telefonkabinen im ersten Stock zur Verfügung.",
+      "Ruhe am Arbeitsplatz"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Zugang und Besuch",
+     "Buchung von Räumen",
+     "Ruhe am Arbeitsplatz",
+     "Preise und Mitgliedschaft",
+     "Nutzung der Küche",
+     "Kündigung",
+     "Haustiere",
+     "Internet und Drucker"
+    ],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "go1h1",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 1 · Kurze Texte",
+     "tr": "Dinleme 1 · Kısa metinler",
+     "en": "Listening 1 · Short texts",
+     "ar": "الاستماع 1 · نصوص قصيرة",
+     "uk": "Слухання 1 · Короткі тексти"
+    },
+    "t": [
+     "Text 1. Hallo Frau Brenner, hier ist Matthias Kühn von der Agentur Blickfang. Wegen des Workshops am Donnerstag: Der Raum im Hotel ist leider doppelt gebucht, wir weichen deshalb in unsere eigenen Räume in der Hafenstraße aus. Die Uhrzeit bleibt gleich. Könnten Sie mir bis morgen Mittag sagen, ob Sie einen Beamer brauchen? Danke!",
+     "Text 2. Und nun ein Hinweis für alle, die am Wochenende in die Berge wollen: Der Deutsche Wetterdienst warnt für Samstag vor Sturmböen in den Hochlagen. Mehrere Bergbahnen haben bereits angekündigt, ihren Betrieb einzustellen. Wanderer sollten ihre Touren auf Sonntag verschieben, dann soll sich die Lage deutlich beruhigen.",
+     "Text 3. Sag mal, hast du dich schon für den Spanischkurs angemeldet? — Nein, ich habe es mir anders überlegt. Der Kurs ist dienstags, und da habe ich ab nächstem Monat Spätschicht. — Schade. Es gibt aber auch einen Online-Kurs am Wochenende. — Ja, den habe ich gesehen, aber ich lerne lieber mit Leuten in einem Raum. Ich warte bis zum Herbst.",
+     "Text 4. Liebe Besucherinnen und Besucher, wir möchten Sie darauf hinweisen, dass die Sonderausstellung im zweiten Obergeschoss heute ausnahmsweise bereits um 16 Uhr schließt, da am Abend eine geschlossene Veranstaltung stattfindet. Ihre Eintrittskarte berechtigt Sie jedoch zu einem erneuten Besuch innerhalb der nächsten vier Wochen.",
+     "Text 5. Immer mehr Unternehmen bieten ihren Beschäftigten ein Dienstrad an: Die Firma least ein Fahrrad, und die monatliche Rate wird vom Bruttogehalt abgezogen. Für die Angestellten ist das günstiger als ein Kauf. Allerdings lohnt sich das Modell nicht für alle – wer ohnehin selten fährt, zahlt am Ende drauf."
+    ],
+    "q": [
+     [
+      "rf",
+      "Text 1: Der Workshop findet zu einer anderen Uhrzeit statt.",
+      "f"
+     ],
+     [
+      "mc",
+      "Text 1: Was soll Frau Brenner mitteilen?",
+      "ob sie einen Beamer braucht",
+      "wann sie ankommt",
+      "wie viele Personen teilnehmen"
+     ],
+     [
+      "rf",
+      "Text 2: Einige Bergbahnen fahren am Samstag nicht.",
+      "r"
+     ],
+     [
+      "mc",
+      "Text 2: Was wird Wanderern empfohlen?",
+      "die Tour zu verschieben",
+      "nur in tieferen Lagen zu wandern",
+      "mit der Bergbahn zu fahren"
+     ],
+     [
+      "rf",
+      "Text 3: Die Frau hat sich für einen Online-Kurs angemeldet.",
+      "f"
+     ],
+     [
+      "mc",
+      "Text 3: Warum nimmt die Frau nicht am Kurs teil?",
+      "Sie muss dienstags arbeiten.",
+      "Der Kurs ist zu teuer.",
+      "Sie spricht schon gut Spanisch."
+     ],
+     [
+      "rf",
+      "Text 4: Die Sonderausstellung schließt heute früher.",
+      "r"
+     ],
+     [
+      "mc",
+      "Text 4: Was gilt für die Eintrittskarte?",
+      "Man kann damit noch einmal kommen.",
+      "Man bekommt das Geld zurück.",
+      "Sie gilt auch für die Abendveranstaltung."
+     ],
+     [
+      "rf",
+      "Text 5: Beim Dienstrad wird die Rate vom Gehalt abgezogen.",
+      "r"
+     ],
+     [
+      "mc",
+      "Text 5: Für wen lohnt sich das Modell nicht?",
+      "für Menschen, die wenig Rad fahren",
+      "für Teilzeitkräfte",
+      "für Menschen mit langen Arbeitswegen"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "goethe,probe,einmal"
+   },
+   {
+    "id": "go1h2",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 2 · Interview",
+     "tr": "Dinleme 2 · Röportaj",
+     "en": "Listening 2 · Interview",
+     "ar": "الاستماع 2 · مقابلة",
+     "uk": "Слухання 2 · Інтерв'ю"
+    },
+    "t": [
+     "Frau Lindqvist, Sie komponieren Musik für Computerspiele. Wie sind Sie dazu gekommen? — Eigentlich über einen Umweg. Ich habe klassisches Klavier studiert und wollte Konzertpianistin werden. Nach einer Verletzung an der Hand musste ich diesen Plan aufgeben. Ein Freund, der Spiele programmierte, fragte mich damals, ob ich ihm ein paar Melodien schreiben könne – daraus ist dann mein Beruf geworden.",
+     "Was unterscheidet Spielmusik von Filmmusik? — Im Film weiß ich genau, was in welcher Sekunde passiert. Im Spiel entscheidet der Spieler, wie lange er in einem Raum bleibt oder wann er kämpft. Die Musik muss sich also anpassen können. Ich komponiere deshalb viele kleine Bausteine, die das Programm je nach Situation kombiniert.",
+     "Wie lange arbeiten Sie an einem Projekt? — Bei großen Spielen oft zwei Jahre. Am Anfang bekomme ich nur Skizzen und Beschreibungen der Welt. Später spiele ich selbst frühe Versionen und merke dann oft, dass eine Melodie, die ich schön fand, beim zwanzigsten Hören nervt.",
+     "Hören Sie privat auch Spielmusik? — Kaum. In meiner Freizeit höre ich lieber Jazz, weil er mich überrascht. Spielmusik analysiere ich automatisch, da kann ich nicht abschalten.",
+     "Was raten Sie jungen Menschen, die in Ihrem Bereich arbeiten möchten? — Möglichst viele Kontakte zu Entwicklern zu knüpfen, zum Beispiel bei kleinen unabhängigen Projekten. Ein Studium allein öffnet in dieser Branche kaum Türen."
+    ],
+    "q": [
+     [
+      "mc",
+      "Warum wurde Frau Lindqvist keine Konzertpianistin?",
+      "wegen einer Verletzung",
+      "weil sie keine Stelle fand",
+      "weil ihr das Studium nicht gefiel"
+     ],
+     [
+      "mc",
+      "Wie kam sie zur Spielmusik?",
+      "Ein Bekannter bat sie um Melodien.",
+      "Sie gewann einen Wettbewerb.",
+      "Sie bewarb sich bei einer Firma."
+     ],
+     [
+      "mc",
+      "Was ist das Besondere an Spielmusik?",
+      "Sie muss sich dem Verhalten des Spielers anpassen.",
+      "Sie ist kürzer als Filmmusik.",
+      "Sie wird ohne Instrumente produziert."
+     ],
+     [
+      "mc",
+      "Was merkt sie, wenn sie frühe Versionen spielt?",
+      "Manche Musik stört bei häufigem Hören.",
+      "Sie kann die Melodien schneller schreiben.",
+      "Sie verliert die Lust am Projekt."
+     ],
+     [
+      "mc",
+      "Warum hört sie privat lieber Jazz?",
+      "Er überrascht sie.",
+      "Er ist leichter zu spielen.",
+      "Sie hat Jazz studiert."
+     ],
+     [
+      "mc",
+      "Was rät sie dem Nachwuchs?",
+      "Kontakte zu Entwicklern aufzubauen",
+      "unbedingt Musik zu studieren",
+      "bei großen Firmen anzufangen"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "go1h3",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 3 · Radiodiskussion",
+     "tr": "Dinleme 3 · Radyo tartışması",
+     "en": "Listening 3 · Radio discussion",
+     "ar": "الاستماع 3 · نقاش إذاعي",
+     "uk": "Слухання 3 · Радіодискусія"
+    },
+    "t": [
+     "Moderatorin: In immer mehr Städten wird über Tempo 30 als Regelgeschwindigkeit diskutiert. Herr Doktor Krämer, was spricht aus Sicht der Stadtplanung dafür? — Herr Krämer: Vor allem die Sicherheit. Bei Tempo 30 ist der Bremsweg nur halb so lang wie bei Tempo 50, und Unfälle verlaufen viel seltener tödlich. Hinzu kommt, dass der Lärm deutlich abnimmt.",
+     "Frau Yıldız: Das kann ich nur bestätigen. In unserer Straße gilt seit einem Jahr Tempo 30, und wir können zum ersten Mal im Sommer bei offenem Fenster schlafen. Allerdings halten sich längst nicht alle daran.",
+     "Moderatorin: Kritiker sagen, der Verkehr werde dadurch langsamer und die Busse kämen zu spät. — Herr Krämer: Das ist ein berechtigter Einwand. Auf großen Hauptstraßen mit Busverkehr muss man genau hinschauen. Dort könnte man Ausnahmen zulassen oder den Bussen eigene Spuren geben.",
+     "Moderatorin: Ich fahre selbst jeden Tag mit dem Auto zur Arbeit und habe ehrlich gesagt Sorge, dass ich dann noch länger im Stau stehe. — Frau Yıldız: Die Erfahrung zeigt aber, dass die Fahrzeit kaum zunimmt, weil man ohnehin an jeder Ampel hält.",
+     "Herr Krämer: Wichtig ist, dass die Städte selbst entscheiden dürfen. Bisher braucht man für jede Tempo-30-Strecke eine besondere Begründung, das ist sehr aufwendig. — Frau Yıldız: Und man sollte die Anwohner beteiligen. Wir haben in unserer Initiative über 2000 Unterschriften gesammelt, bevor die Stadt reagiert hat."
+    ],
+    "q": [
+     [
+      "zu",
+      "Bei langsamerer Geschwindigkeit sind Unfälle weniger gefährlich.",
+      "Herr Krämer"
+     ],
+     [
+      "zu",
+      "Viele Autofahrer halten sich nicht an die Begrenzung.",
+      "Frau Yıldız"
+     ],
+     [
+      "zu",
+      "Für Busse braucht man besondere Lösungen.",
+      "Herr Krämer"
+     ],
+     [
+      "zu",
+      "Ich befürchte, noch mehr Zeit im Verkehr zu verbringen.",
+      "Moderatorin"
+     ],
+     [
+      "zu",
+      "Kommunen sollten Tempo 30 einfacher einführen können.",
+      "Herr Krämer"
+     ],
+     [
+      "zu",
+      "Die Bürger mussten viel Druck machen, bevor sich etwas änderte.",
+      "Frau Yıldız"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Moderatorin",
+     "Herr Krämer",
+     "Frau Yıldız"
+    ],
+    "ex": "goethe,probe,einmal"
+   },
+   {
+    "id": "go1h4",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 4 · Vortrag",
+     "tr": "Dinleme 4 · Konferans",
+     "en": "Listening 4 · Lecture",
+     "ar": "الاستماع 4 · محاضرة",
+     "uk": "Слухання 4 · Лекція"
+    },
+    "t": [
+     "Meine Damen und Herren, heute möchte ich Ihnen erzählen, wie die Eisenbahn unsere Uhren verändert hat. Bis weit ins 19. Jahrhundert hatte nämlich jede Stadt ihre eigene Zeit. Man richtete sich nach dem Sonnenstand: Wenn die Sonne am höchsten stand, war es zwölf Uhr. Da die Sonne im Osten früher ihren höchsten Punkt erreicht, ging die Uhr in Berlin einige Minuten anders als in Köln.",
+     "Solange man mit der Kutsche reiste, störte das kaum. Mit der Eisenbahn änderte sich das schlagartig. Fahrpläne waren auf genaue Abfahrtszeiten angewiesen, und die vielen Ortszeiten führten zu Verwirrung. Die Bahngesellschaften führten deshalb zunächst eigene Bahnzeiten ein, die an den Bahnhöfen galten – während in der Stadt nebenan eine andere Zeit herrschte. Manche Bahnhofsuhren hatten deshalb zwei Minutenzeiger.",
+     "Erst 1893 wurde im Deutschen Reich per Gesetz eine einheitliche Zeit eingeführt, die mitteleuropäische Zeit. Nicht alle waren begeistert: Vor allem in ländlichen Gegenden empfanden viele es als Zumutung, dass ihr Mittag plötzlich nicht mehr mit dem höchsten Sonnenstand übereinstimmte.",
+     "Interessant ist, dass die einheitliche Zeit auch das Verständnis von Pünktlichkeit verändert hat. Wer zu spät kam, konnte sich nicht mehr auf eine abweichende Ortszeit berufen. Taschenuhren wurden für Angestellte und Arbeiter erschwinglich, und die Fabriken führten Stechuhren ein. Pünktlichkeit wurde damit zu einer Tugend, die man von allen erwartete.",
+     "Heute erleben wir übrigens eine ähnliche Debatte bei der Sommerzeit. Auch hier geht es um die Frage, wie sehr wir unsere Uhren an der Natur oder an wirtschaftlichen Bedürfnissen ausrichten wollen."
+    ],
+    "q": [
+     [
+      "mc",
+      "Wonach richtete sich die Uhrzeit früher?",
+      "nach dem Stand der Sonne",
+      "nach den Kirchenglocken",
+      "nach der Zeit in Berlin"
+     ],
+     [
+      "mc",
+      "Warum waren die vielen Ortszeiten lange kein Problem?",
+      "Man reiste langsam.",
+      "Es gab nur wenige Städte.",
+      "Alle Uhren gingen gleich."
+     ],
+     [
+      "mc",
+      "Was machten die Bahngesellschaften zunächst?",
+      "Sie führten eine eigene Zeit ein.",
+      "Sie verboten die Ortszeiten.",
+      "Sie stellten alle Uhren auf Berliner Zeit."
+     ],
+     [
+      "mc",
+      "Was war an manchen Bahnhofsuhren besonders?",
+      "Sie zeigten zwei verschiedene Zeiten.",
+      "Sie hatten keine Zeiger.",
+      "Sie gingen absichtlich vor."
+     ],
+     [
+      "mc",
+      "Wann wurde eine einheitliche Zeit eingeführt?",
+      "1893",
+      "mit der ersten Eisenbahn",
+      "im 20. Jahrhundert"
+     ],
+     [
+      "mc",
+      "Wie reagierten viele Menschen auf dem Land?",
+      "Sie empfanden die Änderung als Zumutung.",
+      "Sie begrüßten die neue Zeit.",
+      "Sie merkten keinen Unterschied."
+     ],
+     [
+      "mc",
+      "Welche Folge hatte die einheitliche Zeit für die Arbeitswelt?",
+      "Pünktlichkeit wurde von allen erwartet.",
+      "Die Arbeitszeiten wurden kürzer.",
+      "Die Fabriken schafften Uhren ab."
+     ],
+     [
+      "mc",
+      "Womit vergleicht der Redner die damalige Debatte?",
+      "mit der Diskussion über die Sommerzeit",
+      "mit der Digitalisierung",
+      "mit dem Bau von Flughäfen"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "go1s1",
+    "ty": "schreiben",
+    "n": {
+     "de": "Schreiben Teil 1 · Forumsbeitrag",
+     "tr": "Yazma 1 · Forum yazısı",
+     "en": "Writing 1 · Forum post",
+     "ar": "الكتابة 1 · مشاركة في منتدى",
+     "uk": "Письмо 1 · Допис на форумі"
+    },
+    "t": [
+     "In einem Online-Forum wird darüber diskutiert, ob Unternehmen ihren Beschäftigten vorschreiben sollten, im Urlaub nicht erreichbar zu sein. Schreiben Sie einen Forumsbeitrag (mindestens 150 Wörter, circa 150 Wörter)."
+    ],
+    "q": [],
+    "p": [
+     "Äußern Sie Ihre Meinung und begründen Sie sie.",
+     "Nennen Sie andere Möglichkeiten, wie man das Problem lösen könnte.",
+     "Nennen Sie Vorteile einer solchen Regel.",
+     "Denken Sie an eine Einleitung und einen Schluss."
+    ],
+    "m": [
+     "Die Frage, ob man im Urlaub erreichbar sein sollte, betrifft inzwischen fast alle Berufstätigen. Ich bin der Meinung, dass Unternehmen hier klare Regeln aufstellen sollten.",
+     "Wer im Urlaub ständig E-Mails liest, kann sich kaum erholen. Das schadet nicht nur der Gesundheit, sondern auf Dauer auch der Leistungsfähigkeit. Eine verbindliche Regel hätte zudem den Vorteil, dass sich niemand rechtfertigen muss, wenn er nicht antwortet. Gerade Berufseinsteiger fühlen sich sonst unter Druck gesetzt.",
+     "Ein vollständiges Verbot ist allerdings nicht in jedem Beruf realistisch. Eine Alternative wären feste Vertretungsregelungen und eine klare Definition von Notfällen. Auch automatische Abwesenheitsnotizen, die auf eine zuständige Person verweisen, können viel bewirken.",
+     "Insgesamt halte ich es für die Aufgabe der Arbeitgeber, eine Kultur zu schaffen, in der Erholung selbstverständlich ist. Am Ende profitieren davon beide Seiten."
+    ],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "go1s2",
+    "ty": "schreiben",
+    "n": {
+     "de": "Schreiben Teil 2 · Formelle Nachricht",
+     "tr": "Yazma 2 · Resmî mesaj",
+     "en": "Writing 2 · Formal message",
+     "ar": "الكتابة 2 · رسالة رسمية",
+     "uk": "Письмо 2 · Офіційне повідомлення"
+    },
+    "t": [
+     "Sie machen ein Praktikum in einer Firma. Ihre Betreuerin, Frau Dr. Seifert, hat Sie gebeten, bis Freitag eine Präsentation für ein Kundengespräch vorzubereiten. Sie konnten die Präsentation nicht rechtzeitig fertigstellen. Schreiben Sie Frau Dr. Seifert eine Nachricht (mindestens 100 Wörter, circa 100 Wörter)."
+    ],
+    "q": [],
+    "p": [
+     "Entschuldigen Sie sich höflich.",
+     "Erklären Sie, warum Sie nicht fertig geworden sind.",
+     "Bitten Sie um Unterstützung oder einen neuen Termin.",
+     "Machen Sie einen konkreten Vorschlag."
+    ],
+    "m": [
+     "Sehr geehrte Frau Dr. Seifert,",
+     "leider muss ich Ihnen mitteilen, dass ich die Präsentation für das Kundengespräch nicht wie vereinbart bis Freitag fertigstellen konnte. Das tut mir sehr leid.",
+     "Bei der Recherche habe ich festgestellt, dass mir für die Kostenkalkulation noch aktuelle Zahlen aus der Buchhaltung fehlen. Ich habe diese bereits angefordert, aber noch keine Antwort erhalten. Ohne diese Angaben wäre die Präsentation unvollständig.",
+     "Wäre es möglich, die Abgabe auf Dienstag zu verschieben? Alternativ könnte ich Ihnen am Freitag bereits eine Fassung ohne die Kalkulation schicken, damit Sie den Aufbau prüfen können. Für ein kurzes Gespräch stehe ich Ihnen jederzeit zur Verfügung.",
+     "Mit freundlichen Grüßen",
+     "Lukas Petrović"
+    ],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "go1k1",
+    "ty": "sprechen",
+    "n": {
+     "de": "Sprechen Teil 1 · Vortrag",
+     "tr": "Konuşma 1 · Sunum",
+     "en": "Speaking 1 · Talk",
+     "ar": "المحادثة 1 · عرض",
+     "uk": "Говоріння 1 · Доповідь"
+    },
+    "t": [
+     "Halten Sie einen kurzen Vortrag (circa vier Minuten) zum Thema „Wohnen im Alter: allein, im Heim oder in einer Hausgemeinschaft?“. Beantworten Sie danach Fragen Ihres Partners."
+    ],
+    "q": [],
+    "p": [
+     "Einleitung: Thema und Aufbau",
+     "Mehrere Wohnformen beschreiben",
+     "Eine Wohnform genauer erläutern",
+     "Vor- und Nachteile nennen und bewerten",
+     "Schluss und eigene Meinung"
+    ],
+    "m": [
+     "In meinem Vortrag geht es um die Frage, wie ältere Menschen wohnen können. Zuerst stelle ich verschiedene Möglichkeiten vor, dann gehe ich genauer auf Hausgemeinschaften ein, und zum Schluss sage ich meine Meinung.",
+     "Viele ältere Menschen bleiben so lange wie möglich in ihrer eigenen Wohnung. Andere ziehen in ein Pflegeheim, wenn sie Unterstützung brauchen. Eine dritte Möglichkeit sind Hausgemeinschaften, in denen mehrere Generationen zusammenleben.",
+     "Der große Vorteil solcher Gemeinschaften ist, dass man nicht einsam ist und sich gegenseitig hilft. Ein Nachteil kann sein, dass es Konflikte gibt, und für Menschen mit hohem Pflegebedarf ist diese Wohnform oft nicht geeignet.",
+     "Ich persönlich halte Hausgemeinschaften für eine sehr gute Lösung, solange man noch relativ selbstständig ist. Vielen Dank für Ihre Aufmerksamkeit – ich freue mich auf Ihre Fragen."
+    ],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "go1k2",
+    "ty": "sprechen",
+    "n": {
+     "de": "Sprechen Teil 2 · Diskussion",
+     "tr": "Konuşma 2 · Tartışma",
+     "en": "Speaking 2 · Discussion",
+     "ar": "المحادثة 2 · نقاش",
+     "uk": "Говоріння 2 · Дискусія"
+    },
+    "t": [
+     "Diskutieren Sie mit Ihrem Partner die Frage: „Sollte das Autofahren in Innenstädten deutlich teurer werden, zum Beispiel durch eine Gebühr?“ Tauschen Sie Argumente aus, reagieren Sie aufeinander und fassen Sie am Ende Ihre Position zusammen."
+    ],
+    "q": [],
+    "p": [
+     "Ihre Position mit Argumenten",
+     "Reaktion auf die Argumente Ihres Partners",
+     "Beispiele",
+     "Zusammenfassung Ihrer Position"
+    ],
+    "m": [
+     "Ich bin für eine solche Gebühr. Die Innenstädte sind verstopft, die Luft ist schlecht, und viele fahren Strecken mit dem Auto, die man gut zu Fuß gehen könnte.",
+     "Du sagst, dass das vor allem Menschen mit wenig Geld trifft. Das ist ein wichtiger Punkt. Deshalb sollte man die Einnahmen nutzen, um Bus und Bahn günstiger zu machen.",
+     "In London und Stockholm gibt es solche Gebühren schon lange, und der Verkehr ist deutlich zurückgegangen. Für Handwerker und Menschen mit Behinderung müsste es natürlich Ausnahmen geben.",
+     "Zusammenfassend bleibe ich dabei: Eine Gebühr ist sinnvoll, wenn gleichzeitig der Nahverkehr ausgebaut wird."
+    ],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "go2l1",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 1 · Meinungen von vier Personen",
+     "tr": "Okuma 1 · Dört kişinin görüşleri",
+     "en": "Reading 1 · Four people's views",
+     "ar": "القراءة 1 · آراء أربعة أشخاص",
+     "uk": "Читання 1 · Думки чотирьох людей"
+    },
+    "t": [
+     "Sie lesen in einer Zeitschrift Beiträge zum Thema „Sollten Kinder ein eigenes Smartphone haben?“. Lesen Sie die Aussagen 1 bis 9. Welche Person sagt das? Jede Person kann mehrmals gewählt werden.",
+     "Anja, Mutter von zwei Kindern: Unser Sohn hat mit elf ein Handy bekommen, weil er allein mit dem Bus zur Schule fährt. Ehrlich gesagt ging es mir vor allem um meine eigene Beruhigung. Was ich unterschätzt habe: Wie viel Zeit er plötzlich mit Videos verbringt. Inzwischen haben wir feste Zeiten vereinbart, und das Gerät bleibt nachts in der Küche.",
+     "Herr Okafor, Grundschullehrer: Ich erlebe jeden Tag, wie stark Nachrichten aus Klassenchats in den Unterricht hineinwirken. Streit, der abends online beginnt, landet morgens im Klassenzimmer. Ich wünsche mir, dass Schulen und Eltern gemeinsam Regeln entwickeln. Ein Verbot allein hilft nicht, die Kinder müssen lernen, mit den Geräten umzugehen.",
+     "Lea, 16 Jahre: Ich hatte mein erstes Handy mit neun, und ich finde, das war zu früh. Ich konnte damals überhaupt nicht einschätzen, was ich im Netz von mir preisgebe. Trotzdem fände ich es falsch, Kindern das Handy ganz zu verbieten – man ist dann schnell ausgeschlossen, weil alle Verabredungen online laufen.",
+     "Dr. Hansen, Kinderärztin: In meiner Praxis sehe ich zunehmend Kinder mit Schlafproblemen und Haltungsschäden. Ein Zusammenhang mit langer Bildschirmzeit ist gut belegt. Ich rate Eltern, sich selbst zu beobachten: Kinder übernehmen das Verhalten der Erwachsenen, und wer beim Abendessen ständig aufs Handy schaut, kann von seinem Kind kaum etwas anderes erwarten."
+    ],
+    "q": [
+     [
+      "zu",
+      "Wer gibt zu, dass ein Grund für das Handy die eigene Sorge war?",
+      "Anja"
+     ],
+     [
+      "zu",
+      "Wer sieht Folgen für die körperliche Gesundheit?",
+      "Dr. Hansen"
+     ],
+     [
+      "zu",
+      "Wer beschreibt, wie Konflikte aus dem Netz in die Schule getragen werden?",
+      "Herr Okafor"
+     ],
+     [
+      "zu",
+      "Wer sagt, dass Kinder ohne Handy sozial benachteiligt sein können?",
+      "Lea"
+     ],
+     [
+      "zu",
+      "Wer betont die Vorbildrolle der Eltern?",
+      "Dr. Hansen"
+     ],
+     [
+      "zu",
+      "Wer berichtet von Regeln für die Nutzung zu Hause?",
+      "Anja"
+     ],
+     [
+      "zu",
+      "Wer meint, dass Kinder den Umgang mit dem Gerät lernen müssen?",
+      "Herr Okafor"
+     ],
+     [
+      "zu",
+      "Wer beurteilt die eigenen Erfahrungen rückblickend kritisch?",
+      "Lea"
+     ],
+     [
+      "zu",
+      "Wer wünscht sich eine Zusammenarbeit von Schule und Familie?",
+      "Herr Okafor"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Anja",
+     "Herr Okafor",
+     "Lea",
+     "Dr. Hansen"
+    ],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "go2l2",
+    "ty": "bausteine",
+    "n": {
+     "de": "Lesen Teil 2 · Sätze in einen Artikel einfügen",
+     "tr": "Okuma 2 · Makaleye cümle yerleştirme",
+     "en": "Reading 2 · Sentences into an article",
+     "ar": "القراءة 2 · إدراج جمل في مقال",
+     "uk": "Читання 2 · Речення в статтю"
+    },
+    "t": [
+     "Lesen Sie den Artikel. Welche Sätze a bis h passen in die Lücken 1 bis 6? Zwei Sätze passen nicht.",
+     "Wer in einer deutschen Großstadt eine Wohnung sucht, braucht viel Geduld. In vielen Vierteln kommen auf eine Anzeige mehrere hundert Anfragen. (1) ______ Für Menschen mit geringem Einkommen ist die Lage besonders schwierig.",
+     "Eine Ursache ist, dass in den letzten Jahrzehnten zu wenig gebaut wurde. (2) ______ Auch die Zahl der Single-Haushalte ist deutlich gestiegen, sodass mehr Wohnungen für dieselbe Zahl an Menschen gebraucht werden.",
+     "Die Politik versucht gegenzusteuern. (3) ______ Kritiker bemängeln jedoch, dass diese Regel häufig umgangen wird, etwa durch möblierte Wohnungen, für die andere Bestimmungen gelten.",
+     "Manche Menschen werden selbst aktiv. In Leipzig hat sich eine Genossenschaft gegründet, die alte Fabrikgebäude kauft und zu Wohnungen umbaut. (4) ______ Gewinne werden nicht ausgeschüttet, sondern in neue Projekte gesteckt.",
+     "Fachleute sehen außerdem Potenzial in bereits vorhandenen Gebäuden. (5) ______ Auch leerstehende Büros ließen sich umnutzen. (6) ______"
+    ],
+    "q": [
+     [
+      "zu",
+      "Lücke 1",
+      "Einige Vermieter schalten ihre Inserate deshalb schon nach wenigen Stunden wieder ab."
+     ],
+     [
+      "zu",
+      "Lücke 2",
+      "Gleichzeitig sind immer mehr Menschen in die Städte gezogen, weil es dort Arbeit und Studienplätze gibt."
+     ],
+     [
+      "zu",
+      "Lücke 3",
+      "In mehreren Städten dürfen die Mieten bei einer Neuvermietung nur noch begrenzt steigen."
+     ],
+     [
+      "zu",
+      "Lücke 4",
+      "Die Mitglieder zahlen einen einmaligen Anteil und erhalten dafür ein lebenslanges Wohnrecht."
+     ],
+     [
+      "zu",
+      "Lücke 5",
+      "So könnten über Supermärkten zusätzliche Etagen errichtet werden, ohne dass neue Flächen versiegelt werden."
+     ],
+     [
+      "zu",
+      "Lücke 6",
+      "Allerdings sind solche Umbauten oft teurer und langwieriger, als man zunächst denkt."
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Einige Vermieter schalten ihre Inserate deshalb schon nach wenigen Stunden wieder ab.",
+     "Gleichzeitig sind immer mehr Menschen in die Städte gezogen, weil es dort Arbeit und Studienplätze gibt.",
+     "In mehreren Städten dürfen die Mieten bei einer Neuvermietung nur noch begrenzt steigen.",
+     "Die Mitglieder zahlen einen einmaligen Anteil und erhalten dafür ein lebenslanges Wohnrecht.",
+     "So könnten über Supermärkten zusätzliche Etagen errichtet werden, ohne dass neue Flächen versiegelt werden.",
+     "Allerdings sind solche Umbauten oft teurer und langwieriger, als man zunächst denkt.",
+     "Auf dem Land stehen dagegen kaum Wohnungen leer.",
+     "Die meisten Mieter sind mit ihrer Wohnung sehr zufrieden."
+    ],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "go2l3",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 3 · Zeitungsartikel",
+     "tr": "Okuma 3 · Gazete makalesi",
+     "en": "Reading 3 · Newspaper article",
+     "ar": "القراءة 3 · مقال صحفي",
+     "uk": "Читання 3 · Газетна стаття"
+    },
+    "t": [
+     "Lesen Sie den Text und die Aufgaben. Wählen Sie die richtige Lösung.",
+     "Es ist kurz nach sieben, als im Repair-Café in der alten Feuerwache die ersten Besucher eintreffen. Einer trägt einen Toaster unter dem Arm, eine Frau bringt eine Nähmaschine, ein Junge einen Kopfhörer mit Wackelkontakt. An langen Tischen sitzen ehrenamtliche Helfer – Elektriker im Ruhestand, Studentinnen, ein ehemaliger Uhrmacher – und versuchen gemeinsam mit den Besitzern, die Geräte wieder zum Laufen zu bringen.",
+     "Gegründet hat das Café Thomas Reuter vor sechs Jahren. Der Anlass war eher zufällig: Seine Kaffeemaschine war kaputt, und im Geschäft sagte man ihm, eine Reparatur lohne sich nicht. „Am Ende war es eine Dichtung für zwei Euro“, erzählt er. Seitdem ärgert er sich darüber, wie viele Dinge weggeworfen werden, nur weil niemand weiß, wie man sie repariert.",
+     "Wichtig ist Reuter, dass die Besucher nicht nur zuschauen. Wer etwas bringt, soll selbst schrauben, messen und löten – unter Anleitung. Viele seien anfangs unsicher, berichtet er, aber gerade das gemeinsame Arbeiten mache den Reiz aus. Bezahlt wird nichts; wer möchte, wirft etwas in eine Spendendose, aus der Werkzeug und Ersatzteile gekauft werden.",
+     "Nicht alles lässt sich retten. Etwa ein Drittel der Geräte bleibt kaputt, oft weil Hersteller Gehäuse verkleben oder keine Ersatzteile liefern. Reuter begrüßt deshalb die neuen europäischen Vorschriften, nach denen Hersteller Ersatzteile über längere Zeit anbieten müssen. Gleichzeitig warnt er davor, sich nur auf Gesetze zu verlassen: Entscheidend sei, dass Menschen wieder Wertschätzung für ihre Dinge entwickelten."
+    ],
+    "q": [
+     [
+      "mc",
+      "Wer arbeitet im Repair-Café mit?",
+      "freiwillige Helfer mit unterschiedlichem Hintergrund",
+      "ausschließlich ausgebildete Elektriker",
+      "Angestellte eines Elektrogeschäfts"
+     ],
+     [
+      "mc",
+      "Was brachte Reuter auf die Idee zum Repair-Café?",
+      "eine Erfahrung mit seiner Kaffeemaschine",
+      "ein Bericht im Fernsehen",
+      "ein Kurs an der Volkshochschule"
+     ],
+     [
+      "mc",
+      "Was erwartet Reuter von den Besuchern?",
+      "dass sie selbst mitarbeiten",
+      "dass sie einen festen Betrag zahlen",
+      "dass sie Werkzeug mitbringen"
+     ],
+     [
+      "mc",
+      "Wofür wird das Spendengeld verwendet?",
+      "für Werkzeug und Ersatzteile",
+      "für die Miete der Räume",
+      "für die Bezahlung der Helfer"
+     ],
+     [
+      "mc",
+      "Warum können manche Geräte nicht repariert werden?",
+      "Teile sind nicht erhältlich oder Gehäuse verklebt.",
+      "Die Helfer haben zu wenig Zeit.",
+      "Die Besitzer wollen es nicht."
+     ],
+     [
+      "mc",
+      "Was ist Reuter am wichtigsten?",
+      "eine neue Wertschätzung für Gegenstände",
+      "strengere Strafen für Hersteller",
+      "mehr Repair-Cafés in jeder Stadt"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "go2l4",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 4 · Leserbriefe",
+     "tr": "Okuma 4 · Okur mektupları",
+     "en": "Reading 4 · Readers' letters",
+     "ar": "القراءة 4 · رسائل القرّاء",
+     "uk": "Читання 4 · Листи читачів"
+    },
+    "t": [
+     "Sie lesen in einer Zeitung Leserbriefe zur Frage, ob an Schulen ein Pflichtfach „Alltagskompetenzen“ (Kochen, Finanzen, Verträge) eingeführt werden sollte. Welcher Brief a bis h passt zu welcher Aussage? Zwei Briefe passen nicht."
+    ],
+    "q": [
+     [
+      "zu",
+      "Eigene schlechte Erfahrungen zeigen, wie nötig das Fach ist.",
+      "Bettina: Ich habe mit 19 meinen ersten Handyvertrag unterschrieben und erst Monate später verstanden, was ich da bezahle. So etwas sollte die Schule vermitteln."
+     ],
+     [
+      "zu",
+      "Es fehlt die nötige Ausstattung.",
+      "Selin: Kochen lernt man nicht in 45 Minuten pro Woche. Dafür braucht es eine Schulküche, und die fehlt an den meisten Schulen."
+     ],
+     [
+      "zu",
+      "Die Verantwortung liegt bei den Familien.",
+      "Frank: Das ist Aufgabe der Eltern. Die Schule kann nicht alles übernehmen, was in den Familien versäumt wird."
+     ],
+     [
+      "zu",
+      "Ein solches Fach könnte soziale Unterschiede verringern.",
+      "Marie: Gerade Kinder aus Familien, in denen niemand über Geld spricht, würden profitieren. Das Fach wäre ein Beitrag zu mehr Chancengleichheit."
+     ],
+     [
+      "zu",
+      "Die Inhalte lassen sich auf vorhandene Fächer verteilen.",
+      "Herr Dr. Vogt: Statt eines eigenen Fachs könnte man die Themen in bestehende Fächer einbauen – Zinsrechnung in Mathematik, Verträge in Sozialkunde."
+     ],
+     [
+      "zu",
+      "Lehrkräfte sind darauf nicht vorbereitet.",
+      "Jana: Ich bin Lehrerin und würde das Fach gern unterrichten. Leider wurde ich dafür nie ausgebildet."
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Bettina: Ich habe mit 19 meinen ersten Handyvertrag unterschrieben und erst Monate später verstanden, was ich da bezahle. So etwas sollte die Schule vermitteln.",
+     "Herr Albers: Der Stundenplan ist schon heute übervoll. Wenn ein neues Fach kommt, muss ein anderes weichen – und das wären am Ende wieder Kunst oder Musik.",
+     "Selin: Kochen lernt man nicht in 45 Minuten pro Woche. Dafür braucht es eine Schulküche, und die fehlt an den meisten Schulen.",
+     "Frank: Das ist Aufgabe der Eltern. Die Schule kann nicht alles übernehmen, was in den Familien versäumt wird.",
+     "Marie: Gerade Kinder aus Familien, in denen niemand über Geld spricht, würden profitieren. Das Fach wäre ein Beitrag zu mehr Chancengleichheit.",
+     "Herr Dr. Vogt: Statt eines eigenen Fachs könnte man die Themen in bestehende Fächer einbauen – Zinsrechnung in Mathematik, Verträge in Sozialkunde.",
+     "Jana: Ich bin Lehrerin und würde das Fach gern unterrichten. Leider wurde ich dafür nie ausgebildet.",
+     "Paul: Meine Schule hat das Fach als Wahlkurs angeboten. Er war sofort ausgebucht."
+    ],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "go2l5",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 5 · Benutzungsordnung",
+     "tr": "Okuma 5 · Kullanım kuralları",
+     "en": "Reading 5 · Rules of use",
+     "ar": "القراءة 5 · قواعد الاستخدام",
+     "uk": "Читання 5 · Правила користування"
+    },
+    "t": [
+     "Sie lesen die Benutzungsordnung einer Stadtbibliothek. Welche Überschrift a bis h passt zu welchem Abschnitt? Fünf Überschriften passen nicht."
+    ],
+    "q": [
+     [
+      "zu",
+      "Bücher können vier Wochen, Filme und Spiele eine Woche ausgeliehen werden. Eine Verlängerung ist bis zu dreimal online möglich, sofern das Medium nicht von einer anderen Person vorgemerkt wurde.",
+      "Ausleihfristen und Verlängerung"
+     ],
+     [
+      "zu",
+      "Für Medien, die verloren gehen oder beschädigt zurückgegeben werden, ist Ersatz zu leisten. Die Bibliothek kann statt eines Ersatzexemplars auch den Wiederbeschaffungswert zuzüglich einer Bearbeitungsgebühr verlangen.",
+      "Haftung bei Beschädigung"
+     ],
+     [
+      "zu",
+      "Kinder unter 14 Jahren benötigen für die Ausstellung eines Leseausweises die schriftliche Einwilligung einer erziehungsberechtigten Person. Der Ausweis ist für sie kostenlos.",
+      "Anmeldung für Kinder"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Ausleihfristen und Verlängerung",
+     "Haftung bei Beschädigung",
+     "Arbeitsplätze und Gruppenräume",
+     "Öffnungszeiten an Feiertagen",
+     "Anmeldung für Kinder",
+     "Veranstaltungen",
+     "Essen und Trinken",
+     "Fernleihe"
+    ],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "go2h1",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 1 · Kurze Texte",
+     "tr": "Dinleme 1 · Kısa metinler",
+     "en": "Listening 1 · Short texts",
+     "ar": "الاستماع 1 · نصوص قصيرة",
+     "uk": "Слухання 1 · Короткі тексти"
+    },
+    "t": [
+     "Text 1. Guten Tag, hier spricht die Praxis Dr. Albrecht. Ihr Termin am Mittwoch um 10 Uhr muss leider ausfallen, da die Ärztin erkrankt ist. Wir können Ihnen Freitag um 8:30 Uhr anbieten. Falls Ihnen das nicht passt, rufen Sie bitte zurück. Bitte bringen Sie in jedem Fall Ihre Versichertenkarte mit, die hat beim letzten Mal gefehlt.",
+     "Text 2. Kultur am Abend: Das Stadttheater zeigt ab Donnerstag ein Stück, das in einer Flüchtlingsunterkunft spielt. Besonders ist, dass die Hälfte der Darsteller keine professionellen Schauspieler sind, sondern selbst geflüchtete Menschen. Die Premiere ist bereits ausverkauft, für die weiteren Vorstellungen gibt es noch Karten.",
+     "Text 3. Du, ich hab mir überlegt, ob wir zur Hochzeit von Jana mit dem Zug fahren statt mit dem Auto. — Hm, aber das Fest ist doch auf dem Land, wie kommen wir vom Bahnhof hin? — Jana hat geschrieben, dass sie einen Shuttle organisiert. Und dann können wir beide mitfeiern, ohne dass einer fahren muss. — Stimmt, das überzeugt mich.",
+     "Text 4. Achtung, Kunden im Erdgeschoss: Wegen einer Störung können unsere Kassen derzeit keine Kartenzahlungen annehmen. Bitte zahlen Sie bar oder nutzen Sie die Kassen im ersten Stock, dort funktioniert die Kartenzahlung. Wir bitten um Entschuldigung.",
+     "Text 5. Wissenschaftler haben untersucht, warum wir uns an Träume oft nicht erinnern. Ihr Ergebnis: Wer direkt nach dem Aufwachen aufsteht und mit dem Tag beginnt, vergisst den Traum meist sofort. Wer dagegen noch einige Minuten liegen bleibt und an den Traum denkt, kann sich deutlich besser erinnern. Ein Notizbuch neben dem Bett hilft zusätzlich."
+    ],
+    "q": [
+     [
+      "rf",
+      "Text 1: Der Termin wird auf Freitag verschoben, wenn der Patient einverstanden ist.",
+      "r"
+     ],
+     [
+      "mc",
+      "Text 1: Was soll der Patient mitbringen?",
+      "die Versichertenkarte",
+      "eine Überweisung",
+      "frühere Befunde"
+     ],
+     [
+      "rf",
+      "Text 2: Für alle Vorstellungen gibt es keine Karten mehr.",
+      "f"
+     ],
+     [
+      "mc",
+      "Text 2: Was ist das Besondere an dem Stück?",
+      "Es spielen auch Laien mit Fluchterfahrung mit.",
+      "Es wird in mehreren Sprachen gespielt.",
+      "Es findet im Freien statt."
+     ],
+     [
+      "rf",
+      "Text 3: Die beiden fahren mit dem Auto zur Hochzeit.",
+      "f"
+     ],
+     [
+      "mc",
+      "Text 3: Warum entscheiden sie sich für den Zug?",
+      "Beide können dann feiern.",
+      "Der Zug ist billiger.",
+      "Das Auto ist kaputt."
+     ],
+     [
+      "rf",
+      "Text 4: Im ersten Stock kann man mit Karte bezahlen.",
+      "r"
+     ],
+     [
+      "mc",
+      "Text 4: Was ist im Erdgeschoss das Problem?",
+      "Kartenzahlung ist nicht möglich.",
+      "Die Kassen sind geschlossen.",
+      "Es gibt kein Wechselgeld."
+     ],
+     [
+      "rf",
+      "Text 5: Wer sofort aufsteht, erinnert sich besser an Träume.",
+      "f"
+     ],
+     [
+      "mc",
+      "Text 5: Was wird empfohlen?",
+      "nach dem Aufwachen noch liegen zu bleiben",
+      "früher schlafen zu gehen",
+      "vor dem Schlafen zu lesen"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "goethe,probe,einmal"
+   },
+   {
+    "id": "go2h2",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 2 · Interview",
+     "tr": "Dinleme 2 · Röportaj",
+     "en": "Listening 2 · Interview",
+     "ar": "الاستماع 2 · مقابلة",
+     "uk": "Слухання 2 · Інтерв'ю"
+    },
+    "t": [
+     "Herr Brandl, Sie restaurieren alte Gemälde. Wie wird man Restaurator? — Heute fast nur über ein Studium. Ich selbst habe aber zuerst eine Ausbildung als Maler und Lackierer gemacht. Erst während eines Praktikums in einem Museum habe ich gemerkt, dass mich alte Kunst viel mehr interessiert als frisch gestrichene Wände.",
+     "Was ist bei Ihrer Arbeit das Schwierigste? — Die Zurückhaltung. Man möchte ein Bild schöner machen, aber das ist nicht unsere Aufgabe. Wir sollen erhalten, nicht neu malen. Alles, was wir hinzufügen, muss sich später wieder entfernen lassen.",
+     "Wie lange arbeiten Sie an einem Bild? — Das ist sehr unterschiedlich. Ein kleines Porträt kann in zwei Wochen fertig sein, an einem großen Altarbild haben wir zu dritt fast zwei Jahre gearbeitet. Die meiste Zeit verbringen wir übrigens nicht mit dem Pinsel, sondern mit Untersuchungen und Dokumentation.",
+     "Gibt es Entdeckungen, die Sie besonders überrascht haben? — Einmal haben wir unter einer Landschaft mit Röntgenaufnahmen ein ganz anderes Bild gefunden – ein Porträt. Der Maler hatte die Leinwand offenbar aus Geldmangel wiederverwendet.",
+     "Wie sehen Sie die Zukunft Ihres Berufs? — Die Technik wird immer wichtiger, etwa digitale Analysen. Aber ich bin überzeugt, dass man das Gefühl für Material und Farbe nicht durch Maschinen ersetzen kann."
+    ],
+    "q": [
+     [
+      "mc",
+      "Wie kam Herr Brandl zu seinem Beruf?",
+      "durch ein Praktikum in einem Museum",
+      "durch ein Kunststudium",
+      "durch seinen Vater"
+     ],
+     [
+      "mc",
+      "Was ist für ihn das Schwierigste?",
+      "sich mit eigenen Ideen zurückzuhalten",
+      "die Arbeit unter Zeitdruck",
+      "der Umgang mit Kunden"
+     ],
+     [
+      "mc",
+      "Was gilt für alles, was Restauratoren ergänzen?",
+      "Es muss wieder entfernt werden können.",
+      "Es muss vom Original abweichen.",
+      "Es muss von zwei Personen geprüft werden."
+     ],
+     [
+      "mc",
+      "Womit verbringen Restauratoren die meiste Zeit?",
+      "mit Untersuchung und Dokumentation",
+      "mit dem Malen",
+      "mit Gesprächen mit Museen"
+     ],
+     [
+      "mc",
+      "Was fand man unter einer Landschaft?",
+      "ein anderes Gemälde",
+      "eine Unterschrift",
+      "einen Brief"
+     ],
+     [
+      "mc",
+      "Wie sieht er die Zukunft?",
+      "Technik hilft, ersetzt aber nicht die Erfahrung.",
+      "Maschinen werden den Beruf übernehmen.",
+      "Der Beruf wird verschwinden."
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "go2h3",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 3 · Radiodiskussion",
+     "tr": "Dinleme 3 · Radyo tartışması",
+     "en": "Listening 3 · Radio discussion",
+     "ar": "الاستماع 3 · نقاش إذاعي",
+     "uk": "Слухання 3 · Радіодискусія"
+    },
+    "t": [
+     "Moderator: Heute geht es um die Vier-Tage-Woche. Frau Kessler, Ihr Unternehmen hat sie vor einem Jahr eingeführt. Wie sind Ihre Erfahrungen? — Frau Kessler: Überwiegend gut. Die Krankheitstage sind zurückgegangen, und wir bekommen deutlich mehr Bewerbungen. Allerdings mussten wir viele Abläufe neu organisieren, etwa die Erreichbarkeit für Kunden.",
+     "Herr Polat: Ich sehe das skeptischer. Ich leite eine Bäckerei, und bei uns lässt sich die Arbeit nicht einfach verdichten. Teig wartet nicht. Wenn ich allen einen freien Tag mehr gebe, brauche ich mehr Personal, und das finde ich schon heute kaum.",
+     "Moderator: Ich frage mich, ob die Beschäftigten an vier Tagen nicht einfach mehr Stress haben. — Frau Kessler: Das war am Anfang tatsächlich so. Wir haben dann überflüssige Besprechungen gestrichen. Seitdem klappt es besser.",
+     "Herr Polat: Ich finde, man sollte das nicht vorschreiben. Jeder Betrieb muss selbst entscheiden können, was passt. — Frau Kessler: Da stimme ich zu. Ein Gesetz wäre der falsche Weg.",
+     "Moderator: Und die Kunden? — Herr Polat: Meine Kunden wollen sechs Tage die Woche frische Brötchen. Daran wird sich so schnell nichts ändern. — Frau Kessler: Unsere Kunden haben die Umstellung kaum bemerkt, weil wir im Wechsel arbeiten."
+    ],
+    "q": [
+     [
+      "zu",
+      "Seit der Umstellung melden sich mehr Bewerber.",
+      "Frau Kessler"
+     ],
+     [
+      "zu",
+      "In meiner Branche kann man nicht einfach schneller arbeiten.",
+      "Herr Polat"
+     ],
+     [
+      "zu",
+      "Vielleicht wird die Arbeit an vier Tagen anstrengender.",
+      "Moderator"
+     ],
+     [
+      "zu",
+      "Wir haben Sitzungen reduziert.",
+      "Frau Kessler"
+     ],
+     [
+      "zu",
+      "Ich bin gegen eine gesetzliche Pflicht.",
+      "Herr Polat"
+     ],
+     [
+      "zu",
+      "Durch versetzte Arbeitszeiten merken Kunden wenig.",
+      "Frau Kessler"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Moderator",
+     "Frau Kessler",
+     "Herr Polat"
+    ],
+    "ex": "goethe,probe,einmal"
+   },
+   {
+    "id": "go2h4",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 4 · Vortrag",
+     "tr": "Dinleme 4 · Konferans",
+     "en": "Listening 4 · Lecture",
+     "ar": "الاستماع 4 · محاضرة",
+     "uk": "Слухання 4 · Лекція"
+    },
+    "t": [
+     "Guten Abend und herzlich willkommen zu unserem Vortrag über das Vergessen. Viele Menschen ärgern sich, wenn ihnen ein Name nicht einfällt. Dabei ist Vergessen keine Schwäche, sondern eine wichtige Leistung des Gehirns. Würden wir alles behalten, wären wir kaum in der Lage, Wichtiges von Unwichtigem zu unterscheiden.",
+     "Schon im 19. Jahrhundert hat der Psychologe Hermann Ebbinghaus untersucht, wie schnell wir vergessen. Er lernte sinnlose Silben und prüfte, wie viele er nach einer Stunde, einem Tag oder einer Woche noch wusste. Das Ergebnis: Der größte Teil geht in den ersten Stunden verloren, danach verlangsamt sich das Vergessen.",
+     "Was heißt das für das Lernen? Wer Vokabeln einmal intensiv paukt, hat nach wenigen Tagen das meiste vergessen. Viel wirksamer ist es, den Stoff in wachsenden Abständen zu wiederholen – also nach einem Tag, nach drei Tagen, nach einer Woche. Jede Wiederholung festigt die Erinnerung.",
+     "Eine weitere Rolle spielt der Schlaf. Im Schlaf werden Erlebnisse des Tages sortiert und gespeichert. Studien zeigen, dass Menschen, die nach dem Lernen schlafen, sich besser erinnern als solche, die wach bleiben. Eine durchgearbeitete Nacht vor der Prüfung ist also keine gute Idee.",
+     "Schließlich hilft es, neue Informationen mit bekannten zu verknüpfen. Wer sich zu einem Wort ein Bild oder eine kleine Geschichte ausdenkt, behält es leichter. Und, meine Damen und Herren, Gefühle verstärken die Erinnerung: Was uns berührt, vergessen wir so schnell nicht."
+    ],
+    "q": [
+     [
+      "mc",
+      "Wie bewertet der Redner das Vergessen?",
+      "als nützliche Fähigkeit",
+      "als Zeichen von Krankheit",
+      "als Folge von Stress"
+     ],
+     [
+      "mc",
+      "Was hat Ebbinghaus gelernt, um das Vergessen zu untersuchen?",
+      "sinnlose Silben",
+      "Gedichte",
+      "Telefonnummern"
+     ],
+     [
+      "mc",
+      "Wann vergessen wir am meisten?",
+      "in den ersten Stunden nach dem Lernen",
+      "nach einer Woche",
+      "nach einem Monat"
+     ],
+     [
+      "mc",
+      "Wie sollte man Vokabeln am besten lernen?",
+      "in zunehmenden Abständen wiederholen",
+      "einmal sehr intensiv lernen",
+      "jeden Tag neue Wörter lernen"
+     ],
+     [
+      "mc",
+      "Was passiert im Schlaf?",
+      "Erlebnisse werden geordnet und gespeichert.",
+      "Gelerntes wird gelöscht.",
+      "Das Gehirn ruht vollständig."
+     ],
+     [
+      "mc",
+      "Was rät der Redner vor einer Prüfung?",
+      "nicht die Nacht durchzuarbeiten",
+      "bis spät in die Nacht zu lernen",
+      "früh aufzustehen und zu wiederholen"
+     ],
+     [
+      "mc",
+      "Wie kann man sich Wörter leichter merken?",
+      "mit Bildern oder Geschichten verbinden",
+      "sie mehrmals abschreiben",
+      "sie laut vorlesen"
+     ],
+     [
+      "mc",
+      "Was verstärkt laut Redner die Erinnerung?",
+      "Emotionen",
+      "Wiederholung am Abend",
+      "Musik beim Lernen"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "go2s1",
+    "ty": "schreiben",
+    "n": {
+     "de": "Schreiben Teil 1 · Forumsbeitrag",
+     "tr": "Yazma 1 · Forum yazısı",
+     "en": "Writing 1 · Forum post",
+     "ar": "الكتابة 1 · مشاركة في منتدى",
+     "uk": "Письмо 1 · Допис на форумі"
+    },
+    "t": [
+     "In einem Online-Forum wird diskutiert, ob Schulen ein Pflichtfach „Alltagskompetenzen“ (Kochen, Finanzen, Verträge) einführen sollten. Schreiben Sie einen Forumsbeitrag (mindestens 150 Wörter, circa 150 Wörter)."
+    ],
+    "q": [],
+    "p": [
+     "Äußern Sie Ihre Meinung und begründen Sie sie.",
+     "Nennen Sie Alternativen zu einem Pflichtfach.",
+     "Nennen Sie Vorteile eines solchen Fachs.",
+     "Denken Sie an eine Einleitung und einen Schluss."
+    ],
+    "m": [
+     "In diesem Forum wird gerade gefragt, ob Schulen ein Fach für Alltagskompetenzen anbieten sollten. Ich möchte dazu meine Meinung äußern.",
+     "Meiner Ansicht nach wäre ein solches Fach sehr sinnvoll. Viele junge Menschen verlassen die Schule, ohne zu wissen, wie man eine Steuererklärung macht oder worauf man bei einem Mietvertrag achten muss. Ein großer Vorteil wäre, dass alle Jugendlichen dieses Wissen erhalten – unabhängig davon, ob ihre Eltern es ihnen beibringen können.",
+     "Natürlich ist der Stundenplan schon jetzt sehr voll. Eine Alternative wäre, die Themen in bestehende Fächer zu integrieren, zum Beispiel Zinsrechnung in Mathematik. Auch Projekttage oder freiwillige Arbeitsgemeinschaften könnten helfen.",
+     "Insgesamt bin ich überzeugt, dass sich die Investition lohnt, weil die Schule auf das Leben vorbereiten soll und nicht nur auf Prüfungen."
+    ],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "go2s2",
+    "ty": "schreiben",
+    "n": {
+     "de": "Schreiben Teil 2 · Formelle Nachricht",
+     "tr": "Yazma 2 · Resmî mesaj",
+     "en": "Writing 2 · Formal message",
+     "ar": "الكتابة 2 · رسالة رسمية",
+     "uk": "Письмо 2 · Офіційне повідомлення"
+    },
+    "t": [
+     "Sie arbeiten in einem Team. Ihr Abteilungsleiter, Herr Kramer, hat für nächste Woche einen Workshop organisiert, an dem Sie teilnehmen sollen. Sie können an diesem Tag jedoch nicht. Schreiben Sie Herrn Kramer eine Nachricht (mindestens 100 Wörter, circa 100 Wörter)."
+    ],
+    "q": [],
+    "p": [
+     "Entschuldigen Sie sich und erklären Sie den Grund.",
+     "Drücken Sie Ihr Bedauern aus.",
+     "Bitten Sie um die Unterlagen des Workshops.",
+     "Schlagen Sie vor, wie Sie die Inhalte nachholen können."
+    ],
+    "m": [
+     "Sehr geehrter Herr Kramer,",
+     "vielen Dank für die Einladung zum Workshop am kommenden Donnerstag. Leider kann ich an diesem Tag nicht teilnehmen, weil ich bereits vor längerer Zeit einen Termin beim Facharzt vereinbart habe, den ich nicht verschieben kann.",
+     "Das bedauere ich sehr, denn das Thema ist für meine aktuelle Arbeit besonders wichtig. Wäre es möglich, mir die Präsentation und die Ergebnisse nach dem Workshop zuzuschicken?",
+     "Außerdem könnte ich mich mit einer Kollegin aus dem Team zusammensetzen, die teilnimmt, und mir die wichtigsten Punkte erklären lassen. Ich danke Ihnen für Ihr Verständnis.",
+     "Mit freundlichen Grüßen",
+     "Sofia Marković"
+    ],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "go2k1",
+    "ty": "sprechen",
+    "n": {
+     "de": "Sprechen Teil 1 · Vortrag",
+     "tr": "Konuşma 1 · Sunum",
+     "en": "Speaking 1 · Talk",
+     "ar": "المحادثة 1 · عرض",
+     "uk": "Говоріння 1 · Доповідь"
+    },
+    "t": [
+     "Halten Sie einen kurzen Vortrag (circa vier Minuten) zum Thema „Reparieren statt wegwerfen: Wie können wir Dinge länger nutzen?“. Beantworten Sie danach Fragen Ihres Partners."
+    ],
+    "q": [],
+    "p": [
+     "Einleitung: Thema und Aufbau",
+     "Mehrere Möglichkeiten beschreiben",
+     "Eine Möglichkeit genauer erläutern",
+     "Vor- und Nachteile nennen und bewerten",
+     "Schluss und eigene Meinung"
+    ],
+    "m": [
+     "Mein Thema ist die Frage, wie wir Gegenstände länger nutzen können, statt sie wegzuwerfen. Ich stelle zuerst verschiedene Möglichkeiten vor, gehe dann auf Repair-Cafés ein und schließe mit meiner Meinung.",
+     "Man kann Dinge selbst reparieren, sie reparieren lassen, gebraucht kaufen oder mit anderen teilen. In vielen Städten gibt es außerdem Repair-Cafés, in denen Ehrenamtliche beim Reparieren helfen.",
+     "Der Vorteil dieser Cafés ist, dass man Geld spart, etwas lernt und Müll vermeidet. Ein Nachteil ist, dass nicht alles reparierbar ist, weil manchen Herstellern Ersatzteile fehlen.",
+     "Ich finde, dass Reparieren selbstverständlicher werden sollte, und die Politik sollte Hersteller stärker in die Pflicht nehmen. Vielen Dank – haben Sie Fragen?"
+    ],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "go2k2",
+    "ty": "sprechen",
+    "n": {
+     "de": "Sprechen Teil 2 · Diskussion",
+     "tr": "Konuşma 2 · Tartışma",
+     "en": "Speaking 2 · Discussion",
+     "ar": "المحادثة 2 · نقاش",
+     "uk": "Говоріння 2 · Дискусія"
+    },
+    "t": [
+     "Diskutieren Sie mit Ihrem Partner die Frage: „Sollte die Vier-Tage-Woche für alle Berufe eingeführt werden?“ Tauschen Sie Argumente aus, reagieren Sie aufeinander und fassen Sie am Ende Ihre Position zusammen."
+    ],
+    "q": [],
+    "p": [
+     "Ihre Position mit Argumenten",
+     "Reaktion auf die Argumente Ihres Partners",
+     "Beispiele",
+     "Zusammenfassung Ihrer Position"
+    ],
+    "m": [
+     "Ich finde die Vier-Tage-Woche grundsätzlich gut, aber nicht für alle Berufe verpflichtend. Menschen, die ausgeruht sind, arbeiten konzentrierter.",
+     "Du hast recht, dass im Krankenhaus oder in der Bäckerei jemand jeden Tag da sein muss. Dort könnte man mit Schichtmodellen arbeiten, aber das ist nur mit mehr Personal möglich.",
+     "Ein Freund von mir arbeitet in einer Softwarefirma mit Vier-Tage-Woche, und das Team ist deutlich zufriedener.",
+     "Zusammengefasst: Ich bin für mehr Möglichkeiten, aber gegen eine Pflicht für alle."
+    ],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "tc1l1",
+    "ty": "lesen",
+    "n": {
+     "de": "Leseverstehen Teil 1 · Überschriften",
+     "tr": "Okuma 1 · Başlıklar",
+     "en": "Reading 1 · Headlines",
+     "ar": "القراءة 1 · العناوين",
+     "uk": "Читання 1 · Заголовки"
+    },
+    "t": [
+     "Lesen Sie zuerst die zehn Überschriften. Lesen Sie dann die fünf Texte und entscheiden Sie, welche Überschrift am besten zu welchem Text passt. Fünf Überschriften bleiben übrig."
+    ],
+    "q": [
+     [
+      "zu",
+      "Immer mehr Unternehmen setzen Software ein, die Lebensläufe vorsortiert. Fachleute warnen jedoch: Wenn die Programme mit alten Daten trainiert werden, übernehmen sie auch alte Vorurteile – etwa gegenüber Frauen oder Menschen mit Lücken im Lebenslauf. Die Entscheidung müsse deshalb immer bei Menschen liegen.",
+      "Wenn Algorithmen Bewerbungen sortieren"
+     ],
+     [
+      "zu",
+      "Hotels in den Alpen werben neuerdings nicht mit Wellness oder Aussicht, sondern mit Ruhe: keine Fernseher, kein WLAN, Handys werden an der Rezeption abgegeben. Die Zimmer sind teurer als vergleichbare Angebote, trotzdem sind sie oft Monate im Voraus ausgebucht.",
+      "Stille als Luxusgut"
+     ],
+     [
+      "zu",
+      "Nachdem viele Grundschulen fast ganz auf Tablets umgestellt hatten, setzen einige nun wieder auf Stift und Papier. Studien zeigen, dass Kinder sich Inhalte besser merken, wenn sie diese mit der Hand schreiben. Tablets sollen ergänzend eingesetzt werden.",
+      "Zurück zur Handschrift"
+     ],
+     [
+      "zu",
+      "Als der letzte Wirt in Oberhausen am Rhein in Rente ging, wollte niemand das Gasthaus übernehmen. Die Bewohner gründeten eine Genossenschaft, sammelten 200 000 Euro und betreiben das Lokal nun selbst – mit Ehrenamtlichen und einem angestellten Koch.",
+      "Ein Dorf kauft seine Kneipe"
+     ],
+     [
+      "zu",
+      "In einem neuen Wohnviertel in Hamburg wird die Energie zum Heizen aus dem Abwasser gewonnen. Das Wasser aus Duschen und Waschmaschinen ist auch im Winter noch warm; eine Wärmepumpe nutzt diese Energie. So sollen die Nebenkosten deutlich sinken.",
+      "Wärme aus dem Abwasser"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Wenn Algorithmen Bewerbungen sortieren",
+     "Stille als Luxusgut",
+     "Zurück zur Handschrift",
+     "Ein Dorf kauft seine Kneipe",
+     "Wärme aus dem Abwasser",
+     "Mehr Lärmschutz an Autobahnen",
+     "Künstliche Intelligenz ersetzt Personalabteilung",
+     "Schulen schaffen Füller ab",
+     "Neues Gasthaus in der Innenstadt",
+     "Heizkosten steigen weiter"
+    ],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "tc1l2",
+    "ty": "lesen",
+    "n": {
+     "de": "Leseverstehen Teil 2 · Zeitungsartikel",
+     "tr": "Okuma 2 · Gazete makalesi",
+     "en": "Reading 2 · Newspaper article",
+     "ar": "القراءة 2 · مقال صحفي",
+     "uk": "Читання 2 · Газетна стаття"
+    },
+    "t": [
+     "Lesen Sie zuerst den Artikel und lösen Sie dann die Aufgaben. Welche Antwort passt am besten?",
+     "Ehrenamt im Wandel. Fast jeder dritte Mensch in Deutschland engagiert sich freiwillig – im Sportverein, bei der Feuerwehr, in der Flüchtlingshilfe oder in der Nachbarschaft. Doch die Art des Engagements verändert sich. Während früher viele Menschen jahrzehntelang demselben Verein treu blieben, suchen heute vor allem Jüngere nach Aufgaben, die zeitlich begrenzt sind und sich mit Beruf und Familie vereinbaren lassen.",
+     "Für traditionelle Vereine ist das eine Herausforderung. Besonders schwierig ist es, Menschen für Vorstandsämter zu gewinnen, die mit viel Verantwortung und Verwaltungsarbeit verbunden sind. „Viele wollen helfen, aber keine Protokolle schreiben“, sagt die Vorsitzende eines Kölner Sportvereins. Einige Vereine teilen die Aufgaben deshalb inzwischen auf mehrere Personen auf.",
+     "Gleichzeitig entstehen neue Formen des Engagements. Über Online-Plattformen kann man sich für einzelne Einsätze melden, etwa um an einem Samstag beim Aufräumen eines Parks zu helfen. Kritiker bemängeln, dass dabei kaum feste Beziehungen entstehen. Befürworter halten dagegen, dass so Menschen erreicht werden, die sich sonst gar nicht engagieren würden.",
+     "Unternehmen haben das Thema ebenfalls entdeckt: Manche stellen ihre Beschäftigten einen Tag im Jahr für soziale Projekte frei. Für die Firmen ist das auch eine Möglichkeit, sich als attraktiver Arbeitgeber zu zeigen."
+    ],
+    "q": [
+     [
+      "mc",
+      "Wie hat sich das Ehrenamt verändert?",
+      "Viele möchten sich nur für begrenzte Zeit binden.",
+      "Immer weniger Menschen engagieren sich.",
+      "Junge Menschen engagieren sich vor allem in Vereinen."
+     ],
+     [
+      "mc",
+      "Welches Problem haben viele Vereine?",
+      "Es fehlen Freiwillige für leitende Aufgaben.",
+      "Sie haben zu wenig Geld.",
+      "Die Mitglieder sind zu jung."
+     ],
+     [
+      "mc",
+      "Wie reagieren einige Vereine?",
+      "Sie verteilen Aufgaben auf mehrere Personen.",
+      "Sie bezahlen ihre Vorstände.",
+      "Sie schließen sich mit anderen Vereinen zusammen."
+     ],
+     [
+      "mc",
+      "Was kritisieren manche an Online-Plattformen?",
+      "Es entstehen wenige dauerhafte Kontakte.",
+      "Die Einsätze sind schlecht organisiert.",
+      "Die Plattformen kosten Geld."
+     ],
+     [
+      "mc",
+      "Warum stellen Unternehmen Mitarbeitende frei?",
+      "auch um ihr Image als Arbeitgeber zu verbessern",
+      "weil das Gesetz es verlangt",
+      "weil sie Steuern sparen"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "tc1l3",
+    "ty": "lesen",
+    "n": {
+     "de": "Leseverstehen Teil 3 · Anzeigen",
+     "tr": "Okuma 3 · İlanlar",
+     "en": "Reading 3 · Adverts",
+     "ar": "القراءة 3 · إعلانات",
+     "uk": "Читання 3 · Оголошення"
+    },
+    "t": [
+     "Lesen Sie die Situationen und die Anzeigen. Welche Anzeige passt zu welcher Situation? Für eine Situation gibt es keine passende Anzeige – wählen Sie dann „keine passende Anzeige“."
+    ],
+    "q": [
+     [
+      "zu",
+      "Sie haben sich selbstständig gemacht und wollen lernen, Ihre Finanzen selbst zu verwalten.",
+      "A: Abendkurs Buchhaltung für Selbstständige, 8 Termine, IHK-Zertifikat"
+     ],
+     [
+      "zu",
+      "Sie arbeiten von zu Hause, haben aber ein kleines Kind und brauchen einen ruhigen Arbeitsplatz.",
+      "B: Coworking-Space mit Kinderbetreuung, Tagespass 15 Euro"
+     ],
+     [
+      "zu",
+      "Sie möchten Ihr Spanisch verbessern und dabei Leute kennenlernen.",
+      "C: Sprachtandem-Treff jeden Mittwoch im Café Global, kostenlos"
+     ],
+     [
+      "zu",
+      "Sie ziehen am Samstag um und haben kein Auto.",
+      "D: Umzugshelfer mit Transporter, auch am Wochenende, Festpreis"
+     ],
+     [
+      "zu",
+      "Ihr Fahrrad hat einen Platten, und Sie möchten lernen, ihn selbst zu reparieren.",
+      "E: Fahrradwerkstatt zum Selbermachen, Werkzeug wird gestellt"
+     ],
+     [
+      "zu",
+      "Sie müssen bald im Beruf Vorträge halten und haben unregelmäßige Arbeitszeiten.",
+      "F: Online-Kurs Präsentieren mit Videofeedback, flexibel"
+     ],
+     [
+      "zu",
+      "Sie fahren für ein Wochenende weg und können Ihren Hund nicht mitnehmen.",
+      "G: Hundesitter für Tage und Wochenenden, Hausbesuch möglich"
+     ],
+     [
+      "zu",
+      "Sie suchen eine Unterkunft am Meer für eine Woche mit Ihrer Katze.",
+      "H: Ferienwohnung an der Ostsee, haustierfreundlich, ab 3 Nächten"
+     ],
+     [
+      "zu",
+      "Sie wollen nach langer Pause wieder mit Sport anfangen, aber nicht allein.",
+      "I: Laufgruppe für Anfänger, Treffpunkt Stadtpark, Samstag 9 Uhr"
+     ],
+     [
+      "zu",
+      "Sie suchen einen Kletterkurs für Ihren zehnjährigen Sohn.",
+      "keine passende Anzeige"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "A: Abendkurs Buchhaltung für Selbstständige, 8 Termine, IHK-Zertifikat",
+     "B: Coworking-Space mit Kinderbetreuung, Tagespass 15 Euro",
+     "C: Sprachtandem-Treff jeden Mittwoch im Café Global, kostenlos",
+     "D: Umzugshelfer mit Transporter, auch am Wochenende, Festpreis",
+     "E: Fahrradwerkstatt zum Selbermachen, Werkzeug wird gestellt",
+     "F: Online-Kurs Präsentieren mit Videofeedback, flexibel",
+     "G: Hundesitter für Tage und Wochenenden, Hausbesuch möglich",
+     "H: Ferienwohnung an der Ostsee, haustierfreundlich, ab 3 Nächten",
+     "I: Laufgruppe für Anfänger, Treffpunkt Stadtpark, Samstag 9 Uhr",
+     "J: Steuerberatung für Studierende, erste Stunde gratis",
+     "K: Second-Hand-Markt für Kinderkleidung, jeden ersten Sonntag",
+     "keine passende Anzeige"
+    ],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "tc1b1",
+    "ty": "bausteine",
+    "n": {
+     "de": "Sprachbausteine Teil 1 · Halbformeller Brief",
+     "tr": "Dil yapıları 1 · Yarı resmî mektup",
+     "en": "Language elements 1 · Semi-formal letter",
+     "ar": "عناصر لغوية 1 · رسالة شبه رسمية",
+     "uk": "Мовні елементи 1 · Напівофіційний лист"
+    },
+    "t": [
+     "Lesen Sie den Text und entscheiden Sie, welches Wort in die Lücke passt.",
+     "Liebe Frau Schuster,",
+     "vielen Dank für Ihre Nachricht, (1) ______ die ich mich sehr gefreut habe. Es tut mir leid, (2) ______ ich erst heute antworte, aber in den letzten Wochen war ich beruflich viel unterwegs.",
+     "Sie fragen, (3) ______ ich im Herbst wieder beim Stadtfest mithelfen kann. Grundsätzlich gern, (4) ______ weiß ich noch nicht, ob ich im September Urlaub bekomme. Sobald ich mehr weiß, (5) ______ ich mich bei Ihnen.",
+     "Letztes Jahr hat mir die Arbeit am Informationsstand viel Spaß gemacht. Ich hätte aber eine Idee: Wie wäre es, (6) ______ wir zusätzlich einen Stand für Kinder anbieten? Dort könnten die Kleinen basteln, (7) ______ die Eltern über das Fest gehen.",
+     "Ich kenne eine Erzieherin, (8) ______ sicher Interesse hätte, uns zu unterstützen. Wenn Sie einverstanden sind, (9) ______ ich sie gern fragen.",
+     "Ich freue mich darauf, (10) ______ Ihnen zu hören.",
+     "Herzliche Grüße",
+     "Ihre Nadia Rahimi"
+    ],
+    "q": [
+     [
+      "mc",
+      "Lücke 1",
+      "über",
+      "auf",
+      "von"
+     ],
+     [
+      "mc",
+      "Lücke 2",
+      "dass",
+      "ob",
+      "weil"
+     ],
+     [
+      "mc",
+      "Lücke 3",
+      "ob",
+      "wenn",
+      "dass"
+     ],
+     [
+      "mc",
+      "Lücke 4",
+      "allerdings",
+      "deshalb",
+      "trotzdem"
+     ],
+     [
+      "mc",
+      "Lücke 5",
+      "melde",
+      "meldete",
+      "gemeldet"
+     ],
+     [
+      "mc",
+      "Lücke 6",
+      "wenn",
+      "als",
+      "ob"
+     ],
+     [
+      "mc",
+      "Lücke 7",
+      "während",
+      "bevor",
+      "seit"
+     ],
+     [
+      "mc",
+      "Lücke 8",
+      "die",
+      "der",
+      "deren"
+     ],
+     [
+      "mc",
+      "Lücke 9",
+      "würde",
+      "wurde",
+      "werde"
+     ],
+     [
+      "mc",
+      "Lücke 10",
+      "von",
+      "aus",
+      "bei"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "tc1b2",
+    "ty": "bausteine",
+    "n": {
+     "de": "Sprachbausteine Teil 2 · Formeller Brief",
+     "tr": "Dil yapıları 2 · Resmî mektup",
+     "en": "Language elements 2 · Formal letter",
+     "ar": "عناصر لغوية 2 · رسالة رسمية",
+     "uk": "Мовні елементи 2 · Офіційний лист"
+    },
+    "t": [
+     "Lesen Sie den Text und entscheiden Sie, welches Wort aus der Liste in die Lücke passt. Jedes Wort passt nur einmal. Fünf Wörter bleiben übrig.",
+     "Sehr geehrte Damen und Herren,",
+     "am 3. März habe ich in Ihrem Onlineshop einen Staubsauger (1) ______, der laut Angebot innerhalb von drei Tagen geliefert werden sollte. Leider habe ich die Ware bis heute nicht (2) ______.",
+     "Auf meine E-Mail vom 10. März habe ich keine (3) ______ bekommen, und unter Ihrer Telefonnummer erreiche ich (4) ______. Das finde ich sehr ärgerlich, da ich den Betrag bereits (5) ______ überwiesen habe.",
+     "Ich (6) ______ Sie daher, mir bis zum 25. März mitzuteilen, wann ich mit der Lieferung rechnen kann. (7) ______ die Ware nicht lieferbar sein, möchte ich vom Kaufvertrag zurücktreten und erwarte die (8) ______ des Kaufpreises.",
+     "Für eine schnelle (9) ______ wäre ich Ihnen dankbar. Eine Kopie der Bestellbestätigung finden Sie im (10) ______.",
+     "Mit freundlichen Grüßen",
+     "Thomas Weber"
+    ],
+    "q": [
+     [
+      "zu",
+      "Lücke 1",
+      "bestellt"
+     ],
+     [
+      "zu",
+      "Lücke 2",
+      "erhalten"
+     ],
+     [
+      "zu",
+      "Lücke 3",
+      "Antwort"
+     ],
+     [
+      "zu",
+      "Lücke 4",
+      "niemanden"
+     ],
+     [
+      "zu",
+      "Lücke 5",
+      "vollständig"
+     ],
+     [
+      "zu",
+      "Lücke 6",
+      "bitte"
+     ],
+     [
+      "zu",
+      "Lücke 7",
+      "Sollte"
+     ],
+     [
+      "zu",
+      "Lücke 8",
+      "Erstattung"
+     ],
+     [
+      "zu",
+      "Lücke 9",
+      "Klärung"
+     ],
+     [
+      "zu",
+      "Lücke 10",
+      "Anhang"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "bestellt",
+     "erhalten",
+     "Antwort",
+     "niemanden",
+     "vollständig",
+     "bitte",
+     "Sollte",
+     "Erstattung",
+     "Klärung",
+     "Anhang",
+     "gekauft",
+     "keinen",
+     "Frage",
+     "Würde",
+     "Rechnung"
+    ],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "tc1h1",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hörverstehen Teil 1 · Meldungen",
+     "tr": "Dinleme 1 · Haberler",
+     "en": "Listening 1 · News items",
+     "ar": "الاستماع 1 · أخبار",
+     "uk": "Слухання 1 · Новини"
+    },
+    "t": [
+     "Sie hören fünf kurze Texte. Sie hören jeden Text einmal. Entscheiden Sie, ob die Aussagen richtig oder falsch sind.",
+     "Text 1. Die Stadt Freiburg will bis 2030 alle städtischen Gebäude mit Solaranlagen ausstatten. Der Gemeinderat hat gestern mit großer Mehrheit zugestimmt. Die Kosten von rund 40 Millionen Euro sollen sich nach etwa fünfzehn Jahren durch eingesparte Stromkosten amortisiert haben.",
+     "Text 2. Nach einem Wasserrohrbruch ist die Hauptstraße in Bremen-Mitte seit heute Morgen gesperrt. Die Straßenbahnlinien 2 und 3 werden umgeleitet. Die Reparatur wird voraussichtlich bis morgen Abend dauern.",
+     "Text 3. Eine Umfrage unter Studierenden hat ergeben, dass fast die Hälfte neben dem Studium mehr als 15 Stunden pro Woche arbeitet. Hauptgrund sind die gestiegenen Mieten. Viele berichten, dass dadurch weniger Zeit zum Lernen bleibt.",
+     "Text 4. Das Naturkundemuseum in Stuttgart hat einen bisher unbekannten Käfer beschrieben. Entdeckt wurde er nicht im Regenwald, sondern im Garten eines Mitarbeiters. Das zeige, so die Forscher, wie wenig wir über die Artenvielfalt vor unserer Haustür wissen.",
+     "Text 5. Der Fußballverein FC Lindenau hat seinen Trainer entlassen. Nach sieben Niederlagen in Folge steht die Mannschaft auf dem letzten Tabellenplatz. Ein Nachfolger soll noch in dieser Woche vorgestellt werden."
+    ],
+    "q": [
+     [
+      "rf",
+      "Text 1: Die Solaranlagen sollen sich langfristig finanziell lohnen.",
+      "r"
+     ],
+     [
+      "rf",
+      "Text 2: Die Straßenbahnen fahren wegen eines Unfalls nicht.",
+      "f"
+     ],
+     [
+      "rf",
+      "Text 3: Viele Studierende arbeiten wegen hoher Wohnkosten.",
+      "r"
+     ],
+     [
+      "rf",
+      "Text 4: Der Käfer wurde bei einer Expedition in den Tropen gefunden.",
+      "f"
+     ],
+     [
+      "rf",
+      "Text 5: Der neue Trainer steht schon fest.",
+      "f"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telc,probe,einmal"
+   },
+   {
+    "id": "tc1h2",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hörverstehen Teil 2 · Interview",
+     "tr": "Dinleme 2 · Röportaj",
+     "en": "Listening 2 · Interview",
+     "ar": "الاستماع 2 · مقابلة",
+     "uk": "Слухання 2 · Інтерв'ю"
+    },
+    "t": [
+     "Sie hören ein Interview. Sie hören das Interview zweimal. Entscheiden Sie, ob die Aussagen richtig oder falsch sind.",
+     "Herzlich willkommen, Frau Schreiber. Sie sind Hebamme und haben vor zwei Jahren ein Geburtshaus gegründet. Warum? — Ich habe fünfzehn Jahre in einer großen Klinik gearbeitet. Dort war ich oft für drei oder vier Frauen gleichzeitig zuständig. Ich hatte das Gefühl, keiner wirklich gerecht zu werden. Im Geburtshaus betreut eine Hebamme immer nur eine Frau.",
+     "Ist das nicht riskanter als im Krankenhaus? — Zu uns kommen nur Frauen mit einer unkomplizierten Schwangerschaft. Das prüfen wir in mehreren Vorgesprächen. Und die nächste Klinik ist zehn Minuten entfernt. Wenn sich während der Geburt Komplikationen abzeichnen, verlegen wir die Frau rechtzeitig.",
+     "Wie oft kommt das vor? — Bei etwa jeder sechsten Geburt. Meistens ist es kein Notfall, sondern die Geburt dauert einfach sehr lange und die Frau wünscht sich eine Schmerzbehandlung, die wir nicht anbieten dürfen.",
+     "Wer bezahlt die Geburt im Geburtshaus? — Die Krankenkassen übernehmen die Kosten. Für die Rufbereitschaft, also dass wir rund um die Uhr erreichbar sind, verlangen wir allerdings eine Pauschale, die manche Kassen nur teilweise erstatten.",
+     "Sie haben auch mit Personalmangel zu kämpfen? — Ja, sehr. Viele Hebammen hören auf, weil die Versicherung so teuer ist und die Arbeitszeiten familienunfreundlich sind. Wir haben deshalb feste Dienstpläne eingeführt, damit jede Kollegin auch planbare freie Tage hat.",
+     "Was wünschen Sie sich für die Zukunft? — Dass Frauen wirklich wählen können, wo sie ihr Kind bekommen. In vielen ländlichen Regionen gibt es weder ein Geburtshaus noch eine Geburtsstation in der Nähe."
+    ],
+    "q": [
+     [
+      "rf",
+      "Frau Schreiber war früher in einem Krankenhaus tätig.",
+      "r"
+     ],
+     [
+      "rf",
+      "In der Klinik hatte sie viel Zeit für jede Frau.",
+      "f"
+     ],
+     [
+      "rf",
+      "Im Geburtshaus kümmert sich eine Hebamme um mehrere Frauen gleichzeitig.",
+      "f"
+     ],
+     [
+      "rf",
+      "Frauen mit Risikoschwangerschaft werden im Geburtshaus nicht aufgenommen.",
+      "r"
+     ],
+     [
+      "rf",
+      "Die nächste Klinik ist weit entfernt.",
+      "f"
+     ],
+     [
+      "rf",
+      "Verlegungen sind meistens Notfälle.",
+      "f"
+     ],
+     [
+      "rf",
+      "Manche Frauen wünschen sich Schmerzmittel, die das Geburtshaus nicht geben darf.",
+      "r"
+     ],
+     [
+      "rf",
+      "Die Rufbereitschaft wird von allen Kassen voll bezahlt.",
+      "f"
+     ],
+     [
+      "rf",
+      "Das Geburtshaus hat feste Dienstpläne eingeführt.",
+      "r"
+     ],
+     [
+      "rf",
+      "In ländlichen Regionen gibt es oft wenige Möglichkeiten für Geburten.",
+      "r"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "tc1h3",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hörverstehen Teil 3 · Ansagen und Nachrichten",
+     "tr": "Dinleme 3 · Anonslar ve mesajlar",
+     "en": "Listening 3 · Announcements and messages",
+     "ar": "الاستماع 3 · إعلانات ورسائل",
+     "uk": "Слухання 3 · Оголошення й повідомлення"
+    },
+    "t": [
+     "Sie hören fünf kurze Texte. Sie hören jeden Text einmal. Entscheiden Sie, ob die Aussagen richtig oder falsch sind.",
+     "Text 1. Sehr geehrte Fahrgäste, wegen Bauarbeiten endet dieser Zug heute bereits in Fulda. Für die Weiterfahrt nach Frankfurt stehen Busse vor dem Bahnhof bereit. Bitte rechnen Sie mit einer Verspätung von etwa einer Stunde.",
+     "Text 2. Hallo Herr Demir, hier ist das Autohaus Brückner. Ihr Wagen ist fertig, die Bremsen sind erneuert. Sie können ihn heute bis 18 Uhr abholen. Die Rechnung ist etwas niedriger als im Kostenvoranschlag.",
+     "Text 3. Hier ist der Anrufbeantworter der Zahnarztpraxis Dr. Lenz. Unsere Praxis ist vom 20. bis 31. Juli geschlossen. In dringenden Fällen wenden Sie sich bitte an die Vertretung, Praxis Dr. Ahmadi, Telefon 0211 556 78.",
+     "Text 4. Liebe Kundinnen und Kunden, nur heute erhalten Sie in unserer Elektroabteilung beim Kauf eines Fernsehers einen Gutschein über 50 Euro für Ihren nächsten Einkauf. Das Angebot gilt nicht für bereits reduzierte Geräte.",
+     "Text 5. Hallo Sara, ich bin's, Mira. Das Treffen mit der Lerngruppe ist nicht morgen, sondern übermorgen, weil Paul krank ist. Wir treffen uns aber wie immer in der Bibliothek. Bring bitte deine Notizen zur letzten Vorlesung mit."
+    ],
+    "q": [
+     [
+      "rf",
+      "Text 1: Die Fahrgäste müssen in Fulda auf Busse umsteigen.",
+      "r"
+     ],
+     [
+      "rf",
+      "Text 2: Die Reparatur kostet mehr als geplant.",
+      "f"
+     ],
+     [
+      "rf",
+      "Text 3: Während des Urlaubs gibt es eine Vertretungspraxis.",
+      "r"
+     ],
+     [
+      "rf",
+      "Text 4: Den Gutschein gibt es auch für reduzierte Fernseher.",
+      "f"
+     ],
+     [
+      "rf",
+      "Text 5: Das Treffen findet an einem anderen Ort statt.",
+      "f"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telc,probe,einmal"
+   },
+   {
+    "id": "tc1s1",
+    "ty": "schreiben",
+    "n": {
+     "de": "Schriftlicher Ausdruck · Beschwerde",
+     "tr": "Yazma · Şikâyet",
+     "en": "Writing · Complaint",
+     "ar": "الكتابة · شكوى",
+     "uk": "Письмо · Скарга"
+    },
+    "t": [
+     "Sie haben bei einem Reiseveranstalter eine Woche in einem Hotel am Meer gebucht. Laut Katalog sollte das Hotel einen Pool, Meerblick und Halbpension bieten. Vor Ort war der Pool geschlossen, Ihr Zimmer lag zur Straße, und das Abendessen war sehr einfach. Schreiben Sie eine Beschwerde an den Reiseveranstalter (circa 150 Wörter)."
+    ],
+    "q": [],
+    "p": [
+     "Grund Ihres Schreibens",
+     "Was im Katalog versprochen wurde",
+     "Was tatsächlich nicht in Ordnung war",
+     "Was Sie vom Veranstalter erwarten"
+    ],
+    "m": [
+     "Sehr geehrte Damen und Herren,",
+     "vom 4. bis 11. August war ich mit meiner Familie im Hotel Sonnenbucht in Kroatien, das ich über Ihr Reisebüro gebucht hatte (Buchungsnummer 48213). Leider entsprach der Aufenthalt in mehreren Punkten nicht Ihrer Beschreibung.",
+     "Im Katalog wird ein Hotel mit Pool, Zimmern mit Meerblick und Halbpension mit regionaler Küche angeboten. Tatsächlich war der Pool während unseres gesamten Aufenthalts wegen Reparaturen geschlossen. Unser Zimmer lag zur Hauptstraße, sodass wir nachts kaum schlafen konnten. Ein Zimmerwechsel war laut Rezeption nicht möglich. Das Abendessen bestand meistens aus Nudeln und Salat.",
+     "Ich habe die Mängel bereits vor Ort gemeldet; eine Bestätigung des Hotels liegt bei. Da ein wesentlicher Teil der gebuchten Leistungen fehlte, erwarte ich eine Erstattung von 30 Prozent des Reisepreises.",
+     "Ich bitte Sie, mir bis Ende des Monats zu antworten.",
+     "Mit freundlichen Grüßen",
+     "Karin Hoffmann"
+    ],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "tc1k1",
+    "ty": "sprechen",
+    "n": {
+     "de": "Mündlicher Ausdruck Teil 1 · Präsentation",
+     "tr": "Konuşma 1 · Sunum",
+     "en": "Speaking 1 · Presentation",
+     "ar": "المحادثة 1 · عرض تقديمي",
+     "uk": "Говоріння 1 · Презентація"
+    },
+    "t": [
+     "Sie bekommen einen kurzen Text zum Thema „Ehrenamt im Wandel“. Fassen Sie den Inhalt kurz zusammen, berichten Sie von eigenen Erfahrungen und sagen Sie Ihre Meinung. Ihr Partner stellt Ihnen danach Fragen."
+    ],
+    "q": [],
+    "p": [
+     "Inhalt des Textes kurz wiedergeben",
+     "Eigene Erfahrungen oder Beispiele aus Ihrem Land",
+     "Eigene Meinung begründen",
+     "Auf Fragen des Partners antworten"
+    ],
+    "m": [
+     "In meinem Text geht es darum, dass sich das freiwillige Engagement verändert. Früher waren Menschen lange in einem Verein, heute wollen viele lieber kurze Projekte.",
+     "In meiner Heimat engagieren sich viele Menschen vor allem in der Familie oder in der Nachbarschaft, weniger in Vereinen. Ich selbst habe zwei Jahre lang Hausaufgabenhilfe für Kinder gegeben.",
+     "Ich finde die Entwicklung verständlich, denn viele haben wenig Zeit. Trotzdem brauchen Vereine Menschen, die Verantwortung übernehmen. Vielleicht wäre es gut, wenn Arbeitgeber Ehrenamt stärker unterstützen würden."
+    ],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "tc1k2",
+    "ty": "sprechen",
+    "n": {
+     "de": "Mündlicher Ausdruck Teil 2 · Diskussion",
+     "tr": "Konuşma 2 · Tartışma",
+     "en": "Speaking 2 · Discussion",
+     "ar": "المحادثة 2 · نقاش",
+     "uk": "Говоріння 2 · Дискусія"
+    },
+    "t": [
+     "Diskutieren Sie mit Ihrem Partner über die Aussage: „Bewerbungen sollten zuerst von Computerprogrammen sortiert werden.“ Nennen Sie Argumente, reagieren Sie auf Ihren Partner und versuchen Sie, zu einem Ergebnis zu kommen."
+    ],
+    "q": [],
+    "p": [
+     "Eigene Position mit Argumenten",
+     "Auf Argumente des Partners eingehen",
+     "Beispiele nennen",
+     "Gemeinsames Ergebnis oder Unterschiede zusammenfassen"
+    ],
+    "m": [
+     "Ich sehe Vorteile: Große Firmen bekommen Tausende Bewerbungen, und ein Programm spart viel Zeit.",
+     "Du sagst, dass Programme Vorurteile übernehmen können. Das stimmt, deshalb sollte am Ende immer ein Mensch entscheiden.",
+     "Ich habe gelesen, dass ein Programm Frauen benachteiligt hat, weil es mit alten Daten trainiert wurde. Das zeigt, dass man die Software kontrollieren muss.",
+     "Wir sind uns also einig: Programme können helfen, aber die Entscheidung muss bei Menschen bleiben."
+    ],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "tc1k3",
+    "ty": "sprechen",
+    "n": {
+     "de": "Mündlicher Ausdruck Teil 3 · Problemlösung",
+     "tr": "Konuşma 3 · Problem çözme",
+     "en": "Speaking 3 · Problem solving",
+     "ar": "المحادثة 3 · حل مشكلة",
+     "uk": "Говоріння 3 · Розв'язання проблеми"
+    },
+    "t": [
+     "Ihr Sprachkurs möchte für eine Kollegin, die nach zwanzig Jahren in Rente geht, eine Abschiedsfeier organisieren. Planen Sie gemeinsam: Ort, Zeit, Essen, Geschenk, Programm, Kosten."
+    ],
+    "q": [],
+    "p": [
+     "Vorschläge machen",
+     "Auf Vorschläge reagieren",
+     "Aufgaben verteilen",
+     "Gemeinsam eine Lösung finden"
+    ],
+    "m": [
+     "Ich schlage vor, dass wir die Feier im Kursraum machen, dann brauchen wir keine Miete zu bezahlen.",
+     "Gute Idee. Was hältst du von Freitagnachmittag nach dem Unterricht? — Einverstanden. Jeder könnte etwas zu essen mitbringen, typisch aus seinem Land.",
+     "Als Geschenk könnten wir ein Fotobuch mit Bildern aus dem Kurs machen. Ich kümmere mich um die Fotos, kannst du einen Gutschein besorgen?",
+     "Und zum Programm: Vielleicht hält jemand eine kurze Rede. Dann sammeln wir pro Person fünf Euro – das sollte reichen."
+    ],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "tc2l1",
+    "ty": "lesen",
+    "n": {
+     "de": "Leseverstehen Teil 1 · Überschriften",
+     "tr": "Okuma 1 · Başlıklar",
+     "en": "Reading 1 · Headlines",
+     "ar": "القراءة 1 · العناوين",
+     "uk": "Читання 1 · Заголовки"
+    },
+    "t": [
+     "Lesen Sie zuerst die zehn Überschriften. Lesen Sie dann die fünf Texte und entscheiden Sie, welche Überschrift am besten zu welchem Text passt. Fünf Überschriften bleiben übrig."
+    ],
+    "q": [
+     [
+      "zu",
+      "In mehreren Städten bringen Ehrenamtliche Bücher zu älteren Menschen, die nicht mehr selbst in die Bibliothek gehen können. Oft bleiben die Freiwilligen zum Kaffee und unterhalten sich über das Gelesene. Für viele Seniorinnen ist dieser Besuch der wichtigste Kontakt der Woche.",
+      "Bücher gegen Einsamkeit"
+     ],
+     [
+      "zu",
+      "Eine Langzeitstudie zeigt: Wer täglich mehr als eine Stunde zur Arbeit fährt, ist mit seinem Leben deutlich weniger zufrieden – selbst wenn er dafür mehr verdient oder in einer schöneren Wohnung lebt. Die Forscher raten, Wohnort und Arbeitsplatz gemeinsam zu planen.",
+      "Pendeln macht unzufrieden"
+     ],
+     [
+      "zu",
+      "Auf dem obersten Deck eines Parkhauses in Basel wachsen seit diesem Sommer Tomaten, Salat und Kräuter. Ein junges Unternehmen hat die Fläche gemietet und beliefert Restaurants in der Umgebung – mit kurzen Wegen und ohne Lkw.",
+      "Gemüse vom Parkhausdach"
+     ],
+     [
+      "zu",
+      "Die Betriebsrestaurants eines großen Autoherstellers bieten seit Januar nur noch an zwei Tagen pro Woche Fleischgerichte an. An den anderen Tagen gibt es vegetarische Menüs. Nach anfänglichen Protesten ist die Zufriedenheit der Gäste inzwischen wieder gestiegen.",
+      "Weniger Fleisch in Kantinen"
+     ],
+     [
+      "zu",
+      "Herbert Kaiser war vierzig Jahre lang Buchhalter. Nach der Rente hat er eine Ausbildung zum Tischler begonnen – als ältester Lehrling seiner Innung. Sein Meister ist dreißig Jahre jünger und lobt vor allem seine Geduld.",
+      "Mit 70 noch einmal Azubi"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Bücher gegen Einsamkeit",
+     "Pendeln macht unzufrieden",
+     "Gemüse vom Parkhausdach",
+     "Weniger Fleisch in Kantinen",
+     "Mit 70 noch einmal Azubi",
+     "Bibliotheken schließen am Wochenende",
+     "Neue Autobahn für Pendler",
+     "Parkhäuser werden teurer",
+     "Rentner dürfen länger arbeiten",
+     "Kantinen werden geschlossen"
+    ],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "tc2l2",
+    "ty": "lesen",
+    "n": {
+     "de": "Leseverstehen Teil 2 · Zeitungsartikel",
+     "tr": "Okuma 2 · Gazete makalesi",
+     "en": "Reading 2 · Newspaper article",
+     "ar": "القراءة 2 · مقال صحفي",
+     "uk": "Читання 2 · Газетна стаття"
+    },
+    "t": [
+     "Lesen Sie zuerst den Artikel und lösen Sie dann die Aufgaben. Welche Antwort passt am besten?",
+     "Das Comeback der Nachtzüge. Lange galten Nachtzüge als Auslaufmodell. Billigflüge waren schneller und oft günstiger, und viele Bahngesellschaften stellten ihre Verbindungen ein. Seit einigen Jahren erleben die Züge jedoch eine Renaissance. Neue Linien verbinden etwa Wien mit Paris oder Berlin mit Stockholm, und viele Verbindungen sind gerade in den Ferien schnell ausgebucht.",
+     "Der wichtigste Grund ist das gestiegene Umweltbewusstsein. Wer im Schlafwagen reist, verursacht nur einen Bruchteil der Emissionen eines Fluges. Dazu kommt, dass man im Zentrum der Stadt ankommt und sich eine Hotelnacht spart. Für Geschäftsreisende ist das ebenfalls attraktiv, weil sie am Morgen ausgeschlafen zu Terminen gehen können.",
+     "Doch es gibt auch Probleme. Die Fahrzeuge sind teuer, und weil die Züge durch mehrere Länder fahren, müssen sie unterschiedliche technische Systeme beherrschen. Außerdem kostet jede Fahrt auf fremden Schienen Gebühren, die in einigen Ländern sehr hoch sind. Deshalb sind die Fahrkarten oft teurer als ein Flug.",
+     "Fahrgastverbände fordern daher, dass die Politik Nachtzüge stärker unterstützt, zum Beispiel durch geringere Gebühren. Auch der Komfort ist ein Thema: Ältere Waggons haben enge Abteile, und nicht alle Reisenden möchten ihr Abteil mit Fremden teilen. Neue Züge bieten deshalb kleine Einzelkabinen an."
+    ],
+    "q": [
+     [
+      "mc",
+      "Warum wurden viele Nachtzüge früher eingestellt?",
+      "Flugreisen waren schneller und häufig billiger.",
+      "Es gab zu wenig Personal.",
+      "Die Züge waren technisch veraltet."
+     ],
+     [
+      "mc",
+      "Was ist ein Vorteil von Nachtzügen für Geschäftsreisende?",
+      "Sie kommen ausgeruht an.",
+      "Sie können im Zug arbeiten.",
+      "Die Firma spart Steuern."
+     ],
+     [
+      "mc",
+      "Warum sind die Fahrkarten oft teuer?",
+      "unter anderem wegen hoher Gebühren für die Schienennutzung",
+      "weil die Nachfrage gering ist",
+      "weil die Bahn hohe Gewinne macht"
+     ],
+     [
+      "mc",
+      "Was fordern Fahrgastverbände?",
+      "mehr Unterstützung durch die Politik",
+      "kürzere Fahrzeiten",
+      "mehr Verbindungen innerhalb Deutschlands"
+     ],
+     [
+      "mc",
+      "Wie reagieren Anbieter auf Wünsche nach mehr Privatsphäre?",
+      "Sie bieten kleine Einzelkabinen an.",
+      "Sie verkaufen weniger Fahrkarten.",
+      "Sie bauen größere Abteile."
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "tc2l3",
+    "ty": "lesen",
+    "n": {
+     "de": "Leseverstehen Teil 3 · Anzeigen",
+     "tr": "Okuma 3 · İlanlar",
+     "en": "Reading 3 · Adverts",
+     "ar": "القراءة 3 · إعلانات",
+     "uk": "Читання 3 · Оголошення"
+    },
+    "t": [
+     "Lesen Sie die Situationen und die Anzeigen. Welche Anzeige passt zu welcher Situation? Für eine Situation gibt es keine passende Anzeige – wählen Sie dann „keine passende Anzeige“."
+    ],
+    "q": [
+     [
+      "zu",
+      "Ihr Vermieter will die Miete stark erhöhen, und Sie möchten wissen, ob das erlaubt ist.",
+      "A: Mietrechtsberatung für Mitglieder, Termin nach Vereinbarung"
+     ],
+     [
+      "zu",
+      "Sie haben aufgehört, Fleisch zu essen, und möchten neue Rezepte lernen.",
+      "B: Kochkurs vegane Küche, 4 Abende, max. 10 Personen"
+     ],
+     [
+      "zu",
+      "Ihre Tochter in der 7. Klasse hat Probleme mit Bruchrechnung.",
+      "C: Nachhilfe Mathematik, Klasse 5 bis 10, auch online"
+     ],
+     [
+      "zu",
+      "Sie brauchen für Ihr Studium einen günstigen Computer, der zuverlässig funktioniert.",
+      "D: Gebrauchte Laptops mit Garantie, geprüft und aufbereitet"
+     ],
+     [
+      "zu",
+      "Sie bewerben sich morgen und brauchen noch schnell ein gutes Foto.",
+      "F: Bewerbungsfotos im Studio, Ergebnis am selben Tag"
+     ],
+     [
+      "zu",
+      "Sie singen gern, können aber keine Noten lesen.",
+      "G: Chor sucht Männerstimmen, keine Notenkenntnisse nötig"
+     ],
+     [
+      "zu",
+      "Sie wollen in den Sommerferien möglichst schnell den Führerschein machen.",
+      "I: Fahrschule mit Intensivkurs in den Ferien"
+     ],
+     [
+      "zu",
+      "Ihre Großmutter schafft die Arbeit in ihrem Garten nicht mehr allein.",
+      "J: Gartenhilfe für Senioren, Rasen mähen und Hecke schneiden"
+     ],
+     [
+      "zu",
+      "Für die Anerkennung Ihres Diploms brauchen Sie eine offizielle deutsche Übersetzung.",
+      "K: Übersetzungsbüro, beglaubigte Übersetzungen von Zeugnissen"
+     ],
+     [
+      "zu",
+      "Sie suchen jemanden, der in Ihrer Abwesenheit Ihre Katze füttert.",
+      "keine passende Anzeige"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "A: Mietrechtsberatung für Mitglieder, Termin nach Vereinbarung",
+     "B: Kochkurs vegane Küche, 4 Abende, max. 10 Personen",
+     "C: Nachhilfe Mathematik, Klasse 5 bis 10, auch online",
+     "D: Gebrauchte Laptops mit Garantie, geprüft und aufbereitet",
+     "E: Yoga für Schwangere, Dienstag und Donnerstag 18 Uhr",
+     "F: Bewerbungsfotos im Studio, Ergebnis am selben Tag",
+     "G: Chor sucht Männerstimmen, keine Notenkenntnisse nötig",
+     "H: Reinigungsservice für Büros, auch abends",
+     "I: Fahrschule mit Intensivkurs in den Ferien",
+     "J: Gartenhilfe für Senioren, Rasen mähen und Hecke schneiden",
+     "K: Übersetzungsbüro, beglaubigte Übersetzungen von Zeugnissen",
+     "keine passende Anzeige"
+    ],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "tc2b1",
+    "ty": "bausteine",
+    "n": {
+     "de": "Sprachbausteine Teil 1 · Halbformelle E-Mail",
+     "tr": "Dil yapıları 1 · Yarı resmî e-posta",
+     "en": "Language elements 1 · Semi-formal email",
+     "ar": "عناصر لغوية 1 · بريد شبه رسمي",
+     "uk": "Мовні елементи 1 · Напівофіційний лист"
+    },
+    "t": [
+     "Lesen Sie den Text und entscheiden Sie, welches Wort in die Lücke passt.",
+     "Lieber Herr Neumann,",
+     "wie besprochen schicke ich Ihnen heute die Unterlagen für das Sommerfest unseres Vereins. Es hat etwas länger gedauert, (1) ______ wir noch auf die Zusage des Caterers gewartet haben.",
+     "Das Fest findet am 12. Juli statt, (2) ______ das Wetter mitspielt. Für den Fall, (3) ______ es regnet, hat uns die Schule ihre Turnhalle angeboten.",
+     "Wir rechnen mit etwa 200 Gästen, also deutlich mehr (4) ______ im letzten Jahr. Deshalb bräuchten wir zusätzliche Helfer, (5) ______ für den Auf- und Abbau.",
+     "Könnten Sie (6) ______ vorstellen, wieder die Kasse zu übernehmen? Sie haben das letztes Jahr so gut gemacht, (7) ______ alle begeistert waren.",
+     "Bitte geben Sie mir bis Ende Mai Bescheid, (8) ______ Sie dabei sein können. Für Rückfragen (9) ______ ich Ihnen gern zur Verfügung.",
+     "Viele Grüße (10) ______ dem Vereinsheim",
+     "Petra Lang"
+    ],
+    "q": [
+     [
+      "mc",
+      "Lücke 1",
+      "weil",
+      "obwohl",
+      "damit"
+     ],
+     [
+      "mc",
+      "Lücke 2",
+      "falls",
+      "sobald",
+      "seitdem"
+     ],
+     [
+      "mc",
+      "Lücke 3",
+      "dass",
+      "ob",
+      "wenn"
+     ],
+     [
+      "mc",
+      "Lücke 4",
+      "als",
+      "wie",
+      "denn"
+     ],
+     [
+      "mc",
+      "Lücke 5",
+      "vor allem",
+      "trotzdem",
+      "außerdem"
+     ],
+     [
+      "mc",
+      "Lücke 6",
+      "sich",
+      "sie",
+      "ihn"
+     ],
+     [
+      "mc",
+      "Lücke 7",
+      "dass",
+      "sodass",
+      "damit"
+     ],
+     [
+      "mc",
+      "Lücke 8",
+      "ob",
+      "dass",
+      "wenn"
+     ],
+     [
+      "mc",
+      "Lücke 9",
+      "stehe",
+      "stehen",
+      "steht"
+     ],
+     [
+      "mc",
+      "Lücke 10",
+      "aus",
+      "von",
+      "nach"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "tc2b2",
+    "ty": "bausteine",
+    "n": {
+     "de": "Sprachbausteine Teil 2 · Formeller Brief",
+     "tr": "Dil yapıları 2 · Resmî mektup",
+     "en": "Language elements 2 · Formal letter",
+     "ar": "عناصر لغوية 2 · رسالة رسمية",
+     "uk": "Мовні елементи 2 · Офіційний лист"
+    },
+    "t": [
+     "Lesen Sie den Text und entscheiden Sie, welches Wort aus der Liste in die Lücke passt. Jedes Wort passt nur einmal. Fünf Wörter bleiben übrig.",
+     "Sehr geehrte Frau Dr. Engel,",
+     "mit großem Interesse habe ich Ihre (1) ______ für eine Stelle als Teamassistenz in der Personalabteilung gelesen. Hiermit (2) ______ ich mich um diese Position.",
+     "Zurzeit arbeite ich als Sachbearbeiterin bei einer Versicherung, wo ich (3) ______ anderem für die Terminplanung und die Korrespondenz (4) ______ bin. Da meine Abteilung im nächsten Jahr aufgelöst wird, suche ich eine neue (5) ______.",
+     "Besonders (6) ______ mich an Ihrer Stelle die Zusammenarbeit mit internationalen Teams. Neben Deutsch spreche ich (7) ______ Englisch und Polnisch.",
+     "Über die (8) ______ zu einem persönlichen Gespräch würde ich mich sehr freuen. Ich könnte die Stelle (9) ______ zum 1. Oktober antreten. Meinen Lebenslauf und meine Zeugnisse finden Sie in der (10) ______.",
+     "Mit freundlichen Grüßen",
+     "Agnieszka Nowak"
+    ],
+    "q": [
+     [
+      "zu",
+      "Lücke 1",
+      "Anzeige"
+     ],
+     [
+      "zu",
+      "Lücke 2",
+      "bewerbe"
+     ],
+     [
+      "zu",
+      "Lücke 3",
+      "unter"
+     ],
+     [
+      "zu",
+      "Lücke 4",
+      "zuständig"
+     ],
+     [
+      "zu",
+      "Lücke 5",
+      "Herausforderung"
+     ],
+     [
+      "zu",
+      "Lücke 6",
+      "reizt"
+     ],
+     [
+      "zu",
+      "Lücke 7",
+      "fließend"
+     ],
+     [
+      "zu",
+      "Lücke 8",
+      "Gelegenheit"
+     ],
+     [
+      "zu",
+      "Lücke 9",
+      "frühestens"
+     ],
+     [
+      "zu",
+      "Lücke 10",
+      "Anlage"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Anzeige",
+     "bewerbe",
+     "unter",
+     "zuständig",
+     "Herausforderung",
+     "reizt",
+     "fließend",
+     "Gelegenheit",
+     "frühestens",
+     "Anlage",
+     "Werbung",
+     "bewerben",
+     "verantwortlich",
+     "spätestens",
+     "Beilage"
+    ],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "tc2h1",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hörverstehen Teil 1 · Meldungen",
+     "tr": "Dinleme 1 · Haberler",
+     "en": "Listening 1 · News items",
+     "ar": "الاستماع 1 · أخبار",
+     "uk": "Слухання 1 · Новини"
+    },
+    "t": [
+     "Sie hören fünf kurze Texte. Sie hören jeden Text einmal. Entscheiden Sie, ob die Aussagen richtig oder falsch sind.",
+     "Text 1. Die Bundesregierung will die Ausbildung von Pflegekräften attraktiver machen. Künftig sollen Auszubildende eine höhere Vergütung erhalten. Außerdem wird die Anerkennung ausländischer Abschlüsse vereinfacht, damit Fachkräfte schneller arbeiten können.",
+     "Text 2. Nach monatelangen Bauarbeiten ist die Rheinbrücke bei Duisburg seit heute wieder für Lastwagen freigegeben. Für Fahrzeuge über 40 Tonnen bleibt sie allerdings gesperrt.",
+     "Text 3. Eine Bäckerei in Dresden verkauft Brot vom Vortag zum halben Preis. Die Idee kommt so gut an, dass das Brot meist schon mittags ausverkauft ist. Andere Bäckereien in der Stadt wollen das Modell übernehmen.",
+     "Text 4. Die Polizei warnt vor falschen Handwerkern, die an der Haustür angebliche Reparaturen anbieten und Vorkasse verlangen. Betroffen sind vor allem ältere Menschen. Die Polizei rät, keine Fremden in die Wohnung zu lassen.",
+     "Text 5. Bei der Leichtathletik-Europameisterschaft hat die 19-jährige Lena Brandt überraschend Silber im Weitsprung gewonnen. Es war ihr erster internationaler Wettkampf bei den Erwachsenen."
+    ],
+    "q": [
+     [
+      "rf",
+      "Text 1: Ausländische Abschlüsse sollen leichter anerkannt werden.",
+      "r"
+     ],
+     [
+      "rf",
+      "Text 2: Die Brücke ist wieder für alle Fahrzeuge geöffnet.",
+      "f"
+     ],
+     [
+      "rf",
+      "Text 3: Das günstige Brot ist sehr gefragt.",
+      "r"
+     ],
+     [
+      "rf",
+      "Text 4: Die falschen Handwerker verlangen das Geld erst nach der Arbeit.",
+      "f"
+     ],
+     [
+      "rf",
+      "Text 5: Lena Brandt hat schon viele internationale Wettkämpfe bestritten.",
+      "f"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telc,probe,einmal"
+   },
+   {
+    "id": "tc2h2",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hörverstehen Teil 2 · Interview",
+     "tr": "Dinleme 2 · Röportaj",
+     "en": "Listening 2 · Interview",
+     "ar": "الاستماع 2 · مقابلة",
+     "uk": "Слухання 2 · Інтерв'ю"
+    },
+    "t": [
+     "Sie hören ein Interview. Sie hören das Interview zweimal. Entscheiden Sie, ob die Aussagen richtig oder falsch sind.",
+     "Herr Lorenz, Sie sind Förster in einem großen Waldgebiet in Thüringen. Wie geht es dem Wald? — Ehrlich gesagt nicht gut. Die trockenen Sommer der letzten Jahre haben vor allem den Fichten geschadet. Geschwächte Bäume werden leicht vom Borkenkäfer befallen, und auf großen Flächen sind sie abgestorben.",
+     "Was tun Sie dagegen? — Wir pflanzen keine reinen Fichtenwälder mehr, sondern Mischwälder mit Buchen, Eichen und auch Baumarten, die mit Trockenheit besser zurechtkommen. Ein Mischwald ist widerstandsfähiger, weil nicht alle Bäume gleichzeitig krank werden.",
+     "Wie lange dauert es, bis ein neuer Wald entsteht? — Bis er wie ein richtiger Wald aussieht, etwa dreißig Jahre. Bis die Bäume ausgewachsen sind, über hundert. Wir arbeiten also für unsere Urenkel.",
+     "Viele Menschen gehen gern im Wald spazieren. Merken Sie da Veränderungen? — Ja, seit der Pandemie kommen deutlich mehr Besucher. Das freut mich, aber es gibt auch Probleme: Manche verlassen die Wege, lassen Müll liegen oder fahren mit dem Mountainbike quer durch junge Pflanzungen.",
+     "Haben Sie einen Rat für Waldbesucher? — Auf den Wegen bleiben, Hunde in der Brut- und Setzzeit anleinen und im Sommer auf keinen Fall rauchen. Ein Funke reicht, um bei Trockenheit einen Brand auszulösen.",
+     "Lieben Sie Ihren Beruf trotz allem? — Unbedingt. Ich bin jeden Tag draußen, und es gibt nichts Schöneres, als zu sehen, wie auf einer kahlen Fläche wieder kleine Bäume wachsen."
+    ],
+    "q": [
+     [
+      "rf",
+      "Den Fichten hat die Trockenheit besonders geschadet.",
+      "r"
+     ],
+     [
+      "rf",
+      "Gesunde Bäume werden vom Borkenkäfer schneller befallen.",
+      "f"
+     ],
+     [
+      "rf",
+      "Herr Lorenz pflanzt heute vor allem Fichten.",
+      "f"
+     ],
+     [
+      "rf",
+      "Mischwälder gelten als robuster.",
+      "r"
+     ],
+     [
+      "rf",
+      "Nach zehn Jahren sieht ein neuer Wald wie ein richtiger Wald aus.",
+      "f"
+     ],
+     [
+      "rf",
+      "Bis die Bäume ausgewachsen sind, dauert es über ein Jahrhundert.",
+      "r"
+     ],
+     [
+      "rf",
+      "Seit der Pandemie kommen weniger Menschen in den Wald.",
+      "f"
+     ],
+     [
+      "rf",
+      "Manche Mountainbiker beschädigen junge Bäume.",
+      "r"
+     ],
+     [
+      "rf",
+      "Hunde sollen in bestimmten Zeiten an die Leine.",
+      "r"
+     ],
+     [
+      "rf",
+      "Herr Lorenz denkt darüber nach, seinen Beruf aufzugeben.",
+      "f"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "tc2h3",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hörverstehen Teil 3 · Ansagen und Nachrichten",
+     "tr": "Dinleme 3 · Anonslar ve mesajlar",
+     "en": "Listening 3 · Announcements and messages",
+     "ar": "الاستماع 3 · إعلانات ورسائل",
+     "uk": "Слухання 3 · Оголошення й повідомлення"
+    },
+    "t": [
+     "Sie hören fünf kurze Texte. Sie hören jeden Text einmal. Entscheiden Sie, ob die Aussagen richtig oder falsch sind.",
+     "Text 1. Liebe Gäste, unser Schiff legt wegen des hohen Wellengangs heute nicht in Helgoland an. Wir fahren stattdessen eine Rundfahrt um die Insel und kehren gegen 16 Uhr nach Cuxhaven zurück. Ein Teil des Fahrpreises wird erstattet.",
+     "Text 2. Guten Tag, Frau Kowalski, hier ist die Stadtbücherei. Das Buch, das Sie vorgemerkt haben, ist jetzt da. Wir legen es eine Woche für Sie zurück. Danach geht es an die nächste Person auf der Liste.",
+     "Text 3. Hallo, hier ist Jonas vom Hausmeisterservice. Morgen zwischen 8 und 12 Uhr wird im ganzen Haus das Wasser abgestellt, weil wir eine Leitung austauschen. Bitte füllen Sie sich vorher etwas Wasser ab.",
+     "Text 4. Achtung, eine Durchsage für die Besucher des Konzerts: Wegen eines Gewitters beginnt das Konzert eine Stunde später. Der Einlass erfolgt ab 20 Uhr. Ihre Karten behalten ihre Gültigkeit.",
+     "Text 5. Hi Leon, hier ist Mama. Ich hole dich heute doch nicht vom Training ab, ich muss länger arbeiten. Papa kommt um halb sieben. Warte bitte in der Halle und nicht draußen auf dem Parkplatz."
+    ],
+    "q": [
+     [
+      "rf",
+      "Text 1: Die Passagiere können heute auf Helgoland an Land gehen.",
+      "f"
+     ],
+     [
+      "rf",
+      "Text 2: Frau Kowalski kann das Buch sieben Tage lang abholen.",
+      "r"
+     ],
+     [
+      "rf",
+      "Text 3: Das Wasser wird den ganzen Tag abgestellt.",
+      "f"
+     ],
+     [
+      "rf",
+      "Text 4: Für das verschobene Konzert braucht man neue Karten.",
+      "f"
+     ],
+     [
+      "rf",
+      "Text 5: Leon soll drinnen auf seinen Vater warten.",
+      "r"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telc,probe,einmal"
+   },
+   {
+    "id": "tc2s1",
+    "ty": "schreiben",
+    "n": {
+     "de": "Schriftlicher Ausdruck · Anfrage",
+     "tr": "Yazma · Bilgi talebi",
+     "en": "Writing · Enquiry",
+     "ar": "الكتابة · استفسار",
+     "uk": "Письмо · Запит"
+    },
+    "t": [
+     "Sie haben in der Zeitung eine Anzeige für einen Wochenendkurs „Fotografie für Fortgeschrittene“ an einer Volkshochschule gelesen. In der Anzeige stehen aber nur wenige Informationen. Schreiben Sie eine E-Mail an die Volkshochschule (circa 150 Wörter)."
+    ],
+    "q": [],
+    "p": [
+     "Grund Ihres Schreibens und Ihre Vorkenntnisse",
+     "Fragen zu Inhalten und Ausrüstung",
+     "Fragen zu Kosten und Ermäßigung",
+     "Fragen zu Anmeldung und Termin"
+    ],
+    "m": [
+     "Sehr geehrte Damen und Herren,",
+     "in der Rheinischen Post vom Samstag habe ich Ihre Anzeige für den Wochenendkurs „Fotografie für Fortgeschrittene“ gelesen. Ich fotografiere seit drei Jahren in meiner Freizeit und habe bereits einen Grundkurs besucht. Nun möchte ich meine Kenntnisse vertiefen und hätte dazu einige Fragen.",
+     "Zunächst würde mich interessieren, welche Themen im Kurs behandelt werden. Geht es eher um Porträt- oder um Landschaftsfotografie? Außerdem möchte ich wissen, ob ich meine eigene Spiegelreflexkamera mitbringen muss oder ob Geräte gestellt werden.",
+     "Leider ist in der Anzeige kein Preis angegeben. Können Sie mir sagen, was der Kurs kostet und ob es eine Ermäßigung für Arbeitssuchende gibt?",
+     "Schließlich wüsste ich gern, bis wann ich mich anmelden muss und ob noch Plätze frei sind.",
+     "Für Ihre Antwort bedanke ich mich im Voraus.",
+     "Mit freundlichen Grüßen",
+     "Daniel Okoro"
+    ],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "tc2k1",
+    "ty": "sprechen",
+    "n": {
+     "de": "Mündlicher Ausdruck Teil 1 · Präsentation",
+     "tr": "Konuşma 1 · Sunum",
+     "en": "Speaking 1 · Presentation",
+     "ar": "المحادثة 1 · عرض تقديمي",
+     "uk": "Говоріння 1 · Презентація"
+    },
+    "t": [
+     "Sie bekommen einen kurzen Text zum Thema „Das Comeback der Nachtzüge“. Fassen Sie den Inhalt kurz zusammen, berichten Sie von eigenen Erfahrungen und sagen Sie Ihre Meinung. Ihr Partner stellt Ihnen danach Fragen."
+    ],
+    "q": [],
+    "p": [
+     "Inhalt des Textes kurz wiedergeben",
+     "Eigene Erfahrungen oder Beispiele aus Ihrem Land",
+     "Eigene Meinung begründen",
+     "Auf Fragen des Partners antworten"
+    ],
+    "m": [
+     "Mein Text handelt davon, dass Nachtzüge wieder beliebter werden, vor allem weil sie umweltfreundlicher als Flugzeuge sind. Allerdings sind die Fahrkarten oft teuer.",
+     "Ich bin einmal mit dem Nachtzug von München nach Rom gefahren. Das Abteil war eng, aber es war ein schönes Erlebnis, morgens in Italien aufzuwachen.",
+     "Ich finde, dass die Politik Nachtzüge fördern sollte. Wenn die Preise sinken, würden sicher viel mehr Menschen auf das Flugzeug verzichten."
+    ],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "tc2k2",
+    "ty": "sprechen",
+    "n": {
+     "de": "Mündlicher Ausdruck Teil 2 · Diskussion",
+     "tr": "Konuşma 2 · Tartışma",
+     "en": "Speaking 2 · Discussion",
+     "ar": "المحادثة 2 · نقاش",
+     "uk": "Говоріння 2 · Дискусія"
+    },
+    "t": [
+     "Diskutieren Sie mit Ihrem Partner über die Aussage: „Kantinen sollten nur noch vegetarisches Essen anbieten.“ Nennen Sie Argumente, reagieren Sie auf Ihren Partner und versuchen Sie, zu einem Ergebnis zu kommen."
+    ],
+    "q": [],
+    "p": [
+     "Eigene Position mit Argumenten",
+     "Auf Argumente des Partners eingehen",
+     "Beispiele nennen",
+     "Gemeinsames Ergebnis oder Unterschiede zusammenfassen"
+    ],
+    "m": [
+     "Ich bin dagegen, Fleisch ganz zu streichen. Die Menschen sollten selbst entscheiden können, was sie essen.",
+     "Du hast recht, dass weniger Fleisch gut für das Klima und die Gesundheit ist. Aber ein Verbot führt eher zu Widerstand.",
+     "In meiner Firma gibt es zweimal pro Woche einen Veggie-Tag, und das wird inzwischen gut angenommen.",
+     "Wir sind uns einig, dass vegetarische Gerichte attraktiver werden sollten, aber nicht darin, ob Fleisch ganz verschwinden soll."
+    ],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "tc2k3",
+    "ty": "sprechen",
+    "n": {
+     "de": "Mündlicher Ausdruck Teil 3 · Problemlösung",
+     "tr": "Konuşma 3 · Problem çözme",
+     "en": "Speaking 3 · Problem solving",
+     "ar": "المحادثة 3 · حل مشكلة",
+     "uk": "Говоріння 3 · Розв'язання проблеми"
+    },
+    "t": [
+     "In Ihrem Wohnhaus gibt es einen ungenutzten Hinterhof. Sie möchten ihn gemeinsam mit den Nachbarn neu gestalten. Planen Sie: Was soll entstehen, wer wird gefragt, wer hilft mit, woher kommt das Geld, wann wird gearbeitet?"
+    ],
+    "q": [],
+    "p": [
+     "Vorschläge machen",
+     "Auf Vorschläge reagieren",
+     "Aufgaben verteilen",
+     "Gemeinsam eine Lösung finden"
+    ],
+    "m": [
+     "Ich fände ein paar Hochbeete schön, in denen alle Gemüse anbauen können. — Gute Idee, und eine Bank für die älteren Nachbarn.",
+     "Zuerst müssen wir den Vermieter fragen, ob wir das dürfen. Das könnte ich übernehmen.",
+     "Für das Material könnten wir bei der Stadt nachfragen, es gibt manchmal Zuschüsse für Begrünung. Den Rest teilen wir.",
+     "Wie wäre es mit einem Aktionstag an einem Samstag im April? Du hängst einen Zettel im Treppenhaus auf, und ich lade per Nachrichtengruppe ein."
+    ],
+    "ex": "telc,probe"
    }
   ],
   "C1": [
@@ -12887,6 +15648,208 @@
       ]
      }
     ],
+    "tl": "B2"
+   },
+   {
+    "id": "gob2m1",
+    "n": {
+     "de": "Goethe-Zertifikat B2 · Übungssatz 1",
+     "tr": "Goethe B2 · Deneme seti 1",
+     "en": "Goethe B2 · Practice set 1",
+     "ar": "Goethe B2 · المجموعة التجريبية 1",
+     "uk": "Goethe B2 · Пробний комплект 1"
+    },
+    "s": [
+     {
+      "ty": "lesen",
+      "min": 65,
+      "ids": [
+       "go1l1",
+       "go1l2",
+       "go1l3",
+       "go1l4",
+       "go1l5"
+      ]
+     },
+     {
+      "ty": "hoeren",
+      "min": 40,
+      "ids": [
+       "go1h1",
+       "go1h2",
+       "go1h3",
+       "go1h4"
+      ]
+     },
+     {
+      "ty": "schreiben",
+      "min": 75,
+      "ids": [
+       "go1s1",
+       "go1s2"
+      ]
+     },
+     {
+      "ty": "sprechen",
+      "min": 15,
+      "ids": [
+       "go1k1",
+       "go1k2"
+      ]
+     }
+    ],
+    "ex": "goethe",
+    "tl": "B2"
+   },
+   {
+    "id": "gob2m2",
+    "n": {
+     "de": "Goethe-Zertifikat B2 · Übungssatz 2",
+     "tr": "Goethe B2 · Deneme seti 2",
+     "en": "Goethe B2 · Practice set 2",
+     "ar": "Goethe B2 · المجموعة التجريبية 2",
+     "uk": "Goethe B2 · Пробний комплект 2"
+    },
+    "s": [
+     {
+      "ty": "lesen",
+      "min": 65,
+      "ids": [
+       "go2l1",
+       "go2l2",
+       "go2l3",
+       "go2l4",
+       "go2l5"
+      ]
+     },
+     {
+      "ty": "hoeren",
+      "min": 40,
+      "ids": [
+       "go2h1",
+       "go2h2",
+       "go2h3",
+       "go2h4"
+      ]
+     },
+     {
+      "ty": "schreiben",
+      "min": 75,
+      "ids": [
+       "go2s1",
+       "go2s2"
+      ]
+     },
+     {
+      "ty": "sprechen",
+      "min": 15,
+      "ids": [
+       "go2k1",
+       "go2k2"
+      ]
+     }
+    ],
+    "ex": "goethe",
+    "tl": "B2"
+   },
+   {
+    "id": "tcb2m1",
+    "n": {
+     "de": "telc Deutsch B2 · Übungssatz 1",
+     "tr": "telc B2 · Deneme seti 1",
+     "en": "telc B2 · Practice set 1",
+     "ar": "telc B2 · المجموعة التجريبية 1",
+     "uk": "telc B2 · Пробний комплект 1"
+    },
+    "s": [
+     {
+      "ty": "lesen",
+      "min": 90,
+      "ids": [
+       "tc1l1",
+       "tc1l2",
+       "tc1l3",
+       "tc1b1",
+       "tc1b2"
+      ]
+     },
+     {
+      "ty": "hoeren",
+      "min": 20,
+      "ids": [
+       "tc1h1",
+       "tc1h2",
+       "tc1h3"
+      ]
+     },
+     {
+      "ty": "schreiben",
+      "min": 30,
+      "ids": [
+       "tc1s1"
+      ]
+     },
+     {
+      "ty": "sprechen",
+      "min": 15,
+      "ids": [
+       "tc1k1",
+       "tc1k2",
+       "tc1k3"
+      ]
+     }
+    ],
+    "ex": "telc",
+    "tl": "B2"
+   },
+   {
+    "id": "tcb2m2",
+    "n": {
+     "de": "telc Deutsch B2 · Übungssatz 2",
+     "tr": "telc B2 · Deneme seti 2",
+     "en": "telc B2 · Practice set 2",
+     "ar": "telc B2 · المجموعة التجريبية 2",
+     "uk": "telc B2 · Пробний комплект 2"
+    },
+    "s": [
+     {
+      "ty": "lesen",
+      "min": 90,
+      "ids": [
+       "tc2l1",
+       "tc2l2",
+       "tc2l3",
+       "tc2b1",
+       "tc2b2"
+      ]
+     },
+     {
+      "ty": "hoeren",
+      "min": 20,
+      "ids": [
+       "tc2h1",
+       "tc2h2",
+       "tc2h3"
+      ]
+     },
+     {
+      "ty": "schreiben",
+      "min": 30,
+      "ids": [
+       "tc2s1"
+      ]
+     },
+     {
+      "ty": "sprechen",
+      "min": 15,
+      "ids": [
+       "tc2k1",
+       "tc2k2",
+       "tc2k3"
+      ]
+     }
+    ],
+    "ex": "telc",
     "tl": "B2"
    }
   ],
