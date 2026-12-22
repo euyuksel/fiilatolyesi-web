@@ -261,7 +261,7 @@ mark{background:none;color:var(--red);font-weight:700;box-shadow:inset 0 -.3em 0
 .skback{min-height:36px;border-radius:99px;padding:4px 14px;margin-bottom:10px}
 .sktext{background:var(--card);border-radius:var(--rc);padding:14px 16px;margin:12px 0;line-height:1.6;font-size:17px}.sktext p{margin:0 0 10px}.sktext p:last-child{margin:0}
 .skq{padding-inline-start:22px;margin:14px 0}.skq li{margin-bottom:14px}.skq li p{margin:0 0 8px;font-weight:600}
-.sko{display:grid;gap:8px}.sko button[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}.sko button:disabled{cursor:default;opacity:1}
+.sko{display:grid;gap:8px}.sko:has(>button:nth-child(2):last-child){grid-template-columns:1fr 1fr}.sko button[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}.sko button:disabled{cursor:default;opacity:1}
 .skp{list-style:none;padding:0;margin:6px 0 12px}.skp li{margin:6px 0}.skp label{display:flex;gap:10px;align-items:flex-start}.skp input{margin-top:4px;width:18px;height:18px;flex:none}
 #skw{width:100%;box-sizing:border-box;font:inherit;font-size:16px;line-height:1.5;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:inherit;resize:vertical}
 .xlow{min-height:36px;font-size:14px;border-radius:99px;padding:6px 14px;margin:2px 0 4px;display:inline-flex;gap:6px;align-items:center}
@@ -1651,14 +1651,16 @@ function grpH(name,k,cur){const sets=XSETS(k),t=T(),lows=lowLv();
 const SKL=()=>SK[GL().id]||[];
 const SKTY=['lesen','bausteine','hoeren','schreiben','sprechen'],SKDE={lesen:'Lesen',bausteine:'Sprachbausteine',hoeren:'Hören',schreiben:'Schreiben',sprechen:'Sprechen'},SKIC={lesen:'📖',bausteine:'🧩',hoeren:'🎧',schreiben:'✍️',sprechen:'🗣️'};
 const skKey=id=>GL().id+':'+id,skRes=id=>(P.sk||{})[skKey(id)];
-const skTags=x=>(x.ex||'').split(',').filter(Boolean),SKEXL={telc:'TELC',telcab:'telc A2·B1',dtz:'DTZ'},skBadge=x=>{const tg=skTags(x),ex=(EX()||{}).id;if(!tg.length)return'';const k=tg.includes(ex)?ex:tg[0];return` <span class="skex">${esc(SKEXL[k]||k.toUpperCase())}</span>`};
-const skAns=q=>q[0]==='rf'?(q[2]==='r'?'richtig':'falsch'):q[2];
+const skTags=x=>(x.ex||'').split(',').filter(Boolean),SKEXL={telc:'TELC',telcab:'telc A2·B1',dtz:'DTZ',goethe:'Goethe',osd:'ÖSD'},SKMETA=['probe','einmal'],skVis=x=>!skTags(x).includes('probe'),skLim=X=>skTags(X).includes('einmal')?1:2,skBadge=x=>{const tg=skTags(x).filter(k=>!SKMETA.includes(k)),ex=(EX()||{}).id;if(!tg.length)return'';const k=tg.includes(ex)?ex:tg[0];return` <span class="skex">${esc(SKEXL[k]||k.toUpperCase())}</span>`};
+const skAns=q=>q[0]==='rf'?(q[2]==='r'?'richtig':'falsch'):q[0]==='jn'?(q[2]==='j'?'Ja':'Nein'):q[2];
+const skOpts=(X,q)=>q[0]==='rf'?['richtig','falsch']:q[0]==='jn'?['Ja','Nein']:q[0]==='zu'?X.o:shuf(q.slice(2));
+const skFind=id=>SKL().find(x=>x.id===id)||(P.mock&&skX(P.mock.tl||P.mock.L,id));
 const skLet=i=>String.fromCharCode(97+i);
 function skOpen(id){const X=SKL().find(x=>x.id===id);if(!X)return;S.sk=id;S.ska={};S.skc=false;S.skShow=X.ty!=='hoeren';S.skm=false;S.skp={};S.skr={};S.mkRev=false;
-  S.sko=X.q.map(q=>q[0]==='rf'?['richtig','falsch']:q[0]==='zu'?X.o:shuf(q.slice(2)));render();const h=$('hubBody');if(h)h.scrollIntoView({block:'start'})}
-function skBody(){const t=T(),M=mkCur();if(M&&M.ph==='run')return mkRun(M);const X=S.sk&&SKL().find(x=>x.id===S.sk);if(X)return skView(X);
+  S.sko=X.q.map(q=>skOpts(X,q));render();const h=$('hubBody');if(h)h.scrollIntoView({block:'start'})}
+function skBody(){const t=T(),M=mkCur();if(M&&M.ph==='run')return mkRun(M);const X=S.sk&&skFind(S.sk);if(X)return skView(X);
   if(M)return M.ph==='rate'?mkRate(M):mkDone(M);
-  return mkList()+`<p class="note">${esc(t.skLead)}</p>`+SKTY.map(y=>{const ex=(EX()||{}).id,xs=SKL().filter(x=>x.ty===y).sort((a,b)=>skTags(b).includes(ex)-skTags(a).includes(ex));if(!xs.length)return'';
+  return mkList()+`<p class="note">${esc(t.skLead)}</p>`+SKTY.map(y=>{const ex=(EX()||{}).id,xs=SKL().filter(x=>x.ty===y&&skVis(x)).sort((a,b)=>skTags(b).includes(ex)-skTags(a).includes(ex));if(!xs.length)return'';
     return`<h3><span aria-hidden="true">${SKIC[y]}</span> <span lang="de">${SKDE[y]}</span> · ${esc(t.skTy[y])}</h3><ul class="xl">${xs.map(x=>{const r=skRes(x.id);
       return`<li class="xi"><div class="xm"><b lang="de">${esc(x.n.de)}${skBadge(x)}</b><span class="xt"><bdi>${esc(x.n[P.lang]||x.n.en)}</bdi></span>${r!=null?`<small>✓ ${esc(Array.isArray(r)?(r[2]==='r'?t.rbPts(r[0],r[1]):t.skScore(r[0],r[1])):t.skDoneL)}</small>`:''}</div><div class="xb"><button class="${r!=null?'':'go'}" data-act="skopen" data-v="${x.id}">${esc(r!=null?t.skAgain:t.skStart)}</button></div></li>`}).join('')}</ul>`}).join('')}
 function skView(X,mk){const t=T(),a=S.ska||{},done=S.skc,MA=mk&&P.mock.ans[X.id];
@@ -1666,7 +1668,7 @@ function skView(X,mk){const t=T(),a=S.ska||{},done=S.skc,MA=mk&&P.mock.ans[X.id]
   const de=arr=>`<div class="sktext" lang="de" dir="ltr">${arr.map(p=>`<p>${gapF(esc(p))}</p>`).join('')}</div>`;
   let h=`<div class="skv">${mk?'':`<button class="skback" data-act="skback">${esc(S.mkRev?t.mkBackRes:t.skBack)}</button>`}
     <p class="kick"><span aria-hidden="true">${SKIC[X.ty]}</span> <span lang="de">${SKDE[X.ty]}</span> · ${esc(t.skTy[X.ty])}</p><h3 lang="de">${esc(X.n.de)}${skBadge(X)}</h3><p class="note">${esc(t.skHow[X.ty])}</p>`;
-  if(X.ty==='hoeren'&&mk){const left=2-(MA.p||0);h+=`<div class="acts"><button class="go" data-act="skplay" ${left>0?'':'disabled'}>🔊 ${esc(t.mkPlays(left))}</button></div>`}
+  if(X.ty==='hoeren'&&mk){const left=skLim(X)-(MA.p||0);h+=`<div class="acts"><button class="go" data-act="skplay" ${left>0?'':'disabled'}>🔊 ${esc(t.mkPlays(left))}</button></div>`}
   else if(X.ty==='hoeren')h+=`<div class="acts"><button class="go" data-act="skplay">🔊 ${esc(t.skPlay)}</button>${S.skShow?'':`<button data-act="skshow">${esc(t.skShowT)}</button>`}</div>${S.skShow?de(X.t):''}`;
   else h+=de(X.t);
   if(X.q.length){const ok=X.q.filter((q,i)=>a[i]===skAns(q)).length,all=X.q.every((q,i)=>a[i]!=null);
@@ -1700,16 +1702,16 @@ function rbHtml(X,scope,r,text){const t=T();r=r||{};let h=`<div class="rb"><h4>$
 /* ---------- Deneme sınavı ---------- */
 const MKL=()=>MK[GL().id]||[],mkCur=()=>P.mock&&P.mock.L===GL().id?P.mock:null,mkDef=M=>(MK[M.L]||[]).find(x=>x.id===M.id),skX=(L,id)=>(SK[L]||[]).find(x=>x.id===id);
 const mkMin=D=>D.s.reduce((a,x)=>a+x.min,0);
-function mkList(){const t=T(),L=MKL();if(!L.length)return'';const o=P.mock&&P.mock.L!==GL().id?P.mock:null;
+function mkList(){const t=T(),ex=(EX()||{}).id,L=MKL().slice().sort((a,b)=>skTags(b).includes(ex)-skTags(a).includes(ex));if(!L.length)return'';const o=P.mock&&P.mock.L!==GL().id?P.mock:null;
   return`<div class="mkbox"><h3><span aria-hidden="true">⏱️</span> ${esc(t.mkH)}</h3><p class="note">${esc(t.mkLead)}</p><ul class="xl">${L.map(D=>{const r=(P.mkr||{})[GL().id+':'+D.id];
-    return`<li class="xi"><div class="xm"><b>${esc(D.n[P.lang]||D.n.en)}</b><span class="xt">${esc(t.mkMin(mkMin(D)))} · <span lang="de">${D.s.map(x=>SKDE[x.ty]).join(' · ')}</span></span>${r?`<small>✓ ${esc(t.mkLast(r.tot))}</small>`:''}</div><div class="xb"><button class="go" data-act="mkstart" data-v="${D.id}">${esc(t.mkStart)}</button></div></li>`}).join('')}</ul>${o?`<p class="note">${esc(t.mkOther(o.L))}</p>`:''}</div>`}
-function mkStart(id){const L=GL().id,D=MKL().find(x=>x.id===id);if(!D)return;const ans={};
-  D.s.forEach(sec=>sec.ids.forEach(i=>{const X=skX(L,i);ans[i]={a:{},o:X.q.map(q=>q[0]==='rf'?['richtig','falsch']:q[0]==='zu'?X.o:shuf(q.slice(2))),p:0,w:''}}));
-  P.mock={id,L,si:0,ti:0,ph:'run',ends:Date.now()+D.s[0].min*60000,ans,rub:{}};S.sk=null;S.mkq=false;saveP();render();scrollTo(0,0)}
+    return`<li class="xi"><div class="xm"><b>${esc(D.n[P.lang]||D.n.en)}${skBadge(D)}</b><span class="xt">${esc(t.mkMin(mkMin(D)))} · <span lang="de">${D.s.map(x=>SKDE[x.ty]).join(' · ')}</span></span>${r?`<small>✓ ${esc(t.mkLast(r.tot))}</small>`:''}</div><div class="xb"><button class="go" data-act="mkstart" data-v="${D.id}">${esc(t.mkStart)}</button></div></li>`}).join('')}</ul>${o?`<p class="note">${esc(t.mkOther(o.L))}</p>`:''}</div>`}
+function mkStart(id){const L=GL().id,D=MKL().find(x=>x.id===id);if(!D)return;const ans={},tl=D.tl||L;
+  D.s.forEach(sec=>sec.ids.forEach(i=>{const X=skX(tl,i);ans[i]={a:{},o:X.q.map(q=>skOpts(X,q)),p:0,w:''}}));
+  P.mock={id,L,tl,si:0,ti:0,ph:'run',ends:Date.now()+D.s[0].min*60000,ans,rub:{}};S.sk=null;S.mkq=false;saveP();render();scrollTo(0,0)}
 function mkNextSec(){const M=P.mock,D=mkDef(M);speechStop();M.si++;M.ti=0;S.mkq=false;
   if(M.si>=D.s.length){S.sk=null;M.ph=D.s.some(x=>x.ty==='schreiben'||x.ty==='sprechen')?'rate':'done';if(M.ph==='done')mkFinish();M.ends=0}else M.ends=Date.now()+D.s[M.si].min*60000;saveP()}
 const mmss=ms=>{const s=Math.max(0,Math.ceil(ms/1000));return`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`};
-function mkRun(M){const t=T(),D=mkDef(M),sec=D.s[M.si],id=sec.ids[M.ti],X=skX(M.L,id),A=M.ans[id];
+function mkRun(M){const t=T(),D=mkDef(M),sec=D.s[M.si],id=sec.ids[M.ti],X=skX(M.tl||M.L,id),A=M.ans[id];
   S.sk=id;S.ska=A.a;S.sko=A.o;S.skc=false;S.skShow=false;S.skp=S.skp||{};S.mkRev=false;
   const last=M.ti===sec.ids.length-1;
   let h=`<div class="mkbar"><div><b>${esc(D.n[P.lang]||D.n.en)}</b><small><span lang="de">${SKDE[sec.ty]}</span> · ${esc(t.mkSec(M.si+1,D.s.length))} · ${esc(t.mkTask(M.ti+1,sec.ids.length))}</small></div><div class="mkt"><small>${esc(t.mkLeft)}</small><b class="mkTv">${mmss(M.ends-Date.now())}</b></div></div>`;
@@ -1718,14 +1720,14 @@ function mkRun(M){const t=T(),D=mkDef(M),sec=D.s[M.si],id=sec.ids[M.ti],X=skX(M.
     <p class="mkquit"><button data-act="mkquit">${esc(S.mkq?t.mkQuitSure:t.mkQuit)}</button></p>`;
   return h}
 const mkProd=M=>mkDef(M).s.filter(x=>x.ty==='schreiben'||x.ty==='sprechen').flatMap(x=>x.ids);
-function mkRate(M){const t=T(),ids=mkProd(M),ok=ids.every(i=>rbAll(skX(M.L,i),M.rub[i]||{}));
-  return`<div class="skv"><h3>${esc(t.mkRateH)}</h3><p class="note">${esc(t.mkRateLead)}</p>${ids.map(i=>{const X=skX(M.L,i),w=M.ans[i].w;
+function mkRate(M){const t=T(),ids=mkProd(M),ok=ids.every(i=>rbAll(skX(M.tl||M.L,i),M.rub[i]||{}));
+  return`<div class="skv"><h3>${esc(t.mkRateH)}</h3><p class="note">${esc(t.mkRateLead)}</p>${ids.map(i=>{const X=skX(M.tl||M.L,i),w=M.ans[i].w;
     return`<section class="mkr"><p class="kick"><span aria-hidden="true">${SKIC[X.ty]}</span> <span lang="de">${SKDE[X.ty]}</span></p><h4 lang="de">${esc(X.n.de)}</h4>
     ${X.ty==='schreiben'?`<p class="note">${esc(t.mkYourText)}</p><div class="sktext" lang="de" dir="ltr">${w.trim()?w.trim().split(/\n+/).map(p=>`<p>${esc(p)}</p>`).join(''):`<p>${esc(t.mkNoText)}</p>`}</div>`:''}
     <details class="mkm"><summary>${esc(t.skShowM)}</summary><div class="sktext" lang="de" dir="ltr">${X.m.map(p=>`<p>${esc(p)}</p>`).join('')}</div></details>
     ${rbHtml(X,'m',M.rub[i],X.ty==='schreiben'?w:null)}</section>`}).join('')}
     <div class="acts"><button class="go" data-act="mkres" ${ok?'':'disabled'}>${esc(t.mkResult)}</button></div><p class="mkquit"><button data-act="mkquit">${esc(S.mkq?t.mkQuitSure:t.mkQuit)}</button></p></div>`}
-function mkScores(M){const D=mkDef(M);return D.s.map(sec=>{let a=0,n=0;sec.ids.forEach(i=>{const X=skX(M.L,i);
+function mkScores(M){const D=mkDef(M);return D.s.map(sec=>{let a=0,n=0;sec.ids.forEach(i=>{const X=skX(M.tl||M.L,i);
     if(X.q.length){n+=X.q.length;a+=X.q.filter((q,j)=>M.ans[i].a[j]===skAns(q)).length}else{n+=rbMax(X);a+=rbSum(X,M.rub[i]||{})}});
   return{ty:sec.ty,a,n,pct:n?Math.round(a/n*100):0}})}
 function mkFinish(){const M=P.mock,sc=mkScores(M),tot=Math.round(sc.reduce((x,s)=>x+s.pct,0)/sc.length);M.sc=sc;M.tot=tot;M.ph='done';
@@ -1734,14 +1736,14 @@ function mkDone(M){const t=T(),D=mkDef(M),sc=M.sc||mkScores(M);
   return`<div class="skv"><h3>${esc(t.mkResH)} · ${esc(D.n[P.lang]||D.n.en)}</h3>
   <div class="mkres">${sc.map(s=>`<div class="mks"><p><span><span aria-hidden="true">${SKIC[s.ty]}</span> <span lang="de">${SKDE[s.ty]}</span></span><b class="${s.pct>=60?'y':'n'}">${s.pct}%</b></p><div class="bar"><u style="width:${s.pct}%"></u></div><small>${esc(s.pct>=60?t.mkOk:t.mkLow)}</small></div>`).join('')}
   <p class="mktot">${esc(t.mkTotal)}: <b>${M.tot}%</b></p></div><p class="note">${esc(t.mkPass)}</p>
-  <h4>${esc(t.mkReview)}</h4><ul class="xl">${D.s.flatMap(sec=>sec.ids).map(i=>{const X=skX(M.L,i);if(!X.q.length)return'';const ok=X.q.filter((q,j)=>M.ans[i].a[j]===skAns(q)).length;
+  <h4>${esc(t.mkReview)}</h4><ul class="xl">${D.s.flatMap(sec=>sec.ids).map(i=>{const X=skX(M.tl||M.L,i);if(!X.q.length)return'';const ok=X.q.filter((q,j)=>M.ans[i].a[j]===skAns(q)).length;
     return`<li class="xi"><div class="xm"><b lang="de">${esc(X.n.de)}</b><small>${esc(t.skScore(ok,X.q.length))}</small></div><div class="xb"><button data-act="mkrev" data-v="${i}">${esc(t.mkSee)}</button></div></li>`}).join('')}</ul>
   <div class="acts"><button class="go" data-act="mkclose">${esc(t.mkClose)}</button></div></div>`}
 setInterval(()=>{const M=P.mock;if(!M||M.ph!=='run')return;const left=M.ends-Date.now();
   if(left<=0){mkNextSec();if(S.view==='kesfet'&&S.xs==='k'&&mkCur())render();return}
   document.querySelectorAll('.mkTv').forEach(el=>{el.textContent=mmss(left);el.parentNode.classList.toggle('warn',left<60000)})},1000);
 const hubSecs=()=>{const g=GL(),t=T(),cw=xItems('w').length,cr=xItems('r').length,cg=(g.grammar||[]).length;
-  return[['w',t.xW,cw],['r',t.xR,cr],['k',t.xK,SKL().length],['g',t.xG,cg],['v',t.xV,verbsOpen().length]].filter(x=>x[2]>0)};
+  return[['w',t.xW,cw],['r',t.xR,cr],['k',t.xK,SKL().filter(skVis).length],['g',t.xG,cg],['v',t.xV,verbsOpen().length]].filter(x=>x[2]>0)};
 function itemLi(k,it){const t=T(),kn=wKnown(k,it),say=k==='w'?VDE(k,it):it[0];
   return`<li class="xi"><div class="xm"><b lang="de">${deH(k,it)}</b>${k==='w'&&it[2]&&it[2]!=='-'?`<small lang="de">${esc(it[2])}</small>`:''}<span class="xt"><bdi>${esc(VMEAN(k,it))}</bdi></span>${k==='w'&&it[3]?`<button class="xe" data-act="say" data-v="${esc(it[3])}" lang="de" dir="ltr">${esc(it[3])}</button>`:''}</div>
   <div class="xb"><button data-act="say" data-v="${esc(say)}" aria-label="${esc(t.listen)}" title="${esc(t.listen)}">🔊</button><button class="xk" data-wk="${esc(XK(k,it))}" aria-pressed="${kn}" aria-label="${esc(t.xKnown)}" title="${esc(t.xKnown)}">✓</button></div></li>`}
@@ -1896,19 +1898,19 @@ document.addEventListener('click',e=>{
   else if(a==='mkprev'){const M=P.mock;speechStop();if(M.ti>0)M.ti--;S.mkq=false;saveP();render();scrollTo(0,0)}
   else if(a==='mkquit'){if(!S.mkq){S.mkq=true;render();return}S.mkq=false;speechStop();P.mock=null;S.sk=null;saveP();render();scrollTo(0,0)}
   else if(a==='mkres'){mkFinish();saveP();render();scrollTo(0,0)}
-  else if(a==='mkrev'){const M=P.mock,X=skX(M.L,v);S.sk=v;S.ska=M.ans[v].a;S.sko=M.ans[v].o;S.skc=true;S.skShow=true;S.mkRev=true;render();scrollTo(0,0)}
+  else if(a==='mkrev'){const M=P.mock,X=skX(M.tl||M.L,v);S.sk=v;S.ska=M.ans[v].a;S.sko=M.ans[v].o;S.skc=true;S.skShow=true;S.mkRev=true;render();scrollTo(0,0)}
   else if(a==='mkclose'){P.mock=null;S.sk=null;S.mkRev=false;saveP();render();scrollTo(0,0)}
   else if(a==='rb'){const[sc,id,c,val]=v.split('|');let r;if(sc==='m'){const M=P.mock;if(!M)return;r=M.rub[id]=M.rub[id]||{}}else r=S.skr=S.skr||{};r[c]=+val;saveP();
     const y=scrollY;render();scrollTo(0,y)}
   else if(a==='skback'){S.sk=null;S.mkRev=false;speechStop();render()}
-  else if(a==='skplay'){const X=SKL().find(x=>x.id===S.sk);if(!X)return;const M=mkCur();if(M&&M.ph==='run'){const A=M.ans[X.id];if((A.p||0)>=2)return;A.p=(A.p||0)+1;saveP();render()}S.skSpk=true;speak(X.t.join(' '))}
-  else if(a==='skplaym'){const X=SKL().find(x=>x.id===S.sk);if(X){S.skSpk=true;speak(X.m.join(' '))}}
+  else if(a==='skplay'){const X=skFind(S.sk);if(!X)return;const M=mkCur();if(M&&M.ph==='run'){const A=M.ans[X.id];if((A.p||0)>=skLim(X))return;A.p=(A.p||0)+1;saveP();render()}S.skSpk=true;speak(X.t.join(' '))}
+  else if(a==='skplaym'){const X=skFind(S.sk);if(X){S.skSpk=true;speak(X.m.join(' '))}}
   else if(a==='skshow'){S.skShow=true;render()}
   else if(a==='skmodel'){S.skm=!S.skm;render()}
   else if(a==='skans'){const[i,j]=v.split(':').map(Number);if(S.skc)return;S.ska[i]=S.sko[i][j];if(mkCur())saveP();render()}
-  else if(a==='skcheck'){const X=SKL().find(x=>x.id===S.sk);if(!X)return;const ok=X.q.filter((q,i)=>S.ska[i]===skAns(q)).length;S.skc=true;S.skShow=true;
+  else if(a==='skcheck'){const X=skFind(S.sk);if(!X)return;const ok=X.q.filter((q,i)=>S.ska[i]===skAns(q)).length;S.skc=true;S.skShow=true;
     P.sk=P.sk||{};const k=skKey(X.id),o=P.sk[k];if(!Array.isArray(o)||ok>=o[0])P.sk[k]=[ok,X.q.length];if(ok)gain(5*ok);else saveP();render()}
-  else if(a==='skdone'){const X=SKL().find(x=>x.id===S.sk);if(!X)return;P.sk=P.sk||{};const first=P.sk[skKey(X.id)]==null;P.sk[skKey(X.id)]=rbAll(X,S.skr||{})?[rbSum(X,S.skr),rbMax(X),'r']:1;if(first)gain(20);else saveP();S.sk=null;speechStop();render()}
+  else if(a==='skdone'){const X=skFind(S.sk);if(!X)return;P.sk=P.sk||{};const first=P.sk[skKey(X.id)]==null;P.sk[skKey(X.id)]=rbAll(X,S.skr||{})?[rbSum(X,S.skr),rbMax(X),'r']:1;if(first)gain(20);else saveP();S.sk=null;speechStop();render()}
   else if(a==='vmore'){S.vAll=S.vAll||{};S.vAll[v]=!S.vAll[v];render()}
   else if(a==='xlow'){P.xLow=!P.xLow;S.cdk=null;if(S.cg&&S.cg!=='all'&&!XSETS(S.cs).some(X=>X.id===S.cg))S.cg='all';saveP();render()}
   else if(a==='tip')coach('think',pick(isExam()?t.tipsE:t.tips),[ac('tip2','tip'),ac('quiz','quiz','all')]);
@@ -1969,9 +1971,9 @@ function cardGot(){const v=V[S.deck[S.card]];dayFix();
 function cardAgain(){S.deck.push(S.deck[S.card]);S.card++;S.flip=false;render()}
 $('q').addEventListener('input',e=>{S.q=e.target.value;rExplore()});
 $('xq').addEventListener('input',e=>{S.xq=e.target.value;render()});
-document.addEventListener('input',e=>{const el=e.target;if(el.id==='skw'){const M=mkCur(),X=SKL().find(x=>x.id===S.sk);if(M&&M.ph==='run')M.ans[S.sk].w=el.value;else{P.skw=P.skw||{};P.skw[skKey(S.sk)]=el.value}const c=$('skwc'),tg=X?skTarget(X):0;if(c)c.textContent=tg?T().rbWords(wc(el.value),tg):T().skWords(wc(el.value));clearTimeout(S.skwT);S.skwT=setTimeout(saveP,600)}
+document.addEventListener('input',e=>{const el=e.target;if(el.id==='skw'){const M=mkCur(),X=skFind(S.sk);if(M&&M.ph==='run')M.ans[S.sk].w=el.value;else{P.skw=P.skw||{};P.skw[skKey(S.sk)]=el.value}const c=$('skwc'),tg=X?skTarget(X):0;if(c)c.textContent=tg?T().rbWords(wc(el.value),tg):T().skWords(wc(el.value));clearTimeout(S.skwT);S.skwT=setTimeout(saveP,600)}
   else if(el.dataset&&el.dataset.skp!=null){S.skp[+el.dataset.skp]=el.checked}});
-document.addEventListener('change',e=>{const el=e.target;if(el.dataset&&el.dataset.skz!=null&&!S.skc){const X=SKL().find(x=>x.id===S.sk);if(!X)return;S.ska[+el.dataset.skz]=el.value===''?undefined:X.o[+el.value];if(el.value==='')delete S.ska[+el.dataset.skz];if(mkCur())saveP();render()}});
+document.addEventListener('change',e=>{const el=e.target;if(el.dataset&&el.dataset.skz!=null&&!S.skc){const X=skFind(S.sk);if(!X)return;S.ska[+el.dataset.skz]=el.value===''?undefined:X.o[+el.value];if(el.value==='')delete S.ska[+el.dataset.skz];if(mkCur())saveP();render()}});
 $('rq').addEventListener('input',e=>{S.rq=e.target.value;rTop()});
 const remSave=()=>{const[h,m]=($('remt').value||'19:00').split(':').map(Number);P.rem={on:$('remon').checked,h:h|0,m:m|0};saveP();aCall('setReminder',P.rem.on,P.rem.h,P.rem.m);rSet()};
 document.addEventListener('change',e=>{const el=e.target;

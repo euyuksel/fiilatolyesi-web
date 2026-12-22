@@ -2564,6 +2564,2644 @@
      "worden"
     ],
     "ex": "telc"
+   },
+   {
+    "id": "d1h1",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 1 · Ansagen",
+     "tr": "Dinleme 1 · Anonslar",
+     "en": "Listening 1 · Announcements",
+     "ar": "الاستماع 1 · إعلانات",
+     "uk": "Слухання 1 · Оголошення"
+    },
+    "t": [
+     "Nummer 1. Sie haben die Nummer der Arztpraxis Doktor Yilmaz gewählt. Unsere Praxis ist vom 2. bis zum 13. August wegen Urlaub geschlossen. In dringenden Fällen wenden Sie sich bitte an die Praxis Doktor Becker in der Goethestraße 14. Ab dem 16. August sind wir wieder für Sie da.",
+     "Nummer 2. Liebe Fahrgäste, wegen eines Polizeieinsatzes fährt die Straßenbahnlinie 3 zurzeit nur bis zum Hauptbahnhof. Bitte steigen Sie dort in die Busse des Ersatzverkehrs um.",
+     "Nummer 3. Guten Tag, hier ist die Kita Regenbogen. Morgen machen wir mit allen Kindern einen Ausflug in den Tierpark. Bitte geben Sie Ihrem Kind wetterfeste Kleidung und etwas zu trinken mit. Ein Mittagessen bekommen die Kinder im Tierpark.",
+     "Nummer 4. Hallo, hier ist Herr Kaya von der Hausverwaltung. Am Donnerstag werden in Ihrem Haus die Rauchmelder geprüft. Der Techniker kommt zwischen 10 und 12 Uhr. Wenn Sie nicht zu Hause sind, geben Sie bitte Ihrem Nachbarn den Schlüssel."
+    ],
+    "q": [
+     [
+      "mc",
+      "Nummer 1: Was sollen Patienten in dringenden Fällen tun?",
+      "zu einer anderen Praxis gehen",
+      "am 16. August anrufen",
+      "den Notarzt rufen"
+     ],
+     [
+      "mc",
+      "Nummer 2: Was müssen die Fahrgäste machen?",
+      "am Hauptbahnhof in einen Bus umsteigen",
+      "mit der Linie 3 weiterfahren",
+      "zu Fuß zum Hauptbahnhof gehen"
+     ],
+     [
+      "mc",
+      "Nummer 3: Was soll das Kind mitbringen?",
+      "etwas zu trinken",
+      "ein Mittagessen",
+      "Geld für den Tierpark"
+     ],
+     [
+      "mc",
+      "Nummer 4: Was soll man tun, wenn man am Donnerstag nicht da ist?",
+      "den Schlüssel beim Nachbarn abgeben",
+      "die Hausverwaltung anrufen",
+      "einen neuen Termin machen"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "dtz,probe,einmal"
+   },
+   {
+    "id": "d1h2",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 2 · Radio",
+     "tr": "Dinleme 2 · Radyo",
+     "en": "Listening 2 · Radio",
+     "ar": "الاستماع 2 · الراديو",
+     "uk": "Слухання 2 · Радіо"
+    },
+    "t": [
+     "Nummer 5. Und nun das Wetter: Am Vormittag gibt es im ganzen Land noch Nebel, am Nachmittag wird es sonnig bei Temperaturen bis 18 Grad. Am Abend kann es im Süden Gewitter geben.",
+     "Nummer 6. Der Verkehr: Auf der B 10 in Richtung Stuttgart ist wegen Bauarbeiten nur eine Spur frei. Rechnen Sie mit etwa 20 Minuten Verspätung.",
+     "Nummer 7. Die Stadtbibliothek lädt am Samstag zum Lesefest für Familien ein. Von 10 bis 16 Uhr gibt es Vorlesestunden, Bastelangebote und einen Bücherflohmarkt. Der Eintritt ist frei.",
+     "Nummer 8. Achtung, Gewinnspiel! Rufen Sie heute zwischen 14 und 15 Uhr bei uns im Studio an und nennen Sie uns Ihren Lieblingssong. Unter allen Anrufern verlosen wir zwei Karten für das Konzert am Freitag.",
+     "Nummer 9. Das Gesundheitsamt warnt: Im Stadtsee wurden Bakterien gefunden. Bis auf Weiteres ist das Baden dort verboten. Spaziergänge am Ufer sind weiterhin möglich."
+    ],
+    "q": [
+     [
+      "mc",
+      "Nummer 5: Wie wird das Wetter am Nachmittag?",
+      "sonnig",
+      "neblig",
+      "gewittrig"
+     ],
+     [
+      "mc",
+      "Nummer 6: Was ist auf der B 10 los?",
+      "Es gibt eine Baustelle.",
+      "Es gab einen Unfall.",
+      "Die Straße ist ganz gesperrt."
+     ],
+     [
+      "mc",
+      "Nummer 7: Was kostet das Lesefest?",
+      "nichts",
+      "10 Euro",
+      "16 Euro"
+     ],
+     [
+      "mc",
+      "Nummer 8: Was kann man gewinnen?",
+      "Konzertkarten",
+      "ein Radio",
+      "einen Besuch im Studio"
+     ],
+     [
+      "mc",
+      "Nummer 9: Was ist im Stadtsee verboten?",
+      "schwimmen",
+      "spazieren gehen",
+      "Fahrrad fahren"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "dtz,probe,einmal"
+   },
+   {
+    "id": "d1h3",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 3 · Gespräche",
+     "tr": "Dinleme 3 · Konuşmalar",
+     "en": "Listening 3 · Conversations",
+     "ar": "الاستماع 3 · محادثات",
+     "uk": "Слухання 3 · Розмови"
+    },
+    "t": [
+     "Gespräch 1. Guten Tag, ich möchte mich für den Deutschkurs B1 anmelden. — Gern. Der nächste Kurs beginnt am 4. März, immer vormittags von 9 bis 12 Uhr 15. — Vormittags ist schwierig, ich arbeite bis mittags. Gibt es auch einen Abendkurs? — Ja, ab dem 11. März, dienstags und donnerstags von 18 bis 21 Uhr. — Den nehme ich.",
+     "Gespräch 2. Entschuldigung, wo finde ich hier Waschmittel? — Das steht in Gang 7, ganz hinten neben den Putzmitteln. — Danke. Haben Sie auch das Waschmittel ohne Duft, das im Prospekt war? — Das ist leider schon ausverkauft. Ab Montag bekommen wir neue Ware.",
+     "Gespräch 3. Hallo Svetlana, kommst du morgen mit zum Elternabend? — Ich kann leider nicht. Mein Mann hat Spätschicht, und ich habe keinen Babysitter für die Kleine. — Soll ich dir hinterher erzählen, was besprochen wurde? — Ja, das wäre super. Ruf mich einfach an.",
+     "Gespräch 4. Autowerkstatt Klein, guten Tag. — Guten Tag, mein Auto macht seit gestern komische Geräusche beim Bremsen. — Das sollten wir uns schnell ansehen. Können Sie heute um 16 Uhr vorbeikommen? — Heute geht es nicht, aber morgen früh. — Gut, dann morgen um 8 Uhr. Fahren Sie bis dahin bitte vorsichtig."
+    ],
+    "q": [
+     [
+      "rf",
+      "Gespräch 1: Der Mann besucht den Kurs am Vormittag.",
+      "f"
+     ],
+     [
+      "mc",
+      "Gespräch 1: Wann beginnt der Abendkurs?",
+      "am 11. März",
+      "am 4. März",
+      "am 18. März"
+     ],
+     [
+      "rf",
+      "Gespräch 2: Das Waschmittel steht neben den Putzmitteln.",
+      "r"
+     ],
+     [
+      "mc",
+      "Gespräch 2: Warum kann die Frau das Waschmittel ohne Duft nicht kaufen?",
+      "Es ist ausverkauft.",
+      "Es ist zu teuer.",
+      "Es gibt es nur im Internet."
+     ],
+     [
+      "rf",
+      "Gespräch 3: Svetlana geht morgen zum Elternabend.",
+      "f"
+     ],
+     [
+      "mc",
+      "Gespräch 3: Warum kann Svetlana nicht kommen?",
+      "Niemand kann auf ihr Kind aufpassen.",
+      "Sie muss selbst arbeiten.",
+      "Sie ist krank."
+     ],
+     [
+      "rf",
+      "Gespräch 4: Das Auto hat ein Problem mit den Bremsen.",
+      "r"
+     ],
+     [
+      "mc",
+      "Gespräch 4: Wann bringt der Kunde das Auto in die Werkstatt?",
+      "morgen um 8 Uhr",
+      "heute um 16 Uhr",
+      "übermorgen"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "dtz,probe,einmal"
+   },
+   {
+    "id": "d1h4",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 4 · Meinungen",
+     "tr": "Dinleme 4 · Görüşler",
+     "en": "Listening 4 · Opinions",
+     "ar": "الاستماع 4 · آراء",
+     "uk": "Слухання 4 · Думки"
+    },
+    "t": [
+     "Thema: Sollten Kinder im Haushalt helfen?",
+     "Person 1, Frau Kaya: Bei uns hat jedes Kind eine feste Aufgabe. Meine Tochter deckt den Tisch, mein Sohn bringt den Müll raus. So lernen sie, dass eine Familie zusammenarbeitet.",
+     "Person 2, Herr Brandt: Ich finde, Kinder haben heute in der Schule schon genug Stress. Zu Hause sollen sie sich erholen. Die Hausarbeit machen bei uns meine Frau und ich.",
+     "Person 3, Frau Petrov: Ich gebe meinen Kindern ein bisschen Taschengeld, wenn sie helfen, zum Beispiel beim Staubsaugen. So lernen sie gleichzeitig, mit Geld umzugehen."
+    ],
+    "q": [
+     [
+      "zu",
+      "Person 1 (Frau Kaya)",
+      "Jedes Kind sollte eine bestimmte Aufgabe haben."
+     ],
+     [
+      "zu",
+      "Person 2 (Herr Brandt)",
+      "Kinder sollten zu Hause keine Pflichten haben."
+     ],
+     [
+      "zu",
+      "Person 3 (Frau Petrov)",
+      "Kinder sollten für ihre Hilfe etwas Geld bekommen."
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Kinder sollten für ihre Hilfe etwas Geld bekommen.",
+     "Jedes Kind sollte eine bestimmte Aufgabe haben.",
+     "Kinder sollten zu Hause keine Pflichten haben.",
+     "Kinder sollten nur am Wochenende helfen.",
+     "Die Schule sollte Hausarbeit unterrichten.",
+     "Eltern sollten im Haushalt nicht helfen."
+    ],
+    "ex": "dtz,probe,einmal"
+   },
+   {
+    "id": "d1l1",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 1 · Wegweiser",
+     "tr": "Okuma 1 · Yönlendirme tabelası",
+     "en": "Reading 1 · Directory",
+     "ar": "القراءة 1 · دليل",
+     "uk": "Читання 1 · Покажчик"
+    },
+    "t": [
+     "Lesen Sie die Situationen und den Wegweiser. In welches Stockwerk gehen Sie?",
+     "Kaufhaus am Markt – Wegweiser. Untergeschoss: Lebensmittel, Getränke, Haushaltswaren. Erdgeschoss: Kosmetik, Schmuck, Uhren, Information, Schlüsseldienst. 1. Stock: Damenmode, Schuhe, Taschen. 2. Stock: Herrenmode, Sportbekleidung, Sportgeräte. 3. Stock: Kinderabteilung, Spielwaren, Schreibwaren, Bücher. 4. Stock: Elektro, Computer, Handys, Kundenservice, Restaurant."
+    ],
+    "q": [
+     [
+      "mc",
+      "Sie brauchen einen zweiten Schlüssel für Ihre Wohnung.",
+      "Erdgeschoss",
+      "Untergeschoss",
+      "4. Stock"
+     ],
+     [
+      "mc",
+      "Sie möchten für Ihren Sohn Hefte für die Schule kaufen.",
+      "3. Stock",
+      "2. Stock",
+      "Erdgeschoss"
+     ],
+     [
+      "mc",
+      "Ihr neues Handy funktioniert nicht, und Sie möchten es reklamieren.",
+      "4. Stock",
+      "Erdgeschoss",
+      "3. Stock"
+     ],
+     [
+      "mc",
+      "Sie möchten eine Sporthose für Ihren Mann kaufen.",
+      "2. Stock",
+      "1. Stock",
+      "3. Stock"
+     ],
+     [
+      "mc",
+      "Sie möchten Töpfe und Pfannen kaufen.",
+      "Untergeschoss",
+      "4. Stock",
+      "Erdgeschoss"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "dtz,probe"
+   },
+   {
+    "id": "d1l2",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 2 · Anzeigen",
+     "tr": "Okuma 2 · İlanlar",
+     "en": "Reading 2 · Adverts",
+     "ar": "القراءة 2 · إعلانات",
+     "uk": "Читання 2 · Оголошення"
+    },
+    "t": [
+     "Lesen Sie die Situationen und die Anzeigen a bis h. Welche Anzeige passt? Für eine Situation gibt es keine passende Anzeige; wählen Sie dann X."
+    ],
+    "q": [
+     [
+      "zu",
+      "Sie möchten Deutsch lernen, haben aber unter der Woche keine Zeit. Ihr Kind ist drei Jahre alt.",
+      "Deutschkurs am Wochenende: samstags 9–13 Uhr, mit Kinderbetreuung"
+     ],
+     [
+      "zu",
+      "Ihr Vermieter will Ihnen die Kaution nicht zurückzahlen.",
+      "Mieterverein: Beratung bei Problemen mit dem Vermieter, für Mitglieder kostenlos"
+     ],
+     [
+      "zu",
+      "Sie möchten den Führerschein machen, verstehen aber noch nicht alles auf Deutsch.",
+      "Fahrschule Mobil: Theorieunterricht auch auf Arabisch und Türkisch"
+     ],
+     [
+      "zu",
+      "Sie suchen eine Arbeit am Nachmittag.",
+      "X – keine passende Anzeige"
+     ],
+     [
+      "zu",
+      "Sie brauchen für Ihr Baby günstig ein Bett.",
+      "Möbel zu verschenken: Sofa und Kinderbett, nur Selbstabholung"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Deutschkurs am Wochenende: samstags 9–13 Uhr, mit Kinderbetreuung",
+     "Möbel zu verschenken: Sofa und Kinderbett, nur Selbstabholung",
+     "Minijob: Zeitungen austragen, früh morgens, dreimal pro Woche",
+     "Fahrschule Mobil: Theorieunterricht auch auf Arabisch und Türkisch",
+     "Mieterverein: Beratung bei Problemen mit dem Vermieter, für Mitglieder kostenlos",
+     "Kinderarztpraxis Dr. Wolf: nimmt neue Patienten auf, Termine auch online",
+     "Kleidertausch im Familienzentrum: Bringen Sie, was Sie nicht mehr brauchen",
+     "Elektriker-Notdienst: rund um die Uhr erreichbar",
+     "X – keine passende Anzeige"
+    ],
+    "ex": "dtz,probe"
+   },
+   {
+    "id": "d1l3",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 3 · Kurze Texte",
+     "tr": "Okuma 3 · Kısa metinler",
+     "en": "Reading 3 · Short texts",
+     "ar": "القراءة 3 · نصوص قصيرة",
+     "uk": "Читання 3 · Короткі тексти"
+    },
+    "t": [
+     "Lesen Sie die Texte und lösen Sie die Aufgaben.",
+     "Text 1 – Neue Sprechstunde für Familien. Ab Februar bietet das Jugendamt jeden Mittwoch von 14 bis 17 Uhr eine offene Sprechstunde für Eltern an. Ohne Termin können Familien dort Fragen zu Kindergeld, Kita-Plätzen oder Erziehung stellen. Bei Bedarf sind Dolmetscherinnen für Arabisch, Russisch und Türkisch anwesend.",
+     "Text 2 – Liebe Eltern, am Freitag, den 21. Juni, feiern wir unser Schulfest. Wir freuen uns über Kuchen- und Salatspenden. Bitte tragen Sie sich bis zum 14. Juni in die Liste am Eingang ein. Der Unterricht endet an diesem Tag bereits um 11:30 Uhr; das Fest beginnt um 14 Uhr. Ihre Klassenlehrerinnen",
+     "Text 3 – Sehr geehrte Kundin, sehr geehrter Kunde, ab dem 1. April erhöhen sich unsere Strompreise um 2 Cent pro Kilowattstunde. Ihr monatlicher Abschlag steigt dadurch von 58 auf 63 Euro. Sie haben bis zum 31. März ein Sonderkündigungsrecht. Bei Fragen erreichen Sie unseren Kundenservice montags bis freitags von 8 bis 20 Uhr."
+    ],
+    "q": [
+     [
+      "rf",
+      "Text 1: Für die Sprechstunde braucht man einen Termin.",
+      "f"
+     ],
+     [
+      "mc",
+      "Text 1: Was gibt es bei Bedarf?",
+      "Übersetzung",
+      "Kinderbetreuung",
+      "finanzielle Hilfe"
+     ],
+     [
+      "rf",
+      "Text 2: Am Tag des Schulfestes gibt es keinen Unterricht.",
+      "f"
+     ],
+     [
+      "mc",
+      "Text 2: Was sollen die Eltern bis zum 14. Juni tun?",
+      "sich in eine Liste eintragen",
+      "einen Kuchen kaufen",
+      "Eintritt für das Fest bezahlen"
+     ],
+     [
+      "rf",
+      "Text 3: Der Kunde muss ab April mehr bezahlen.",
+      "r"
+     ],
+     [
+      "mc",
+      "Text 3: Bis wann kann der Kunde kündigen?",
+      "bis zum 31. März",
+      "bis zum 1. April",
+      "jederzeit"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "dtz,probe"
+   },
+   {
+    "id": "d1l4",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 4 · Informationsblatt",
+     "tr": "Okuma 4 · Bilgi broşürü",
+     "en": "Reading 4 · Information leaflet",
+     "ar": "القراءة 4 · نشرة معلومات",
+     "uk": "Читання 4 · Інформаційний листок"
+    },
+    "t": [
+     "Lesen Sie den Text. Sind die Aussagen richtig oder falsch?",
+     "Abfallkalender – So trennen Sie richtig. Die gelbe Tonne ist für Verpackungen aus Plastik und Metall, zum Beispiel Joghurtbecher oder Konservendosen. Die Verpackungen müssen nicht gespült werden, sie sollen aber leer sein.",
+     "In die blaue Tonne gehören Papier und Kartons. Bitte falten Sie große Kartons, damit mehr Platz in der Tonne bleibt. Glas bringen Sie zu den Containern im Wohngebiet, getrennt nach Weiß-, Braun- und Grünglas. Einwerfen dürfen Sie nur werktags zwischen 7 und 20 Uhr.",
+     "Sperrmüll wie alte Möbel holen wir zweimal im Jahr kostenlos bei Ihnen ab. Melden Sie den Termin bitte online oder telefonisch an."
+    ],
+    "q": [
+     [
+      "rf",
+      "Joghurtbecher muss man vor dem Wegwerfen spülen.",
+      "f"
+     ],
+     [
+      "rf",
+      "Am Sonntag darf man kein Glas in die Container werfen.",
+      "r"
+     ],
+     [
+      "rf",
+      "Für die Abholung von Sperrmüll muss man bezahlen.",
+      "f"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "dtz,probe"
+   },
+   {
+    "id": "d1l5",
+    "ty": "bausteine",
+    "n": {
+     "de": "Lesen Teil 5 · Brief mit Lücken",
+     "tr": "Okuma 5 · Boşluklu mektup",
+     "en": "Reading 5 · Letter with gaps",
+     "ar": "القراءة 5 · رسالة بفراغات",
+     "uk": "Читання 5 · Лист із пропусками"
+    },
+    "t": [
+     "Sehr geehrte Damen und Herren,",
+     "ich habe in Ihrer Zeitung die Anzeige für den Computerkurs gelesen und (1) ______ mich sehr dafür. Leider steht in der Anzeige nicht, (2) ______ der Kurs genau beginnt. Außerdem möchte ich wissen, (3) ______ ich ein eigenes Notebook mitbringen muss.",
+     "Ich arbeite von Montag bis Freitag, (4) ______ kann ich nur am Abend oder am Wochenende. Könnten Sie mir bitte auch (5) ______, wie viel der Kurs kostet? Ich freue mich (6) ______ Ihre Antwort.",
+     "Mit freundlichen Grüßen",
+     "Amira Haddad"
+    ],
+    "q": [
+     [
+      "mc",
+      "Lücke 1",
+      "interessiere",
+      "interessiert",
+      "interessieren"
+     ],
+     [
+      "mc",
+      "Lücke 2",
+      "wann",
+      "wie",
+      "wo"
+     ],
+     [
+      "mc",
+      "Lücke 3",
+      "ob",
+      "dass",
+      "wenn"
+     ],
+     [
+      "mc",
+      "Lücke 4",
+      "deshalb",
+      "obwohl",
+      "trotzdem"
+     ],
+     [
+      "mc",
+      "Lücke 5",
+      "sagen",
+      "sagt",
+      "gesagt"
+     ],
+     [
+      "mc",
+      "Lücke 6",
+      "auf",
+      "über",
+      "für"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "dtz,probe"
+   },
+   {
+    "id": "d1s1",
+    "ty": "schreiben",
+    "n": {
+     "de": "Schreiben · Antwort auf eine Einladung",
+     "tr": "Yazma · Davete cevap",
+     "en": "Writing · Replying to an invitation",
+     "ar": "الكتابة · الرد على دعوة",
+     "uk": "Письмо · Відповідь на запрошення"
+    },
+    "t": [
+     "Ihre Nachbarin, Frau Lehmann, hat alle Hausbewohner zu einem Hoffest am Samstag eingeladen. Schreiben Sie Frau Lehmann eine Antwort. Schreiben Sie etwas zu allen vier Punkten."
+    ],
+    "q": [],
+    "p": [
+     "Bedanken Sie sich für die Einladung.",
+     "Sagen Sie zu und schreiben Sie, mit wem Sie kommen.",
+     "Was bringen Sie mit?",
+     "Fragen Sie, wann das Fest beginnt oder ob Sie helfen können."
+    ],
+    "m": [
+     "Liebe Frau Lehmann,",
+     "vielen Dank für die Einladung zum Hoffest! Ich komme sehr gern, und meine Frau und unsere beiden Kinder kommen auch mit. Ich kann einen Nudelsalat und Getränke für die Kinder mitbringen. Wann genau beginnt das Fest? Ich kann auch gern beim Aufbau der Tische helfen, wenn Sie Unterstützung brauchen.",
+     "Viele Grüße",
+     "Tarek Mansour"
+    ],
+    "ex": "dtz,probe"
+   },
+   {
+    "id": "d1k1",
+    "ty": "sprechen",
+    "n": {
+     "de": "Sprechen Teil 1 · Sich vorstellen",
+     "tr": "Konuşma 1 · Kendini tanıtmak",
+     "en": "Speaking 1 · Introducing yourself",
+     "ar": "المحادثة 1 · التعريف بالنفس",
+     "uk": "Говоріння 1 · Розповідь про себе"
+    },
+    "t": [
+     "Stellen Sie sich vor. Sprechen Sie zu den Stichpunkten. Danach stellt Ihnen die Prüferin noch ein bis zwei Fragen."
+    ],
+    "q": [],
+    "p": [
+     "Name und Herkunft",
+     "Wohnort und seit wann in Deutschland",
+     "Familie",
+     "Arbeit oder Ausbildung",
+     "Sprachen"
+    ],
+    "m": [
+     "Mein Name ist Leyla Ahmadi. Ich komme aus dem Iran, aus der Stadt Tabris. Seit drei Jahren wohne ich in Dortmund.",
+     "Ich bin verheiratet und habe zwei Kinder; meine Tochter ist sieben und mein Sohn vier Jahre alt.",
+     "In meinem Heimatland habe ich als Grundschullehrerin gearbeitet. Hier arbeite ich zurzeit in einer Kita als Helferin und möchte später eine Ausbildung zur Erzieherin machen.",
+     "Ich spreche Persisch, Aserbaidschanisch, ein bisschen Englisch und jetzt auch Deutsch."
+    ],
+    "ex": "dtz,probe"
+   },
+   {
+    "id": "d1k2",
+    "ty": "sprechen",
+    "n": {
+     "de": "Sprechen Teil 2 · Über ein Foto sprechen",
+     "tr": "Konuşma 2 · Bir fotoğraf hakkında konuşmak",
+     "en": "Speaking 2 · Talking about a photo",
+     "ar": "المحادثة 2 · الحديث عن صورة",
+     "uk": "Говоріння 2 · Розмова про фото"
+    },
+    "t": [
+     "Stellen Sie sich dieses Foto vor: Eine Familie sitzt an einem Sonntagnachmittag im Park auf einer Decke. Es gibt Kuchen und Obst, zwei Kinder spielen Fußball, die Großmutter liest ein Buch. Beschreiben Sie das Foto und erzählen Sie dann von Ihren eigenen Erfahrungen zum Thema „Freizeit mit der Familie“."
+    ],
+    "q": [],
+    "p": [
+     "Was sehen Sie auf dem Foto?",
+     "Was machen Sie am Wochenende mit Ihrer Familie?",
+     "Wie verbringen Familien in Ihrem Heimatland ihre Freizeit?"
+    ],
+    "m": [
+     "Auf dem Foto sehe ich eine Familie im Park. Sie sitzen auf einer Decke und essen Kuchen und Obst. Zwei Kinder spielen Fußball, und die Großmutter liest ein Buch. Das Wetter ist wahrscheinlich schön, und alle sehen entspannt aus.",
+     "Am Wochenende gehen wir auch oft in den Park oder an den See, wenn das Wetter gut ist. Meine Kinder fahren gern Fahrrad. Bei Regen besuchen wir Freunde oder gehen ins Schwimmbad.",
+     "In meinem Heimatland verbringen Familien sehr viel Zeit zusammen. Am Freitag trifft sich oft die ganze große Familie zum Essen, manchmal mit dreißig Personen. Das vermisse ich hier ein bisschen."
+    ],
+    "ex": "dtz,probe"
+   },
+   {
+    "id": "d1k3",
+    "ty": "sprechen",
+    "n": {
+     "de": "Sprechen Teil 3 · Gemeinsam planen",
+     "tr": "Konuşma 3 · Birlikte planlamak",
+     "en": "Speaking 3 · Planning together",
+     "ar": "المحادثة 3 · التخطيط معًا",
+     "uk": "Говоріння 3 · Спільне планування"
+    },
+    "t": [
+     "Ihre Nachbarin, Frau Berg, hatte eine Operation und kann zwei Wochen lang nicht einkaufen gehen. Sie und Ihr Gesprächspartner möchten ihr helfen. Planen Sie gemeinsam. Machen Sie Vorschläge und reagieren Sie auf die Vorschläge Ihres Partners."
+    ],
+    "q": [],
+    "p": [
+     "Einkaufen: wer und wann?",
+     "Was braucht Frau Berg?",
+     "Wer geht mit ihrem Hund spazieren?",
+     "Besuch und Unterhaltung"
+    ],
+    "m": [
+     "Wollen wir uns beim Einkaufen abwechseln? Ich könnte montags und donnerstags gehen. — Gut, dann übernehme ich Dienstag und Samstag.",
+     "Wir sollten sie fragen, was sie braucht, und eine Liste machen. Vielleicht braucht sie auch Medikamente aus der Apotheke. — Ja, die Apotheke liegt auf meinem Weg zur Arbeit, das mache ich.",
+     "Und der Hund? Ich habe morgens wenig Zeit. — Kein Problem, ich gehe morgens mit ihm. Kannst du abends eine Runde gehen? — Ja, das passt.",
+     "Ich finde, wir sollten sie auch einfach besuchen, damit sie sich nicht allein fühlt. Vielleicht am Sonntag mit einem Kuchen? — Sehr gute Idee, das machen wir zusammen."
+    ],
+    "ex": "dtz,probe"
+   },
+   {
+    "id": "d2h1",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 1 · Ansagen",
+     "tr": "Dinleme 1 · Anonslar",
+     "en": "Listening 1 · Announcements",
+     "ar": "الاستماع 1 · إعلانات",
+     "uk": "Слухання 1 · Оголошення"
+    },
+    "t": [
+     "Nummer 1. Herzlich willkommen beim Bürgerbüro. Für Anmeldungen und Ummeldungen drücken Sie bitte die 1. Für Fragen zu Personalausweis und Reisepass drücken Sie die 2. Für alle anderen Anliegen bleiben Sie bitte in der Leitung.",
+     "Nummer 2. Hallo Frau Rossi, hier ist Frau Klein von der Schule Ihrer Tochter. Lucia hat sich im Sportunterricht am Fuß verletzt. Es ist nichts Schlimmes, aber sie kann nicht gut laufen. Bitte holen Sie sie so bald wie möglich im Sekretariat ab.",
+     "Nummer 3. Liebe Kundinnen und Kunden, unser Geschäft ist ab sofort auch am Samstag bis 20 Uhr geöffnet. Bei einem Einkauf ab 50 Euro erhalten Sie diese Woche einen Gutschein über 5 Euro.",
+     "Nummer 4. Guten Tag, hier ist die Zahnarztpraxis Doktor Müller. Wir möchten Sie an Ihren Termin morgen um 10 Uhr 30 erinnern. Bitte bringen Sie Ihre Versichertenkarte und Ihr Bonusheft mit."
+    ],
+    "q": [
+     [
+      "mc",
+      "Nummer 1: Sie möchten einen neuen Reisepass beantragen. Was machen Sie?",
+      "die 2 drücken",
+      "die 1 drücken",
+      "in der Leitung bleiben"
+     ],
+     [
+      "mc",
+      "Nummer 2: Was soll Frau Rossi tun?",
+      "ihre Tochter in der Schule abholen",
+      "mit ihrer Tochter zum Arzt gehen",
+      "die Lehrerin zurückrufen"
+     ],
+     [
+      "mc",
+      "Nummer 3: Was bekommt man bei einem Einkauf ab 50 Euro?",
+      "einen Gutschein",
+      "50 Euro Rabatt",
+      "ein Geschenk"
+     ],
+     [
+      "mc",
+      "Nummer 4: Was soll der Patient mitbringen?",
+      "die Versichertenkarte und das Bonusheft",
+      "nur die Versichertenkarte",
+      "eine Überweisung vom Hausarzt"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "dtz,probe,einmal"
+   },
+   {
+    "id": "d2h2",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 2 · Radio",
+     "tr": "Dinleme 2 · Radyo",
+     "en": "Listening 2 · Radio",
+     "ar": "الاستماع 2 · الراديو",
+     "uk": "Слухання 2 · Радіо"
+    },
+    "t": [
+     "Nummer 5. Das Wetter: Heute bleibt es im Norden regnerisch und windig. Im Süden ist es freundlicher, dort scheint zeitweise die Sonne. Morgen wird es überall kühler.",
+     "Nummer 6. Der Verkehr: Wegen eines Unfalls ist auf der A 40 die Ausfahrt Mitte gesperrt. Bitte nutzen Sie die Ausfahrt Ost.",
+     "Nummer 7. Ab Montag gelten im Hallenbad neue Öffnungszeiten: Montag bis Freitag von 6 bis 21 Uhr, am Wochenende von 8 bis 18 Uhr. Dienstags ist das Bad nur für Schulen und Vereine geöffnet.",
+     "Nummer 8. Achtung, Autofahrer: Die Polizei kontrolliert in dieser Woche besonders oft die Geschwindigkeit vor Schulen und Kindergärten.",
+     "Nummer 9. Das Jobcenter informiert: Am Donnerstag findet im Rathaus eine Jobmesse statt. Über 40 Firmen aus der Region stellen sich vor. Bringen Sie am besten Ihren Lebenslauf mit."
+    ],
+    "q": [
+     [
+      "mc",
+      "Nummer 5: Wo ist das Wetter heute besser?",
+      "im Süden",
+      "im Norden",
+      "überall"
+     ],
+     [
+      "mc",
+      "Nummer 6: Was sollen Autofahrer auf der A 40 tun?",
+      "eine andere Ausfahrt nehmen",
+      "langsamer fahren",
+      "die Autobahn verlassen"
+     ],
+     [
+      "mc",
+      "Nummer 7: Wann können normale Besucher nicht ins Hallenbad?",
+      "am Dienstag",
+      "am Wochenende",
+      "am Montag"
+     ],
+     [
+      "mc",
+      "Nummer 8: Was macht die Polizei diese Woche?",
+      "Sie kontrolliert die Geschwindigkeit.",
+      "Sie besucht Schulen.",
+      "Sie sperrt Straßen."
+     ],
+     [
+      "mc",
+      "Nummer 9: Was sollen Besucher zur Jobmesse mitbringen?",
+      "einen Lebenslauf",
+      "einen Ausweis",
+      "eine Einladung"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "dtz,probe,einmal"
+   },
+   {
+    "id": "d2h3",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 3 · Gespräche",
+     "tr": "Dinleme 3 · Konuşmalar",
+     "en": "Listening 3 · Conversations",
+     "ar": "الاستماع 3 · محادثات",
+     "uk": "Слухання 3 · Розмови"
+    },
+    "t": [
+     "Gespräch 1. Guten Tag, ich möchte ein Konto eröffnen. — Gern. Haben Sie einen Termin? — Nein, leider nicht. — Dann müssen Sie heute etwa eine Stunde warten. Oder Sie machen online einen Termin, zum Beispiel für morgen. — Dann mache ich lieber einen Termin.",
+     "Gespräch 2. Guten Tag, ich habe gestern bei Ihnen diese Lampe gekauft, aber sie funktioniert nicht. — Haben Sie den Kassenbon? — Ja, hier. — Möchten Sie eine neue Lampe oder Ihr Geld zurück? — Lieber das Geld zurück, bitte.",
+     "Gespräch 3. Du, Ahmed, gehst du am Samstag mit zum Fußballspiel? — Ich weiß noch nicht, ich muss vielleicht arbeiten. — Schade. Die Karten kosten nur 12 Euro. — Ich sage dir morgen Bescheid, okay?",
+     "Gespräch 4. Praxis Doktor Haas, guten Morgen. — Guten Morgen, ich habe seit drei Tagen starke Halsschmerzen und Fieber. — Kommen Sie am besten gleich heute in die offene Sprechstunde, von 11 bis 12 Uhr. Sie brauchen keinen Termin. — Vielen Dank, dann komme ich um elf."
+    ],
+    "q": [
+     [
+      "rf",
+      "Gespräch 1: Die Frau hat einen Termin bei der Bank.",
+      "f"
+     ],
+     [
+      "mc",
+      "Gespräch 1: Was macht die Frau?",
+      "Sie macht einen Termin.",
+      "Sie wartet eine Stunde.",
+      "Sie geht zu einer anderen Bank."
+     ],
+     [
+      "rf",
+      "Gespräch 2: Die Lampe ist kaputt.",
+      "r"
+     ],
+     [
+      "mc",
+      "Gespräch 2: Was möchte die Kundin?",
+      "ihr Geld zurück",
+      "eine neue Lampe",
+      "einen Gutschein"
+     ],
+     [
+      "rf",
+      "Gespräch 3: Ahmed geht sicher mit zum Fußballspiel.",
+      "f"
+     ],
+     [
+      "mc",
+      "Gespräch 3: Wann sagt Ahmed Bescheid?",
+      "morgen",
+      "am Samstag",
+      "heute Abend"
+     ],
+     [
+      "rf",
+      "Gespräch 4: Der Mann ist seit drei Tagen krank.",
+      "r"
+     ],
+     [
+      "mc",
+      "Gespräch 4: Wann geht der Mann zum Arzt?",
+      "heute um 11 Uhr",
+      "morgen früh",
+      "in drei Tagen"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "dtz,probe,einmal"
+   },
+   {
+    "id": "d2h4",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 4 · Meinungen",
+     "tr": "Dinleme 4 · Görüşler",
+     "en": "Listening 4 · Opinions",
+     "ar": "الاستماع 4 · آراء",
+     "uk": "Слухання 4 · Думки"
+    },
+    "t": [
+     "Thema: Braucht man in der Stadt ein Auto?",
+     "Person 1, Herr Novak: Ohne Auto geht es bei mir nicht. Ich arbeite im Schichtdienst, und nachts fahren bei uns keine Busse.",
+     "Person 2, Frau Schmitt: Wir haben unser Auto vor einem Jahr verkauft. Mit Fahrrad und Bus kommen wir überall hin, und wir sparen viel Geld.",
+     "Person 3, Frau Haddad: Ein eigenes Auto brauche ich nicht. Wenn wir einmal etwas Großes transportieren müssen, leihen wir uns eins über Carsharing."
+    ],
+    "q": [
+     [
+      "zu",
+      "Person 1 (Herr Novak)",
+      "Für Menschen, die nachts arbeiten, ist ein Auto wichtig."
+     ],
+     [
+      "zu",
+      "Person 2 (Frau Schmitt)",
+      "Ohne Auto spart man Geld."
+     ],
+     [
+      "zu",
+      "Person 3 (Frau Haddad)",
+      "Man kann sich ein Auto teilen, wenn man es braucht."
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Ohne Auto spart man Geld.",
+     "Für Menschen, die nachts arbeiten, ist ein Auto wichtig.",
+     "Man kann sich ein Auto teilen, wenn man es braucht.",
+     "Autos sollten in der Stadt verboten werden.",
+     "Busse sind zu teuer.",
+     "Ein Auto ist für Familien mit Kindern nötig."
+    ],
+    "ex": "dtz,probe,einmal"
+   },
+   {
+    "id": "d2l1",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 1 · Wegweiser",
+     "tr": "Okuma 1 · Yönlendirme tabelası",
+     "en": "Reading 1 · Directory",
+     "ar": "القراءة 1 · دليل",
+     "uk": "Читання 1 · Покажчик"
+    },
+    "t": [
+     "Lesen Sie die Situationen und den Wegweiser. In welches Stockwerk gehen Sie?",
+     "Bürgerzentrum Nord – Wegweiser. Erdgeschoss: Information, Bürgerbüro (Anmeldung, Ausweise), Fundbüro. 1. Stock: Sozialamt, Wohngeldstelle, Jugendamt. 2. Stock: Standesamt (Hochzeiten, Geburten), Ausländerbehörde. 3. Stock: Volkshochschule – Kursanmeldung, Beratung zu Integrationskursen. 4. Stock: Stadtbibliothek, Café."
+    ],
+    "q": [
+     [
+      "mc",
+      "Sie haben Ihren Regenschirm im Bus vergessen.",
+      "Erdgeschoss",
+      "1. Stock",
+      "4. Stock"
+     ],
+     [
+      "mc",
+      "Ihr Baby ist geboren, und Sie möchten die Geburt melden.",
+      "2. Stock",
+      "Erdgeschoss",
+      "1. Stock"
+     ],
+     [
+      "mc",
+      "Sie möchten Hilfe bei der Miete beantragen.",
+      "1. Stock",
+      "2. Stock",
+      "3. Stock"
+     ],
+     [
+      "mc",
+      "Sie möchten sich für einen Englischkurs anmelden.",
+      "3. Stock",
+      "4. Stock",
+      "Erdgeschoss"
+     ],
+     [
+      "mc",
+      "Ihre Aufenthaltserlaubnis muss verlängert werden.",
+      "2. Stock",
+      "Erdgeschoss",
+      "1. Stock"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "dtz,probe"
+   },
+   {
+    "id": "d2l2",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 2 · Anzeigen",
+     "tr": "Okuma 2 · İlanlar",
+     "en": "Reading 2 · Adverts",
+     "ar": "القراءة 2 · إعلانات",
+     "uk": "Читання 2 · Оголошення"
+    },
+    "t": [
+     "Lesen Sie die Situationen und die Anzeigen a bis h. Welche Anzeige passt? Für eine Situation gibt es keine passende Anzeige; wählen Sie dann X."
+    ],
+    "q": [
+     [
+      "zu",
+      "Sie suchen eine Arbeit, bei der Sie nachmittags putzen.",
+      "Putzhilfe gesucht: zweimal pro Woche nachmittags, Privathaushalt"
+     ],
+     [
+      "zu",
+      "Sie haben viele offene Rechnungen und wissen nicht, wie Sie sie bezahlen sollen.",
+      "Schuldnerberatung der Caritas: vertraulich und kostenlos"
+     ],
+     [
+      "zu",
+      "Sie ziehen um und brauchen Kartons.",
+      "Umzugskartons zu verschenken, ca. 30 Stück"
+     ],
+     [
+      "zu",
+      "Ihr Sohn ist in der dritten Klasse und braucht Hilfe bei den Hausaufgaben.",
+      "Hausaufgabenhilfe für Grundschulkinder: kostenlos, im Familienzentrum"
+     ],
+     [
+      "zu",
+      "Sie suchen eine Wohnung für Ihre Familie mit drei Kindern.",
+      "X – keine passende Anzeige"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Nähkurs für Anfängerinnen: Nähmaschinen vorhanden, abends",
+     "Zimmer zur Untermiete: 1 Zimmer, möbliert, für 6 Monate",
+     "Putzhilfe gesucht: zweimal pro Woche nachmittags, Privathaushalt",
+     "Fahrrad-Reparaturkurs für Frauen, samstags",
+     "Hausaufgabenhilfe für Grundschulkinder: kostenlos, im Familienzentrum",
+     "Schuldnerberatung der Caritas: vertraulich und kostenlos",
+     "Umzugskartons zu verschenken, ca. 30 Stück",
+     "Babyschwimmen für Kinder von 6 bis 18 Monaten",
+     "X – keine passende Anzeige"
+    ],
+    "ex": "dtz,probe"
+   },
+   {
+    "id": "d2l3",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 3 · Kurze Texte",
+     "tr": "Okuma 3 · Kısa metinler",
+     "en": "Reading 3 · Short texts",
+     "ar": "القراءة 3 · نصوص قصيرة",
+     "uk": "Читання 3 · Короткі тексти"
+    },
+    "t": [
+     "Lesen Sie die Texte und lösen Sie die Aufgaben.",
+     "Text 1 – Neues Angebot im Stadtteil: Seit dieser Woche fährt ein Bücherbus jeden Dienstag in die Siedlung am Waldrand. Von 15 bis 18 Uhr können Kinder und Erwachsene dort Bücher, Zeitschriften und Hörbücher ausleihen. Ein Ausweis der Stadtbibliothek ist nötig; für Kinder ist er kostenlos.",
+     "Text 2 – Liebe Eltern, in unserer Kita gab es mehrere Fälle von Läusen. Bitte kontrollieren Sie die Haare Ihres Kindes. Wenn Sie Läuse finden, darf Ihr Kind erst wieder in die Kita kommen, wenn es behandelt wurde. Ein Mittel bekommen Sie in jeder Apotheke. Ihr Kita-Team",
+     "Text 3 – Nebenkostenabrechnung. Sehr geehrter Herr Okafor, für das letzte Jahr ergibt sich eine Nachzahlung von 84,60 Euro, weil die Heizkosten gestiegen sind. Bitte überweisen Sie den Betrag bis zum 15. Mai. Ab Juni erhöhen sich Ihre monatlichen Vorauszahlungen um 10 Euro. Ihre Hausverwaltung"
+    ],
+    "q": [
+     [
+      "rf",
+      "Text 1: Der Bücherbus kommt jeden Tag.",
+      "f"
+     ],
+     [
+      "mc",
+      "Text 1: Was braucht man, um Bücher auszuleihen?",
+      "einen Bibliotheksausweis",
+      "einen Personalausweis",
+      "eine Anmeldung im Internet"
+     ],
+     [
+      "rf",
+      "Text 2: Ein Kind mit Läusen darf nach der Behandlung wieder in die Kita.",
+      "r"
+     ],
+     [
+      "mc",
+      "Text 2: Wo bekommt man ein Mittel gegen Läuse?",
+      "in der Apotheke",
+      "in der Kita",
+      "beim Kinderarzt"
+     ],
+     [
+      "rf",
+      "Text 3: Herr Okafor bekommt Geld zurück.",
+      "f"
+     ],
+     [
+      "mc",
+      "Text 3: Was passiert ab Juni?",
+      "Herr Okafor zahlt jeden Monat mehr.",
+      "Die Heizkosten sinken.",
+      "Herr Okafor muss nichts mehr zahlen."
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "dtz,probe"
+   },
+   {
+    "id": "d2l4",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 4 · Informationsblatt",
+     "tr": "Okuma 4 · Bilgi broşürü",
+     "en": "Reading 4 · Information leaflet",
+     "ar": "القراءة 4 · نشرة معلومات",
+     "uk": "Читання 4 · Інформаційний листок"
+    },
+    "t": [
+     "Lesen Sie den Text. Sind die Aussagen richtig oder falsch?",
+     "Schimmel vermeiden – so geht's. Lüften Sie mehrmals am Tag für fünf bis zehn Minuten mit weit geöffneten Fenstern. Fenster, die den ganzen Tag gekippt sind, helfen kaum und kühlen nur die Wände aus.",
+     "Heizen Sie alle Räume, auch das Schlafzimmer, auf mindestens 16 Grad. Trocknen Sie Wäsche möglichst nicht in der Wohnung. Wenn es nicht anders geht, lüften Sie dabei besonders oft. Stellen Sie große Möbel mit etwas Abstand zur Außenwand auf.",
+     "Wenn Sie trotzdem Schimmel entdecken, informieren Sie bitte sofort Ihren Vermieter."
+    ],
+    "q": [
+     [
+      "rf",
+      "Es ist eine gute Methode, das Fenster den ganzen Tag zu kippen.",
+      "f"
+     ],
+     [
+      "rf",
+      "Auch im Schlafzimmer sollte es mindestens 16 Grad warm sein.",
+      "r"
+     ],
+     [
+      "rf",
+      "Bei Schimmel soll man den Vermieter informieren.",
+      "r"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "dtz,probe"
+   },
+   {
+    "id": "d2l5",
+    "ty": "bausteine",
+    "n": {
+     "de": "Lesen Teil 5 · Brief mit Lücken",
+     "tr": "Okuma 5 · Boşluklu mektup",
+     "en": "Reading 5 · Letter with gaps",
+     "ar": "القراءة 5 · رسالة بفراغات",
+     "uk": "Читання 5 · Лист із пропусками"
+    },
+    "t": [
+     "Sehr geehrte Frau Berger,",
+     "vielen Dank für Ihre E-Mail. Leider kann ich am Montag nicht zum Elterngespräch kommen, (1) ______ ich an diesem Tag arbeiten muss. Wäre es möglich, (2) ______ wir das Gespräch auf Mittwoch verschieben? Am Mittwoch habe ich ab 15 Uhr Zeit. (3) ______ Ihnen dieser Tag nicht passt, können Sie mich gern anrufen.",
+     "Ich möchte (4) ______ schon jetzt für Ihre Hilfe bedanken. Meine Tochter erzählt oft, (5) ______ gern sie in Ihre Klasse geht. Ich freue mich darauf, Sie (6) ______.",
+     "Mit freundlichen Grüßen",
+     "Olena Kovalenko"
+    ],
+    "q": [
+     [
+      "mc",
+      "Lücke 1",
+      "weil",
+      "denn",
+      "deshalb"
+     ],
+     [
+      "mc",
+      "Lücke 2",
+      "dass",
+      "ob",
+      "wenn"
+     ],
+     [
+      "mc",
+      "Lücke 3",
+      "Falls",
+      "Weil",
+      "Damit"
+     ],
+     [
+      "mc",
+      "Lücke 4",
+      "mich",
+      "mir",
+      "sich"
+     ],
+     [
+      "mc",
+      "Lücke 5",
+      "wie",
+      "was",
+      "wer"
+     ],
+     [
+      "mc",
+      "Lücke 6",
+      "kennenzulernen",
+      "kennengelernt",
+      "kennenlernt"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "dtz,probe"
+   },
+   {
+    "id": "d2s1",
+    "ty": "schreiben",
+    "n": {
+     "de": "Schreiben · Nachricht an die Schule",
+     "tr": "Yazma · Okula mesaj",
+     "en": "Writing · Message to the school",
+     "ar": "الكتابة · رسالة إلى المدرسة",
+     "uk": "Письмо · Повідомлення до школи"
+    },
+    "t": [
+     "Ihr Sohn hat in der Schule seine Jacke verloren. Schreiben Sie an den Hausmeister der Schule, Herrn Wagner. Schreiben Sie etwas zu allen vier Punkten."
+    ],
+    "q": [],
+    "p": [
+     "Grund für Ihr Schreiben",
+     "Wie sieht die Jacke aus?",
+     "Wann und wo hat Ihr Sohn sie verloren?",
+     "Bitte um eine Nachricht"
+    ],
+    "m": [
+     "Sehr geehrter Herr Wagner,",
+     "mein Sohn Yusuf geht in die Klasse 3b. Leider hat er letzte Woche in der Schule seine Jacke verloren. Sie ist dunkelblau, hat eine Kapuze und innen steht sein Name. Er hat sie am Donnerstag nach dem Sportunterricht in der Turnhalle vergessen. Könnten Sie bitte nachsehen, ob die Jacke gefunden wurde? Bitte geben Sie mir Bescheid, Sie erreichen mich unter 0176 1234 5678.",
+     "Mit freundlichen Grüßen",
+     "Fatma Demir"
+    ],
+    "ex": "dtz,probe"
+   },
+   {
+    "id": "d2k1",
+    "ty": "sprechen",
+    "n": {
+     "de": "Sprechen Teil 1 · Sich vorstellen",
+     "tr": "Konuşma 1 · Kendini tanıtmak",
+     "en": "Speaking 1 · Introducing yourself",
+     "ar": "المحادثة 1 · التعريف بالنفس",
+     "uk": "Говоріння 1 · Розповідь про себе"
+    },
+    "t": [
+     "Stellen Sie sich vor. Sprechen Sie zu den Stichpunkten. Danach stellt Ihnen der Prüfer noch ein bis zwei Fragen, zum Beispiel zu Ihren Plänen oder Hobbys."
+    ],
+    "q": [],
+    "p": [
+     "Name und Herkunft",
+     "Wohnort und seit wann in Deutschland",
+     "Familie",
+     "Arbeit oder Ausbildung",
+     "Sprachen und Hobbys"
+    ],
+    "m": [
+     "Ich heiße Andrii Melnyk und komme aus der Ukraine, aus Lwiw. Seit zwei Jahren lebe ich in Leipzig.",
+     "Ich wohne mit meiner Frau und meiner Mutter zusammen. Wir haben noch keine Kinder.",
+     "In der Ukraine war ich Elektriker. Hier mache ich gerade ein Praktikum in einem Handwerksbetrieb und hoffe, dass ich danach eine feste Stelle bekomme.",
+     "Ich spreche Ukrainisch, Russisch, Polnisch und Deutsch. In meiner Freizeit spiele ich Volleyball und gehe gern angeln."
+    ],
+    "ex": "dtz,probe"
+   },
+   {
+    "id": "d2k2",
+    "ty": "sprechen",
+    "n": {
+     "de": "Sprechen Teil 2 · Über ein Foto sprechen",
+     "tr": "Konuşma 2 · Bir fotoğraf hakkında konuşmak",
+     "en": "Speaking 2 · Talking about a photo",
+     "ar": "المحادثة 2 · الحديث عن صورة",
+     "uk": "Говоріння 2 · Розмова про фото"
+    },
+    "t": [
+     "Stellen Sie sich dieses Foto vor: Eine Frau steht mit einem Einkaufswagen im Supermarkt und vergleicht zwei Packungen. Im Wagen sitzt ein kleines Kind und hält eine Banane. Beschreiben Sie das Foto und erzählen Sie dann von Ihren eigenen Erfahrungen zum Thema „Einkaufen“."
+    ],
+    "q": [],
+    "p": [
+     "Was sehen Sie auf dem Foto?",
+     "Wo und wie kaufen Sie ein?",
+     "Wie ist das Einkaufen in Ihrem Heimatland?"
+    ],
+    "m": [
+     "Auf dem Foto sieht man eine Frau im Supermarkt. Sie hat zwei Packungen in der Hand und vergleicht vielleicht die Preise. Ihr Kind sitzt im Einkaufswagen und isst eine Banane. Die Frau sieht ein bisschen gestresst aus.",
+     "Ich kaufe meistens einmal pro Woche im Discounter ein, weil es dort günstig ist. Obst und Gemüse kaufe ich lieber samstags auf dem Wochenmarkt. Ich schreibe immer eine Liste, sonst kaufe ich zu viel.",
+     "In meinem Heimatland gibt es viele kleine Geschäfte in der Nähe der Wohnung, und viele sind bis spät abends geöffnet. Am Anfang war es für mich seltsam, dass hier am Sonntag alle Geschäfte geschlossen sind."
+    ],
+    "ex": "dtz,probe"
+   },
+   {
+    "id": "d2k3",
+    "ty": "sprechen",
+    "n": {
+     "de": "Sprechen Teil 3 · Gemeinsam planen",
+     "tr": "Konuşma 3 · Birlikte planlamak",
+     "en": "Speaking 3 · Planning together",
+     "ar": "المحادثة 3 · التخطيط معًا",
+     "uk": "Говоріння 3 · Спільне планування"
+    },
+    "t": [
+     "Ihr Deutschkurs möchte zusammen einen Ausflug machen. Sie und Ihr Gesprächspartner sollen den Ausflug planen. Machen Sie Vorschläge und reagieren Sie auf die Vorschläge Ihres Partners."
+    ],
+    "q": [],
+    "p": [
+     "Wohin fahren wir?",
+     "Wann und wie fahren wir?",
+     "Essen und Trinken?",
+     "Was kostet der Ausflug?"
+    ],
+    "m": [
+     "Was hältst du davon, wenn wir in den Zoo fahren? Da können auch die Kinder mitkommen. — Hm, der Zoo ist ziemlich teuer. Wie wäre es mit einer Wanderung am See? Das kostet fast nichts.",
+     "Gute Idee. Wann passt es allen? Vielleicht am Samstag nach dem letzten Kurstag? — Ja, Samstag ist gut. Wir könnten mit dem Zug fahren, mit einem Gruppenticket ist das günstig.",
+     "Und das Essen? — Ich schlage ein Picknick vor. Jeder bringt etwas aus seinem Land mit. — Super, so lernen wir auch neue Gerichte kennen.",
+     "Dann kostet der Ausflug nur das Zugticket, ungefähr acht Euro pro Person. Ich frage morgen im Kurs, wer mitkommt. — Und ich kümmere mich um die Fahrkarten."
+    ],
+    "ex": "dtz,probe"
+   },
+   {
+    "id": "g1l1",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 1 · Blogbeitrag",
+     "tr": "Okuma 1 · Blog yazısı",
+     "en": "Reading 1 · Blog post",
+     "ar": "القراءة 1 · تدوينة",
+     "uk": "Читання 1 · Допис у блозі"
+    },
+    "t": [
+     "Lesen Sie den Text und die Aufgaben 1 bis 6. Wählen Sie: Sind die Aussagen richtig oder falsch?",
+     "Hallo zusammen! Endlich komme ich dazu, von unserer Radtour zu erzählen. Letzten Monat sind meine Schwester Mia und ich fünf Tage lang um den Bodensee gefahren. Eigentlich wollte mein Freund Jonas mitkommen, aber er hatte sich kurz vorher das Bein gebrochen. Also habe ich Mia gefragt, die zuerst gar keine Lust hatte, weil sie seit Jahren nicht mehr Rad gefahren war.",
+     "Am ersten Tag hat es fast nur geregnet, und nach 40 Kilometern waren wir völlig nass. Zum Glück hatten wir die Hotels schon von zu Hause aus gebucht, so mussten wir abends nicht lange suchen. Ab dem zweiten Tag war das Wetter herrlich. Besonders gut hat uns die Insel Mainau mit ihren vielen Blumen gefallen. Weniger schön war, dass in Lindau Mias Fahrrad gestohlen wurde, während wir ein Eis gegessen haben. Ein netter Verkäufer im Fahrradladen hat ihr für die letzten zwei Tage ein Rad geliehen – kostenlos!",
+     "Und das Beste: Mia hat jetzt so viel Spaß am Radfahren, dass sie schon die nächste Tour plant. Nächsten Sommer wollen wir an der Donau entlang bis nach Wien fahren. Euer Lukas"
+    ],
+    "q": [
+     [
+      "rf",
+      "Lukas wollte ursprünglich mit einem Freund fahren.",
+      "r"
+     ],
+     [
+      "rf",
+      "Mia war sofort von der Idee begeistert.",
+      "f"
+     ],
+     [
+      "rf",
+      "Die Hotels haben die beiden unterwegs gesucht.",
+      "f"
+     ],
+     [
+      "rf",
+      "Am ersten Tag war das Wetter schlecht.",
+      "r"
+     ],
+     [
+      "rf",
+      "In Lindau mussten die beiden ein neues Fahrrad kaufen.",
+      "f"
+     ],
+     [
+      "rf",
+      "Mia möchte wieder eine Radtour machen.",
+      "r"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "goethe,osd,probe"
+   },
+   {
+    "id": "g1l2",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 2 · Zeitungstexte",
+     "tr": "Okuma 2 · Gazete metinleri",
+     "en": "Reading 2 · Press texts",
+     "ar": "القراءة 2 · نصوص صحفية",
+     "uk": "Читання 2 · Газетні тексти"
+    },
+    "t": [
+     "Lesen Sie die beiden Texte und die Aufgaben 7 bis 12. Wählen Sie die richtige Lösung.",
+     "Text 1 – Mehr Grün auf Schuldächern. Ab dem kommenden Schuljahr sollen die Dächer von zwölf Frankfurter Schulen begrünt werden. Das hat der Stadtrat am Dienstag beschlossen. Die Pflanzen sollen im Sommer für kühlere Klassenzimmer sorgen und Regenwasser speichern, sodass die Kanalisation bei starkem Regen weniger belastet wird. Die Kosten von rund 1,8 Millionen Euro übernimmt zur Hälfte das Land Hessen. Auch die Schülerinnen und Schüler sollen beteiligt werden: Auf zwei Dächern entstehen kleine Gärten, in denen im Biologieunterricht Gemüse angebaut werden kann. Kritik kommt von der Elternvertretung. Sie hält es für wichtiger, zuerst die alten Toiletten in vielen Schulen zu sanieren. Die Stadt verspricht, dafür im nächsten Haushalt ein eigenes Programm vorzusehen.",
+     "Text 2 – Lesepatinnen und Lesepaten gesucht! Die Gemeindebibliothek Wil sucht Freiwillige, die einmal pro Woche mit Kindern der zweiten und dritten Klasse lesen. Viele Kinder sprechen zu Hause eine andere Sprache als Deutsch und haben wenig Gelegenheit, vorgelesen zu bekommen. Eine pädagogische Ausbildung brauchen Sie nicht – wichtig sind Geduld und Freude an Büchern. Die Treffen finden während der Schulzeit am Nachmittag in der Bibliothek statt und dauern 45 Minuten. Vor dem Start besuchen alle Lesepaten einen kostenlosen Einführungsabend. Fahrkosten werden erstattet. Interessierte melden sich bis Ende August bei Frau Keller."
+    ],
+    "q": [
+     [
+      "mc",
+      "Text 1: In diesem Text geht es darum, dass …",
+      "Schulen grüne Dächer bekommen.",
+      "Schüler eigene Gärten kaufen.",
+      "das Land Hessen neue Schulen baut."
+     ],
+     [
+      "mc",
+      "Text 1: Die Pflanzen sollen …",
+      "die Räume im Sommer kühler machen.",
+      "Strom für die Schulen erzeugen.",
+      "den Biologieunterricht ersetzen."
+     ],
+     [
+      "mc",
+      "Text 1: Die Elternvertretung …",
+      "findet andere Reparaturen dringender.",
+      "möchte selbst Gemüse anbauen.",
+      "bezahlt einen Teil der Kosten."
+     ],
+     [
+      "mc",
+      "Text 2: Die Bibliothek sucht Menschen, die …",
+      "Kindern beim Lesen helfen.",
+      "Bücher übersetzen.",
+      "in der Schule unterrichten."
+     ],
+     [
+      "mc",
+      "Text 2: Wer mitmachen möchte, …",
+      "besucht vorher einen Einführungsabend.",
+      "braucht eine pädagogische Ausbildung.",
+      "muss die Kinder zu Hause besuchen."
+     ],
+     [
+      "mc",
+      "Text 2: Die Treffen …",
+      "dauern eine Dreiviertelstunde.",
+      "finden am Wochenende statt.",
+      "kosten eine kleine Gebühr."
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "goethe,osd,probe"
+   },
+   {
+    "id": "g1l3",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 3 · Anzeigen",
+     "tr": "Okuma 3 · İlanlar",
+     "en": "Reading 3 · Adverts",
+     "ar": "القراءة 3 · إعلانات",
+     "uk": "Читання 3 · Оголошення"
+    },
+    "t": [
+     "Lesen Sie die Situationen 13 bis 19 und die Anzeigen a bis j. Welche Anzeige passt zu welcher Situation? Sie können jede Anzeige nur einmal verwenden. Für eine Situation gibt es keine passende Anzeige; wählen Sie dann 0."
+    ],
+    "q": [
+     [
+      "zu",
+      "Ihre Tochter hat Probleme in Mathematik.",
+      "Nachhilfe in Mathe und Physik für die Klassen 5–10, Studentin, 15 € pro Stunde"
+     ],
+     [
+      "zu",
+      "Sie möchten mit Ihrem Partner einen Tanz lernen.",
+      "Tanzschule Rhythmus: Salsa für Paare, Anfängerkurs ab März, montags 20 Uhr"
+     ],
+     [
+      "zu",
+      "Ihr Großvater möchte mit seinen Enkeln per Video sprechen.",
+      "Computerkurs für Seniorinnen und Senioren: E-Mails, Fotos, Videotelefonie, vormittags"
+     ],
+     [
+      "zu",
+      "Sie suchen jemanden, der am Samstagabend auf Ihre Kinder aufpasst.",
+      "Babysitter-Service: geprüfte Betreuerinnen, auch abends und am Wochenende"
+     ],
+     [
+      "zu",
+      "Sie wollen Ihr Fahrrad selbst reparieren, haben aber kein Werkzeug.",
+      "Fahrradwerkstatt zum Selbermachen: Werkzeug und Hilfe, samstags 10–16 Uhr, kostenlos"
+     ],
+     [
+      "zu",
+      "Sie möchten Ihr Englisch verbessern.",
+      "0 – keine passende Anzeige"
+     ],
+     [
+      "zu",
+      "Sie möchten vor der Arbeit Sport machen.",
+      "Yoga am Morgen: 7 bis 8 Uhr vor der Arbeit, im Stadtpark, bei Regen in der Halle"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Tanzschule Rhythmus: Salsa für Paare, Anfängerkurs ab März, montags 20 Uhr",
+     "Nachhilfe in Mathe und Physik für die Klassen 5–10, Studentin, 15 € pro Stunde",
+     "Fahrradwerkstatt zum Selbermachen: Werkzeug und Hilfe, samstags 10–16 Uhr, kostenlos",
+     "Kochkurs „Vegetarisch für Berufstätige“: schnelle Rezepte, donnerstags 18:30 Uhr",
+     "Wanderverein: Tagestouren jeden zweiten Sonntag, Gäste willkommen",
+     "Second-Hand-Laden „Kinderkiste“: Kleidung und Spielzeug für 0 bis 10 Jahre",
+     "Yoga am Morgen: 7 bis 8 Uhr vor der Arbeit, im Stadtpark, bei Regen in der Halle",
+     "Sprachtandem Deutsch–Spanisch: Treffen mittwochs im Café Central",
+     "Computerkurs für Seniorinnen und Senioren: E-Mails, Fotos, Videotelefonie, vormittags",
+     "Babysitter-Service: geprüfte Betreuerinnen, auch abends und am Wochenende",
+     "0 – keine passende Anzeige"
+    ],
+    "ex": "goethe,osd,probe"
+   },
+   {
+    "id": "g1l4",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 4 · Meinungen",
+     "tr": "Okuma 4 · Görüşler",
+     "en": "Reading 4 · Opinions",
+     "ar": "القراءة 4 · آراء",
+     "uk": "Читання 4 · Думки"
+    },
+    "t": [
+     "Lesen Sie die Texte 20 bis 26. Wählen Sie: Ist die Person für eine Pflicht?",
+     "In einer Zeitschrift lesen Sie Kommentare zu einem Artikel über die Frage, ob Supermärkte gesetzlich verpflichtet werden sollen, unverkaufte Lebensmittel zu verschenken."
+    ],
+    "q": [
+     [
+      "jn",
+      "Ali: Jeden Abend landen tonnenweise gute Lebensmittel im Müll – das ist doch absurd. Natürlich sollte man die Läden verpflichten, sie an Tafeln oder Vereine abzugeben. In Frankreich gibt es so ein Gesetz schon lange.",
+      "j"
+     ],
+     [
+      "jn",
+      "Petra: Ich arbeite selbst in einem Supermarkt. Wir geben schon jetzt freiwillig viel an die Tafel. Ein Gesetz würde nur mehr Bürokratie bringen, und kleine Läden hätten gar nicht das Personal dafür.",
+      "n"
+     ],
+     [
+      "jn",
+      "Jonas: Freiwillig klappt das offensichtlich nicht überall. Deshalb bin ich für eine klare Regel – mit Strafen für Läden, die sich nicht daran halten.",
+      "j"
+     ],
+     [
+      "jn",
+      "Marija: Wer haftet, wenn jemand von einem verschenkten Joghurt krank wird? Solange das nicht geklärt ist, kann man von den Märkten nicht verlangen, Lebensmittel abzugeben.",
+      "n"
+     ],
+     [
+      "jn",
+      "Kurt: Wichtiger wäre, dass wir als Kunden weniger kaufen. Eine Pflicht für die Läden ändert nichts an unserem Verhalten zu Hause, wo am meisten weggeworfen wird. Ich halte davon nichts.",
+      "n"
+     ],
+     [
+      "jn",
+      "Sevgi: Ich engagiere mich bei der Tafel und sehe täglich, wie dringend die Spenden gebraucht werden. Eine gesetzliche Regel würde uns sehr helfen, weil wir besser planen könnten.",
+      "j"
+     ],
+     [
+      "jn",
+      "Hannes: Eigentlich bin ich gegen neue Vorschriften. Aber hier geht es um Verschwendung und um Menschen, die zu wenig zu essen haben. In diesem Fall finde ich eine Verpflichtung richtig.",
+      "j"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "goethe,osd,probe"
+   },
+   {
+    "id": "g1l5",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 5 · Regeln",
+     "tr": "Okuma 5 · Kurallar",
+     "en": "Reading 5 · Rules",
+     "ar": "القراءة 5 · قواعد",
+     "uk": "Читання 5 · Правила"
+    },
+    "t": [
+     "Lesen Sie die Aufgaben 27 bis 30 und den Text dazu. Wählen Sie die richtige Lösung. Sie informieren sich über die Regeln der Stadtbibliothek.",
+     "Ausweis: Für die Ausleihe benötigen Sie einen Bibliotheksausweis. Kinder und Jugendliche bis 18 Jahre erhalten ihn kostenlos, Erwachsene zahlen 15 Euro pro Jahr. Für einen neuen Ausweis nach Verlust berechnen wir 5 Euro.",
+     "Leihfristen: Bücher können Sie vier Wochen, DVDs und Spiele eine Woche ausleihen. Eine Verlängerung ist zweimal online oder an der Theke möglich, wenn das Medium nicht von einer anderen Person vorgemerkt ist.",
+     "Gebühren: Für verspätet zurückgegebene Medien berechnen wir pro Medium und Öffnungstag 0,20 Euro.",
+     "Aufenthalt: In den Lesesälen sind Getränke in verschließbaren Flaschen erlaubt, Speisen jedoch nicht. Bitte telefonieren Sie nur im Eingangsbereich.",
+     "Schäden: Beschädigte oder verlorene Medien müssen ersetzt werden. Bitte melden Sie Schäden bei der Rückgabe."
+    ],
+    "q": [
+     [
+      "mc",
+      "Wer muss für den Ausweis nichts bezahlen?",
+      "Jugendliche unter 18",
+      "Studierende",
+      "alle, die ihn verloren haben"
+     ],
+     [
+      "mc",
+      "Eine DVD kann man …",
+      "eine Woche behalten.",
+      "vier Wochen behalten.",
+      "nicht verlängern."
+     ],
+     [
+      "mc",
+      "Im Lesesaal darf man …",
+      "aus einer Flasche mit Deckel trinken.",
+      "ein Brötchen essen.",
+      "leise telefonieren."
+     ],
+     [
+      "mc",
+      "Wenn ein Buch kaputtgeht, …",
+      "muss man es ersetzen.",
+      "darf man es nicht zurückgeben.",
+      "zahlt man 0,20 Euro pro Tag."
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "goethe,osd,probe"
+   },
+   {
+    "id": "g1h1",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 1 · Kurze Texte",
+     "tr": "Dinleme 1 · Kısa metinler",
+     "en": "Listening 1 · Short texts",
+     "ar": "الاستماع 1 · نصوص قصيرة",
+     "uk": "Слухання 1 · Короткі тексти"
+    },
+    "t": [
+     "Text 1. Hallo Sabine, hier ist Tanja. Du, das Treffen mit den anderen Eltern morgen findet nicht in der Schule statt, sondern bei Familie Berger, weil die Turnhalle renoviert wird. Wir fangen auch erst um halb acht an, nicht um sieben. Kannst du bitte die Liste mit den Spenden für das Sommerfest mitbringen? Danke dir, bis morgen!",
+     "Text 2. Achtung an Gleis 4: Der Regionalexpress nach Koblenz, planmäßige Abfahrt 14 Uhr 12, fällt heute wegen einer Signalstörung aus. Reisende nach Koblenz nehmen bitte den Intercity um 14 Uhr 30 von Gleis 6. Ihre Fahrkarten gelten auch in diesem Zug.",
+     "Text 3. Und nun die Verkehrsmeldungen: Auf der A1 zwischen Bremen und Hamburg gibt es nach einem Unfall zehn Kilometer Stau. Die Polizei rechnet damit, dass die Strecke bis zum späten Nachmittag gesperrt bleibt. Bitte fahren Sie über die A7 aus. In der Bremer Innenstadt ist wegen eines Marathons am Sonntag die Weserbrücke von 8 bis 15 Uhr gesperrt.",
+     "Text 4. Das Wetter für morgen: Im Norden bleibt es den ganzen Tag bewölkt, aber trocken, bei Temperaturen um 14 Grad. Im Süden scheint am Vormittag noch die Sonne, ab dem Nachmittag gibt es kräftige Gewitter. Am Wochenende wird es dann überall deutlich wärmer, mit bis zu 25 Grad.",
+     "Text 5. Guten Tag, Herr Okoye, hier ist die Praxis Doktor Fischer. Ihre Blutwerte sind da, es ist alles in Ordnung. Den Kontrolltermin am Donnerstag müssen wir leider verschieben, weil Frau Doktor Fischer auf einer Fortbildung ist. Bitte rufen Sie uns zurück, damit wir einen neuen Termin vereinbaren können. Wir sind bis 18 Uhr erreichbar."
+    ],
+    "q": [
+     [
+      "rf",
+      "Text 1: Das Elterntreffen findet in der Schule statt.",
+      "f"
+     ],
+     [
+      "mc",
+      "Text 1: Was soll Sabine mitbringen?",
+      "die Spendenliste",
+      "Getränke",
+      "einen Kuchen"
+     ],
+     [
+      "rf",
+      "Text 2: Der Regionalexpress fährt heute nicht.",
+      "r"
+     ],
+     [
+      "mc",
+      "Text 2: Was sollen die Reisenden tun?",
+      "den Intercity von Gleis 6 nehmen",
+      "auf den nächsten Regionalexpress warten",
+      "eine neue Fahrkarte kaufen"
+     ],
+     [
+      "rf",
+      "Text 3: Die Strecke auf der A1 ist wahrscheinlich bis zum späten Nachmittag gesperrt.",
+      "r"
+     ],
+     [
+      "mc",
+      "Text 3: Warum ist die Weserbrücke am Sonntag gesperrt?",
+      "wegen eines Laufs",
+      "wegen Bauarbeiten",
+      "wegen eines Unfalls"
+     ],
+     [
+      "rf",
+      "Text 4: Im Norden regnet es morgen.",
+      "f"
+     ],
+     [
+      "mc",
+      "Text 4: Wie wird das Wetter am Wochenende?",
+      "wärmer",
+      "kälter",
+      "regnerisch"
+     ],
+     [
+      "rf",
+      "Text 5: Herr Okoyes Blutwerte sind nicht in Ordnung.",
+      "f"
+     ],
+     [
+      "mc",
+      "Text 5: Warum soll Herr Okoye zurückrufen?",
+      "um einen neuen Termin zu machen",
+      "um seine Werte zu erfahren",
+      "um ein Rezept zu bestellen"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "goethe,osd,probe"
+   },
+   {
+    "id": "g1h2",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 2 · Vortrag",
+     "tr": "Dinleme 2 · Konuşma",
+     "en": "Listening 2 · Talk",
+     "ar": "الاستماع 2 · حديث",
+     "uk": "Слухання 2 · Виступ"
+    },
+    "t": [
+     "Herzlich willkommen zu unserer Führung durch die Altstadt! Mein Name ist Bettina Krause, und ich begleite Sie in den nächsten anderthalb Stunden. Wir starten hier am Marktplatz, der früher der wichtigste Handelsplatz der Region war. Zweimal pro Woche gibt es hier übrigens immer noch einen Wochenmarkt, nämlich mittwochs und samstags.",
+     "Gleich gehen wir weiter zum Rathaus. Das Gebäude, das Sie heute sehen, ist allerdings nicht mehr das Original: Das alte Rathaus wurde 1842 bei einem großen Brand zerstört und danach im gleichen Stil wieder aufgebaut.",
+     "Danach besuchen wir die Nikolaikirche. Bitte beachten Sie, dass dort gerade der Kirchenchor probt. Wir können deshalb nur kurz und sehr leise hineinschauen.",
+     "Zum Schluss steigen wir auf den Stadtturm. Es sind 180 Stufen – wer nicht so gut zu Fuß ist, kann gern unten im Café warten. Die Führung endet dort gegen halb zwölf. Wer möchte, kann mit dem Ticket heute noch kostenlos das Stadtmuseum besuchen."
+    ],
+    "q": [
+     [
+      "mc",
+      "Wie lange dauert die Führung?",
+      "anderthalb Stunden",
+      "zwei Stunden",
+      "eine halbe Stunde"
+     ],
+     [
+      "mc",
+      "Wann gibt es einen Wochenmarkt?",
+      "am Mittwoch und am Samstag",
+      "jeden Tag",
+      "nur am Sonntag"
+     ],
+     [
+      "mc",
+      "Was ist mit dem alten Rathaus passiert?",
+      "Es ist abgebrannt.",
+      "Es ist heute ein Museum.",
+      "Es wurde verkauft."
+     ],
+     [
+      "mc",
+      "Warum sollen die Besucher in der Kirche leise sein?",
+      "Ein Chor übt dort.",
+      "Es findet ein Gottesdienst statt.",
+      "Die Kirche wird renoviert."
+     ],
+     [
+      "mc",
+      "Was können die Teilnehmer mit ihrem Ticket noch machen?",
+      "ins Stadtmuseum gehen",
+      "im Café etwas trinken",
+      "den Turm noch einmal besteigen"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "goethe,osd,probe,einmal"
+   },
+   {
+    "id": "g1h3",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 3 · Gespräch",
+     "tr": "Dinleme 3 · Sohbet",
+     "en": "Listening 3 · Conversation",
+     "ar": "الاستماع 3 · محادثة",
+     "uk": "Слухання 3 · Розмова"
+    },
+    "t": [
+     "Hallo Oliver! Na, wartest du auch auf den Bus? — Hallo Nina! Ja, schon seit zehn Minuten. Mein Auto ist in der Werkstatt, die Bremsen müssen repariert werden. — Oh je, das wird sicher teuer. — Ich hoffe nicht. Der Mechaniker meinte, so um die 300 Euro. Aber erzähl mal, wie war euer Urlaub in Schweden?",
+     "Wunderschön! Wir hatten ein kleines Holzhaus direkt am See. Nur die Mücken waren schlimm. Und stell dir vor, unser Sohn hat zum ersten Mal einen Fisch gefangen. — Toll! Habt ihr ihn gegessen? — Nein, er wollte ihn unbedingt wieder ins Wasser setzen.",
+     "Süß. Sag mal, kommst du am Samstag zum Hoffest? — Ich würde gern, aber meine Schwiegereltern besuchen uns. Vielleicht kommen wir am späten Nachmittag mit ihnen zusammen vorbei. — Ja, macht das! Ich mache übrigens wieder meinen Kartoffelsalat. — Den vermisse ich schon seit letztem Jahr! Oh, da kommt endlich der Bus."
+    ],
+    "q": [
+     [
+      "rf",
+      "Oliver wartet schon länger auf den Bus.",
+      "r"
+     ],
+     [
+      "rf",
+      "Olivers Auto hatte einen Unfall.",
+      "f"
+     ],
+     [
+      "rf",
+      "Nina hat in Schweden in einem Hotel gewohnt.",
+      "f"
+     ],
+     [
+      "rf",
+      "Ninas Sohn hat einen Fisch gefangen.",
+      "r"
+     ],
+     [
+      "rf",
+      "Die Familie hat den Fisch gegessen.",
+      "f"
+     ],
+     [
+      "rf",
+      "Nina kommt vielleicht mit ihrem Besuch zum Hoffest.",
+      "r"
+     ],
+     [
+      "rf",
+      "Nina kennt Olivers Kartoffelsalat noch nicht.",
+      "f"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "goethe,osd,probe,einmal"
+   },
+   {
+    "id": "g1h4",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 4 · Diskussion",
+     "tr": "Dinleme 4 · Tartışma",
+     "en": "Listening 4 · Discussion",
+     "ar": "الاستماع 4 · نقاش",
+     "uk": "Слухання 4 · Дискусія"
+    },
+    "t": [
+     "Moderator: Guten Abend und willkommen zu „Familie heute“. Unser Thema: Ab welchem Alter sollten Kinder ein eigenes Smartphone haben? Bei mir sind Frau Demir, Grundschullehrerin und Mutter von zwei Kindern, und Herr Vogt, Medienpädagoge. Frau Demir, wie sehen Sie das?",
+     "Frau Demir: Ich erlebe in der Schule jeden Tag, dass schon Achtjährige ein Handy haben. Viele können sich danach schlechter konzentrieren. Deshalb bekommen meine Kinder erst mit zwölf ein eigenes Gerät.",
+     "Moderator: Herr Vogt, ist zwölf ein gutes Alter? — Herr Vogt: Ein festes Alter halte ich für wenig sinnvoll. Kinder sind sehr unterschiedlich. Wichtiger ist, dass Eltern ihr Kind am Anfang begleiten und gemeinsam Regeln festlegen.",
+     "Moderator: Viele Eltern sagen aber, ihr Kind soll erreichbar sein, zum Beispiel auf dem Schulweg. — Frau Demir: Dafür reicht ein einfaches Handy ohne Internet völlig aus. Das habe ich meinem Sohn auch gegeben. — Herr Vogt: Da stimme ich zu. Allerdings fühlen sich manche Kinder ausgeschlossen, wenn alle anderen in der Klassengruppe chatten. Das sollte man nicht unterschätzen.",
+     "Moderator: Ich erinnere mich, dass es bei meiner Tochter genau deshalb Streit gab. — Frau Demir: Ehrlich gesagt sind die Klassenchats auch für uns Lehrkräfte ein Problem. Dort wird oft gemobbt, und wir erfahren es erst spät. — Herr Vogt: Genau deshalb müssen Schulen Medienkompetenz viel früher unterrichten, am besten schon ab der ersten Klasse.",
+     "Moderator: Zum Schluss: Was raten Sie Eltern? — Frau Demir: Seien Sie ein Vorbild. Wer selbst beim Abendessen aufs Handy schaut, kann es den Kindern schlecht verbieten. — Herr Vogt: Und sprechen Sie mit anderen Eltern. Wenn sich mehrere Familien auf gemeinsame Regeln einigen, ist der Druck auf die Kinder geringer."
+    ],
+    "q": [
+     [
+      "zu",
+      "Viele Kinder haben schon in der Grundschule ein Handy.",
+      "Frau Demir"
+     ],
+     [
+      "zu",
+      "Man sollte kein festes Alter bestimmen.",
+      "Herr Vogt"
+     ],
+     [
+      "zu",
+      "Um erreichbar zu sein, braucht man kein Internet.",
+      "Frau Demir"
+     ],
+     [
+      "zu",
+      "Kinder ohne Smartphone fühlen sich manchmal ausgeschlossen.",
+      "Herr Vogt"
+     ],
+     [
+      "zu",
+      "In der eigenen Familie gab es wegen des Handys Konflikte.",
+      "Moderator"
+     ],
+     [
+      "zu",
+      "In Gruppenchats kommt es häufig zu Mobbing.",
+      "Frau Demir"
+     ],
+     [
+      "zu",
+      "Medienkompetenz sollte schon ab der ersten Klasse unterrichtet werden.",
+      "Herr Vogt"
+     ],
+     [
+      "zu",
+      "Eltern sollten sich mit anderen Familien absprechen.",
+      "Herr Vogt"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Moderator",
+     "Frau Demir",
+     "Herr Vogt"
+    ],
+    "ex": "goethe,osd,probe"
+   },
+   {
+    "id": "g1s1",
+    "ty": "schreiben",
+    "n": {
+     "de": "Schreiben Teil 1 · E-Mail an eine Freundin",
+     "tr": "Yazma 1 · Arkadaşa e-posta",
+     "en": "Writing 1 · Email to a friend",
+     "ar": "الكتابة 1 · رسالة إلى صديقة",
+     "uk": "Письмо 1 · Лист подрузі"
+    },
+    "t": [
+     "Sie sind letzte Woche in eine neue Wohnung umgezogen. Ihre Freundin Clara konnte beim Umzug nicht helfen. Schreiben Sie Clara eine E-Mail (circa 80 Wörter)."
+    ],
+    "q": [],
+    "p": [
+     "Beschreiben Sie: Wie ist die neue Wohnung?",
+     "Begründen Sie: Warum sind Sie umgezogen?",
+     "Machen Sie einen Vorschlag für ein Treffen."
+    ],
+    "m": [
+     "Liebe Clara,",
+     "stell dir vor, seit letztem Samstag wohne ich in meiner neuen Wohnung! Sie hat drei helle Zimmer, einen kleinen Balkon und liegt direkt neben einem Park. Ich bin umgezogen, weil meine alte Wohnung zu klein war und ich jetzt viel von zu Hause arbeite. Außerdem brauche ich nur noch zehn Minuten zur Arbeit. Es ist noch nicht alles ausgepackt, aber ich fühle mich schon sehr wohl. Hast du nächsten Sonntag Zeit? Dann koche ich für dich und zeige dir alles.",
+     "Liebe Grüße",
+     "Mira"
+    ],
+    "ex": "goethe,osd,probe"
+   },
+   {
+    "id": "g1s2",
+    "ty": "schreiben",
+    "n": {
+     "de": "Schreiben Teil 2 · Forumsbeitrag",
+     "tr": "Yazma 2 · Forum yazısı",
+     "en": "Writing 2 · Forum post",
+     "ar": "الكتابة 2 · مشاركة في منتدى",
+     "uk": "Письмо 2 · Допис на форумі"
+    },
+    "t": [
+     "Sie haben im Radio eine Sendung zum Thema „Fleisch nur noch am Wochenende?“ gehört. Im Online-Gästebuch der Sendung lesen Sie folgende Meinung von Tom: „Wer gesund leben will, sollte höchstens einmal pro Woche Fleisch essen. Das ist auch besser für die Umwelt.“ Schreiben Sie nun Ihre Meinung (circa 80 Wörter)."
+    ],
+    "q": [],
+    "p": [
+     "Ihre Meinung zum Thema",
+     "Begründung mit Beispielen",
+     "Reaktion auf Toms Meinung"
+    ],
+    "m": [
+     "Ich finde Toms Idee grundsätzlich richtig, auch wenn ich selbst nicht ganz auf Fleisch verzichten möchte. In meiner Familie essen wir seit einem Jahr nur noch zwei- oder dreimal pro Woche Fleisch. Stattdessen kochen wir öfter mit Linsen, Bohnen und Gemüse, und das schmeckt allen. Außerdem sparen wir dadurch Geld. Allerdings finde ich, dass jeder selbst entscheiden sollte, was er isst. Viel wichtiger als feste Regeln ist meiner Meinung nach, dass man gutes Fleisch aus der Region kauft und Lebensmittel nicht wegwirft."
+    ],
+    "ex": "goethe,osd,probe"
+   },
+   {
+    "id": "g1s3",
+    "ty": "schreiben",
+    "n": {
+     "de": "Schreiben Teil 3 · Formelle Nachricht",
+     "tr": "Yazma 3 · Resmî mesaj",
+     "en": "Writing 3 · Formal message",
+     "ar": "الكتابة 3 · رسالة رسمية",
+     "uk": "Письмо 3 · Офіційне повідомлення"
+    },
+    "t": [
+     "Sie haben morgen einen Termin bei Ihrem Kursleiter, Herrn Bauer, um über Ihre Prüfung zu sprechen. Sie können nicht kommen. Schreiben Sie Herrn Bauer eine Nachricht. Entschuldigen Sie sich höflich und berichten Sie, warum Sie nicht kommen können (circa 40 Wörter)."
+    ],
+    "q": [],
+    "p": [
+     "höfliche Anrede und Entschuldigung",
+     "Grund",
+     "Bitte um einen neuen Termin"
+    ],
+    "m": [
+     "Sehr geehrter Herr Bauer,",
+     "leider kann ich morgen nicht zu unserem Termin kommen, weil mein Sohn krank ist und ich bei ihm bleiben muss. Das tut mir sehr leid. Könnten wir das Gespräch vielleicht auf nächste Woche verschieben? Am Dienstag und Mittwoch hätte ich Zeit.",
+     "Mit freundlichen Grüßen",
+     "Ana Lima"
+    ],
+    "ex": "goethe,osd,probe"
+   },
+   {
+    "id": "g1k1",
+    "ty": "sprechen",
+    "n": {
+     "de": "Sprechen Teil 1 · Gemeinsam planen",
+     "tr": "Konuşma 1 · Birlikte planlamak",
+     "en": "Speaking 1 · Planning together",
+     "ar": "المحادثة 1 · التخطيط معًا",
+     "uk": "Говоріння 1 · Спільне планування"
+    },
+    "t": [
+     "Ihre Kollegin Monika geht in Rente. Sie und Ihr Gesprächspartner möchten im Büro eine kleine Abschiedsfeier organisieren. Machen Sie Vorschläge und reagieren Sie auf die Vorschläge Ihres Partners."
+    ],
+    "q": [],
+    "p": [
+     "Wann und wo findet die Feier statt?",
+     "Essen und Getränke?",
+     "Was schenken wir Monika?",
+     "Wer übernimmt welche Aufgaben?"
+    ],
+    "m": [
+     "Wie wäre es, wenn wir die Feier an Monikas letztem Arbeitstag machen, am Freitagnachmittag im Besprechungsraum? — Gute Idee, da ist genug Platz für alle.",
+     "Was meinst du, sollen wir etwas bestellen oder selbst etwas mitbringen? — Ich finde, jeder könnte etwas mitbringen, dann wird es persönlicher. Ich backe gern einen Kuchen.",
+     "Und das Geschenk? Sie hat doch erzählt, dass sie im Ruhestand viel reisen möchte. Vielleicht ein Reiseführer und ein Gutschein für eine Bahnfahrt? — Das gefällt mir. Ich sammle das Geld von den Kollegen ein.",
+     "Prima. Dann kümmere ich mich um die Getränke und schreibe die Einladung. Einverstanden? — Ja, so machen wir es."
+    ],
+    "ex": "goethe,osd,probe"
+   },
+   {
+    "id": "g1k2",
+    "ty": "sprechen",
+    "n": {
+     "de": "Sprechen Teil 2 · Präsentation",
+     "tr": "Konuşma 2 · Sunum",
+     "en": "Speaking 2 · Presentation",
+     "ar": "المحادثة 2 · عرض",
+     "uk": "Говоріння 2 · Презентація"
+    },
+    "t": [
+     "Halten Sie eine kurze Präsentation zum Thema „Ehrenamtliche Arbeit – sollte jeder mitmachen?“. Gehen Sie dabei auf die fünf Folien ein."
+    ],
+    "q": [],
+    "p": [
+     "Folie 1: Thema vorstellen und Aufbau nennen",
+     "Folie 2: Persönliche Erfahrungen",
+     "Folie 3: Die Situation in Ihrem Heimatland",
+     "Folie 4: Vor- und Nachteile und Ihre Meinung",
+     "Folie 5: Abschluss und Dank"
+    ],
+    "m": [
+     "Mein Thema heute ist die ehrenamtliche Arbeit. Ich erzähle zuerst von meinen Erfahrungen, dann von der Situation in meinem Heimatland, danach nenne ich Vor- und Nachteile und sage meine Meinung.",
+     "Ich helfe seit zwei Jahren einmal pro Woche bei der Tafel. Dort verteilen wir Lebensmittel an Menschen mit wenig Geld. In meinem Heimatland ist Ehrenamt in Vereinen weniger verbreitet, aber viele Menschen helfen in der Familie oder in der Nachbarschaft.",
+     "Ein Vorteil ist, dass man neue Menschen kennenlernt und etwas Sinnvolles tut. Ein Nachteil ist, dass viele Berufstätige kaum Zeit dafür haben. Ich finde, man sollte niemanden zwingen, aber jeder kann zumindest ab und zu helfen.",
+     "Vielen Dank für Ihre Aufmerksamkeit. Haben Sie Fragen?"
+    ],
+    "ex": "goethe,osd,probe"
+   },
+   {
+    "id": "g1k3",
+    "ty": "sprechen",
+    "n": {
+     "de": "Sprechen Teil 3 · Über die Präsentation sprechen",
+     "tr": "Konuşma 3 · Sunum hakkında konuşmak",
+     "en": "Speaking 3 · Discussing the presentation",
+     "ar": "المحادثة 3 · الحديث عن العرض",
+     "uk": "Говоріння 3 · Обговорення презентації"
+    },
+    "t": [
+     "Ihr Partner hat eine Präsentation zum Thema „Mit dem Fahrrad zur Arbeit?“ gehalten. Er fährt jeden Tag zwölf Kilometer mit dem Rad, auch im Winter, und findet, dass Firmen Duschen und sichere Abstellplätze anbieten sollten. Reagieren Sie auf die Präsentation und stellen Sie eine Frage. Beantworten Sie danach eine Frage zu Ihrer eigenen Präsentation."
+    ],
+    "q": [],
+    "p": [
+     "Rückmeldung zur Präsentation geben",
+     "eine passende Frage stellen",
+     "auf eine Frage zur eigenen Präsentation antworten"
+    ],
+    "m": [
+     "Vielen Dank für die interessante Präsentation. Mir hat besonders gefallen, dass du von deinen eigenen Erfahrungen im Winter erzählt hast.",
+     "Ich habe eine Frage: Was machst du, wenn es stark regnet? Fährst du dann trotzdem mit dem Rad?",
+     "Zu deiner Frage: Ja, auch in meiner Firma gibt es Kollegen, die ehrenamtlich arbeiten. Eine Kollegin trainiert zum Beispiel eine Kinderfußballmannschaft."
+    ],
+    "ex": "goethe,osd,probe"
+   },
+   {
+    "id": "g2l1",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 1 · Blogbeitrag",
+     "tr": "Okuma 1 · Blog yazısı",
+     "en": "Reading 1 · Blog post",
+     "ar": "القراءة 1 · تدوينة",
+     "uk": "Читання 1 · Допис у блозі"
+    },
+    "t": [
+     "Lesen Sie den Text und die Aufgaben 1 bis 6. Wählen Sie: Sind die Aussagen richtig oder falsch?",
+     "Liebe Leserinnen und Leser, seit drei Monaten mache ich jetzt meine Ausbildung zur Hotelfachfrau in einem großen Hotel in Hamburg, und heute möchte ich euch ein bisschen davon erzählen. Eigentlich wollte ich nach der Schule studieren, aber meine Tante, die selbst ein kleines Gasthaus in Bayern hat, hat mich überzeugt, es erst einmal mit einer Ausbildung zu versuchen.",
+     "In den ersten Wochen war ich an der Rezeption. Das hat mir am meisten Spaß gemacht, weil ich mit Gästen aus der ganzen Welt sprechen konnte – endlich konnte ich mein Schulenglisch anwenden! Danach kam ich in die Küche. Ehrlich gesagt war das die anstrengendste Zeit: Wir haben oft bis spät in die Nacht gearbeitet, und der Küchenchef ist sehr streng.",
+     "Was mich überrascht hat: Wir Auszubildenden haben jeden Monat ein gemeinsames Treffen, bei dem wir Probleme offen ansprechen dürfen. Dort habe ich auch gute Freunde gefunden. Ab nächster Woche bin ich in der Buchhaltung. Da bin ich gespannt, denn Zahlen waren in der Schule nicht gerade meine Stärke. Eure Selin"
+    ],
+    "q": [
+     [
+      "rf",
+      "Selin hatte zuerst einen anderen Plan.",
+      "r"
+     ],
+     [
+      "rf",
+      "Ihre Tante arbeitet im selben Hotel.",
+      "f"
+     ],
+     [
+      "rf",
+      "An der Rezeption hat Selin Englisch gesprochen.",
+      "r"
+     ],
+     [
+      "rf",
+      "Die Arbeit in der Küche fand sie leicht.",
+      "f"
+     ],
+     [
+      "rf",
+      "Bei den Treffen der Auszubildenden kann man über Schwierigkeiten sprechen.",
+      "r"
+     ],
+     [
+      "rf",
+      "Selin war in der Schule immer gut in Mathematik.",
+      "f"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "goethe,osd,probe"
+   },
+   {
+    "id": "g2l2",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 2 · Zeitungstexte",
+     "tr": "Okuma 2 · Gazete metinleri",
+     "en": "Reading 2 · Press texts",
+     "ar": "القراءة 2 · نصوص صحفية",
+     "uk": "Читання 2 · Газетні тексти"
+    },
+    "t": [
+     "Lesen Sie die beiden Texte und die Aufgaben 7 bis 12. Wählen Sie die richtige Lösung.",
+     "Text 1 – Bibliothek ohne Personal. Die Stadtteilbibliothek in Kassel-Wehlheiden hat seit Anfang des Monats auch dann geöffnet, wenn kein Personal da ist. Wer sich vorher einmal an der Theke anmeldet, kann mit seinem Bibliotheksausweis die Tür öffnen – montags bis samstags von 8 bis 22 Uhr. Bücher werden an Automaten ausgeliehen und zurückgegeben. Kameras im Eingangsbereich sollen vor Diebstahl schützen. Das Modell kommt aus Skandinavien und wird in Deutschland bisher nur in wenigen Städten getestet. Die Bibliothekarinnen haben ihre Arbeit nicht verloren: Sie sind weiterhin an vier Vormittagen pro Woche vor Ort und bieten nun zusätzlich Lesestunden für Schulklassen an. Erste Zahlen zeigen, dass vor allem Berufstätige und Studierende die langen Öffnungszeiten nutzen.",
+     "Text 2 – Mitfahrbänke: einfach hinsetzen und mitfahren! Im Landkreis gibt es seit diesem Frühjahr an 25 Orten sogenannte Mitfahrbänke. Wer in ein Nachbardorf möchte, setzt sich auf die Bank und klappt ein Schild mit dem gewünschten Ziel aus. Autofahrerinnen und Autofahrer, die in diese Richtung unterwegs sind, können anhalten und die Person mitnehmen. Das Angebot ist vor allem für ältere Menschen und Jugendliche gedacht, die kein Auto haben und nicht lange auf den Bus warten wollen. Die Mitfahrt ist kostenlos; niemand ist aber verpflichtet, jemanden mitzunehmen. Kinder unter 14 Jahren dürfen die Bänke nur in Begleitung eines Erwachsenen benutzen."
+    ],
+    "q": [
+     [
+      "mc",
+      "Text 1: Was ist neu in der Bibliothek?",
+      "Man kann sie auch ohne Personal betreten.",
+      "Sie ist jetzt rund um die Uhr geöffnet.",
+      "Sie verkauft jetzt Bücher."
+     ],
+     [
+      "mc",
+      "Text 1: Was muss man vorher tun?",
+      "sich einmal an der Theke anmelden",
+      "eine Gebühr bezahlen",
+      "einen neuen Ausweis kaufen"
+     ],
+     [
+      "mc",
+      "Text 1: Die Bibliothekarinnen …",
+      "bieten jetzt zusätzliche Veranstaltungen an.",
+      "haben ihre Arbeit verloren.",
+      "arbeiten nur noch abends."
+     ],
+     [
+      "mc",
+      "Text 2: Wie zeigt man, wohin man fahren möchte?",
+      "mit einem Schild",
+      "mit einer App",
+      "per Telefon"
+     ],
+     [
+      "mc",
+      "Text 2: Das Angebot ist besonders für …",
+      "Menschen ohne Auto.",
+      "Touristen.",
+      "Berufstätige mit Firmenwagen."
+     ],
+     [
+      "mc",
+      "Text 2: Kinder unter 14 Jahren …",
+      "dürfen nur mit einem Erwachsenen mitfahren.",
+      "fahren zu einem günstigeren Preis.",
+      "dürfen die Bänke gar nicht benutzen."
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "goethe,osd,probe"
+   },
+   {
+    "id": "g2l3",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 3 · Anzeigen",
+     "tr": "Okuma 3 · İlanlar",
+     "en": "Reading 3 · Adverts",
+     "ar": "القراءة 3 · إعلانات",
+     "uk": "Читання 3 · Оголошення"
+    },
+    "t": [
+     "Lesen Sie die Situationen 13 bis 19 und die Anzeigen a bis j. Welche Anzeige passt zu welcher Situation? Sie können jede Anzeige nur einmal verwenden. Für eine Situation gibt es keine passende Anzeige; wählen Sie dann 0."
+    ],
+    "q": [
+     [
+      "zu",
+      "Sie brauchen ein neues Foto für Ihren Reisepass.",
+      "Fotostudio Blick: Passfotos sofort, biometrisch für alle Ausweise"
+     ],
+     [
+      "zu",
+      "Ihr Sohn ist fünf Jahre alt und soll schwimmen lernen.",
+      "Schwimmschule Delfin: Kurse für Kinder ab 4 Jahren, mit Seepferdchen-Abzeichen"
+     ],
+     [
+      "zu",
+      "Sie arbeiten den ganzen Tag, und Ihr Hund ist allein zu Hause.",
+      "Hundesitter: Ich gehe mit Ihrem Hund spazieren, Montag bis Freitag tagsüber"
+     ],
+     [
+      "zu",
+      "Sie möchten die alten Spielsachen Ihrer Kinder verkaufen.",
+      "Kinderflohmarkt in der Turnhalle: Sonntag 10–14 Uhr, Standgebühr 5 €"
+     ],
+     [
+      "zu",
+      "Sie haben früher Gitarre gespielt und möchten wieder anfangen.",
+      "Gitarrenunterricht für Erwachsene, auch für Wiedereinsteiger, Einzelstunden"
+     ],
+     [
+      "zu",
+      "Sie möchten einen Sprachkurs in Italien machen.",
+      "0 – keine passende Anzeige"
+     ],
+     [
+      "zu",
+      "Das Glas Ihres Smartphones ist kaputt.",
+      "Reparaturservice für Handys und Tablets: neues Display in einer Stunde"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Umzugshilfe Kraft: Transporter mit Fahrer, auch am Wochenende, ab 49 € pro Stunde",
+     "Schwimmschule Delfin: Kurse für Kinder ab 4 Jahren, mit Seepferdchen-Abzeichen",
+     "Gitarrenunterricht für Erwachsene, auch für Wiedereinsteiger, Einzelstunden",
+     "Hundesitter: Ich gehe mit Ihrem Hund spazieren, Montag bis Freitag tagsüber",
+     "Reparaturservice für Handys und Tablets: neues Display in einer Stunde",
+     "Gartenhilfe: Rasen mähen, Hecken schneiden, Laub entfernen",
+     "Fotostudio Blick: Passfotos sofort, biometrisch für alle Ausweise",
+     "Theater-Abo für junge Leute unter 27: sechs Vorstellungen für 60 Euro",
+     "Steuerhilfe für Arbeitnehmer: Wir machen Ihre Steuererklärung",
+     "Kinderflohmarkt in der Turnhalle: Sonntag 10–14 Uhr, Standgebühr 5 €",
+     "0 – keine passende Anzeige"
+    ],
+    "ex": "goethe,osd,probe"
+   },
+   {
+    "id": "g2l4",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 4 · Meinungen",
+     "tr": "Okuma 4 · Görüşler",
+     "en": "Reading 4 · Opinions",
+     "ar": "القراءة 4 · آراء",
+     "uk": "Читання 4 · Думки"
+    },
+    "t": [
+     "Lesen Sie die Texte 20 bis 26. Wählen Sie: Ist die Person dafür, die Hausaufgaben abzuschaffen?",
+     "In einer Zeitschrift lesen Sie Kommentare zu einem Artikel über Schulen, die keine Hausaufgaben mehr geben."
+    ],
+    "q": [
+     [
+      "jn",
+      "Daniela: Meine Kinder sitzen jeden Nachmittag stundenlang über Aufgaben, die sie oft gar nicht verstehen. Dann muss ich helfen, obwohl ich selbst bis 17 Uhr arbeite. Schafft sie endlich ab!",
+      "j"
+     ],
+     [
+      "jn",
+      "Robert: Ich bin Lehrer und weiß, wie wichtig das Üben ist. Ohne Hausaufgaben vergessen viele Schüler bis zur nächsten Stunde alles. Sie abzuschaffen wäre ein Fehler.",
+      "n"
+     ],
+     [
+      "jn",
+      "Leyla: In meiner Schulzeit habe ich durch Hausaufgaben gelernt, selbstständig zu arbeiten. Das hat mir später im Studium sehr geholfen. Ich würde sie beibehalten.",
+      "n"
+     ],
+     [
+      "jn",
+      "Thomas: Kinder, deren Eltern keine Zeit oder kein Geld für Nachhilfe haben, sind bei Hausaufgaben klar im Nachteil. Fairer wäre es, wenn alles in der Schule erledigt wird.",
+      "j"
+     ],
+     [
+      "jn",
+      "Anke: Es kommt auf die Menge an. Zehn Minuten Lesen am Abend schaden niemandem. Ein komplettes Verbot halte ich deshalb für übertrieben.",
+      "n"
+     ],
+     [
+      "jn",
+      "Marco: In Ganztagsschulen sind die Kinder bis vier Uhr da. Danach brauchen sie Zeit für Sport, Freunde und Familie – Hausaufgaben passen da einfach nicht mehr hinein.",
+      "j"
+     ],
+     [
+      "jn",
+      "Irina: Unsere Schule hat sie vor zwei Jahren testweise gestrichen und stattdessen Lernzeiten im Unterricht eingeführt. Die Noten sind nicht schlechter geworden, und es gibt zu Hause viel weniger Streit. Ich bin begeistert.",
+      "j"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "goethe,osd,probe"
+   },
+   {
+    "id": "g2l5",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 5 · Regeln",
+     "tr": "Okuma 5 · Kurallar",
+     "en": "Reading 5 · Rules",
+     "ar": "القراءة 5 · قواعد",
+     "uk": "Читання 5 · Правила"
+    },
+    "t": [
+     "Lesen Sie die Aufgaben 27 bis 30 und den Text dazu. Wählen Sie die richtige Lösung. Sie informieren sich über die Bedingungen für Kurse an der Volkshochschule.",
+     "Anmeldung und Bezahlung: Sie können sich online, telefonisch oder persönlich anmelden. Mit der Anmeldung wird die Kursgebühr fällig; sie wird per Lastschrift von Ihrem Konto abgebucht.",
+     "Ermäßigung: Schülerinnen und Schüler, Studierende sowie Personen mit Bürgergeld erhalten 30 Prozent Ermäßigung, wenn sie bei der Anmeldung einen Nachweis vorlegen.",
+     "Rücktritt: Bis zwei Wochen vor Kursbeginn können Sie kostenlos zurücktreten. Danach berechnen wir die volle Gebühr, außer Sie nennen uns eine Ersatzperson, die Ihren Platz übernimmt.",
+     "Ausfall: Fällt ein Termin wegen Krankheit der Kursleitung aus, wird er nachgeholt. Findet ein Kurs wegen zu geringer Teilnehmerzahl nicht statt, erhalten Sie Ihr Geld vollständig zurück.",
+     "Bescheinigung: Wer an mindestens 80 Prozent der Termine teilgenommen hat, erhält auf Wunsch eine Teilnahmebescheinigung."
+    ],
+    "q": [
+     [
+      "mc",
+      "Wie bezahlt man den Kurs?",
+      "Das Geld wird vom Konto abgebucht.",
+      "bar beim ersten Termin",
+      "per Überweisung nach dem Kurs"
+     ],
+     [
+      "mc",
+      "Wer bekommt eine Ermäßigung?",
+      "Studierende mit Nachweis",
+      "alle Rentnerinnen und Rentner",
+      "Personen, die mehrere Kurse buchen"
+     ],
+     [
+      "mc",
+      "Was passiert, wenn man eine Woche vor Kursbeginn absagt?",
+      "Man muss bezahlen, außer jemand anderes übernimmt den Platz.",
+      "Man bekommt das ganze Geld zurück.",
+      "Man bezahlt die Hälfte."
+     ],
+     [
+      "mc",
+      "Eine Teilnahmebescheinigung bekommt man, wenn man …",
+      "bei mindestens 80 Prozent der Termine war.",
+      "eine Prüfung bestanden hat.",
+      "den vollen Preis bezahlt hat."
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "goethe,osd,probe"
+   },
+   {
+    "id": "g2h1",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 1 · Kurze Texte",
+     "tr": "Dinleme 1 · Kısa metinler",
+     "en": "Listening 1 · Short texts",
+     "ar": "الاستماع 1 · نصوص قصيرة",
+     "uk": "Слухання 1 · Короткі тексти"
+    },
+    "t": [
+     "Text 1. Hi Max, hier ist Lea. Ich wollte nur sagen, dass ich das Buch, das du mir geliehen hast, endlich fertig gelesen habe. Ich bringe es dir am Freitag mit, wenn wir uns zum Volleyball treffen. Ach ja, kannst du vielleicht deinen Ball mitnehmen? Meiner hat keine Luft mehr. Tschüss!",
+     "Text 2. Liebe Kundinnen und Kunden, unser Kaufhaus schließt heute wegen einer Betriebsversammlung bereits um 18 Uhr. Die Lebensmittelabteilung im Untergeschoss bleibt jedoch wie gewohnt bis 20 Uhr geöffnet. Nutzen Sie bis dahin auch unsere Sonderangebote in der Sportabteilung im dritten Stock.",
+     "Text 3. Und hier noch ein Hinweis der Stadtwerke: Wegen Arbeiten an der Wasserleitung gibt es am Dienstag zwischen 9 und 13 Uhr in der Nordstadt kein Wasser. Die Stadtwerke empfehlen, vorher etwas Wasser in Flaschen oder Töpfen bereitzustellen. Danach kann das Wasser für kurze Zeit etwas braun aussehen; es ist aber trinkbar.",
+     "Text 4. Das Wetter: Heute Nacht wird es im ganzen Land frostig, mit Temperaturen bis minus fünf Grad. Achten Sie morgen früh auf glatte Straßen. Tagsüber bleibt es sonnig, aber kalt. Ab Donnerstag bringt ein Tief aus dem Westen Regen und mildere Temperaturen.",
+     "Text 5. Guten Tag, Frau Petrović, hier ist die Autowerkstatt Schmid. Ihr Wagen ist fertig, Sie können ihn ab morgen früh um acht abholen. Wir mussten außer dem Ölwechsel auch die Scheibenwischer austauschen, das kostet zwanzig Euro mehr. Wenn Sie damit nicht einverstanden sind, rufen Sie uns bitte heute noch an."
+    ],
+    "q": [
+     [
+      "rf",
+      "Text 1: Lea gibt Max am Freitag das Buch zurück.",
+      "r"
+     ],
+     [
+      "mc",
+      "Text 1: Was soll Max mitbringen?",
+      "einen Ball",
+      "ein Buch",
+      "eine Luftpumpe"
+     ],
+     [
+      "rf",
+      "Text 2: Das ganze Kaufhaus ist heute bis 20 Uhr geöffnet.",
+      "f"
+     ],
+     [
+      "mc",
+      "Text 2: Wo gibt es Sonderangebote?",
+      "in der Sportabteilung",
+      "im Untergeschoss",
+      "an der Kasse"
+     ],
+     [
+      "rf",
+      "Text 3: Das Wasser ist nach den Arbeiten nicht trinkbar.",
+      "f"
+     ],
+     [
+      "mc",
+      "Text 3: Was sollen die Bewohner tun?",
+      "vorher Wasser bereitstellen",
+      "die Stadtwerke anrufen",
+      "am Dienstag zu Hause bleiben"
+     ],
+     [
+      "rf",
+      "Text 4: Morgen früh können die Straßen glatt sein.",
+      "r"
+     ],
+     [
+      "mc",
+      "Text 4: Wie wird das Wetter ab Donnerstag?",
+      "regnerisch und milder",
+      "sonnig und kalt",
+      "mit Schnee"
+     ],
+     [
+      "rf",
+      "Text 5: Frau Petrović kann ihr Auto heute abholen.",
+      "f"
+     ],
+     [
+      "mc",
+      "Text 5: Was hat die Werkstatt zusätzlich gemacht?",
+      "neue Scheibenwischer eingebaut",
+      "die Reifen gewechselt",
+      "das Auto gewaschen"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "goethe,osd,probe"
+   },
+   {
+    "id": "g2h2",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 2 · Vortrag",
+     "tr": "Dinleme 2 · Konuşma",
+     "en": "Listening 2 · Talk",
+     "ar": "الاستماع 2 · حديث",
+     "uk": "Слухання 2 · Виступ"
+    },
+    "t": [
+     "Guten Morgen und herzlich willkommen bei Gartner Logistik! Ich bin Frau Hoffmann aus der Personalabteilung und freue mich, dass Sie heute Ihren ersten Arbeitstag bei uns haben. Bevor Sie Ihre Abteilungen kennenlernen, ein paar wichtige Informationen.",
+     "Ihren Mitarbeiterausweis bekommen Sie heute Nachmittag am Empfang. Bitte tragen Sie ihn immer sichtbar, denn ohne Ausweis kommen Sie nicht ins Lager.",
+     "Unsere Kantine im Erdgeschoss ist von 11 Uhr 30 bis 14 Uhr geöffnet. Das Mittagessen wird von der Firma bezuschusst, Sie zahlen also nur 3 Euro 50.",
+     "Für die Arbeitszeit nutzen wir ein Gleitzeitmodell: Sie können zwischen 7 und 9 Uhr anfangen, müssen aber von 9 bis 15 Uhr anwesend sein.",
+     "Und zum Schluss: Jede neue Kollegin und jeder neue Kollege bekommt für die ersten drei Monate eine Patin oder einen Paten. Diese Person beantwortet Ihre Fragen und zeigt Ihnen alles. Ihre Paten lernen Sie gleich nach der Pause kennen."
+    ],
+    "q": [
+     [
+      "mc",
+      "Wer spricht?",
+      "eine Mitarbeiterin der Personalabteilung",
+      "die Leiterin der Kantine",
+      "eine neue Kollegin"
+     ],
+     [
+      "mc",
+      "Wofür braucht man den Ausweis?",
+      "um ins Lager zu kommen",
+      "um in der Kantine zu bezahlen",
+      "um auf dem Firmenparkplatz zu parken"
+     ],
+     [
+      "mc",
+      "Was kostet das Mittagessen?",
+      "3,50 Euro",
+      "nichts",
+      "14 Euro"
+     ],
+     [
+      "mc",
+      "Was gilt für die Arbeitszeit?",
+      "Alle müssen von 9 bis 15 Uhr da sein.",
+      "Alle beginnen um 7 Uhr.",
+      "Man kann kommen und gehen, wann man will."
+     ],
+     [
+      "mc",
+      "Was passiert nach der Pause?",
+      "Die neuen Mitarbeiter lernen ihre Paten kennen.",
+      "Sie bekommen ihre Ausweise.",
+      "Sie essen in der Kantine."
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "goethe,osd,probe,einmal"
+   },
+   {
+    "id": "g2h3",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 3 · Gespräch",
+     "tr": "Dinleme 3 · Sohbet",
+     "en": "Listening 3 · Conversation",
+     "ar": "الاستماع 3 · محادثة",
+     "uk": "Слухання 3 · Розмова"
+    },
+    "t": [
+     "Jana? Das gibt's doch nicht! Wir haben uns seit dem Abitur nicht mehr gesehen! — Tim! Stimmt, das ist jetzt bestimmt acht Jahre her. Was machst du hier im Zug? — Ich fahre zu einem Vorstellungsgespräch nach Köln. Ich habe mich bei einer Softwarefirma beworben. — Dann drücke ich dir die Daumen! Ich wohne inzwischen in Köln, schon seit drei Jahren.",
+     "Wirklich? Und gefällt es dir? — Sehr. Am Anfang war es schwer, eine Wohnung zu finden, ich habe ein halbes Jahr bei einer Freundin auf dem Sofa geschlafen. Aber jetzt habe ich eine kleine Wohnung direkt am Rhein. — Klingt toll. Arbeitest du noch als Krankenschwester?",
+     "Nein, ich habe vor zwei Jahren noch ein Studium angefangen, Soziale Arbeit. Nebenbei arbeite ich aber am Wochenende weiter im Krankenhaus. — Wow, das ist viel. Wenn ich die Stelle bekomme, ziehe ich auch nach Köln. Dann musst du mir die Stadt zeigen. — Sehr gern! Gib mir deine Nummer, dann melde ich mich."
+    ],
+    "q": [
+     [
+      "rf",
+      "Tim und Jana haben sich lange nicht gesehen.",
+      "r"
+     ],
+     [
+      "rf",
+      "Tim fährt nach Köln, um dort eine Freundin zu besuchen.",
+      "f"
+     ],
+     [
+      "rf",
+      "Jana lebt schon seit drei Jahren in Köln.",
+      "r"
+     ],
+     [
+      "rf",
+      "Jana hat sofort eine eigene Wohnung gefunden.",
+      "f"
+     ],
+     [
+      "rf",
+      "Jana arbeitet nicht mehr im Krankenhaus.",
+      "f"
+     ],
+     [
+      "rf",
+      "Jana studiert zurzeit.",
+      "r"
+     ],
+     [
+      "rf",
+      "Tim zieht auf jeden Fall nach Köln.",
+      "f"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "goethe,osd,probe,einmal"
+   },
+   {
+    "id": "g2h4",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 4 · Diskussion",
+     "tr": "Dinleme 4 · Tartışma",
+     "en": "Listening 4 · Discussion",
+     "ar": "الاستماع 4 · نقاش",
+     "uk": "Слухання 4 · Дискусія"
+    },
+    "t": [
+     "Moderatorin: Herzlich willkommen zu unserer Diskussion. Heute geht es um die Frage: Dürfen Mieter Haustiere halten? Zu Gast sind Herr Albers vom Verband der Vermieter und Frau Nguyen vom Tierschutzverein. Herr Albers, warum sind viele Vermieter gegen Tiere?",
+     "Herr Albers: Gegen Tiere sind sie eigentlich nicht. Aber Hunde und Katzen können Böden und Türen beschädigen, und die Reparatur bezahlt am Ende oft der Vermieter. — Frau Nguyen: Das ist doch die Ausnahme. Die meisten Tierhalter gehen sehr verantwortungsvoll mit der Wohnung um. Und für Schäden gibt es schließlich die Kaution.",
+     "Moderatorin: Ich habe selbst zwei Katzen und musste lange suchen, bis ich eine Wohnung gefunden habe. — Frau Nguyen: Genau das erleben wir ständig. Viele Tiere landen im Tierheim, weil ihre Besitzer umziehen müssen und keine Wohnung finden, in der Tiere erlaubt sind.",
+     "Herr Albers: Man muss auch an die Nachbarn denken. Wenn ein Hund den ganzen Tag bellt, beschweren sich die anderen Mieter bei uns, nicht beim Hundebesitzer. — Moderatorin: Gibt es denn eine Lösung, mit der beide Seiten leben können?",
+     "Herr Albers: Ich könnte mir vorstellen, dass man im Mietvertrag klare Regeln festlegt, zum Beispiel wie viele Tiere erlaubt sind. — Frau Nguyen: Das wäre ein Anfang. Außerdem sollten Hundehalter einen Kurs machen müssen. Das würde viele Probleme mit Lärm verhindern. — Moderatorin: Und Kleintiere wie Hamster oder Fische? — Herr Albers: Die sind ohnehin erlaubt, darüber muss man gar nicht diskutieren."
+    ],
+    "q": [
+     [
+      "zu",
+      "Tiere können in der Wohnung Schäden verursachen.",
+      "Herr Albers"
+     ],
+     [
+      "zu",
+      "Für Schäden ist die Kaution da.",
+      "Frau Nguyen"
+     ],
+     [
+      "zu",
+      "Es war schwer, mit Haustieren eine Wohnung zu finden.",
+      "Moderatorin"
+     ],
+     [
+      "zu",
+      "Viele Tiere kommen ins Tierheim, weil ihre Besitzer umziehen.",
+      "Frau Nguyen"
+     ],
+     [
+      "zu",
+      "Bei lauten Hunden beschweren sich die Nachbarn beim Vermieter.",
+      "Herr Albers"
+     ],
+     [
+      "zu",
+      "Der Mietvertrag sollte die Tierhaltung genau regeln.",
+      "Herr Albers"
+     ],
+     [
+      "zu",
+      "Hundebesitzer sollten einen Kurs besuchen.",
+      "Frau Nguyen"
+     ],
+     [
+      "zu",
+      "Kleine Tiere sind kein Problem.",
+      "Herr Albers"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Moderatorin",
+     "Herr Albers",
+     "Frau Nguyen"
+    ],
+    "ex": "goethe,osd,probe"
+   },
+   {
+    "id": "g2s1",
+    "ty": "schreiben",
+    "n": {
+     "de": "Schreiben Teil 1 · E-Mail an einen Freund",
+     "tr": "Yazma 1 · Arkadaşa e-posta",
+     "en": "Writing 1 · Email to a friend",
+     "ar": "الكتابة 1 · رسالة إلى صديق",
+     "uk": "Письмо 1 · Лист другові"
+    },
+    "t": [
+     "Sie waren am Wochenende auf einem Stadtfest. Ihr Freund Paul konnte nicht mitkommen, weil er krank war. Schreiben Sie Paul eine E-Mail (circa 80 Wörter)."
+    ],
+    "q": [],
+    "p": [
+     "Beschreiben Sie: Wie war das Fest?",
+     "Begründen Sie: Was hat Ihnen am besten gefallen und warum?",
+     "Machen Sie einen Vorschlag für eine gemeinsame Unternehmung."
+    ],
+    "m": [
+     "Lieber Paul,",
+     "wie geht es dir? Ich hoffe, du bist wieder gesund! Schade, dass du am Samstag nicht beim Stadtfest warst. Es war richtig voll, überall gab es Musik, Essensstände aus vielen Ländern und ein Feuerwerk am Abend. Am besten hat mir das Konzert auf dem Marktplatz gefallen, weil eine Band aus unserer Stadt gespielt hat und alle mitgesungen haben. Nächsten Monat gibt es ein Weinfest am Fluss. Wollen wir zusammen hingehen? Ich könnte dich abholen.",
+     "Viele Grüße",
+     "Deniz"
+    ],
+    "ex": "goethe,osd,probe"
+   },
+   {
+    "id": "g2s2",
+    "ty": "schreiben",
+    "n": {
+     "de": "Schreiben Teil 2 · Forumsbeitrag",
+     "tr": "Yazma 2 · Forum yazısı",
+     "en": "Writing 2 · Forum post",
+     "ar": "الكتابة 2 · مشاركة في منتدى",
+     "uk": "Письмо 2 · Допис на форумі"
+    },
+    "t": [
+     "Sie haben im Fernsehen eine Diskussionssendung zum Thema „Homeoffice für alle?“ gesehen. Im Online-Gästebuch der Sendung lesen Sie folgende Meinung von Mara: „Im Homeoffice arbeitet man viel effektiver. Ich würde nie wieder jeden Tag ins Büro fahren.“ Schreiben Sie nun Ihre Meinung (circa 80 Wörter)."
+    ],
+    "q": [],
+    "p": [
+     "Ihre Meinung zum Thema",
+     "Begründung mit Beispielen",
+     "Reaktion auf Maras Meinung"
+    ],
+    "m": [
+     "Ich kann Mara gut verstehen, denn auch ich arbeite zwei Tage pro Woche zu Hause. An diesen Tagen spare ich fast zwei Stunden Fahrzeit und kann mich besser konzentrieren, weil niemand mich stört. Trotzdem möchte ich nicht ganz auf das Büro verzichten. Dort kann ich Probleme schneller mit Kollegen besprechen, und der persönliche Kontakt ist mir wichtig. Außerdem ist es zu Hause schwer, nach der Arbeit wirklich abzuschalten. Meiner Meinung nach ist eine Mischung aus Büro und Homeoffice die beste Lösung."
+    ],
+    "ex": "goethe,osd,probe"
+   },
+   {
+    "id": "g2s3",
+    "ty": "schreiben",
+    "n": {
+     "de": "Schreiben Teil 3 · Formelle Nachricht",
+     "tr": "Yazma 3 · Resmî mesaj",
+     "en": "Writing 3 · Formal message",
+     "ar": "الكتابة 3 · رسالة رسمية",
+     "uk": "Письмо 3 · Офіційне повідомлення"
+    },
+    "t": [
+     "Ihre Nachbarin, Frau Schulte, hat Sie zu ihrem 70. Geburtstag eingeladen. Sie können nicht kommen. Schreiben Sie Frau Schulte eine Nachricht. Bedanken Sie sich, entschuldigen Sie sich höflich und berichten Sie, warum Sie nicht kommen können (circa 40 Wörter)."
+    ],
+    "q": [],
+    "p": [
+     "Dank für die Einladung",
+     "höfliche Entschuldigung und Grund",
+     "Glückwunsch oder Vorschlag"
+    ],
+    "m": [
+     "Liebe Frau Schulte,",
+     "vielen Dank für Ihre freundliche Einladung! Leider kann ich am Samstag nicht kommen, weil ich an diesem Tag zur Hochzeit meiner Cousine nach Hamburg fahre. Ich wünsche Ihnen schon jetzt alles Gute und komme nächste Woche gern mit einem Kuchen vorbei.",
+     "Herzliche Grüße",
+     "Omar Haddad"
+    ],
+    "ex": "goethe,osd,probe"
+   },
+   {
+    "id": "g2k1",
+    "ty": "sprechen",
+    "n": {
+     "de": "Sprechen Teil 1 · Gemeinsam planen",
+     "tr": "Konuşma 1 · Birlikte planlamak",
+     "en": "Speaking 1 · Planning together",
+     "ar": "المحادثة 1 · التخطيط معًا",
+     "uk": "Говоріння 1 · Спільне планування"
+    },
+    "t": [
+     "Ein Freund aus Ihrem Deutschkurs zieht nächsten Monat um. Sie und Ihr Gesprächspartner möchten ihm beim Umzug helfen. Planen Sie gemeinsam. Machen Sie Vorschläge und reagieren Sie auf die Vorschläge Ihres Partners."
+    ],
+    "q": [],
+    "p": [
+     "Wann helfen wir?",
+     "Wer hilft noch mit?",
+     "Wie transportieren wir die Möbel?",
+     "Essen und Getränke für die Helfer?"
+    ],
+    "m": [
+     "Der Umzug ist doch am 15., oder? Wollen wir schon am Abend vorher kommen und beim Packen helfen? — Gute Idee, dann geht es am Samstag schneller.",
+     "Wen könnten wir noch fragen? Vielleicht Ahmet und Sofia aus unserem Kurs? — Ja, die frage ich morgen. Je mehr Leute, desto besser.",
+     "Für die Möbel brauchen wir einen Transporter. Ich habe einen Führerschein und kann einen mieten. — Super. Ich kann den Preis im Internet vergleichen.",
+     "Und das Essen? — Ich schlage vor, dass wir am Ende Pizza bestellen und Getränke mitbringen. — Einverstanden, das übernehme ich."
+    ],
+    "ex": "goethe,osd,probe"
+   },
+   {
+    "id": "g2k2",
+    "ty": "sprechen",
+    "n": {
+     "de": "Sprechen Teil 2 · Präsentation",
+     "tr": "Konuşma 2 · Sunum",
+     "en": "Speaking 2 · Presentation",
+     "ar": "المحادثة 2 · عرض",
+     "uk": "Говоріння 2 · Презентація"
+    },
+    "t": [
+     "Halten Sie eine kurze Präsentation zum Thema „Online einkaufen oder im Geschäft?“. Gehen Sie dabei auf die fünf Folien ein."
+    ],
+    "q": [],
+    "p": [
+     "Folie 1: Thema vorstellen und Aufbau nennen",
+     "Folie 2: Persönliche Erfahrungen",
+     "Folie 3: Die Situation in Ihrem Heimatland",
+     "Folie 4: Vor- und Nachteile und Ihre Meinung",
+     "Folie 5: Abschluss und Dank"
+    ],
+    "m": [
+     "In meiner Präsentation geht es um die Frage, ob man lieber online oder im Geschäft einkaufen sollte. Zuerst erzähle ich von meinen Erfahrungen, dann von meinem Heimatland, danach nenne ich Vor- und Nachteile.",
+     "Kleidung kaufe ich meistens online, weil ich wenig Zeit habe. Lebensmittel kaufe ich aber immer auf dem Markt. In meinem Heimatland bestellen vor allem junge Leute im Internet, ältere Menschen gehen lieber in kleine Läden.",
+     "Ein Vorteil beim Online-Einkauf ist, dass man Preise leicht vergleichen kann. Ein Nachteil ist, dass man die Sachen nicht anprobieren kann und viele Pakete zurückschicken muss. Ich finde, dass kleine Geschäfte wichtig für die Stadt sind, deshalb kaufe ich dort, so oft es geht.",
+     "Vielen Dank fürs Zuhören. Haben Sie noch Fragen?"
+    ],
+    "ex": "goethe,osd,probe"
+   },
+   {
+    "id": "g2k3",
+    "ty": "sprechen",
+    "n": {
+     "de": "Sprechen Teil 3 · Über die Präsentation sprechen",
+     "tr": "Konuşma 3 · Sunum hakkında konuşmak",
+     "en": "Speaking 3 · Discussing the presentation",
+     "ar": "المحادثة 3 · الحديث عن العرض",
+     "uk": "Говоріння 3 · Обговорення презентації"
+    },
+    "t": [
+     "Ihre Partnerin hat eine Präsentation zum Thema „Haustiere in der Stadt?“ gehalten. Sie hat einen Hund, wohnt in einer Wohnung im dritten Stock und meint, dass es in Städten mehr Hundewiesen geben sollte. Reagieren Sie auf die Präsentation und stellen Sie eine Frage. Beantworten Sie danach eine Frage zu Ihrer eigenen Präsentation."
+    ],
+    "q": [],
+    "p": [
+     "Rückmeldung zur Präsentation geben",
+     "eine passende Frage stellen",
+     "auf eine Frage zur eigenen Präsentation antworten"
+    ],
+    "m": [
+     "Danke für deine Präsentation, das Thema war sehr interessant. Besonders gut fand ich die Beispiele aus deinem Alltag mit dem Hund.",
+     "Darf ich etwas fragen? Wer kümmert sich um deinen Hund, wenn du arbeitest oder im Urlaub bist?",
+     "Zu deiner Frage: Ja, ich habe auch schon schlechte Erfahrungen gemacht. Einmal kam ein bestelltes Sofa beschädigt an, und es hat drei Wochen gedauert, bis ich mein Geld zurückbekommen habe."
+    ],
+    "ex": "goethe,osd,probe"
    }
   ],
   "B2": [
@@ -4244,7 +6882,8 @@
        "a1k1"
       ]
      }
-    ]
+    ],
+    "tl": "A1"
    },
    {
     "id": "a1m2",
@@ -4287,7 +6926,8 @@
        "a1k2"
       ]
      }
-    ]
+    ],
+    "tl": "A1"
    }
   ],
   "A2": [
@@ -4332,7 +6972,8 @@
        "a2k1"
       ]
      }
-    ]
+    ],
+    "tl": "A2"
    },
    {
     "id": "a2m2",
@@ -4375,7 +7016,110 @@
        "a2k2"
       ]
      }
-    ]
+    ],
+    "tl": "A2"
+   },
+   {
+    "id": "dtzm1",
+    "n": {
+     "de": "Deutsch-Test für Zuwanderer · Übungssatz 1",
+     "tr": "DTZ · Deneme seti 1",
+     "en": "DTZ · Practice set 1",
+     "ar": "DTZ · المجموعة التجريبية 1",
+     "uk": "DTZ · Пробний комплект 1"
+    },
+    "s": [
+     {
+      "ty": "hoeren",
+      "min": 25,
+      "ids": [
+       "d1h1",
+       "d1h2",
+       "d1h3",
+       "d1h4"
+      ]
+     },
+     {
+      "ty": "lesen",
+      "min": 45,
+      "ids": [
+       "d1l1",
+       "d1l2",
+       "d1l3",
+       "d1l4",
+       "d1l5"
+      ]
+     },
+     {
+      "ty": "schreiben",
+      "min": 30,
+      "ids": [
+       "d1s1"
+      ]
+     },
+     {
+      "ty": "sprechen",
+      "min": 15,
+      "ids": [
+       "d1k1",
+       "d1k2",
+       "d1k3"
+      ]
+     }
+    ],
+    "ex": "dtz",
+    "tl": "B1"
+   },
+   {
+    "id": "dtzm2",
+    "n": {
+     "de": "Deutsch-Test für Zuwanderer · Übungssatz 2",
+     "tr": "DTZ · Deneme seti 2",
+     "en": "DTZ · Practice set 2",
+     "ar": "DTZ · المجموعة التجريبية 2",
+     "uk": "DTZ · Пробний комплект 2"
+    },
+    "s": [
+     {
+      "ty": "hoeren",
+      "min": 25,
+      "ids": [
+       "d2h1",
+       "d2h2",
+       "d2h3",
+       "d2h4"
+      ]
+     },
+     {
+      "ty": "lesen",
+      "min": 45,
+      "ids": [
+       "d2l1",
+       "d2l2",
+       "d2l3",
+       "d2l4",
+       "d2l5"
+      ]
+     },
+     {
+      "ty": "schreiben",
+      "min": 30,
+      "ids": [
+       "d2s1"
+      ]
+     },
+     {
+      "ty": "sprechen",
+      "min": 15,
+      "ids": [
+       "d2k1",
+       "d2k2",
+       "d2k3"
+      ]
+     }
+    ],
+    "ex": "dtz",
+    "tl": "B1"
    }
   ],
   "B1": [
@@ -4421,7 +7165,8 @@
        "b1k1"
       ]
      }
-    ]
+    ],
+    "tl": "B1"
    },
    {
     "id": "b1m2",
@@ -4465,7 +7210,216 @@
        "b1k2"
       ]
      }
-    ]
+    ],
+    "tl": "B1"
+   },
+   {
+    "id": "gb1m1",
+    "n": {
+     "de": "Goethe-Zertifikat B1 · Übungssatz 1",
+     "tr": "Goethe B1 · Deneme seti 1",
+     "en": "Goethe B1 · Practice set 1",
+     "ar": "Goethe B1 · المجموعة التجريبية 1",
+     "uk": "Goethe B1 · Пробний комплект 1"
+    },
+    "s": [
+     {
+      "ty": "lesen",
+      "min": 65,
+      "ids": [
+       "g1l1",
+       "g1l2",
+       "g1l3",
+       "g1l4",
+       "g1l5"
+      ]
+     },
+     {
+      "ty": "hoeren",
+      "min": 40,
+      "ids": [
+       "g1h1",
+       "g1h2",
+       "g1h3",
+       "g1h4"
+      ]
+     },
+     {
+      "ty": "schreiben",
+      "min": 60,
+      "ids": [
+       "g1s1",
+       "g1s2",
+       "g1s3"
+      ]
+     },
+     {
+      "ty": "sprechen",
+      "min": 15,
+      "ids": [
+       "g1k1",
+       "g1k2",
+       "g1k3"
+      ]
+     }
+    ],
+    "ex": "goethe,osd",
+    "tl": "B1"
+   },
+   {
+    "id": "gb1m2",
+    "n": {
+     "de": "Goethe-Zertifikat B1 · Übungssatz 2",
+     "tr": "Goethe B1 · Deneme seti 2",
+     "en": "Goethe B1 · Practice set 2",
+     "ar": "Goethe B1 · المجموعة التجريبية 2",
+     "uk": "Goethe B1 · Пробний комплект 2"
+    },
+    "s": [
+     {
+      "ty": "lesen",
+      "min": 65,
+      "ids": [
+       "g2l1",
+       "g2l2",
+       "g2l3",
+       "g2l4",
+       "g2l5"
+      ]
+     },
+     {
+      "ty": "hoeren",
+      "min": 40,
+      "ids": [
+       "g2h1",
+       "g2h2",
+       "g2h3",
+       "g2h4"
+      ]
+     },
+     {
+      "ty": "schreiben",
+      "min": 60,
+      "ids": [
+       "g2s1",
+       "g2s2",
+       "g2s3"
+      ]
+     },
+     {
+      "ty": "sprechen",
+      "min": 15,
+      "ids": [
+       "g2k1",
+       "g2k2",
+       "g2k3"
+      ]
+     }
+    ],
+    "ex": "goethe,osd",
+    "tl": "B1"
+   },
+   {
+    "id": "dtzm1",
+    "n": {
+     "de": "Deutsch-Test für Zuwanderer · Übungssatz 1",
+     "tr": "DTZ · Deneme seti 1",
+     "en": "DTZ · Practice set 1",
+     "ar": "DTZ · المجموعة التجريبية 1",
+     "uk": "DTZ · Пробний комплект 1"
+    },
+    "s": [
+     {
+      "ty": "hoeren",
+      "min": 25,
+      "ids": [
+       "d1h1",
+       "d1h2",
+       "d1h3",
+       "d1h4"
+      ]
+     },
+     {
+      "ty": "lesen",
+      "min": 45,
+      "ids": [
+       "d1l1",
+       "d1l2",
+       "d1l3",
+       "d1l4",
+       "d1l5"
+      ]
+     },
+     {
+      "ty": "schreiben",
+      "min": 30,
+      "ids": [
+       "d1s1"
+      ]
+     },
+     {
+      "ty": "sprechen",
+      "min": 15,
+      "ids": [
+       "d1k1",
+       "d1k2",
+       "d1k3"
+      ]
+     }
+    ],
+    "ex": "dtz",
+    "tl": "B1"
+   },
+   {
+    "id": "dtzm2",
+    "n": {
+     "de": "Deutsch-Test für Zuwanderer · Übungssatz 2",
+     "tr": "DTZ · Deneme seti 2",
+     "en": "DTZ · Practice set 2",
+     "ar": "DTZ · المجموعة التجريبية 2",
+     "uk": "DTZ · Пробний комплект 2"
+    },
+    "s": [
+     {
+      "ty": "hoeren",
+      "min": 25,
+      "ids": [
+       "d2h1",
+       "d2h2",
+       "d2h3",
+       "d2h4"
+      ]
+     },
+     {
+      "ty": "lesen",
+      "min": 45,
+      "ids": [
+       "d2l1",
+       "d2l2",
+       "d2l3",
+       "d2l4",
+       "d2l5"
+      ]
+     },
+     {
+      "ty": "schreiben",
+      "min": 30,
+      "ids": [
+       "d2s1"
+      ]
+     },
+     {
+      "ty": "sprechen",
+      "min": 15,
+      "ids": [
+       "d2k1",
+       "d2k2",
+       "d2k3"
+      ]
+     }
+    ],
+    "ex": "dtz",
+    "tl": "B1"
    }
   ],
   "B2": [
@@ -4511,7 +7465,8 @@
        "b2k1"
       ]
      }
-    ]
+    ],
+    "tl": "B2"
    },
    {
     "id": "b2m2",
@@ -4555,7 +7510,8 @@
        "b2k2"
       ]
      }
-    ]
+    ],
+    "tl": "B2"
    }
   ],
   "C1": [
@@ -4599,7 +7555,8 @@
        "c1k1"
       ]
      }
-    ]
+    ],
+    "tl": "C1"
    },
    {
     "id": "c1m2",
@@ -4640,7 +7597,8 @@
        "c1k2"
       ]
      }
-    ]
+    ],
+    "tl": "C1"
    }
   ],
   "C2": [
@@ -4684,7 +7642,8 @@
        "c2k1"
       ]
      }
-    ]
+    ],
+    "tl": "C2"
    },
    {
     "id": "c2m2",
@@ -4724,7 +7683,8 @@
        "c2k2"
       ]
      }
-    ]
+    ],
+    "tl": "C2"
    }
   ]
  }
