@@ -240,6 +240,7 @@ mark{background:none;color:var(--red);font-weight:700;box-shadow:inset 0 -.3em 0
 .grp small{color:var(--mut)}
 .grp button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .grp button[aria-pressed=true] small{color:inherit;opacity:.75}
+.vmore{display:block;margin:8px auto 0;background:none;border:1px dashed var(--line,#ccc);border-radius:999px;padding:6px 14px;font:inherit;font-size:.9em;cursor:pointer;color:inherit}
 .xlow{min-height:36px;font-size:14px;border-radius:99px;padding:6px 14px;margin:2px 0 4px;display:inline-flex;gap:6px;align-items:center}
 .xlow::before{content:"";width:16px;height:16px;border-radius:4px;border:2px solid var(--line);flex:none}
 .xlow[aria-pressed=true]::before{background:var(--red);border-color:var(--red);box-shadow:inset 0 0 0 2px var(--bg)}
@@ -928,6 +929,10 @@ Object.assign(L.tr,{xLow:ls=>`Önceki seviyeleri de göster (${ls.join(', ')})`}
 Object.assign(L.en,{xLow:ls=>`Also show earlier levels (${ls.join(', ')})`});
 Object.assign(L.ar,{xLow:ls=>`اعرض المستويات السابقة أيضًا (${ls.join('، ')})`});
 Object.assign(L.uk,{xLow:ls=>`Показувати й попередні рівні (${ls.join(', ')})`});
+Object.assign(L.tr,{vMore:n=>`Tüm grupları göster (${n})`,vLess:'Daha az göster'});
+Object.assign(L.en,{vMore:n=>`Show all groups (${n})`,vLess:'Show less'});
+Object.assign(L.ar,{vMore:n=>`اعرض كل المجموعات (${n})`,vLess:'اعرض أقلّ'});
+Object.assign(L.uk,{vMore:n=>`Показати всі групи (${n})`,vLess:'Показати менше'});
 
 </script>
 <script>
@@ -1401,7 +1406,10 @@ const vDone=(gid,k,id)=>vOk(gid,k,id)>=vNeed(gid,k,id);
 function vocBlock(g){
   const t=T(),ws=VSETS(g.id,'w'),ps=VSETS(g.id,'r');if(!ws.length&&!ps.length)return'';
   const li=(k,X)=>{const d=vDone(g.id,k,X.id),n=VIT(k,X).length;return`<li class="tx"><span class="st ${d?'ok':''}" style="--p:${Math.round(Math.min(1,vOk(g.id,k,X.id)/vNeed(g.id,k,X.id))*100)}" aria-hidden="true">${d?'✓':n}</span><span class="nm"><span lang="de">${esc(X.n.de)}</span><small>${esc(X.n[P.lang]||X.n.tr)}${vSeen(g.id,k,X.id)&&!d?' · '+esc(t.vProg(vOk(g.id,k,X.id),vNeed(g.id,k,X.id))):''}</small></span><button data-act="vtopic" data-v="${k}:${X.id}" class="${d?'':'go'}">${esc(d?t.tDone:t.tStudy)}</button></li>`};
-  const col=(k,arr,h)=>{if(!arr.length)return'';const dc=arr.filter(X=>vDone(g.id,k,X.id)).length;return`<div><h4 style="margin-top:0">${esc(h)} · ${dc}/${arr.length}</h4><div class="bar"><u style="width:${dc/arr.length*100}%"></u></div><ul class="gram">${arr.map(X=>li(k,X)).join('')}</ul></div>`};
+  const col=(k,arr,h)=>{if(!arr.length)return'';const dc=arr.filter(X=>vDone(g.id,k,X.id)).length,big=arr.length>8,open=big&&(S.vAll||{})[k],
+    vis=big&&!open?arr.filter(X=>!vDone(g.id,k,X.id)).slice(0,5):arr,
+    tg=big?`<button class="vmore" data-act="vmore" data-v="${k}" aria-expanded="${open?'true':'false'}">${esc(open?t.vLess:t.vMore(arr.length))}</button>`:'';
+    return`<div><h4 style="margin-top:0">${esc(h)} · ${dc}/${arr.length}</h4><div class="bar"><u style="width:${dc/arr.length*100}%"></u></div><ul class="gram">${vis.map(X=>li(k,X)).join('')}</ul>${tg}</div>`};
   return`<div class="gcard"><p class="note" style="grid-column:1/-1;margin:0">${esc(t.vLead)}</p>${col('w',ws,t.vocH)}${col('r',ps,t.redH)}</div>`;
 }
 function vPickItems(gid,k,id,n){const X=VX(gid,k,id),st=vStat(gid,k,id),W=[],U=[],C=[];
@@ -1703,6 +1711,7 @@ document.addEventListener('click',e=>{
   const a=d.act,v=d.v;
   if(a==='say')speak(v);
   else if(a==='go')goView(v);
+  else if(a==='vmore'){S.vAll=S.vAll||{};S.vAll[v]=!S.vAll[v];render()}
   else if(a==='xlow'){P.xLow=!P.xLow;S.cdk=null;if(S.cg&&S.cg!=='all'&&!XSETS(S.cs).some(X=>X.id===S.cg))S.cg='all';saveP();render()}
   else if(a==='tip')coach('think',pick(isExam()?t.tipsE:t.tips),[ac('tip2','tip'),ac('quiz','quiz','all')]);
   else if(a==='cards'&&isExam()&&(!v||v==='all')){S.cs='w';S.cg='all';S.cdk=null;goView('kartlar')}
