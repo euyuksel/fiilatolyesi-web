@@ -265,6 +265,7 @@ mark{background:none;color:var(--red);font-weight:700;box-shadow:inset 0 -.3em 0
 .sko{display:grid;gap:8px}.sko:has(>button:nth-child(2):last-child){grid-template-columns:1fr 1fr}.skv .sko button[aria-pressed=true]:not(.ok):not(.no){border-color:var(--red)!important;box-shadow:0 3px 0 var(--red)!important;background:color-mix(in srgb,var(--red) 12%,var(--bg))!important;color:var(--ink)!important}
 .skv .sko button[aria-pressed=true]:not(.ok):not(.no)::after{content:'✓';margin-inline-start:auto;font-weight:800;color:var(--red)}
 .skv .rbl button[aria-pressed=true]{background:var(--ink)!important;color:var(--bg)!important;border-color:var(--ink)!important}
+.recbox{border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:12px 0}.recbox h4{margin:2px 0 6px}.recbox audio{width:100%;margin:8px 0 2px}.rectm{font-variant-numeric:tabular-nums;font-weight:700;margin-inline-start:12px;align-self:center}
 .skwarn{color:var(--bad);font-weight:600;margin:10px 0}.rbc.need{outline:2px solid var(--bad);outline-offset:6px;border-radius:8px}
 .skv button:disabled{opacity:.45}.sko button:disabled{cursor:default;opacity:1}
 .skp{list-style:none;padding:0;margin:6px 0 12px}.skp li{margin:6px 0}.skp label{display:flex;gap:10px;align-items:flex-start}.skp input{margin-top:4px;width:18px;height:18px;flex:none}
@@ -985,9 +986,13 @@ Object.assign(L.uk,{xK:'Навички',skLead:'Авторські вправи 
  skScore:(a,n)=>`${a} з ${n} правильно`,skDoneL:'Виконано',skAgain:'Ще раз',skStart:'Почати',skBack:'← До завдань',skPlay:'Слухати',skShowT:'Показати текст',skCheck:'Перевірити',
  skPts:'Охопіть ці пункти:',skWrite:'Напишіть свій текст німецькою тут…',skWords:n=>`${n} слів`,skSpeakTip:'Порада: запишіть себе на телефон і прослухайте.',
  skShowM:'Показати зразок',skHideM:'Сховати зразок',skListenM:'Прослухати зразок',skDone:'Готово'});
+Object.assign(L.tr,{rcH:'Kendini kaydet',rcStart:'Kaydı başlat',rcStop:'Durdur',rcAgain:'Yeniden kaydet',rcAsk:'Mikrofon izni bekleniyor…',rcDur:d=>`Kayıt süresi: ${d}. Dinle, sonra örnek cevapla karşılaştır.`,rcDeny:'Mikrofon izni verilmedi. İzni cihaz ya da tarayıcı ayarlarından açabilirsin.',rcNA:'Bu ortamda ses kaydı kullanılamıyor. Uygulamada ya da başka bir tarayıcıda dene.',rcPriv:'Kayıt yalnızca bu cihazda kalır, hiçbir yere gönderilmez ve görevden çıkınca silinir.'});
 Object.assign(L.tr.skTy,{bausteine:'Boşluk doldurma'});Object.assign(L.tr.skHow,{bausteine:'Metindeki her boşluk için doğru kelimeyi seç.'});L.tr.skPick='— Seç —';
+Object.assign(L.en,{rcH:'Record yourself',rcStart:'Start recording',rcStop:'Stop',rcAgain:'Record again',rcAsk:'Waiting for microphone permission…',rcDur:d=>`Length: ${d}. Listen, then compare with the model answer.`,rcDeny:'Microphone access was not allowed. You can turn it on in your device or browser settings.',rcNA:'Recording is not available here. Try the app or another browser.',rcPriv:'The recording stays on this device, is never sent anywhere and is deleted when you leave the task.'});
 Object.assign(L.en.skTy,{bausteine:'Gap filling'});Object.assign(L.en.skHow,{bausteine:'Choose the right word for each gap in the text.'});L.en.skPick='— Choose —';
+Object.assign(L.ar,{rcH:'سجّل صوتك',rcStart:'ابدأ التسجيل',rcStop:'إيقاف',rcAgain:'سجّل مرة أخرى',rcAsk:'في انتظار إذن الميكروفون…',rcDur:d=>`مدة التسجيل: ${d}. استمع ثم قارن بالإجابة النموذجية.`,rcDeny:'لم يُسمح باستخدام الميكروفون. يمكنك تفعيله من إعدادات الجهاز أو المتصفح.',rcNA:'التسجيل غير متاح هنا. جرّب التطبيق أو متصفحًا آخر.',rcPriv:'يبقى التسجيل على هذا الجهاز فقط، ولا يُرسل إلى أي مكان، ويُحذف عند مغادرة المهمة.'});
 Object.assign(L.ar.skTy,{bausteine:'ملء الفراغات'});Object.assign(L.ar.skHow,{bausteine:'اختر الكلمة الصحيحة لكل فراغ في النص.'});L.ar.skPick='— اختر —';
+Object.assign(L.uk,{rcH:'Запишіть себе',rcStart:'Почати запис',rcStop:'Зупинити',rcAgain:'Записати ще раз',rcAsk:'Очікуємо дозволу на мікрофон…',rcDur:d=>`Тривалість: ${d}. Прослухайте й порівняйте зі зразком.`,rcDeny:'Доступ до мікрофона не надано. Його можна ввімкнути в налаштуваннях пристрою чи браузера.',rcNA:'Запис тут недоступний. Спробуйте в застосунку або іншому браузері.',rcPriv:'Запис залишається лише на цьому пристрої, нікуди не надсилається й видаляється, коли ви виходите із завдання.'});
 Object.assign(L.uk.skTy,{bausteine:'Заповнення пропусків'});Object.assign(L.uk.skHow,{bausteine:'Виберіть правильне слово для кожного пропуску в тексті.'});L.uk.skPick='— Виберіть —';
 Object.assign(L.tr,{pass_telcab:"Sonuç A2 ya da B1 olur. Her bölümde iki seviyeye ait görevler vardır; sınav parça parça alınamaz.",n_telcab:"telc'in iki seviyeli genel sınavı: oturum, vatandaşlık ve mesleki tanınma için. DTZ'den ayrı bir sınavdır."});Object.assign(L.tr.exD,{telcab:"telc · iki seviyeli (A2 ya da B1 sonucu)"});
 Object.assign(L.en,{pass_telcab:"The result is A2 or B1. Every part has tasks at both levels; the exam cannot be taken in parts.",n_telcab:"telc's dual-level general exam, used for residence, citizenship and professional recognition. It is separate from the DTZ."});Object.assign(L.en.exD,{telcab:"telc · dual-level (A2 or B1 result)"});
@@ -1161,8 +1166,66 @@ const VIEWS=['yolum','kesfet','kartlar','alistirma','ayarlar','konu','kelime'];
 let S={xs:'w',xg:'',xq:'',cs:'w',cg:'all',cdk:null,cdkKey:'',cc:0,cf:false,mx:'mix',mq:null,view:'yolum',lvl:1,root:'kommen',sel:0,q:'',rq:'',deck:null,dk:'',card:0,flip:false,quiz:null,mode:'mix',len:10,msg:null,share:false};
 const lvOpen=r=>(RB(r)?.lv||99)<=unl();
 const pool=()=>S.root==='all'?V.filter(v=>lvOpen(v.root)):V.filter(v=>v.root===S.root);
-const speechStop=()=>{if(!S.skSpk)return;S.skSpk=false;if(window.AndroidTTS){try{AndroidTTS.speak(' ');return}catch(e){}}try{speechSynthesis.cancel()}catch(e){}};
+const speechStop=()=>{if(!S.skSpk)return;S.skSpk=false;SQN++;if(window.AndroidTTS){try{AndroidTTS.speak(' ');return}catch(e){}}try{speechSynthesis.cancel()}catch(e){}};
 const speak=t=>{if(window.AndroidTTS){try{AndroidTTS.speak(t.replace('·',''));return}catch(e){}}try{const u=new SpeechSynthesisUtterance(t.replace('·',''));u.lang='de-DE';u.rate=.9;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}};
+let SQN=0;
+/* Hörtexte in Sprecherabschnitte zerlegen: "Name: …" wechselt die Stimme, " — " wechselt zwischen zwei Sprechern,
+   "Text 1." / "Abschnitt 2." und Arbeitsanweisungen liest eine dritte Erzählstimme. Etiketten werden nicht vorgelesen. */
+const SPK_NARR=/^((?:Text|Abschnitt|Teil|Gespräch|Aufgabe|Nachricht|Ansage|Durchsage|Nummer|Beispiel)\s+\d+)[.:]\s*/;
+const SPK_INSTR=/^(Sie hören|Sie lesen|Lesen Sie|Hören Sie|Sie bekommen|Entscheiden Sie|Wählen Sie|Ergänzen Sie)\b/;
+const spkLab=x=>{const m=x.match(/^([^:—?!]{1,42}?):\s+(?=\S)/);if(!m)return null;const w=m[1].trim().split(/\s+/);
+  if(w.length>4||!w.every(z=>/^[A-ZÄÖÜİŞÇ0-9]/.test(z)||/^(von|van|de|der)$/.test(z)))return null;return{l:m[1].trim(),r:x.slice(m[0].length)}};
+const spkSex=l=>/^(Herr|Moderator$|Sprecher$|Mann|Vater|Sohn|Opa|Junge|Kunde$|Verkäufer$|Arzt$|Lehrer$|Kellner$|Chef$)/.test(l)?'m':/^(Frau|Mutter|Tochter|Oma|Mädchen)|in$/.test(l)?'f':'';
+function spkSeg(lines){const out=[],who={},list=[];let anon=[],last=null;
+  const mk=(key,sx)=>{if(!(key in who)){const g=sx||(last&&last.g==='f'?'m':'f');who[key]={s:list.length,g,r:list.filter(k=>who[k].g===g).length};list.push(key)}return who[key]};
+  const push=(sp,t)=>{t=t.replace(/·/g,'').trim();if(!t)return;const pr=out[out.length-1];if(pr&&pr.s===sp.s)pr.t+=' '+t;else out.push({g:sp.g,s:sp.s,r:sp.r||0,t});if(sp.s>=0)last=sp};
+  const N={g:'n',s:-1,r:0};
+  for(let ln of lines){ln=String(ln).trim();if(!ln)continue;
+    if(SPK_INSTR.test(ln)){push(N,ln);continue}
+    const nm=ln.match(SPK_NARR);if(nm){push(N,nm[1]+'.');ln=ln.slice(nm[0].length);anon=[];last=null}
+    const parts=ln.split(/\s+—\s+/);
+    parts.forEach((pc,i)=>{const lb=spkLab(pc);let sp;
+      if(lb){sp=mk('L:'+lb.l,spkSex(lb.l));pc=lb.r}
+      else if(parts.length>1){const k=i===0?0:(last&&last===who[anon[0]]?1:0);if(!anon[k])anon[k]='A:'+list.length;sp=mk(anon[k]);}
+      else sp=last||mk(anon[0]=anon[0]||'A:'+list.length);
+      push(sp,pc)})}
+  return out}
+const FEMV=/anna|helena|petra|katja|marlene|vicki|hedda|amala|seraphina|louisa|gisela|tanja|sabine|female|weiblich|frau/i,MALV=/markus|martin|hans|yannick|stefan|conrad|killian|florian|jonas|male|männlich|herr/i;
+function webSeq(segs){const id=++SQN;let vs=[];try{vs=speechSynthesis.getVoices().filter(v=>/^de/i.test(v.lang))}catch(e){}
+  const fem=vs.filter(v=>FEMV.test(v.name)&&!MALV.test(v.name)),mal=vs.filter(v=>MALV.test(v.name)),oth=vs.filter(v=>!fem.includes(v)&&!mal.includes(v));
+  const VAR=[1,1.14,.9,1.25,.82];
+  const pick=x=>{if(x.g==='n')return{v:oth[0]||fem[0]||mal[0],p:1};const pool=x.g==='m'?mal:fem;
+    if(pool.length)return{v:pool[x.r%pool.length],p:VAR[Math.floor(x.r/pool.length)%VAR.length]};
+    const any=vs.length?vs[(x.r*2+(x.g==='m'?1:0))%vs.length]:null;return{v:any,p:(x.g==='m'?.8:1.15)*(x.r?(x.r%2?1.08:.93):1)}};
+  try{speechSynthesis.cancel()}catch(e){}
+  const go=i=>{if(id!==SQN||i>=segs.length)return;const x=segs[i],c=pick(x);try{const u=new SpeechSynthesisUtterance(x.t);u.lang='de-DE';if(c.v)u.voice=c.v;u.pitch=c.p;u.rate=.9;
+    u.onend=()=>setTimeout(()=>go(i+1),x.g==='n'?600:380);u.onerror=()=>setTimeout(()=>go(i+1),50);speechSynthesis.speak(u)}catch(e){}};go(0)}
+const speakSeq=lines=>{const segs=spkSeg(lines);if(!segs.length)return;
+  if(window.AndroidTTS){if(AndroidTTS.speakSeq){try{AndroidTTS.speakSeq(JSON.stringify(segs.map(x=>[x.g,x.r,x.t])));return}catch(e){}}try{AndroidTTS.speak(segs.map(x=>x.t).join(' '));return}catch(e){}}
+  webSeq(segs)};
+/* Konuşma görevleri için yerel ses kaydı: kayıt yalnızca bellekte tutulur, hiçbir yere gönderilmez. */
+const REC={id:null,st:'',mr:null,stream:null,chunks:[],url:'',t0:0,tm:0,dur:0,err:''};
+function recClear(){try{if(REC.mr&&REC.mr.state!=='inactive'){REC.mr.onstop=null;REC.mr.stop()}}catch(e){}try{REC.stream&&REC.stream.getTracks().forEach(t=>t.stop())}catch(e){}
+  clearInterval(REC.tm);if(REC.url){try{URL.revokeObjectURL(REC.url)}catch(e){}}Object.assign(REC,{id:null,st:'',mr:null,stream:null,chunks:[],url:'',t0:0,tm:0,dur:0,err:''})}
+async function recStart(id){recClear();REC.id=id;REC.st='ask';render();
+  if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia||!window.MediaRecorder){REC.st='err';REC.err='na';render();return}
+  try{const st=await navigator.mediaDevices.getUserMedia({audio:true});if(REC.id!==id||REC.st!=='ask'){st.getTracks().forEach(t=>t.stop());return}
+    REC.stream=st;const mr=new MediaRecorder(st);REC.mr=mr;REC.chunks=[];
+    mr.ondataavailable=e=>{if(e.data&&e.data.size)REC.chunks.push(e.data)};
+    mr.onstop=()=>{clearInterval(REC.tm);try{st.getTracks().forEach(t=>t.stop())}catch(e){}REC.dur=Math.round((Date.now()-REC.t0)/1000);
+      REC.url=URL.createObjectURL(new Blob(REC.chunks,{type:mr.mimeType||'audio/webm'}));REC.st='done';render()};
+    mr.start();REC.t0=Date.now();REC.st='rec';render();
+    REC.tm=setInterval(()=>{const el=document.getElementById('rectm');if(el)el.textContent=mmss(Date.now()-REC.t0);if(Date.now()-REC.t0>15*60000)recStop()},500)}
+  catch(e){if(REC.id!==id)return;REC.st='err';REC.err=e&&(e.name==='NotAllowedError'||e.name==='SecurityError')?'deny':'na';render()}}
+function recStop(){try{if(REC.mr&&REC.mr.state==='recording')REC.mr.stop()}catch(e){}}
+function recH(X){const t=T(),on=REC.id===X.id;let b;
+  if(on&&REC.st==='rec')b=`<button class="go" data-act="recstop">■ ${esc(t.rcStop)}</button><span class="rectm" id="rectm" aria-live="off">${mmss(Date.now()-REC.t0)}</span>`;
+  else if(on&&REC.st==='ask')b=`<span class="note">${esc(t.rcAsk)}</span>`;
+  else b=`<button data-act="recstart" data-v="${X.id}">● ${esc(on&&REC.st==='done'?t.rcAgain:t.rcStart)}</button>`;
+  let h=`<div class="recbox" data-recbox="${X.id}"><h4>🎙️ ${esc(t.rcH)}</h4><div class="acts">${b}</div>`;
+  if(on&&REC.st==='done')h+=`<audio controls preload="metadata" src="${REC.url}"></audio><p class="note">${esc(t.rcDur(mmss(REC.dur*1000)))}</p>`;
+  if(on&&REC.st==='err')h+=`<p class="skwarn" role="alert">${esc(REC.err==='deny'?t.rcDeny:t.rcNA)}</p>`;
+  return h+`<p class="note">${esc(t.rcPriv)}</p></div>`}
 const wordH=v=>`${v.pre?`<span class="pre">${esc(v.pre).replace('·','</span><i>·</i><span class="pre">')}</span>`:''}${esc(v.root)}${v.sich?'<small>sich</small>':''}`;
 const reAt=pa=>new RegExp('(^|[^\\p{L}])('+pa+')(?=[^\\p{L}]|$)','u');
 const markEx=v=>v.pa?esc(v.ex).replace(reAt(v.pa),'$1<mark>$2</mark>'):esc(v.ex);
@@ -1636,7 +1699,7 @@ function rQuizV(){
   <p class="keys kh">${t.qKeys}</p>`;
   if(done)$('nx')?.focus();
 }
-function render(){rOnb();rTop();if(S.view==='konu')rTopic();else if(S.view==='kelime')rVoc();else if(S.view==='yolum')rYol();else if(S.view==='kesfet')rExplore();else if(S.view==='kartlar')rCards();else if(S.view==='ayarlar')rSet();else rQuiz();rTour();animBars()}
+function render(){rOnb();rTop();if(S.view==='konu')rTopic();else if(S.view==='kelime')rVoc();else if(S.view==='yolum')rYol();else if(S.view==='kesfet')rExplore();else if(S.view==='kartlar')rCards();else if(S.view==='ayarlar')rSet();else rQuiz();rTour();animBars();if(REC.id&&!document.querySelector(`[data-recbox="${REC.id}"]`))recClear()}
 function pickOpt(j){const q=S.quiz?.qs[S.quiz.k];if(!q||q.pick!==null)return;q.pick=q.opts[j];
   if(q.pick===q.ans){const v=V[q.i];togK(v,true);S.quiz.xp+=10;gain(10)}
   else if(Math.random()<.5)coach('think',T().wrongMsg(V[q.i].w,M(V[q.i])),[],true);
@@ -1699,7 +1762,7 @@ function skView(X,mk){const t=T(),a=S.ska||{},done=S.skc,MA=mk&&P.mock.ans[X.id]
   else{const pts=X.p.map((p,i)=>`<li><label><input type="checkbox" data-skp="${i}" ${S.skp[i]?'checked':''}><span lang="de" dir="ltr">${esc(p)}</span></label></li>`).join('');
     h+=`<h4>${esc(t.skPts)}</h4><ul class="skp" dir="ltr">${pts}</ul>`;
     if(X.ty==='schreiben'){const v=mk?(MA.w||''):((P.skw||{})[skKey(X.id)])||'',tg=skTarget(X);h+=`<textarea id="skw" lang="de" dir="ltr" rows="8" spellcheck="${mk?'false':'true'}" aria-label="${esc(t.skWrite)}" placeholder="${esc(t.skWrite)}">${esc(v)}</textarea><p class="note" id="skwc">${esc(tg?t.rbWords(wc(v),tg):t.skWords(wc(v)))}</p>`}
-    else h+=`<p class="note">${esc(t.skSpeakTip)}</p>`;
+    else h+=recH(X);
     if(mk)return h+'</div>';
     h+=rbHtml(X,'p',S.skr,X.ty==='schreiben'?(((P.skw||{})[skKey(X.id)])||''):null);
     h+=`<div class="acts"><button data-act="skmodel" aria-expanded="${!!S.skm}">${esc(S.skm?t.skHideM:t.skShowM)}</button>${S.skm?`<button data-act="skplaym">🔊 ${esc(t.skListenM)}</button>`:''}<button class="go" data-act="skdone">${esc(t.skDone)}</button></div>${S.skm?de(X.m):''}`}
@@ -1922,8 +1985,10 @@ document.addEventListener('click',e=>{
   else if(a==='rb'){const[sc,id,c,val]=v.split('|');let r;if(sc==='m'){const M=P.mock;if(!M)return;r=M.rub[id]=M.rub[id]||{}}else r=S.skr=S.skr||{};r[c]=+val;saveP();
     const y=scrollY;render();scrollTo(0,y)}
   else if(a==='skback'){S.sk=null;S.mkRev=false;speechStop();render()}
-  else if(a==='skplay'){const X=skFind(S.sk);if(!X)return;const M=mkCur();if(M&&M.ph==='run'){const A=M.ans[X.id];if((A.p||0)>=skLim(X))return;A.p=(A.p||0)+1;saveP();render()}S.skSpk=true;speak(X.t.join(' '))}
-  else if(a==='skplaym'){const X=skFind(S.sk);if(X){S.skSpk=true;speak(X.m.join(' '))}}
+  else if(a==='skplay'){const X=skFind(S.sk);if(!X)return;const M=mkCur();if(M&&M.ph==='run'){const A=M.ans[X.id];if((A.p||0)>=skLim(X))return;A.p=(A.p||0)+1;saveP();render()}S.skSpk=true;speakSeq(X.t)}
+  else if(a==='skplaym'){const X=skFind(S.sk);if(X){S.skSpk=true;speakSeq(X.m)}}
+  else if(a==='recstart'){speechStop();recStart(v)}
+  else if(a==='recstop'){recStop()}
   else if(a==='skshow'){S.skShow=true;render()}
   else if(a==='skmodel'){S.skm=!S.skm;render()}
   else if(a==='skans'){const[i,j]=v.split(':').map(Number);if(S.skc)return;S.ska[i]=S.sko[i][j];if(mkCur())saveP();render()}
