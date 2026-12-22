@@ -279,6 +279,35 @@
      "note": "dtz"
     },
     {
+     "id": "telcab",
+     "name": "telc Deutsch A2·B1 (skaliert)",
+     "parts": [
+      [
+       "Lesen",
+       "45 min"
+      ],
+      [
+       "Sprachbausteine (Lesen und Schreiben)",
+       "35 min"
+      ],
+      [
+       "Hören (Hören und Schreiben)",
+       "35 min"
+      ],
+      [
+       "Schreiben (kurze Nachricht)",
+       "10 min"
+      ],
+      [
+       "Sprechen (Paar, ohne Vorbereitung)",
+       "~15 min"
+      ]
+     ],
+     "pass": "telcab",
+     "url": "https://www.telc.net/en/language-examinations/certificate-exams/german/telc-german-a2b1",
+     "note": "telcab"
+    },
+    {
      "id": "oif",
      "name": "ÖIF A2 Integrationsprüfung",
      "parts": [
@@ -445,6 +474,35 @@
      "pass": "dtz",
      "url": "https://www.bamf.de",
      "note": "dtz"
+    },
+    {
+     "id": "telcab",
+     "name": "telc Deutsch A2·B1 (skaliert)",
+     "parts": [
+      [
+       "Lesen",
+       "45 min"
+      ],
+      [
+       "Sprachbausteine (Lesen und Schreiben)",
+       "35 min"
+      ],
+      [
+       "Hören (Hören und Schreiben)",
+       "35 min"
+      ],
+      [
+       "Schreiben (kurze Nachricht)",
+       "10 min"
+      ],
+      [
+       "Sprechen (Paar, ohne Vorbereitung)",
+       "~15 min"
+      ]
+     ],
+     "pass": "telcab",
+     "url": "https://www.telc.net/en/language-examinations/certificate-exams/german/telc-german-a2b1",
+     "note": "telcab"
     },
     {
      "id": "oif",
@@ -1734,7 +1792,7 @@
      "Wie viel Geld wollen wir ausgeben? Ich finde, zehn Euro pro Person sind genug. — Einverstanden.",
      "Ich kann das Buch am Mittwoch nach der Arbeit kaufen. Und schreibst du die Karte? — Ja, das mache ich gern."
     ],
-    "ex": "dtz"
+    "ex": "dtz,telcab"
    },
    {
     "id": "a2z1",
@@ -1787,7 +1845,7 @@
      "Copyshop Druckfix: Bewerbungsfotos und Kopien ohne Termin",
      "Restaurant Olive: Mittagsmenü für 9,50 Euro, Montag bis Freitag"
     ],
-    "ex": "telc"
+    "ex": "telc,telcab"
    }
   ],
   "B1": [
@@ -2152,7 +2210,7 @@
     ],
     "p": [],
     "m": [],
-    "ex": "dtz"
+    "ex": "dtz,telcab"
    },
    {
     "id": "b1h4",
@@ -2416,7 +2474,7 @@
     ],
     "p": [],
     "m": [],
-    "ex": "telc"
+    "ex": "telc,telcab"
    },
    {
     "id": "b1b2",
