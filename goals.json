@@ -4201,5 +4201,531 @@
     ]
    }
   ]
+ },
+ "mocks": {
+  "A1": [
+   {
+    "id": "a1m1",
+    "n": {
+     "de": "Probeprüfung 1",
+     "tr": "Deneme sınavı 1",
+     "en": "Practice exam 1",
+     "ar": "امتحان تجريبي 1",
+     "uk": "Пробний іспит 1"
+    },
+    "s": [
+     {
+      "ty": "lesen",
+      "min": 20,
+      "ids": [
+       "a1l1",
+       "a1l2"
+      ]
+     },
+     {
+      "ty": "hoeren",
+      "min": 15,
+      "ids": [
+       "a1h1",
+       "a1h2"
+      ]
+     },
+     {
+      "ty": "schreiben",
+      "min": 15,
+      "ids": [
+       "a1s1"
+      ]
+     },
+     {
+      "ty": "sprechen",
+      "min": 5,
+      "ids": [
+       "a1k1"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "a1m2",
+    "n": {
+     "de": "Probeprüfung 2",
+     "tr": "Deneme sınavı 2",
+     "en": "Practice exam 2",
+     "ar": "امتحان تجريبي 2",
+     "uk": "Пробний іспит 2"
+    },
+    "s": [
+     {
+      "ty": "lesen",
+      "min": 20,
+      "ids": [
+       "a1l3",
+       "a1l4"
+      ]
+     },
+     {
+      "ty": "hoeren",
+      "min": 15,
+      "ids": [
+       "a1h3",
+       "a1h4"
+      ]
+     },
+     {
+      "ty": "schreiben",
+      "min": 20,
+      "ids": [
+       "a1s2",
+       "a1s3"
+      ]
+     },
+     {
+      "ty": "sprechen",
+      "min": 5,
+      "ids": [
+       "a1k2"
+      ]
+     }
+    ]
+   }
+  ],
+  "A2": [
+   {
+    "id": "a2m1",
+    "n": {
+     "de": "Probeprüfung 1",
+     "tr": "Deneme sınavı 1",
+     "en": "Practice exam 1",
+     "ar": "امتحان تجريبي 1",
+     "uk": "Пробний іспит 1"
+    },
+    "s": [
+     {
+      "ty": "lesen",
+      "min": 25,
+      "ids": [
+       "a2l1",
+       "a2l2",
+       "a2z1"
+      ]
+     },
+     {
+      "ty": "hoeren",
+      "min": 15,
+      "ids": [
+       "a2h1",
+       "a2h2"
+      ]
+     },
+     {
+      "ty": "schreiben",
+      "min": 15,
+      "ids": [
+       "a2s1"
+      ]
+     },
+     {
+      "ty": "sprechen",
+      "min": 5,
+      "ids": [
+       "a2k1"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "a2m2",
+    "n": {
+     "de": "Probeprüfung 2",
+     "tr": "Deneme sınavı 2",
+     "en": "Practice exam 2",
+     "ar": "امتحان تجريبي 2",
+     "uk": "Пробний іспит 2"
+    },
+    "s": [
+     {
+      "ty": "lesen",
+      "min": 20,
+      "ids": [
+       "a2l3",
+       "a2l4"
+      ]
+     },
+     {
+      "ty": "hoeren",
+      "min": 15,
+      "ids": [
+       "a2h3",
+       "a2h4"
+      ]
+     },
+     {
+      "ty": "schreiben",
+      "min": 25,
+      "ids": [
+       "a2s2",
+       "a2s3"
+      ]
+     },
+     {
+      "ty": "sprechen",
+      "min": 5,
+      "ids": [
+       "a2k2"
+      ]
+     }
+    ]
+   }
+  ],
+  "B1": [
+   {
+    "id": "b1m1",
+    "n": {
+     "de": "Probeprüfung 1",
+     "tr": "Deneme sınavı 1",
+     "en": "Practice exam 1",
+     "ar": "امتحان تجريبي 1",
+     "uk": "Пробний іспит 1"
+    },
+    "s": [
+     {
+      "ty": "lesen",
+      "min": 35,
+      "ids": [
+       "b1l1",
+       "b1l2",
+       "b1b1"
+      ]
+     },
+     {
+      "ty": "hoeren",
+      "min": 20,
+      "ids": [
+       "b1h1",
+       "b1h2"
+      ]
+     },
+     {
+      "ty": "schreiben",
+      "min": 40,
+      "ids": [
+       "b1s1",
+       "b1s3"
+      ]
+     },
+     {
+      "ty": "sprechen",
+      "min": 10,
+      "ids": [
+       "b1k1"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "b1m2",
+    "n": {
+     "de": "Probeprüfung 2",
+     "tr": "Deneme sınavı 2",
+     "en": "Practice exam 2",
+     "ar": "امتحان تجريبي 2",
+     "uk": "Пробний іспит 2"
+    },
+    "s": [
+     {
+      "ty": "lesen",
+      "min": 40,
+      "ids": [
+       "b1l3",
+       "b1l4",
+       "b1z1",
+       "b1b2"
+      ]
+     },
+     {
+      "ty": "hoeren",
+      "min": 20,
+      "ids": [
+       "b1h3",
+       "b1h4"
+      ]
+     },
+     {
+      "ty": "schreiben",
+      "min": 25,
+      "ids": [
+       "b1s2"
+      ]
+     },
+     {
+      "ty": "sprechen",
+      "min": 10,
+      "ids": [
+       "b1k2"
+      ]
+     }
+    ]
+   }
+  ],
+  "B2": [
+   {
+    "id": "b2m1",
+    "n": {
+     "de": "Probeprüfung 1",
+     "tr": "Deneme sınavı 1",
+     "en": "Practice exam 1",
+     "ar": "امتحان تجريبي 1",
+     "uk": "Пробний іспит 1"
+    },
+    "s": [
+     {
+      "ty": "lesen",
+      "min": 40,
+      "ids": [
+       "b2l1",
+       "b2l2",
+       "b2b1"
+      ]
+     },
+     {
+      "ty": "hoeren",
+      "min": 25,
+      "ids": [
+       "b2h1",
+       "b2h2"
+      ]
+     },
+     {
+      "ty": "schreiben",
+      "min": 70,
+      "ids": [
+       "b2s1",
+       "b2s2"
+      ]
+     },
+     {
+      "ty": "sprechen",
+      "min": 15,
+      "ids": [
+       "b2k1"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "b2m2",
+    "n": {
+     "de": "Probeprüfung 2",
+     "tr": "Deneme sınavı 2",
+     "en": "Practice exam 2",
+     "ar": "امتحان تجريبي 2",
+     "uk": "Пробний іспит 2"
+    },
+    "s": [
+     {
+      "ty": "lesen",
+      "min": 45,
+      "ids": [
+       "b2l3",
+       "b2l4",
+       "b2z1",
+       "b2b2"
+      ]
+     },
+     {
+      "ty": "hoeren",
+      "min": 25,
+      "ids": [
+       "b2h3",
+       "b2h4"
+      ]
+     },
+     {
+      "ty": "schreiben",
+      "min": 45,
+      "ids": [
+       "b2s3"
+      ]
+     },
+     {
+      "ty": "sprechen",
+      "min": 15,
+      "ids": [
+       "b2k2"
+      ]
+     }
+    ]
+   }
+  ],
+  "C1": [
+   {
+    "id": "c1m1",
+    "n": {
+     "de": "Probeprüfung 1",
+     "tr": "Deneme sınavı 1",
+     "en": "Practice exam 1",
+     "ar": "امتحان تجريبي 1",
+     "uk": "Пробний іспит 1"
+    },
+    "s": [
+     {
+      "ty": "lesen",
+      "min": 40,
+      "ids": [
+       "c1l1",
+       "c1l2"
+      ]
+     },
+     {
+      "ty": "hoeren",
+      "min": 25,
+      "ids": [
+       "c1h1",
+       "c1h2"
+      ]
+     },
+     {
+      "ty": "schreiben",
+      "min": 70,
+      "ids": [
+       "c1s1"
+      ]
+     },
+     {
+      "ty": "sprechen",
+      "min": 15,
+      "ids": [
+       "c1k1"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "c1m2",
+    "n": {
+     "de": "Probeprüfung 2",
+     "tr": "Deneme sınavı 2",
+     "en": "Practice exam 2",
+     "ar": "امتحان تجريبي 2",
+     "uk": "Пробний іспит 2"
+    },
+    "s": [
+     {
+      "ty": "lesen",
+      "min": 40,
+      "ids": [
+       "c1l3",
+       "c1b1"
+      ]
+     },
+     {
+      "ty": "hoeren",
+      "min": 15,
+      "ids": [
+       "c1h3"
+      ]
+     },
+     {
+      "ty": "schreiben",
+      "min": 40,
+      "ids": [
+       "c1s2"
+      ]
+     },
+     {
+      "ty": "sprechen",
+      "min": 15,
+      "ids": [
+       "c1k2"
+      ]
+     }
+    ]
+   }
+  ],
+  "C2": [
+   {
+    "id": "c2m1",
+    "n": {
+     "de": "Probeprüfung 1",
+     "tr": "Deneme sınavı 1",
+     "en": "Practice exam 1",
+     "ar": "امتحان تجريبي 1",
+     "uk": "Пробний іспит 1"
+    },
+    "s": [
+     {
+      "ty": "lesen",
+      "min": 40,
+      "ids": [
+       "c2l1",
+       "c2l2"
+      ]
+     },
+     {
+      "ty": "hoeren",
+      "min": 25,
+      "ids": [
+       "c2h1",
+       "c2h2"
+      ]
+     },
+     {
+      "ty": "schreiben",
+      "min": 80,
+      "ids": [
+       "c2s1"
+      ]
+     },
+     {
+      "ty": "sprechen",
+      "min": 15,
+      "ids": [
+       "c2k1"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "c2m2",
+    "n": {
+     "de": "Probeprüfung 2",
+     "tr": "Deneme sınavı 2",
+     "en": "Practice exam 2",
+     "ar": "امتحان تجريبي 2",
+     "uk": "Пробний іспит 2"
+    },
+    "s": [
+     {
+      "ty": "lesen",
+      "min": 25,
+      "ids": [
+       "c2l3"
+      ]
+     },
+     {
+      "ty": "hoeren",
+      "min": 15,
+      "ids": [
+       "c2h3"
+      ]
+     },
+     {
+      "ty": "schreiben",
+      "min": 30,
+      "ids": [
+       "c2s2"
+      ]
+     },
+     {
+      "ty": "sprechen",
+      "min": 15,
+      "ids": [
+       "c2k2"
+      ]
+     }
+    ]
+   }
+  ]
  }
 }
