@@ -2732,6 +2732,765 @@
      "Meiner Ansicht nach ist eine Kombination ideal: zuerst eine Grundlage im Kurs und dann ein Aufenthalt im Land. Vielen Dank fürs Zuhören – ich freue mich auf Ihre Fragen."
     ]
    }
+  ],
+  "C1": [
+   {
+    "id": "c1l1",
+    "ty": "lesen",
+    "n": {
+     "de": "Die Rückkehr der Reparatur",
+     "tr": "Tamirin geri dönüşü",
+     "en": "The return of repair",
+     "ar": "عودة ثقافة الإصلاح",
+     "uk": "Повернення ремонту"
+    },
+    "t": [
+     "Jahrzehntelang galt es als selbstverständlich, defekte Geräte zu entsorgen und durch neue zu ersetzen. Reparaturen lohnten sich kaum: Ersatzteile waren schwer erhältlich, Gehäuse verklebt statt verschraubt, und eine Werkstattstunde kostete oft mehr als ein Neugerät. Inzwischen zeichnet sich jedoch ein Umdenken ab, das sowohl von Verbraucherinnen und Verbrauchern als auch vom Gesetzgeber vorangetrieben wird.",
+     "So verpflichtet eine neue europäische Regelung die Hersteller bestimmter Produktgruppen, Ersatzteile über einen längeren Zeitraum vorzuhalten und Reparaturanleitungen zugänglich zu machen. Parallel dazu erleben ehrenamtlich betriebene Reparaturcafés regen Zulauf. Dort zeigen Fachleute den Besucherinnen und Besuchern, wie sie Toaster, Fahrräder oder Kleidung selbst instand setzen können.",
+     "Kritiker wenden ein, dass solche Initiativen zwar sympathisch seien, an den grundlegenden Kaufgewohnheiten aber wenig änderten. Solange ein neues Smartphone als Statussymbol gelte, werde das alte auch dann ersetzt, wenn es noch einwandfrei funktioniere. Die eigentliche Herausforderung liege daher weniger in der Technik als im Bewusstsein."
+    ],
+    "q": [
+     [
+      "mc",
+      "Warum wurden Geräte früher selten repariert?",
+      "Eine Reparatur war oft unwirtschaftlich.",
+      "Die Verbraucher hatten kein technisches Wissen.",
+      "Reparaturen waren gesetzlich verboten."
+     ],
+     [
+      "mc",
+      "Was schreibt die neue Regelung vor?",
+      "Hersteller müssen Ersatzteile länger anbieten.",
+      "Alle Geräte müssen kostenlos repariert werden.",
+      "Reparaturcafés werden staatlich finanziert."
+     ],
+     [
+      "mc",
+      "Was geschieht in Reparaturcafés?",
+      "Besucher lernen, Dinge selbst zu reparieren.",
+      "Gebrauchte Geräte werden verkauft.",
+      "Hersteller testen neue Produkte."
+     ],
+     [
+      "mc",
+      "Worin sehen Kritiker das Hauptproblem?",
+      "im Konsumverhalten der Menschen",
+      "in fehlenden Werkzeugen",
+      "in zu hohen Ersatzteilpreisen"
+     ]
+    ],
+    "p": [],
+    "m": []
+   },
+   {
+    "id": "c1l2",
+    "ty": "lesen",
+    "n": {
+     "de": "Stimmen zur Homeschooling-Debatte",
+     "tr": "Evde eğitim tartışmasına dair görüşler",
+     "en": "Voices on the homeschooling debate",
+     "ar": "آراء حول التعليم المنزلي",
+     "uk": "Голоси в дискусії про домашнє навчання"
+    },
+    "t": [
+     "Prof. Dr. Hartmann, Bildungsforscherin: In Deutschland besteht Schulpflicht, und das aus gutem Grund. Schule vermittelt nicht nur Wissen, sondern auch die Fähigkeit, mit Menschen auszukommen, die anders denken als die eigene Familie. Diese Erfahrung lässt sich zu Hause schwer ersetzen.",
+     "Marco L., Vater von drei Kindern: Unsere jüngste Tochter wurde in der Schule über Jahre gemobbt. Wir hätten uns gewünscht, sie für eine Übergangszeit zu Hause unterrichten zu dürfen. Stattdessen mussten wir die Schule wechseln, was das Problem nur verlagert hat.",
+     "Selin K., Lehrerin: Ich verstehe den Wunsch mancher Eltern, aber viele unterschätzen, wie anspruchsvoll guter Unterricht ist. Was mir eher Sorge bereitet, ist die Zahl der Schülerinnen und Schüler, die zwar anwesend sind, innerlich aber längst abgeschaltet haben."
+    ],
+    "q": [
+     [
+      "rf",
+      "Prof. Hartmann betont den sozialen Wert der Schule.",
+      "r"
+     ],
+     [
+      "rf",
+      "Marco L. konnte seine Tochter zeitweise zu Hause unterrichten.",
+      "f"
+     ],
+     [
+      "rf",
+      "Laut Marco L. hat der Schulwechsel das Problem gelöst.",
+      "f"
+     ],
+     [
+      "rf",
+      "Selin K. sieht ein Problem darin, dass manche Schüler innerlich nicht beteiligt sind.",
+      "r"
+     ]
+    ],
+    "p": [],
+    "m": []
+   },
+   {
+    "id": "c1l3",
+    "ty": "lesen",
+    "n": {
+     "de": "Wie Wälder sich anpassen",
+     "tr": "Ormanlar nasıl uyum sağlıyor",
+     "en": "How forests adapt",
+     "ar": "كيف تتكيّف الغابات",
+     "uk": "Як ліси пристосовуються"
+    },
+    "t": [
+     "Lange Zeit setzte die Forstwirtschaft in Mitteleuropa auf schnell wachsende Fichten, die in dichten Reihen gepflanzt wurden. Was ökonomisch sinnvoll erschien, erweist sich heute als Risiko: Fichten wurzeln flach und leiden besonders unter Trockenheit. Geschwächte Bäume wiederum sind ein leichtes Ziel für den Borkenkäfer, der in den vergangenen Jahren ganze Hänge kahl gefressen hat.",
+     "Förster versuchen daher, sogenannte Mischwälder aufzubauen, in denen unterschiedliche Baumarten nebeneinander wachsen. Fällt eine Art aus, können andere die Lücke füllen. Umstritten ist allerdings, welche Arten dafür infrage kommen. Während einige Fachleute auf heimische Eichen und Buchen setzen, plädieren andere dafür, auch Arten aus wärmeren Regionen anzupflanzen, deren Verhalten im hiesigen Ökosystem jedoch noch wenig erforscht ist."
+    ],
+    "q": [
+     [
+      "mc",
+      "Warum wurden früher viele Fichten gepflanzt?",
+      "Sie brachten schnell wirtschaftlichen Ertrag.",
+      "Sie sind besonders widerstandsfähig.",
+      "Sie schützen vor Schädlingen."
+     ],
+     [
+      "mc",
+      "Warum sind Fichten heute problematisch?",
+      "Sie vertragen Trockenheit schlecht.",
+      "Sie wachsen zu langsam.",
+      "Sie verdrängen andere Arten."
+     ],
+     [
+      "mc",
+      "Was ist der Vorteil eines Mischwaldes?",
+      "Der Ausfall einer Art kann ausgeglichen werden.",
+      "Er braucht weniger Pflege.",
+      "Er bringt mehr Holz."
+     ],
+     [
+      "mc",
+      "Worüber sind sich Fachleute uneinig?",
+      "welche Baumarten gepflanzt werden sollen",
+      "ob man überhaupt aufforsten soll",
+      "wer die Kosten trägt"
+     ]
+    ],
+    "p": [],
+    "m": []
+   },
+   {
+    "id": "c1h1",
+    "ty": "hoeren",
+    "n": {
+     "de": "Interview: Arbeiten mit künstlicher Intelligenz",
+     "tr": "Röportaj: Yapay zekâ ile çalışmak",
+     "en": "Interview: working with AI",
+     "ar": "مقابلة: العمل مع الذكاء الاصطناعي",
+     "uk": "Інтерв'ю: робота зі штучним інтелектом"
+    },
+    "t": [
+     "Frau Dr. Engel, Sie untersuchen, wie sich Sprachmodelle auf Büroberufe auswirken. Werden viele Stellen wegfallen? — Pauschal lässt sich das nicht beantworten. Unsere Daten zeigen, dass vor allem einzelne Tätigkeiten automatisiert werden, nicht ganze Berufe. Wer früher Stunden mit Protokollen verbracht hat, kann sich heute stärker auf Beratung konzentrieren.",
+     "Das klingt sehr optimistisch. — Ich will die Risiken keineswegs kleinreden. Problematisch wird es dort, wo Beschäftigte die Ergebnisse nicht mehr kritisch prüfen. Fehler wirken dann besonders überzeugend, weil sie sprachlich einwandfrei formuliert sind.",
+     "Was raten Sie Unternehmen? — Sie sollten in Weiterbildung investieren, bevor sie neue Werkzeuge einführen, und nicht erst danach. Und sie sollten klare Regeln festlegen, welche Daten überhaupt eingegeben werden dürfen."
+    ],
+    "q": [
+     [
+      "mc",
+      "Was zeigen die Daten von Dr. Engel?",
+      "Eher einzelne Aufgaben als ganze Berufe werden automatisiert.",
+      "Die meisten Büroberufe verschwinden bald.",
+      "Die Technik hat kaum Auswirkungen."
+     ],
+     [
+      "mc",
+      "Worin sieht sie eine besondere Gefahr?",
+      "dass Ergebnisse ungeprüft übernommen werden",
+      "dass die Programme zu teuer sind",
+      "dass Mitarbeiter die Programme ablehnen"
+     ],
+     [
+      "mc",
+      "Warum wirken Fehler besonders überzeugend?",
+      "weil sie sprachlich korrekt klingen",
+      "weil sie selten vorkommen",
+      "weil Fachleute sie bestätigen"
+     ],
+     [
+      "mc",
+      "Was sollen Unternehmen zuerst tun?",
+      "ihre Beschäftigten weiterbilden",
+      "neue Software kaufen",
+      "Stellen abbauen"
+     ]
+    ],
+    "p": [],
+    "m": []
+   },
+   {
+    "id": "c1h2",
+    "ty": "hoeren",
+    "n": {
+     "de": "Radiodiskussion: Lohnt sich ein Studium noch?",
+     "tr": "Radyo tartışması: Üniversite hâlâ değer mi?",
+     "en": "Radio debate: is a degree still worth it?",
+     "ar": "نقاش إذاعي: هل لا تزال الدراسة الجامعية مجدية؟",
+     "uk": "Радіодискусія: чи варто ще вчитися в університеті?"
+    },
+    "t": [
+     "Moderatorin: Immer mehr junge Menschen entscheiden sich für ein Studium, gleichzeitig fehlen Fachkräfte im Handwerk. Herr Roth, Sie sind Elektromeister. — Roth: Ich erlebe, dass viele Eltern eine Ausbildung als zweite Wahl betrachten. Dabei verdienen gute Handwerker heute oft mehr als Akademiker, und sie können sich früh selbstständig machen.",
+     "Moderatorin: Frau Weiß, Sie beraten Studieninteressierte. — Weiß: Ich halte nichts davon, beide Wege gegeneinander auszuspielen. Das Problem ist eher, dass viele sich für ein Fach entscheiden, ohne sich vorher zu informieren. Fast jeder Dritte bricht das Studium ab.",
+     "Moderatorin: Herr Demir, Sie haben erst eine Ausbildung gemacht und dann studiert. — Demir: Genau, und das würde ich jedem empfehlen, der unsicher ist. Durch die Praxis wusste ich im Studium genau, wofür ich lerne. Außerdem konnte ich mir das Studium mit meinem Beruf finanzieren."
+    ],
+    "q": [
+     [
+      "mc",
+      "Was kritisiert Herr Roth?",
+      "dass eine Ausbildung oft geringgeschätzt wird",
+      "dass Handwerker zu wenig verdienen",
+      "dass es zu wenige Studienplätze gibt"
+     ],
+     [
+      "mc",
+      "Was sieht Frau Weiß als Problem?",
+      "unzureichende Information vor dem Studium",
+      "zu viele Ausbildungsplätze",
+      "zu strenge Prüfungen"
+     ],
+     [
+      "mc",
+      "Was empfiehlt Herr Demir Unentschlossenen?",
+      "zuerst eine Ausbildung zu machen",
+      "direkt zu studieren",
+      "ins Ausland zu gehen"
+     ],
+     [
+      "mc",
+      "Welchen Vorteil hatte Herr Demir im Studium?",
+      "Er wusste, wofür er lernt.",
+      "Er musste weniger Prüfungen ablegen.",
+      "Er bekam ein Stipendium."
+     ]
+    ],
+    "p": [],
+    "m": []
+   },
+   {
+    "id": "c1h3",
+    "ty": "hoeren",
+    "n": {
+     "de": "Vortrag: Warum wir Entscheidungen aufschieben",
+     "tr": "Konferans: Kararları neden erteleriz",
+     "en": "Lecture: why we put off decisions",
+     "ar": "محاضرة: لماذا نؤجّل القرارات",
+     "uk": "Лекція: чому ми відкладаємо рішення"
+    },
+    "t": [
+     "Meine Damen und Herren, sicher kennen Sie das: Eine wichtige Entscheidung steht an, und statt sie zu treffen, räumen wir die Wohnung auf. Die Psychologie spricht in diesem Fall nicht von Faulheit, sondern von einer Strategie, unangenehme Gefühle zu vermeiden. Je unklarer die Folgen einer Entscheidung sind, desto stärker ist die Neigung, sie zu vertagen.",
+     "Paradoxerweise wird die Situation dadurch meist schlimmer: Die Zeit für eine gründliche Abwägung schrumpft, und am Ende entscheiden wir unter Druck. Hilfreich ist es, eine große Entscheidung in kleine, überprüfbare Schritte zu zerlegen und sich selbst eine Frist zu setzen, die man jemandem mitteilt. Wer sich öffentlich festgelegt hat, hält sich nachweislich häufiger daran."
+    ],
+    "q": [
+     [
+      "rf",
+      "Laut Vortrag ist Aufschieben vor allem ein Zeichen von Faulheit.",
+      "f"
+     ],
+     [
+      "rf",
+      "Unklare Folgen verstärken die Neigung zum Aufschieben.",
+      "r"
+     ],
+     [
+      "rf",
+      "Durch Aufschieben gewinnt man meist Zeit zum Nachdenken.",
+      "f"
+     ],
+     [
+      "rf",
+      "Eine Frist, die man anderen mitteilt, wird eher eingehalten.",
+      "r"
+     ]
+    ],
+    "p": [],
+    "m": []
+   },
+   {
+    "id": "c1s1",
+    "ty": "schreiben",
+    "n": {
+     "de": "Forumsbeitrag: Bedingungsloses Grundeinkommen",
+     "tr": "Forum yazısı: Koşulsuz temel gelir",
+     "en": "Forum post: unconditional basic income",
+     "ar": "مشاركة في منتدى: الدخل الأساسي غير المشروط",
+     "uk": "Допис на форумі: безумовний базовий дохід"
+    },
+    "t": [
+     "In einem Diskussionsforum geht es um die Frage, ob jeder Mensch ein bedingungsloses Grundeinkommen erhalten sollte. Schreiben Sie einen Beitrag (circa 230 Wörter). Gehen Sie auf die Punkte ein, ordnen Sie sie sinnvoll an und verbinden Sie sie."
+    ],
+    "q": [],
+    "p": [
+     "Ihre Haltung zum Grundeinkommen",
+     "mögliche Auswirkungen auf die Arbeitswelt",
+     "Fragen der Finanzierung",
+     "eine Alternative oder ein Kompromissvorschlag"
+    ],
+    "m": [
+     "Die Idee eines Grundeinkommens, das jeder ohne Gegenleistung erhält, klingt zunächst verlockend. Ich stehe ihr dennoch zwiespältig gegenüber.",
+     "Auf der einen Seite könnte ein gesichertes Einkommen Menschen die Freiheit geben, sich weiterzubilden, Angehörige zu pflegen oder ein Unternehmen zu gründen, ohne existenzielle Ängste zu haben. Gerade in einer Arbeitswelt, die sich durch Automatisierung rasant verändert, wäre das ein wichtiges Sicherheitsnetz.",
+     "Auf der anderen Seite bleibt die Frage der Finanzierung weitgehend ungeklärt. Selbst ein bescheidener Betrag würde jährlich Hunderte Milliarden Euro kosten, die wohl nur über deutlich höhere Steuern aufzubringen wären. Ob dann für Arbeitende am Ende tatsächlich mehr übrig bliebe, ist zumindest zweifelhaft.",
+     "Hinzu kommt die Sorge, dass sich manche aus dem Arbeitsleben zurückziehen könnten. Studien aus Pilotprojekten deuten zwar darauf hin, dass dieser Effekt gering ist, doch lassen sich kleine Versuche nur bedingt auf eine ganze Gesellschaft übertragen.",
+     "Statt eines radikalen Systemwechsels würde ich daher eine schrittweise Lösung bevorzugen: etwa eine Grundsicherung mit weniger Bürokratie und ohne Sanktionen, ergänzt durch großzügige Förderung von Weiterbildung. So ließen sich die Vorteile des Konzepts testen, ohne die Finanzierung des Sozialstaats aufs Spiel zu setzen."
+    ]
+   },
+   {
+    "id": "c1s2",
+    "ty": "schreiben",
+    "n": {
+     "de": "Formelle Anfrage an eine Bibliothek",
+     "tr": "Bir kütüphaneye resmî talep",
+     "en": "Formal request to a library",
+     "ar": "طلب رسمي إلى مكتبة",
+     "uk": "Офіційний запит до бібліотеки"
+    },
+    "t": [
+     "Sie schreiben eine Abschlussarbeit und benötigen für zwei Wochen Zugang zum Archiv einer Universitätsbibliothek, an der Sie nicht eingeschrieben sind. Schreiben Sie eine formelle E-Mail an die Leitung des Archivs (circa 120 Wörter)."
+    ],
+    "q": [],
+    "p": [
+     "Stellen Sie sich und Ihr Vorhaben vor.",
+     "Begründen Sie, warum Sie gerade dieses Archiv benötigen.",
+     "Erkundigen Sie sich nach den Bedingungen.",
+     "Schlagen Sie einen Zeitraum vor."
+    ],
+    "m": [
+     "Sehr geehrte Frau Dr. Seidel,",
+     "mein Name ist Ivana Horvat, und ich schreibe derzeit an der Universität Leipzig meine Masterarbeit über die Geschichte der Arbeitermigration in den 1960er-Jahren. Bei meinen Recherchen bin ich darauf gestoßen, dass Ihr Archiv den Nachlass eines Betriebsrats aus dieser Zeit verwahrt, der für meine Fragestellung von zentraler Bedeutung ist und meines Wissens nirgends digitalisiert vorliegt.",
+     "Da ich an Ihrer Universität nicht eingeschrieben bin, möchte ich mich erkundigen, ob und unter welchen Bedingungen eine Einsichtnahme für externe Forschende möglich ist. Gern lege ich ein Empfehlungsschreiben meiner Betreuerin vor.",
+     "Ideal wäre für mich ein Aufenthalt in der zweiten Märzhälfte; ich richte mich aber selbstverständlich nach Ihren Möglichkeiten.",
+     "Mit freundlichen Grüßen",
+     "Ivana Horvat"
+    ]
+   },
+   {
+    "id": "c1k1",
+    "ty": "sprechen",
+    "n": {
+     "de": "Vortrag: Ehrenamt verpflichtend machen?",
+     "tr": "Sunum: Gönüllülük zorunlu olsun mu?",
+     "en": "Talk: should volunteering be compulsory?",
+     "ar": "عرض: هل يجب أن يكون التطوع إلزاميًا؟",
+     "uk": "Доповідь: чи робити волонтерство обов'язковим?"
+    },
+    "t": [
+     "Halten Sie einen Vortrag (circa vier Minuten) zur Frage, ob junge Erwachsene ein verpflichtendes soziales Jahr leisten sollten. Strukturieren Sie Ihren Vortrag klar und beziehen Sie Stellung."
+    ],
+    "q": [],
+    "p": [
+     "Einleitung und Aufbau des Vortrags",
+     "Situation in Ihrem Herkunftsland oder einem anderen Land",
+     "Argumente dafür und dagegen",
+     "Ihre begründete Meinung und ein Schluss"
+    ],
+    "m": [
+     "Ich möchte mich heute mit der Frage befassen, ob ein soziales Pflichtjahr für junge Menschen sinnvoll wäre. Dazu werde ich zunächst kurz die Lage in meinem Heimatland schildern, anschließend Argumente beider Seiten gegenüberstellen und abschließend meine eigene Position darlegen.",
+     "In meinem Heimatland gibt es kein solches Pflichtjahr, allerdings engagieren sich viele Jugendliche freiwillig in Vereinen oder Hilfsorganisationen.",
+     "Befürworter argumentieren, ein solches Jahr stärke den gesellschaftlichen Zusammenhalt und helfe jungen Leuten bei der Berufsorientierung. Kritiker halten dagegen, ein Zwangsdienst widerspreche der Idee des Ehrenamts und verzögere den Einstieg in Ausbildung oder Studium.",
+     "Ich persönlich halte eine Pflicht für den falschen Weg. Wirksamer wäre es, freiwillige Dienste so attraktiv zu machen, dass sich deutlich mehr junge Menschen dafür entscheiden – etwa durch eine angemessene Bezahlung und die Anrechnung auf Studium oder Ausbildung. Vielen Dank für Ihre Aufmerksamkeit."
+    ]
+   },
+   {
+    "id": "c1k2",
+    "ty": "sprechen",
+    "n": {
+     "de": "Diskussion: Werbung für Kinder verbieten?",
+     "tr": "Tartışma: Çocuklara yönelik reklam yasaklansın mı?",
+     "en": "Discussion: ban advertising aimed at children?",
+     "ar": "نقاش: هل يجب حظر الإعلانات الموجّهة للأطفال؟",
+     "uk": "Дискусія: заборонити рекламу для дітей?"
+    },
+    "t": [
+     "Diskutieren Sie mit Ihrem Partner die Frage, ob Werbung für ungesunde Lebensmittel, die sich an Kinder richtet, verboten werden sollte. Tauschen Sie Argumente aus, gehen Sie auf die Äußerungen Ihres Partners ein und versuchen Sie, sich zu einigen."
+    ],
+    "q": [],
+    "p": [
+     "Ihre Position mit Begründung",
+     "Einwände formulieren und darauf eingehen",
+     "Beispiele oder Erfahrungen",
+     "gemeinsames Fazit"
+    ],
+    "m": [
+     "Ich bin klar für ein Verbot. Kinder können Werbung noch nicht durchschauen, und gerade Süßigkeiten werden mit bunten Figuren und Gewinnspielen gezielt an sie vermarktet.",
+     "Ihren Einwand, dass Eltern die Verantwortung tragen, kann ich nachvollziehen. Aber realistisch betrachtet können Eltern nicht kontrollieren, was ihre Kinder auf dem Smartphone sehen.",
+     "Da gebe ich Ihnen recht: Ein Verbot allein löst das Problem nicht. Wichtig wäre auch, Ernährung in der Schule stärker zu thematisieren.",
+     "Könnten wir uns darauf einigen, dass Werbung zumindest zu Zeiten und auf Plattformen eingeschränkt wird, die vor allem Kinder nutzen, und dass gleichzeitig die Aufklärung verbessert wird?"
+    ]
+   }
+  ],
+  "C2": [
+   {
+    "id": "c2l1",
+    "ty": "lesen",
+    "n": {
+     "de": "Das Unbehagen an der Optimierung",
+     "tr": "Optimizasyona duyulan huzursuzluk",
+     "en": "The unease about optimisation",
+     "ar": "القلق من هوس التحسين",
+     "uk": "Незручність від оптимізації"
+    },
+    "t": [
+     "Kaum ein Lebensbereich bleibt heute von dem Anspruch verschont, verbessert, gemessen und gesteigert zu werden. Schritte werden gezählt, Schlafphasen ausgewertet, Gespräche nach ihrer Effizienz beurteilt. Was einst als Errungenschaft der Selbstbestimmung gefeiert wurde – die Möglichkeit, das eigene Leben bewusst zu gestalten –, schlägt mitunter in sein Gegenteil um: in einen Zwang, der umso schwerer wiegt, als er sich als freie Entscheidung tarnt.",
+     "Soziologen sprechen in diesem Zusammenhang von einer Verinnerlichung äußerer Leistungsnormen. Nicht der Vorgesetzte fordert die ständige Verbesserung ein, sondern der Einzelne selbst, der jede ungenutzte Stunde als Versäumnis empfindet. Bemerkenswert ist, dass gerade jene, die sich am konsequentesten optimieren, häufig von dem Gefühl berichten, nie zu genügen.",
+     "Daraus nun eine pauschale Absage an jede Form der Selbstverbesserung abzuleiten, griffe freilich zu kurz. Wer mit dem Rauchen aufhört oder eine Sprache lernt, optimiert sich ebenfalls, ohne dass man darin ein gesellschaftliches Krankheitssymptom erblicken müsste. Entscheidend scheint vielmehr, ob das Ziel aus eigenem Antrieb gewählt wird oder ob die Messung längst zum Selbstzweck geworden ist."
+    ],
+    "q": [
+     [
+      "mc",
+      "Was kritisiert der Autor am Optimierungsanspruch?",
+      "Er erscheint als Freiheit, wirkt aber wie ein Zwang.",
+      "Er ist technisch noch nicht ausgereift.",
+      "Er betrifft nur das Berufsleben."
+     ],
+     [
+      "mc",
+      "Was ist mit der „Verinnerlichung äußerer Leistungsnormen“ gemeint?",
+      "Menschen fordern Leistung von sich selbst, ohne dass jemand sie drängt.",
+      "Vorgesetzte kontrollieren ihre Mitarbeiter stärker.",
+      "Leistungen werden gesetzlich vorgeschrieben."
+     ],
+     [
+      "mc",
+      "Was fällt bei besonders konsequenten Selbstoptimierern auf?",
+      "Sie haben oft das Gefühl, nicht gut genug zu sein.",
+      "Sie sind beruflich erfolgreicher.",
+      "Sie schlafen besser als andere."
+     ],
+     [
+      "mc",
+      "Welche Position vertritt der Autor im letzten Absatz?",
+      "Selbstverbesserung ist nicht grundsätzlich problematisch.",
+      "Jede Form der Optimierung ist abzulehnen.",
+      "Messungen sind immer hilfreich."
+     ]
+    ],
+    "p": [],
+    "m": []
+   },
+   {
+    "id": "c2l2",
+    "ty": "lesen",
+    "n": {
+     "de": "Rezension: Ein Roman über das Vergessen",
+     "tr": "Eleştiri: Unutmak üzerine bir roman",
+     "en": "Review: a novel about forgetting",
+     "ar": "مراجعة: رواية عن النسيان",
+     "uk": "Рецензія: роман про забуття"
+    },
+    "t": [
+     "Es gehört zu den heikelsten Unterfangen der Literatur, die Demenz eines Menschen aus dessen eigener Perspektive zu erzählen. Allzu leicht gerät ein solcher Versuch ins Sentimentale oder ins Kunstgewerbliche, wenn etwa die Zersetzung des Bewusstseins durch eine zunehmend zerfaserte Syntax bloß nachgeahmt wird. Dem vorliegenden Debüt gelingt es, beide Klippen weitgehend zu umschiffen.",
+     "Die Autorin lässt ihren Protagonisten, einen pensionierten Landvermesser, in klaren, beinahe nüchternen Sätzen sprechen. Gerade diese Klarheit macht die Lücken umso spürbarer: Ein Name fehlt, eine Tochter wird für eine Pflegerin gehalten, ein Gespräch beginnt zum dritten Mal – und der Erzähler bemerkt es nicht, der Leser aber sehr wohl.",
+     "Nicht ganz überzeugen kann hingegen der zweite Erzählstrang, in dem die Tochter zu Wort kommt. Ihre Passagen bleiben merkwürdig blass und bestätigen eher, was man ohnehin ahnt, als dass sie neue Einsichten eröffneten. Gleichwohl: ein beachtlicher Erstling, der lange nachwirkt."
+    ],
+    "q": [
+     [
+      "rf",
+      "Die Rezensentin hält das Thema für leicht umzusetzen.",
+      "f"
+     ],
+     [
+      "rf",
+      "Der Roman vermeidet es weitgehend, kitschig zu werden.",
+      "r"
+     ],
+     [
+      "rf",
+      "Die Lücken im Gedächtnis werden durch eine verworrene Sprache dargestellt.",
+      "f"
+     ],
+     [
+      "rf",
+      "Die Kapitel aus Sicht der Tochter überzeugen die Rezensentin weniger.",
+      "r"
+     ],
+     [
+      "rf",
+      "Insgesamt fällt das Urteil über das Buch positiv aus.",
+      "r"
+     ]
+    ],
+    "p": [],
+    "m": []
+   },
+   {
+    "id": "c2l3",
+    "ty": "lesen",
+    "n": {
+     "de": "Mehrsprachigkeit als Normalfall",
+     "tr": "Normal durum olarak çok dillilik",
+     "en": "Multilingualism as the norm",
+     "ar": "التعدّد اللغوي بوصفه القاعدة",
+     "uk": "Багатомовність як норма"
+    },
+    "t": [
+     "In der öffentlichen Wahrnehmung gilt Einsprachigkeit vielerorts noch immer als Regelfall und Mehrsprachigkeit als Ausnahme, die besonderer Erklärung bedarf. Weltweit verhält es sich jedoch umgekehrt: Die Mehrheit der Menschen wächst mit mehr als einer Sprache auf oder erwirbt im Laufe des Lebens weitere Sprachen, ohne dies als außergewöhnlich zu empfinden.",
+     "Die lange verbreitete Befürchtung, ein früher Kontakt mit mehreren Sprachen überfordere Kinder und führe zu dauerhaften Defiziten, hat sich in der Forschung nicht bestätigt. Zwar kann es vorübergehend zu Sprachmischungen kommen, doch werten Linguisten diese heute eher als Zeichen kommunikativer Kompetenz denn als Störung.",
+     "Problematisch sei vielmehr, so die Sprachwissenschaftlerin Aylin Kaya, dass Schulen die Herkunftssprachen vieler Kinder als bloßes Hindernis betrachteten, statt sie als Ressource zu begreifen. Wer etwa im Unterricht erlebe, dass seine Familiensprache keinerlei Wert besitze, verliere nicht selten auch das Interesse am Lernen insgesamt."
+    ],
+    "q": [
+     [
+      "mc",
+      "Was sagt der Text über Mehrsprachigkeit weltweit?",
+      "Sie ist eher die Regel als die Ausnahme.",
+      "Sie kommt vor allem in Europa vor.",
+      "Sie nimmt stark ab."
+     ],
+     [
+      "mc",
+      "Wie bewerten Linguisten das Mischen von Sprachen bei Kindern?",
+      "eher als Zeichen von Kompetenz",
+      "als dauerhaftes Defizit",
+      "als Folge schlechter Erziehung"
+     ],
+     [
+      "mc",
+      "Was kritisiert Aylin Kaya?",
+      "dass Schulen Herkunftssprachen geringschätzen",
+      "dass Kinder zu früh Fremdsprachen lernen",
+      "dass Eltern zu wenig mit ihren Kindern sprechen"
+     ]
+    ],
+    "p": [],
+    "m": []
+   },
+   {
+    "id": "c2h1",
+    "ty": "hoeren",
+    "n": {
+     "de": "Gespräch: Die Stadt der Zukunft",
+     "tr": "Söyleşi: Geleceğin şehri",
+     "en": "Conversation: the city of the future",
+     "ar": "حوار: مدينة المستقبل",
+     "uk": "Розмова: місто майбутнього"
+    },
+    "t": [
+     "Herr Professor Wendt, Sie plädieren für die sogenannte Stadt der kurzen Wege. Was verstehen Sie darunter? — Im Kern geht es darum, dass alles, was man im Alltag braucht – Arbeit, Einkauf, Schule, Arzt, Grünflächen – in einer Viertelstunde zu Fuß oder mit dem Rad erreichbar sein sollte. Das ist übrigens keine neue Idee; viele historische Altstädte funktionierten genau so, bevor man begann, Wohnen und Arbeiten strikt zu trennen.",
+     "Kritiker befürchten, dass dadurch die Mieten in solchen Vierteln steigen. — Diese Gefahr ist real, und ich halte es für naiv, sie zu leugnen. Wenn ein Viertel lebenswerter wird, zieht es zahlungskräftige Menschen an. Deshalb muss die Stadtplanung von Anfang an einen Anteil an bezahlbarem Wohnraum festschreiben, sonst verdrängt man genau diejenigen, die am meisten profitieren sollten.",
+     "Und wie lässt sich das in bestehenden Großstädten umsetzen? — Nicht durch Abriss, sondern durch viele kleine Eingriffe: Erdgeschosse, die für Läden statt für Garagen genutzt werden, Schulhöfe, die nachmittags als Spielplätze offenstehen, Parkplätze, die in Grünflächen umgewandelt werden."
+    ],
+    "q": [
+     [
+      "mc",
+      "Was sagt Prof. Wendt über die Idee der kurzen Wege?",
+      "Sie knüpft an frühere Formen der Stadt an.",
+      "Sie wurde erst kürzlich erfunden.",
+      "Sie ist nur auf dem Land umsetzbar."
+     ],
+     [
+      "mc",
+      "Wie reagiert er auf die Sorge steigender Mieten?",
+      "Er erkennt sie als berechtigt an.",
+      "Er hält sie für übertrieben.",
+      "Er weicht der Frage aus."
+     ],
+     [
+      "mc",
+      "Was schlägt er dagegen vor?",
+      "einen festen Anteil an bezahlbaren Wohnungen",
+      "ein Verbot von Neubauten",
+      "höhere Steuern für Autofahrer"
+     ],
+     [
+      "mc",
+      "Wie soll der Umbau bestehender Städte erfolgen?",
+      "durch viele kleine Veränderungen",
+      "durch den Abriss alter Viertel",
+      "durch neue Satellitenstädte"
+     ]
+    ],
+    "p": [],
+    "m": []
+   },
+   {
+    "id": "c2h2",
+    "ty": "hoeren",
+    "n": {
+     "de": "Vortrag: Die Macht der Fußnote",
+     "tr": "Konferans: Dipnotun gücü",
+     "en": "Lecture: the power of the footnote",
+     "ar": "محاضرة: سلطة الحاشية",
+     "uk": "Лекція: сила виноски"
+    },
+    "t": [
+     "Man belächelt sie gern als pedantisches Beiwerk, als Ort, an den Wissenschaftler verbannen, was im Haupttext keinen Platz fand. Dabei erfüllt die Fußnote eine Funktion, die für die Glaubwürdigkeit wissenschaftlichen Arbeitens kaum zu überschätzen ist: Sie macht nachprüfbar, worauf eine Behauptung beruht, und lädt damit ausdrücklich zum Widerspruch ein.",
+     "Historisch betrachtet ist sie im Übrigen keineswegs so trocken, wie ihr Ruf vermuten lässt. Im achtzehnten Jahrhundert nutzten Gelehrte sie bisweilen für spöttische Seitenhiebe gegen Kollegen, sodass sich im Kleingedruckten mitunter die eigentlich interessanten Auseinandersetzungen abspielten.",
+     "Dass Fußnoten in populären Sachbüchern zunehmend in einen Anhang verbannt werden oder ganz verschwinden, mag die Lesbarkeit erhöhen. Es verschiebt aber auch das Verhältnis zwischen Autor und Leser: Wo nicht mehr nachvollziehbar ist, woher eine Information stammt, wird aus einem Argument eine bloße Behauptung, der man glauben muss."
+    ],
+    "q": [
+     [
+      "rf",
+      "Laut Vortrag ist die Fußnote vor allem überflüssiges Beiwerk.",
+      "f"
+     ],
+     [
+      "rf",
+      "Fußnoten ermöglichen es, Aussagen zu überprüfen.",
+      "r"
+     ],
+     [
+      "rf",
+      "Im 18. Jahrhundert wurden Fußnoten auch für Kritik an Kollegen genutzt.",
+      "r"
+     ],
+     [
+      "rf",
+      "Der Redner sieht im Verschwinden der Fußnoten keinerlei Nachteil.",
+      "f"
+     ]
+    ],
+    "p": [],
+    "m": []
+   },
+   {
+    "id": "c2h3",
+    "ty": "hoeren",
+    "n": {
+     "de": "Feature: Die stille Arbeit der Übersetzerinnen",
+     "tr": "Radyo programı: Çevirmenlerin sessiz emeği",
+     "en": "Feature: the quiet work of translators",
+     "ar": "برنامج: العمل الصامت للمترجمات",
+     "uk": "Репортаж: тиха праця перекладачок"
+    },
+    "t": [
+     "Wenn ein Roman aus dem Koreanischen oder Portugiesischen hierzulande Erfolg hat, kennen die meisten Leser den Namen der Autorin, kaum aber den der Übersetzerin. Dabei, sagt die Literaturübersetzerin Hanna Brück, sei jede Übersetzung im Grunde eine Neuschöpfung. Ein Wortspiel lasse sich selten wörtlich übertragen; man müsse vielmehr herausfinden, welche Wirkung es im Original entfalte, und diese Wirkung mit den Mitteln der eigenen Sprache neu erzeugen.",
+     "Wirtschaftlich steht der Beruf unter Druck. Die Honorare sind seit Jahren kaum gestiegen, und Verlage greifen zunehmend auf maschinelle Rohübersetzungen zurück, die anschließend nur noch überarbeitet werden sollen. Brück lehnt solche Aufträge inzwischen ab. Die Überarbeitung eines fremden Entwurfs koste sie mehr Zeit als eine eigene Übersetzung, weil die Maschine zwar flüssige Sätze liefere, den Ton eines Textes aber regelmäßig verfehle."
+    ],
+    "q": [
+     [
+      "mc",
+      "Warum bezeichnet Brück Übersetzen als Neuschöpfung?",
+      "Weil man die Wirkung des Originals neu erzeugen muss.",
+      "Weil Übersetzer die Handlung verändern dürfen.",
+      "Weil die Originale oft unvollständig sind."
+     ],
+     [
+      "mc",
+      "Wie ist die wirtschaftliche Lage des Berufs?",
+      "schwierig, die Honorare stagnieren",
+      "sehr gut, die Nachfrage steigt",
+      "unverändert stabil"
+     ],
+     [
+      "mc",
+      "Warum lehnt Brück Aufträge zur Überarbeitung maschineller Übersetzungen ab?",
+      "Sie kosten sie mehr Zeit als eigene Übersetzungen.",
+      "Sie werden schlechter bezahlt als andere.",
+      "Sie sind rechtlich problematisch."
+     ],
+     [
+      "mc",
+      "Was kritisiert sie an maschinellen Übersetzungen?",
+      "Sie treffen den Ton des Textes nicht.",
+      "Sie enthalten viele Grammatikfehler.",
+      "Sie sind zu langsam."
+     ]
+    ],
+    "p": [],
+    "m": []
+   },
+   {
+    "id": "c2s1",
+    "ty": "schreiben",
+    "n": {
+     "de": "Erörterung: Gehört die Zukunft dem Homeoffice?",
+     "tr": "Tartışmalı deneme: Gelecek evden çalışmanın mı?",
+     "en": "Essay: does the future belong to remote work?",
+     "ar": "مقالة: هل المستقبل للعمل من المنزل؟",
+     "uk": "Есе: чи належить майбутнє дистанційній роботі?"
+    },
+    "t": [
+     "Verfassen Sie eine Erörterung (circa 350 Wörter) zu der Frage, ob das Arbeiten von zu Hause die Präsenzarbeit im Büro dauerhaft ablösen wird. Wägen Sie unterschiedliche Positionen ab und kommen Sie zu einem begründeten Urteil."
+    ],
+    "q": [],
+    "p": [
+     "Einleitung, die zum Thema hinführt",
+     "Argumente für das Homeoffice, durch Beispiele gestützt",
+     "Argumente für die Arbeit im Büro",
+     "differenziertes, begründetes Fazit"
+    ],
+    "m": [
+     "Was vor wenigen Jahren noch als Privileg einzelner Branchen galt, ist für Millionen Beschäftigte zur Selbstverständlichkeit geworden: die Arbeit vom heimischen Schreibtisch aus. Ob damit das Ende des klassischen Büros eingeläutet ist, wird inzwischen kontrovers diskutiert.",
+     "Für das Homeoffice spricht zunächst die gewonnene Zeit. Wer täglich eine Stunde pendelt, gewinnt im Jahr mehrere Wochen, die er für Familie, Erholung oder Weiterbildung nutzen kann. Hinzu kommt, dass konzentrierte Tätigkeiten ohne die Unterbrechungen eines Großraumbüros oft schneller erledigt werden. Nicht zuletzt eröffnet ortsunabhängiges Arbeiten Menschen mit Behinderung oder Betreuungspflichten Chancen, die ihnen zuvor verschlossen blieben.",
+     "Dem steht jedoch entgegen, dass wesentliche Aspekte der Zusammenarbeit kaum digital zu ersetzen sind. Der zufällige Austausch auf dem Flur, aus dem neue Ideen entstehen, findet in Videokonferenzen schlicht nicht statt. Besonders Berufseinsteiger leiden darunter, dass sie erfahrenen Kollegen nicht über die Schulter schauen können. Zudem verschwimmt die Grenze zwischen Beruf und Privatleben, was auf Dauer zu Erschöpfung führen kann.",
+     "Wägt man die Argumente gegeneinander ab, so erscheint die Frage nach einem Entweder-oder falsch gestellt. Vieles spricht dafür, dass sich hybride Modelle durchsetzen werden, in denen das Büro nicht mehr Ort der täglichen Routinearbeit, sondern der Begegnung und des gemeinsamen Denkens ist. Entscheidend wird sein, dass Unternehmen diese Mischung bewusst gestalten, statt sie dem Zufall zu überlassen. Das Büro wird also nicht verschwinden, wohl aber seine Funktion grundlegend verändern."
+    ]
+   },
+   {
+    "id": "c2s2",
+    "ty": "schreiben",
+    "n": {
+     "de": "Text umformulieren: vom Nominal- zum Verbalstil",
+     "tr": "Metni yeniden yazmak: Ad yapısından fiil yapısına",
+     "en": "Rewriting: from nominal to verbal style",
+     "ar": "إعادة الصياغة: من الأسلوب الاسمي إلى الفعلي",
+     "uk": "Переписування: з іменного стилю в дієслівний"
+    },
+    "t": [
+     "Formulieren Sie die folgende Mitteilung einer Behörde so um, dass sie für Bürgerinnen und Bürger leicht verständlich ist. Verwenden Sie Verben statt Nominalisierungen und vermeiden Sie Passivketten. Ausgangstext: „Nach erfolgter Prüfung der Antragsunterlagen erfolgt die Bewilligung der Leistung unter der Voraussetzung der fristgerechten Einreichung des Einkommensnachweises. Bei Nichtvorlage ist eine Ablehnung des Antrags unumgänglich.“"
+    ],
+    "q": [],
+    "p": [
+     "Inhalt vollständig erhalten",
+     "Nominalisierungen durch Verben ersetzen",
+     "direkte Anrede der Leserin oder des Lesers",
+     "kurze, klare Sätze"
+    ],
+    "m": [
+     "Wir haben Ihre Unterlagen geprüft. Sie erhalten die Leistung, wenn Sie uns Ihren Einkommensnachweis rechtzeitig schicken. Wenn Sie den Nachweis nicht einreichen, müssen wir Ihren Antrag leider ablehnen."
+    ]
+   },
+   {
+    "id": "c2k1",
+    "ty": "sprechen",
+    "n": {
+     "de": "Vortrag: Sollen Museen Kulturgüter zurückgeben?",
+     "tr": "Sunum: Müzeler kültür varlıklarını iade etmeli mi?",
+     "en": "Talk: should museums return cultural objects?",
+     "ar": "عرض: هل ينبغي للمتاحف إعادة القطع الثقافية؟",
+     "uk": "Доповідь: чи повинні музеї повертати культурні цінності?"
+    },
+    "t": [
+     "Halten Sie einen Vortrag (circa fünf Minuten) zu der Frage, ob Museen Objekte, die in der Kolonialzeit erworben wurden, an die Herkunftsländer zurückgeben sollten. Stellen Sie die Problematik differenziert dar, setzen Sie sich mit Gegenpositionen auseinander und nehmen Sie begründet Stellung."
+    ],
+    "q": [],
+    "p": [
+     "Einführung in die Problematik",
+     "rechtliche und moralische Gesichtspunkte",
+     "Gegenpositionen und deren Bewertung",
+     "eigene Position und Ausblick"
+    ],
+    "m": [
+     "In vielen europäischen Museen befinden sich Objekte, deren Herkunft heute kritisch hinterfragt wird. Ich möchte zunächst skizzieren, worum es in dieser Debatte geht, anschließend rechtliche und moralische Aspekte gegeneinander abwägen und schließlich darlegen, welche Lösung mir angemessen erscheint.",
+     "Rechtlich ist die Lage oft verworren, weil viele Erwerbungen nach damaligem Recht als legal galten. Moralisch lässt sich jedoch kaum bestreiten, dass ein erheblicher Teil unter Zwang oder in Situationen extremer Ungleichheit zustande kam.",
+     "Gegner einer Rückgabe wenden ein, die Objekte seien in europäischen Museen besser geschützt und einem größeren Publikum zugänglich. Dieses Argument verliert allerdings an Gewicht, seit viele Herkunftsländer selbst moderne Museen errichtet haben; zudem klingt darin eine Bevormundung an, die heute schwer zu rechtfertigen ist.",
+     "Ich plädiere daher dafür, jeden Fall sorgfältig zu prüfen und bei nachweislich unrechtmäßigem Erwerb zurückzugeben. Darüber hinaus könnten gemeinsame Ausstellungen und Forschungsprojekte zu einer Zusammenarbeit führen, von der beide Seiten profitieren."
+    ]
+   },
+   {
+    "id": "c2k2",
+    "ty": "sprechen",
+    "n": {
+     "de": "Diskussion: Sollte man das Wahlalter senken?",
+     "tr": "Tartışma: Seçmen yaşı düşürülmeli mi?",
+     "en": "Discussion: should the voting age be lowered?",
+     "ar": "نقاش: هل يجب خفض سنّ التصويت؟",
+     "uk": "Дискусія: чи знижувати вік виборців?"
+    },
+    "t": [
+     "Diskutieren Sie die Frage, ob das Mindestalter für Wahlen auf 16 Jahre gesenkt werden sollte. Vertreten Sie Ihre Position überzeugend, gehen Sie präzise auf Gegenargumente ein und versuchen Sie, die Diskussion zu einem Ergebnis zu führen."
+    ],
+    "q": [],
+    "p": [
+     "These und Begründung",
+     "differenzierte Reaktion auf Gegenargumente",
+     "Nachfragen und Präzisieren",
+     "Zusammenfassung der Positionen"
+    ],
+    "m": [
+     "Ich halte eine Senkung des Wahlalters für überfällig. Politische Entscheidungen, etwa zum Klima oder zur Rente, betreffen junge Menschen am längsten, dennoch haben sie kein Mitspracherecht.",
+     "Sie wenden ein, Sechzehnjährige seien politisch nicht reif genug. Darf ich nachfragen, woran Sie Reife festmachen? Auch unter Erwachsenen gibt es schließlich viele, die sich kaum informieren, ohne dass man ihnen deshalb das Wahlrecht abspräche.",
+     "Ihr Hinweis, dass Jugendliche leichter beeinflussbar seien, ist allerdings nicht von der Hand zu weisen. Gerade deshalb müsste politische Bildung an Schulen deutlich gestärkt werden.",
+     "Wenn ich zusammenfassen darf: Wir sind uns einig, dass politische Bildung der Schlüssel ist; uneinig bleiben wir darin, ob sie die Voraussetzung oder die Folge eines früheren Wahlrechts sein sollte."
+    ]
+   }
   ]
  }
 }

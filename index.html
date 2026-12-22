@@ -1616,12 +1616,12 @@ function skView(X){const t=T(),a=S.ska||{},done=S.skc;
   if(X.ty==='hoeren')h+=`<div class="acts"><button class="go" data-act="skplay">🔊 ${esc(t.skPlay)}</button>${S.skShow?'':`<button data-act="skshow">${esc(t.skShowT)}</button>`}</div>${S.skShow?de(X.t):''}`;
   else h+=de(X.t);
   if(X.q.length){const ok=X.q.filter((q,i)=>a[i]===skAns(q)).length,all=X.q.every((q,i)=>a[i]!=null);
-    h+=`<ol class="skq">${X.q.map((q,i)=>{const ans=skAns(q);return`<li><p lang="de" dir="ltr">${esc(q[1])}</p><div class="opts sko">${S.sko[i].map((o,j)=>{const cl=done?(o===ans?'ok':(a[i]===o?'no':'')):'';
+    h+=`<ol class="skq" dir="ltr">${X.q.map((q,i)=>{const ans=skAns(q);return`<li><p lang="de" dir="ltr">${esc(q[1])}</p><div class="opts sko">${S.sko[i].map((o,j)=>{const cl=done?(o===ans?'ok':(a[i]===o?'no':'')):'';
       return`<button data-act="skans" data-v="${i}:${j}" aria-pressed="${a[i]===o}" class="${cl}" ${done?'disabled':''} lang="de" dir="ltr">${esc(o)}</button>`}).join('')}</div></li>`}).join('')}</ol>`;
     h+=done?`<div class="fb"><p><strong class="${ok===X.q.length?'y':'n'}">${esc(t.skScore(ok,X.q.length))}</strong></p><div class="acts"><button class="go" data-act="skopen" data-v="${X.id}">${esc(t.skAgain)}</button><button data-act="skback">${esc(t.skBack)}</button></div></div>`
       :`<div class="acts"><button class="go" data-act="skcheck" ${all?'':'disabled'}>${esc(t.skCheck)}</button></div>`}
   else{const pts=X.p.map((p,i)=>`<li><label><input type="checkbox" data-skp="${i}" ${S.skp[i]?'checked':''}><span lang="de" dir="ltr">${esc(p)}</span></label></li>`).join('');
-    h+=`<h4>${esc(t.skPts)}</h4><ul class="skp">${pts}</ul>`;
+    h+=`<h4>${esc(t.skPts)}</h4><ul class="skp" dir="ltr">${pts}</ul>`;
     if(X.ty==='schreiben'){const v=((P.skw||{})[skKey(X.id)])||'';h+=`<textarea id="skw" lang="de" dir="ltr" rows="8" spellcheck="true" aria-label="${esc(t.skWrite)}" placeholder="${esc(t.skWrite)}">${esc(v)}</textarea><p class="note" id="skwc">${esc(t.skWords(wc(v)))}</p>`}
     else h+=`<p class="note">${esc(t.skSpeakTip)}</p>`;
     h+=`<div class="acts"><button data-act="skmodel" aria-expanded="${!!S.skm}">${esc(S.skm?t.skHideM:t.skShowM)}</button>${S.skm?`<button data-act="skplaym">🔊 ${esc(t.skListenM)}</button>`:''}<button class="go" data-act="skdone">${esc(t.skDone)}</button></div>${S.skm?de(X.m):''}`}
