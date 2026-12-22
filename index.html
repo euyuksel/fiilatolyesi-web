@@ -1174,8 +1174,9 @@ const AUD_BASES=['https://cdn.jsdelivr.net/gh/euyuksel/fiilatolyesi-web@main/aud
 function audStop(){const a=AUD;AUD=null;if(a){try{a.onerror=null;a.pause();a.removeAttribute('src');a.load()}catch(e){}}}
 function playTask(X,lines){if(!X.au){speakSeq(lines);return}
   audStop();try{speechSynthesis.cancel()}catch(e){}const id=++SQN;let i=0;
-  const next=()=>{if(id!==SQN)return;if(i>=AUD_BASES.length){AUD=null;speakSeq(lines);return}
-    const a=new Audio();AUD=a;a.preload='auto';a.onerror=()=>{if(AUD===a)next()};a.src=AUD_BASES[i++]+X.au;
+  const bases=(/^https?:/.test(location.protocol)&&!window.AndroidApp)?['audio/',...AUD_BASES]:AUD_BASES;  // the web version carries its own copies
+  const next=()=>{if(id!==SQN)return;if(i>=bases.length){AUD=null;speakSeq(lines);return}
+    const a=new Audio();AUD=a;a.preload='auto';a.onerror=()=>{if(AUD===a)next()};a.src=bases[i++]+X.au;
     try{const pr=a.play();if(pr&&pr.catch)pr.catch(e=>{if(AUD===a&&!(e&&e.name==='AbortError'))next()})}catch(e){next()}};
   next()}
 /* Hörtexte in Sprecherabschnitte zerlegen: "Name: …" wechselt die Stimme, " — " wechselt zwischen zwei Sprechern,
