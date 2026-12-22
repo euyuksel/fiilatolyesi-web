@@ -229,8 +229,10 @@ mark{background:none;color:var(--red);font-weight:700;box-shadow:inset 0 -.3em 0
 .rgrid .note{font-size:14px;color:var(--mut)}
 #v-kesfet.hubon .ex,#v-kesfet.hubon .rgrid{display:none}
 .hubh{font-size:clamp(24px,4vw,32px);margin:0 0 12px}
-.seg{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;padding:4px;margin:0 0 12px;background:var(--card);border-radius:16px}
-.seg button{border:0;background:none;border-radius:12px;font-weight:700;font-size:14px;line-height:1.2;padding:7px 4px;min-height:48px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-width:0;overflow-wrap:anywhere}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(min-content,1fr);overflow-x:auto;scrollbar-width:none;gap:4px;padding:4px;margin:0 0 12px;background:var(--card);border-radius:16px}
+.seg button{border:0;background:none;border-radius:12px;font-weight:700;font-size:14px;line-height:1.2;padding:7px 4px;min-height:48px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-width:0;overflow-wrap:normal;text-align:center}
+.seg::-webkit-scrollbar{display:none}
+.seg:has(>:nth-child(5)){gap:2px}.seg:has(>:nth-child(5)) button{font-size:12.5px;padding:7px 3px}
 .seg button small{font-weight:600;font-size:12px;color:var(--mut)}
 .seg button[aria-pressed=true]{background:var(--red);color:var(--onred);border-color:var(--red)}
 .seg button[aria-pressed=true] small{color:inherit;opacity:.8}
@@ -241,6 +243,13 @@ mark{background:none;color:var(--red);font-weight:700;box-shadow:inset 0 -.3em 0
 .grp button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .grp button[aria-pressed=true] small{color:inherit;opacity:.75}
 .vmore{display:block;margin:8px auto 0;background:none;border:1px dashed var(--line,#ccc);border-radius:999px;padding:6px 14px;font:inherit;font-size:.9em;cursor:pointer;color:inherit}
+.skv h3{margin:4px 0 0}.skv .kick{margin:0;font-size:13px;color:var(--mut);text-transform:none}
+.skback{min-height:36px;border-radius:99px;padding:4px 14px;margin-bottom:10px}
+.sktext{background:var(--card);border-radius:var(--rc);padding:14px 16px;margin:12px 0;line-height:1.6;font-size:17px}.sktext p{margin:0 0 10px}.sktext p:last-child{margin:0}
+.skq{padding-inline-start:22px;margin:14px 0}.skq li{margin-bottom:14px}.skq li p{margin:0 0 8px;font-weight:600}
+.sko{display:grid;gap:8px}.sko button[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}.sko button:disabled{cursor:default;opacity:1}
+.skp{list-style:none;padding:0;margin:6px 0 12px}.skp li{margin:6px 0}.skp label{display:flex;gap:10px;align-items:flex-start}.skp input{margin-top:4px;width:18px;height:18px;flex:none}
+#skw{width:100%;box-sizing:border-box;font:inherit;font-size:16px;line-height:1.5;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:inherit;resize:vertical}
 .xlow{min-height:36px;font-size:14px;border-radius:99px;padding:6px 14px;margin:2px 0 4px;display:inline-flex;gap:6px;align-items:center}
 .xlow::before{content:"";width:16px;height:16px;border-radius:4px;border:2px solid var(--line);flex:none}
 .xlow[aria-pressed=true]::before{background:var(--red);border-color:var(--red);box-shadow:inset 0 0 0 2px var(--bg)}
@@ -933,6 +942,30 @@ Object.assign(L.tr,{vMore:n=>`Tüm grupları göster (${n})`,vLess:'Daha az gös
 Object.assign(L.en,{vMore:n=>`Show all groups (${n})`,vLess:'Show less'});
 Object.assign(L.ar,{vMore:n=>`اعرض كل المجموعات (${n})`,vLess:'اعرض أقلّ'});
 Object.assign(L.uk,{vMore:n=>`Показати всі групи (${n})`,vLess:'Показати менше'});
+Object.assign(L.tr,{xK:'Beceriler',skLead:'Sınavdaki dört bölüme göre özgün alıştırmalar: okuma, dinleme, yazma ve konuşma.',
+ skTy:{lesen:'Okuma',hoeren:'Dinleme',schreiben:'Yazma',sprechen:'Konuşma'},
+ skHow:{lesen:'Metni oku ve soruları cevapla.',hoeren:'Önce metni dinle, sonra soruları cevapla. İstersen iki kez dinleyebilirsin; metni en sonda göster.',schreiben:'Görevi oku, tüm noktaları ele alarak metnini yaz, sonra örnek cevapla karşılaştır.',sprechen:'Noktaları düşünerek hazırlan ve yüksek sesle konuş. Sonra örnek cevabı dinle.'},
+ skScore:(a,n)=>`${n} sorudan ${a} doğru`,skDoneL:'Tamamlandı',skAgain:'Tekrar',skStart:'Başla',skBack:'← Görevlere dön',skPlay:'Dinle',skShowT:'Metni göster',skCheck:'Kontrol et',
+ skPts:'Bu noktaları ele al:',skWrite:'Metnini buraya Almanca yaz…',skWords:n=>`${n} kelime`,skSpeakTip:'İpucu: Kendini telefonla kaydedip dinlemek çok işe yarar.',
+ skShowM:'Örnek cevabı göster',skHideM:'Örnek cevabı gizle',skListenM:'Örnek cevabı dinle',skDone:'Tamamladım'});
+Object.assign(L.en,{xK:'Skills',skLead:'Original practice for the four exam parts: reading, listening, writing and speaking.',
+ skTy:{lesen:'Reading',hoeren:'Listening',schreiben:'Writing',sprechen:'Speaking'},
+ skHow:{lesen:'Read the text and answer the questions.',hoeren:'Listen first, then answer the questions. You can listen twice; show the text at the end.',schreiben:'Read the task, write your text covering every point, then compare it with the model answer.',sprechen:'Prepare using the points and speak out loud. Then listen to the model answer.'},
+ skScore:(a,n)=>`${a} of ${n} correct`,skDoneL:'Done',skAgain:'Again',skStart:'Start',skBack:'← Back to tasks',skPlay:'Listen',skShowT:'Show text',skCheck:'Check',
+ skPts:'Cover these points:',skWrite:'Write your text in German here…',skWords:n=>`${n} words`,skSpeakTip:'Tip: record yourself on your phone and listen back.',
+ skShowM:'Show model answer',skHideM:'Hide model answer',skListenM:'Listen to model answer',skDone:'I\'m done'});
+Object.assign(L.ar,{xK:'المهارات',skLead:'تمارين أصلية للأقسام الأربعة في الامتحان: القراءة والاستماع والكتابة والمحادثة.',
+ skTy:{lesen:'القراءة',hoeren:'الاستماع',schreiben:'الكتابة',sprechen:'المحادثة'},
+ skHow:{lesen:'اقرأ النص وأجب عن الأسئلة.',hoeren:'استمع أولًا ثم أجب عن الأسئلة. يمكنك الاستماع مرتين، واعرض النص في النهاية.',schreiben:'اقرأ المهمة واكتب نصّك متناولًا كل النقاط، ثم قارنه بالإجابة النموذجية.',sprechen:'استعدّ بالاستعانة بالنقاط وتحدّث بصوت عالٍ، ثم استمع إلى الإجابة النموذجية.'},
+ skScore:(a,n)=>`${a} صحيحة من ${n}`,skDoneL:'مكتمل',skAgain:'مرة أخرى',skStart:'ابدأ',skBack:'→ العودة إلى المهام',skPlay:'استمع',skShowT:'اعرض النص',skCheck:'تحقّق',
+ skPts:'تناول هذه النقاط:',skWrite:'اكتب نصّك بالألمانية هنا…',skWords:n=>`${n} كلمة`,skSpeakTip:'نصيحة: سجّل صوتك بالهاتف واستمع إليه.',
+ skShowM:'اعرض الإجابة النموذجية',skHideM:'أخفِ الإجابة النموذجية',skListenM:'استمع إلى الإجابة النموذجية',skDone:'أنهيت'});
+Object.assign(L.uk,{xK:'Навички',skLead:'Авторські вправи для чотирьох частин іспиту: читання, слухання, письмо й говоріння.',
+ skTy:{lesen:'Читання',hoeren:'Слухання',schreiben:'Письмо',sprechen:'Говоріння'},
+ skHow:{lesen:'Прочитайте текст і дайте відповіді на запитання.',hoeren:'Спершу послухайте, потім відповідайте. Можна прослухати двічі; текст покажіть наприкінці.',schreiben:'Прочитайте завдання, напишіть текст, охопивши всі пункти, і порівняйте зі зразком.',sprechen:'Підготуйтеся за пунктами й говоріть уголос. Потім прослухайте зразок відповіді.'},
+ skScore:(a,n)=>`${a} з ${n} правильно`,skDoneL:'Виконано',skAgain:'Ще раз',skStart:'Почати',skBack:'← До завдань',skPlay:'Слухати',skShowT:'Показати текст',skCheck:'Перевірити',
+ skPts:'Охопіть ці пункти:',skWrite:'Напишіть свій текст німецькою тут…',skWords:n=>`${n} слів`,skSpeakTip:'Порада: запишіть себе на телефон і прослухайте.',
+ skShowM:'Показати зразок',skHideM:'Сховати зразок',skListenM:'Прослухати зразок',skDone:'Готово'});
 
 </script>
 <script>
@@ -982,8 +1015,8 @@ const swatch=(id)=>{const t=TH[id];let s='<svg viewBox="0 0 90 60" preserveAspec
  return s+'</svg>'};
 
 /* ---------- Veri ---------- */
-const R=[],V=[];let cur,I18N={},GOALS=[],DATAV='',GR={},VO={},RM={};
-const parse=([lines,i18n,goals,ver,gr,vo,rm])=>{I18N=i18n||{};GR=gr||{};VO=vo||{};RM=rm||{};GOALS=(goals&&goals.goals)||[{id:'fiil',maxLvl:10}];DATAV=ver||'';lines.forEach(l=>{
+const R=[],V=[];let cur,I18N={},GOALS=[],DATAV='',GR={},VO={},RM={},SK={};
+const parse=([lines,i18n,goals,ver,gr,vo,rm])=>{I18N=i18n||{};GR=gr||{};VO=vo||{};RM=rm||{};SK=(goals&&goals.skills)||{};GOALS=(goals&&goals.goals)||[{id:'fiil',maxLvl:10}];DATAV=ver||'';lines.forEach(l=>{
   if(l[0]==='#'){const[r,tr]=l.slice(1).split('|');cur={r,tr,v:[],lv:LV[r]||10};R.push(cur);return}
   const[w,m,p,ex,tr,pa,pp]=l.split('|');
   const name=w.replace(' (sich)','');const sep=name.includes('·');
@@ -1064,6 +1097,7 @@ const VIEWS=['yolum','kesfet','kartlar','alistirma','ayarlar','konu','kelime'];
 let S={xs:'w',xg:'',xq:'',cs:'w',cg:'all',cdk:null,cdkKey:'',cc:0,cf:false,mx:'mix',mq:null,view:'yolum',lvl:1,root:'kommen',sel:0,q:'',rq:'',deck:null,dk:'',card:0,flip:false,quiz:null,mode:'mix',len:10,msg:null,share:false};
 const lvOpen=r=>(RB(r)?.lv||99)<=unl();
 const pool=()=>S.root==='all'?V.filter(v=>lvOpen(v.root)):V.filter(v=>v.root===S.root);
+const speechStop=()=>{if(!S.skSpk)return;S.skSpk=false;if(window.AndroidTTS){try{AndroidTTS.speak(' ');return}catch(e){}}try{speechSynthesis.cancel()}catch(e){}};
 const speak=t=>{if(window.AndroidTTS){try{AndroidTTS.speak(t.replace('·',''));return}catch(e){}}try{const u=new SpeechSynthesisUtterance(t.replace('·',''));u.lang='de-DE';u.rate=.9;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}};
 const wordH=v=>`${v.pre?`<span class="pre">${esc(v.pre).replace('·','</span><i>·</i><span class="pre">')}</span>`:''}${esc(v.root)}${v.sich?'<small>sich</small>':''}`;
 const reAt=pa=>new RegExp('(^|[^\\p{L}])('+pa+')(?=[^\\p{L}]|$)','u');
@@ -1562,8 +1596,38 @@ const deH=(k,it)=>k==='w'?artH(it)+esc(it[1]):esc(it[0]);
 function segH(name,cur,items){return`<div class="seg" role="group">${items.map(([id,lab,n])=>`<button data-${name}="${id}" aria-pressed="${cur===id}">${esc(lab)}${n!=null?` <small>${n}</small>`:''}</button>`).join('')}</div>`}
 function grpH(name,k,cur){const sets=XSETS(k),t=T(),lows=lowLv();
   return`${lows.length?`<button class="xlow" data-act="xlow" aria-pressed="${!!P.xLow}">${esc(t.xLow(lows))}</button>`:''}<div class="grp" role="group"><button data-${name}="all" aria-pressed="${cur==='all'}">${esc(t.xAll)} <small>${sets.reduce((a,X)=>a+VIT(k,X).length,0)}</small></button>${sets.map(X=>{const its=VIT(k,X),kn=its.filter(it=>wKnown(k,it)).length;return`<button data-${name}="${X.id}" aria-pressed="${cur===X.id}"><span>${esc(X.n[P.lang]||X.n.tr)}</span> <small>${kn}/${its.length}</small></button>`}).join('')}</div>`}
+
+/* ---------- Beceriler: okuma, dinleme, yazma, konuşma ---------- */
+const SKL=()=>SK[GL().id]||[];
+const SKTY=['lesen','hoeren','schreiben','sprechen'],SKDE={lesen:'Lesen',hoeren:'Hören',schreiben:'Schreiben',sprechen:'Sprechen'},SKIC={lesen:'📖',hoeren:'🎧',schreiben:'✍️',sprechen:'🗣️'};
+const skKey=id=>GL().id+':'+id,skRes=id=>(P.sk||{})[skKey(id)];
+const skAns=q=>q[0]==='rf'?(q[2]==='r'?'richtig':'falsch'):q[2];
+function skOpen(id){const X=SKL().find(x=>x.id===id);if(!X)return;S.sk=id;S.ska={};S.skc=false;S.skShow=X.ty!=='hoeren';S.skm=false;S.skp={};
+  S.sko=X.q.map(q=>q[0]==='rf'?['richtig','falsch']:shuf(q.slice(2)));render();const h=$('hubBody');if(h)h.scrollIntoView({block:'start'})}
+function skBody(){const t=T(),X=S.sk&&SKL().find(x=>x.id===S.sk);if(X)return skView(X);
+  return`<p class="note">${esc(t.skLead)}</p>`+SKTY.map(y=>{const xs=SKL().filter(x=>x.ty===y);if(!xs.length)return'';
+    return`<h3><span aria-hidden="true">${SKIC[y]}</span> <span lang="de">${SKDE[y]}</span> · ${esc(t.skTy[y])}</h3><ul class="xl">${xs.map(x=>{const r=skRes(x.id);
+      return`<li class="xi"><div class="xm"><b lang="de">${esc(x.n.de)}</b><span class="xt"><bdi>${esc(x.n[P.lang]||x.n.en)}</bdi></span>${r!=null?`<small>✓ ${esc(Array.isArray(r)?t.skScore(r[0],r[1]):t.skDoneL)}</small>`:''}</div><div class="xb"><button class="${r!=null?'':'go'}" data-act="skopen" data-v="${x.id}">${esc(r!=null?t.skAgain:t.skStart)}</button></div></li>`}).join('')}</ul>`}).join('')}
+function skView(X){const t=T(),a=S.ska||{},done=S.skc;
+  const de=arr=>`<div class="sktext" lang="de" dir="ltr">${arr.map(p=>`<p>${esc(p)}</p>`).join('')}</div>`;
+  let h=`<div class="skv"><button class="skback" data-act="skback">${esc(t.skBack)}</button>
+    <p class="kick"><span aria-hidden="true">${SKIC[X.ty]}</span> <span lang="de">${SKDE[X.ty]}</span> · ${esc(t.skTy[X.ty])}</p><h3 lang="de">${esc(X.n.de)}</h3><p class="note">${esc(t.skHow[X.ty])}</p>`;
+  if(X.ty==='hoeren')h+=`<div class="acts"><button class="go" data-act="skplay">🔊 ${esc(t.skPlay)}</button>${S.skShow?'':`<button data-act="skshow">${esc(t.skShowT)}</button>`}</div>${S.skShow?de(X.t):''}`;
+  else h+=de(X.t);
+  if(X.q.length){const ok=X.q.filter((q,i)=>a[i]===skAns(q)).length,all=X.q.every((q,i)=>a[i]!=null);
+    h+=`<ol class="skq">${X.q.map((q,i)=>{const ans=skAns(q);return`<li><p lang="de" dir="ltr">${esc(q[1])}</p><div class="opts sko">${S.sko[i].map((o,j)=>{const cl=done?(o===ans?'ok':(a[i]===o?'no':'')):'';
+      return`<button data-act="skans" data-v="${i}:${j}" aria-pressed="${a[i]===o}" class="${cl}" ${done?'disabled':''} lang="de" dir="ltr">${esc(o)}</button>`}).join('')}</div></li>`}).join('')}</ol>`;
+    h+=done?`<div class="fb"><p><strong class="${ok===X.q.length?'y':'n'}">${esc(t.skScore(ok,X.q.length))}</strong></p><div class="acts"><button class="go" data-act="skopen" data-v="${X.id}">${esc(t.skAgain)}</button><button data-act="skback">${esc(t.skBack)}</button></div></div>`
+      :`<div class="acts"><button class="go" data-act="skcheck" ${all?'':'disabled'}>${esc(t.skCheck)}</button></div>`}
+  else{const pts=X.p.map((p,i)=>`<li><label><input type="checkbox" data-skp="${i}" ${S.skp[i]?'checked':''}><span lang="de" dir="ltr">${esc(p)}</span></label></li>`).join('');
+    h+=`<h4>${esc(t.skPts)}</h4><ul class="skp">${pts}</ul>`;
+    if(X.ty==='schreiben'){const v=((P.skw||{})[skKey(X.id)])||'';h+=`<textarea id="skw" lang="de" dir="ltr" rows="8" spellcheck="true" aria-label="${esc(t.skWrite)}" placeholder="${esc(t.skWrite)}">${esc(v)}</textarea><p class="note" id="skwc">${esc(t.skWords(wc(v)))}</p>`}
+    else h+=`<p class="note">${esc(t.skSpeakTip)}</p>`;
+    h+=`<div class="acts"><button data-act="skmodel" aria-expanded="${!!S.skm}">${esc(S.skm?t.skHideM:t.skShowM)}</button>${S.skm?`<button data-act="skplaym">🔊 ${esc(t.skListenM)}</button>`:''}<button class="go" data-act="skdone">${esc(t.skDone)}</button></div>${S.skm?de(X.m):''}`}
+  return h+'</div>'}
+const wc=v=>(v.trim().match(/\S+/g)||[]).length;
 const hubSecs=()=>{const g=GL(),t=T(),cw=xItems('w').length,cr=xItems('r').length,cg=(g.grammar||[]).length;
-  return[['w',t.xW,cw],['r',t.xR,cr],['g',t.xG,cg],['v',t.xV,verbsOpen().length]].filter(x=>x[2]>0)};
+  return[['w',t.xW,cw],['r',t.xR,cr],['k',t.xK,SKL().length],['g',t.xG,cg],['v',t.xV,verbsOpen().length]].filter(x=>x[2]>0)};
 function itemLi(k,it){const t=T(),kn=wKnown(k,it),say=k==='w'?VDE(k,it):it[0];
   return`<li class="xi"><div class="xm"><b lang="de">${deH(k,it)}</b>${k==='w'&&it[2]&&it[2]!=='-'?`<small lang="de">${esc(it[2])}</small>`:''}<span class="xt"><bdi>${esc(VMEAN(k,it))}</bdi></span>${k==='w'&&it[3]?`<button class="xe" data-act="say" data-v="${esc(it[3])}" lang="de" dir="ltr">${esc(it[3])}</button>`:''}</div>
   <div class="xb"><button data-act="say" data-v="${esc(say)}" aria-label="${esc(t.listen)}" title="${esc(t.listen)}">🔊</button><button class="xk" data-wk="${esc(XK(k,it))}" aria-pressed="${kn}" aria-label="${esc(t.xKnown)}" title="${esc(t.xKnown)}">✓</button></div></li>`}
@@ -1585,6 +1649,7 @@ function rHubBody(){const t=T(),g=GL(),q=S.xq.trim().toLocaleLowerCase(),el=$('h
     if(Vv.length)h+=`<h3>${esc(t.xV)} · ${Vv.length}</h3><ul class="xl">${Vv.map(v=>`<li class="xi"><div class="xm"><b lang="de">${esc(v.w)}</b><span class="xt"><bdi>${esc(M(v))}</bdi></span><small dir="ltr">${esc(PX(v))}</small></div><div class="xb"><button data-act="say" data-v="${esc(v.name)}" aria-label="${esc(t.listen)}">🔊</button><button data-xv="${v.i}" aria-label="${esc(t.xV)}">›</button></div></li>`).join('')}</ul>`;
     el.innerHTML=h||`<p class="empty">${esc(t.xNoRes(S.xq))}</p>`;return}
   if(S.xs==='v'){el.innerHTML='';return}
+  if(S.xs==='k'){el.innerHTML=skBody();return}
   if(S.xs==='g'){const L0=P.lang;
     el.innerHTML=`<p class="note">${esc(t.xLeadG)}</p><div class="xg">${(g.grammar||[]).map((n,i)=>{const X=TX(g.id,i),rules=X?(X.rule[L0]||X.rule.tr||X.rule.en||[]):[],d=tDone(g.id,i);
       return`<details class="xd"><summary><span class="st ${d?'ok':''}" aria-hidden="true">${d?'✓':i+1}</span><b lang="de">${esc(n)}</b></summary>${rules.length?`<ul>${rules.map(r=>`<li>${esc(r)}</li>`).join('')}</ul>`:''}${X&&X.ex?`<div class="exs">${X.ex.map(e=>`<button data-act="say" data-v="${esc(e)}"><span lang="de">${esc(e)}</span><i>${esc(t.listen)}</i></button>`).join('')}</div>`:''}${X?`<div class="acts"><button class="go" data-act="topic" data-v="${i}">${esc(t.xStudy)}</button></div>`:''}</details>`}).join('')}</div>`;return}
@@ -1711,6 +1776,16 @@ document.addEventListener('click',e=>{
   const a=d.act,v=d.v;
   if(a==='say')speak(v);
   else if(a==='go')goView(v);
+  else if(a==='skopen'){skOpen(v)}
+  else if(a==='skback'){S.sk=null;speechStop();render()}
+  else if(a==='skplay'){const X=SKL().find(x=>x.id===S.sk);if(X){S.skSpk=true;speak(X.t.join(' '))}}
+  else if(a==='skplaym'){const X=SKL().find(x=>x.id===S.sk);if(X){S.skSpk=true;speak(X.m.join(' '))}}
+  else if(a==='skshow'){S.skShow=true;render()}
+  else if(a==='skmodel'){S.skm=!S.skm;render()}
+  else if(a==='skans'){const[i,j]=v.split(':').map(Number);if(S.skc)return;S.ska[i]=S.sko[i][j];render()}
+  else if(a==='skcheck'){const X=SKL().find(x=>x.id===S.sk);if(!X)return;const ok=X.q.filter((q,i)=>S.ska[i]===skAns(q)).length;S.skc=true;S.skShow=true;
+    P.sk=P.sk||{};const k=skKey(X.id),o=P.sk[k];if(!Array.isArray(o)||ok>=o[0])P.sk[k]=[ok,X.q.length];if(ok)gain(5*ok);else saveP();render()}
+  else if(a==='skdone'){const X=SKL().find(x=>x.id===S.sk);if(!X)return;P.sk=P.sk||{};const first=P.sk[skKey(X.id)]==null;P.sk[skKey(X.id)]=1;if(first)gain(20);else saveP();S.sk=null;speechStop();render()}
   else if(a==='vmore'){S.vAll=S.vAll||{};S.vAll[v]=!S.vAll[v];render()}
   else if(a==='xlow'){P.xLow=!P.xLow;S.cdk=null;if(S.cg&&S.cg!=='all'&&!XSETS(S.cs).some(X=>X.id===S.cg))S.cg='all';saveP();render()}
   else if(a==='tip')coach('think',pick(isExam()?t.tipsE:t.tips),[ac('tip2','tip'),ac('quiz','quiz','all')]);
@@ -1771,6 +1846,8 @@ function cardGot(){const v=V[S.deck[S.card]];dayFix();
 function cardAgain(){S.deck.push(S.deck[S.card]);S.card++;S.flip=false;render()}
 $('q').addEventListener('input',e=>{S.q=e.target.value;rExplore()});
 $('xq').addEventListener('input',e=>{S.xq=e.target.value;render()});
+document.addEventListener('input',e=>{const el=e.target;if(el.id==='skw'){P.skw=P.skw||{};P.skw[skKey(S.sk)]=el.value;const c=$('skwc');if(c)c.textContent=T().skWords(wc(el.value));clearTimeout(S.skwT);S.skwT=setTimeout(saveP,600)}
+  else if(el.dataset&&el.dataset.skp!=null){S.skp[+el.dataset.skp]=el.checked}});
 $('rq').addEventListener('input',e=>{S.rq=e.target.value;rTop()});
 const remSave=()=>{const[h,m]=($('remt').value||'19:00').split(':').map(Number);P.rem={on:$('remon').checked,h:h|0,m:m|0};saveP();aCall('setReminder',P.rem.on,P.rem.h,P.rem.m);rSet()};
 document.addEventListener('change',e=>{const el=e.target;

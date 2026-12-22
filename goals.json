@@ -854,5 +854,893 @@
     }
    ]
   }
- ]
+ ],
+ "skills": {
+  "A1": [
+   {
+    "id": "a1l1",
+    "ty": "lesen",
+    "n": {
+     "de": "Eine Nachricht von Lena",
+     "tr": "Lena'dan bir mesaj",
+     "en": "A message from Lena",
+     "ar": "رسالة من لينا",
+     "uk": "Повідомлення від Лени"
+    },
+    "t": [
+     "Hallo Tom, ich habe am Samstag Geburtstag. Ich mache eine kleine Party bei mir zu Hause. Sie beginnt um 19 Uhr. Meine Adresse ist Gartenstraße 12, im zweiten Stock.",
+     "Kannst du einen Salat mitbringen? Getränke habe ich genug. Bitte antworte bis Donnerstag. Viele Grüße, Lena"
+    ],
+    "q": [
+     [
+      "rf",
+      "Lena hat am Sonntag Geburtstag.",
+      "f"
+     ],
+     [
+      "rf",
+      "Die Party ist in Lenas Wohnung.",
+      "r"
+     ],
+     [
+      "rf",
+      "Tom soll Getränke mitbringen.",
+      "f"
+     ],
+     [
+      "rf",
+      "Tom soll bis Donnerstag antworten.",
+      "r"
+     ]
+    ],
+    "p": [],
+    "m": []
+   },
+   {
+    "id": "a1l2",
+    "ty": "lesen",
+    "n": {
+     "de": "Deutschkurs am Abend",
+     "tr": "Akşam Almanca kursu",
+     "en": "Evening German course",
+     "ar": "دورة ألمانية مسائية",
+     "uk": "Вечірній курс німецької"
+    },
+    "t": [
+     "Neu in der Volkshochschule: Deutsch für Anfänger. Der Kurs ist am Montag und Mittwoch von 18 bis 20 Uhr. Er beginnt am 3. März und dauert zehn Wochen.",
+     "Der Kurs kostet 120 Euro. Bücher kosten extra. Anmeldung im Büro, Raum 4, oder im Internet."
+    ],
+    "q": [
+     [
+      "mc",
+      "Wann ist der Kurs?",
+      "am Montag und Mittwoch",
+      "am Dienstag und Donnerstag",
+      "am Wochenende"
+     ],
+     [
+      "mc",
+      "Wie lange dauert der Kurs?",
+      "zehn Wochen",
+      "zwei Wochen",
+      "drei Monate"
+     ],
+     [
+      "mc",
+      "Was kostet extra?",
+      "die Bücher",
+      "der Raum",
+      "die Anmeldung"
+     ]
+    ],
+    "p": [],
+    "m": []
+   },
+   {
+    "id": "a1h1",
+    "ty": "hoeren",
+    "n": {
+     "de": "Am Bahnhof",
+     "tr": "Tren istasyonunda",
+     "en": "At the station",
+     "ar": "في محطة القطار",
+     "uk": "На вокзалі"
+    },
+    "t": [
+     "Achtung, eine Durchsage: Der Zug nach München hat heute zwanzig Minuten Verspätung. Er fährt um 10 Uhr 35 von Gleis 7. Wir bitten um Entschuldigung."
+    ],
+    "q": [
+     [
+      "mc",
+      "Wohin fährt der Zug?",
+      "nach München",
+      "nach Hamburg",
+      "nach Berlin"
+     ],
+     [
+      "mc",
+      "Wie viel Verspätung hat der Zug?",
+      "zwanzig Minuten",
+      "zehn Minuten",
+      "eine Stunde"
+     ],
+     [
+      "mc",
+      "Von welchem Gleis fährt der Zug?",
+      "Gleis 7",
+      "Gleis 10",
+      "Gleis 3"
+     ]
+    ],
+    "p": [],
+    "m": []
+   },
+   {
+    "id": "a1h2",
+    "ty": "hoeren",
+    "n": {
+     "de": "Ein Termin beim Arzt",
+     "tr": "Doktordan randevu",
+     "en": "A doctor's appointment",
+     "ar": "موعد عند الطبيب",
+     "uk": "Запис до лікаря"
+    },
+    "t": [
+     "Praxis Dr. Berger, guten Tag. — Guten Tag, hier ist Maria Costa. Ich brauche einen Termin. Ich habe Kopfschmerzen.",
+     "Kommen Sie morgen um neun Uhr? — Morgen um neun? Ja, das geht. — Bringen Sie bitte Ihre Versicherungskarte mit. — Gut, danke. Auf Wiederhören."
+    ],
+    "q": [
+     [
+      "rf",
+      "Frau Costa hat Bauchschmerzen.",
+      "f"
+     ],
+     [
+      "rf",
+      "Der Termin ist morgen.",
+      "r"
+     ],
+     [
+      "rf",
+      "Frau Costa soll ihre Versicherungskarte mitbringen.",
+      "r"
+     ]
+    ],
+    "p": [],
+    "m": []
+   },
+   {
+    "id": "a1s1",
+    "ty": "schreiben",
+    "n": {
+     "de": "Eine kurze Nachricht",
+     "tr": "Kısa bir mesaj",
+     "en": "A short message",
+     "ar": "رسالة قصيرة",
+     "uk": "Коротке повідомлення"
+    },
+    "t": [
+     "Sie können morgen nicht zum Deutschkurs kommen. Schreiben Sie Ihrer Lehrerin eine kurze Nachricht (circa 30 Wörter)."
+    ],
+    "q": [],
+    "p": [
+     "Warum kommen Sie nicht?",
+     "Wann kommen Sie wieder?",
+     "Bitten Sie um die Hausaufgaben."
+    ],
+    "m": [
+     "Liebe Frau Schulz, ich kann morgen leider nicht zum Kurs kommen. Mein Sohn ist krank. Am Montag bin ich wieder da. Können Sie mir bitte die Hausaufgaben schicken? Viele Grüße, Ana"
+    ]
+   },
+   {
+    "id": "a1k1",
+    "ty": "sprechen",
+    "n": {
+     "de": "Sich vorstellen",
+     "tr": "Kendini tanıtmak",
+     "en": "Introducing yourself",
+     "ar": "التعريف بنفسك",
+     "uk": "Розповідь про себе"
+    },
+    "t": [
+     "Stellen Sie sich vor. Sprechen Sie laut und benutzen Sie die Stichwörter."
+    ],
+    "q": [],
+    "p": [
+     "Name? Alter?",
+     "Land? Wohnort?",
+     "Sprachen?",
+     "Beruf? Hobby?"
+    ],
+    "m": [
+     "Ich heiße Ana Silva. Ich bin 34 Jahre alt. Ich komme aus Portugal und wohne jetzt in Köln. Ich spreche Portugiesisch, Englisch und ein bisschen Deutsch. Ich bin Krankenschwester. Mein Hobby ist Schwimmen."
+    ]
+   }
+  ],
+  "A2": [
+   {
+    "id": "a2l1",
+    "ty": "lesen",
+    "n": {
+     "de": "Eine E-Mail vom Nachbarn",
+     "tr": "Komşudan bir e-posta",
+     "en": "An email from the neighbour",
+     "ar": "رسالة من الجار",
+     "uk": "Лист від сусіда"
+    },
+    "t": [
+     "Liebe Frau Yilmaz, ich fahre nächste Woche für zehn Tage zu meiner Schwester nach Wien. Könnten Sie vielleicht meine Blumen gießen? Zweimal pro Woche reicht. Den Schlüssel gebe ich Ihnen am Freitagabend.",
+     "Die Post können Sie einfach auf den Küchentisch legen. Als Dankeschön bringe ich Ihnen Kaffee aus Wien mit. Herzliche Grüße, Peter Hahn"
+    ],
+    "q": [
+     [
+      "rf",
+      "Herr Hahn besucht seine Schwester.",
+      "r"
+     ],
+     [
+      "rf",
+      "Frau Yilmaz soll die Blumen jeden Tag gießen.",
+      "f"
+     ],
+     [
+      "rf",
+      "Herr Hahn gibt den Schlüssel am Freitag ab.",
+      "r"
+     ],
+     [
+      "rf",
+      "Frau Yilmaz soll die Post in den Briefkasten zurücklegen.",
+      "f"
+     ]
+    ],
+    "p": [],
+    "m": []
+   },
+   {
+    "id": "a2l2",
+    "ty": "lesen",
+    "n": {
+     "de": "Das Sprachcafé",
+     "tr": "Dil kafesi",
+     "en": "The language café",
+     "ar": "مقهى اللغات",
+     "uk": "Мовне кафе"
+    },
+    "t": [
+     "Sie möchten Deutsch sprechen, aber Sie haben keine Gelegenheit? Dann kommen Sie ins Sprachcafé! Jeden Donnerstag von 17 bis 19 Uhr treffen sich hier Menschen aus vielen Ländern.",
+     "Sie brauchen keine Anmeldung, und der Eintritt ist frei. Nur die Getränke bezahlen Sie selbst. Jede Woche gibt es ein anderes Thema, zum Beispiel Reisen, Essen oder Arbeit."
+    ],
+    "q": [
+     [
+      "mc",
+      "Was ist das Ziel des Sprachcafés?",
+      "Deutsch sprechen üben",
+      "Kaffee verkaufen",
+      "einen Kurs machen"
+     ],
+     [
+      "mc",
+      "Was muss man bezahlen?",
+      "die Getränke",
+      "den Eintritt",
+      "die Anmeldung"
+     ],
+     [
+      "mc",
+      "Was ändert sich jede Woche?",
+      "das Thema",
+      "der Ort",
+      "die Uhrzeit"
+     ]
+    ],
+    "p": [],
+    "m": []
+   },
+   {
+    "id": "a2h1",
+    "ty": "hoeren",
+    "n": {
+     "de": "Der Verkehrsbericht",
+     "tr": "Trafik haberleri",
+     "en": "The traffic report",
+     "ar": "نشرة المرور",
+     "uk": "Дорожні новини"
+    },
+    "t": [
+     "Und jetzt der Verkehr: Auf der A3 zwischen Köln und Düsseldorf gibt es nach einem Unfall fünf Kilometer Stau. Bitte fahren Sie, wenn möglich, über die A57. In der Innenstadt ist die Brückenstraße wegen Bauarbeiten bis Sonntag gesperrt."
+    ],
+    "q": [
+     [
+      "mc",
+      "Warum gibt es Stau auf der A3?",
+      "wegen eines Unfalls",
+      "wegen Schnee",
+      "wegen Bauarbeiten"
+     ],
+     [
+      "mc",
+      "Wie lang ist der Stau?",
+      "fünf Kilometer",
+      "fünfzehn Kilometer",
+      "fünfzig Kilometer"
+     ],
+     [
+      "mc",
+      "Bis wann ist die Brückenstraße gesperrt?",
+      "bis Sonntag",
+      "bis Freitag",
+      "bis morgen"
+     ]
+    ],
+    "p": [],
+    "m": []
+   },
+   {
+    "id": "a2h2",
+    "ty": "hoeren",
+    "n": {
+     "de": "Im Kaufhaus",
+     "tr": "Mağazada",
+     "en": "In the department store",
+     "ar": "في المتجر الكبير",
+     "uk": "В універмазі"
+    },
+    "t": [
+     "Guten Tag, ich möchte diese Hose umtauschen. Sie ist mir zu klein. — Haben Sie den Kassenbon dabei? — Ja, hier, bitte. Ich habe sie letzte Woche gekauft.",
+     "Möchten Sie eine größere Größe? — Ja, in Größe 40, aber lieber in Blau. — Tut mir leid, in Blau haben wir nur noch Größe 38. In Schwarz gibt es 40. — Gut, dann nehme ich die schwarze."
+    ],
+    "q": [
+     [
+      "rf",
+      "Die Hose ist zu groß.",
+      "f"
+     ],
+     [
+      "rf",
+      "Die Frau hat den Kassenbon dabei.",
+      "r"
+     ],
+     [
+      "rf",
+      "Am Ende nimmt die Frau eine blaue Hose.",
+      "f"
+     ]
+    ],
+    "p": [],
+    "m": []
+   },
+   {
+    "id": "a2s1",
+    "ty": "schreiben",
+    "n": {
+     "de": "Absage an eine Kollegin",
+     "tr": "Bir iş arkadaşına iptal mesajı",
+     "en": "Cancelling with a colleague",
+     "ar": "اعتذار لزميلة",
+     "uk": "Відмова колезі"
+    },
+    "t": [
+     "Ihre Kollegin Julia hat Sie am Freitag zum Essen eingeladen. Sie können nicht kommen. Schreiben Sie Julia eine E-Mail (circa 40 Wörter)."
+    ],
+    "q": [],
+    "p": [
+     "Bedanken Sie sich für die Einladung.",
+     "Sagen Sie, warum Sie nicht kommen können.",
+     "Machen Sie einen neuen Vorschlag."
+    ],
+    "m": [
+     "Liebe Julia, vielen Dank für deine Einladung! Leider kann ich am Freitag nicht kommen, denn meine Eltern besuchen mich an diesem Wochenende. Hast du vielleicht nächsten Mittwoch Zeit? Dann können wir zusammen in das neue Restaurant gehen. Liebe Grüße, Murat"
+    ]
+   },
+   {
+    "id": "a2k1",
+    "ty": "sprechen",
+    "n": {
+     "de": "Mein Wochenende",
+     "tr": "Hafta sonum",
+     "en": "My weekend",
+     "ar": "عطلة نهاية الأسبوع",
+     "uk": "Мої вихідні"
+    },
+    "t": [
+     "Erzählen Sie von Ihrem letzten Wochenende. Sprechen Sie etwa eine Minute."
+    ],
+    "q": [],
+    "p": [
+     "Was haben Sie am Samstag gemacht?",
+     "Was haben Sie am Sonntag gemacht?",
+     "Mit wem waren Sie zusammen?",
+     "Was hat Ihnen gefallen?"
+    ],
+    "m": [
+     "Am Samstag habe ich lange geschlafen. Danach bin ich mit meiner Freundin auf den Markt gegangen und wir haben Obst und Käse gekauft. Am Abend haben wir zusammen gekocht. Am Sonntag war das Wetter schön, deshalb sind wir mit dem Fahrrad an den Rhein gefahren. Das hat mir sehr gut gefallen."
+    ]
+   }
+  ],
+  "B1": [
+   {
+    "id": "b1l1",
+    "ty": "lesen",
+    "n": {
+     "de": "Vom Stadtleben aufs Land",
+     "tr": "Şehirden kırsala",
+     "en": "From city life to the countryside",
+     "ar": "من المدينة إلى الريف",
+     "uk": "З міста в село"
+    },
+    "t": [
+     "Vor zwei Jahren haben meine Frau und ich unsere Wohnung in Frankfurt verkauft und sind in ein kleines Dorf im Odenwald gezogen. Viele Freunde haben uns damals für verrückt gehalten. Heute sind wir froh über unsere Entscheidung.",
+     "Natürlich gibt es auch Nachteile. Der nächste Supermarkt ist acht Kilometer entfernt, und ohne Auto geht fast nichts. Der Bus fährt nur dreimal am Tag. Dafür ist die Miete für unser Haus mit Garten niedriger als früher für drei Zimmer in der Stadt.",
+     "Ich arbeite inzwischen drei Tage pro Woche im Homeoffice. Das funktioniert gut, seit das Dorf schnelles Internet hat. Am meisten genieße ich die Ruhe am Abend und die Spaziergänge im Wald."
+    ],
+    "q": [
+     [
+      "rf",
+      "Die Freunde fanden die Idee am Anfang gut.",
+      "f"
+     ],
+     [
+      "rf",
+      "Im Dorf braucht man fast immer ein Auto.",
+      "r"
+     ],
+     [
+      "rf",
+      "Das Haus kostet mehr Miete als die alte Wohnung.",
+      "f"
+     ],
+     [
+      "mc",
+      "Warum kann der Autor im Homeoffice arbeiten?",
+      "weil das Dorf schnelles Internet hat",
+      "weil er seinen Job verloren hat",
+      "weil der Bus selten fährt"
+     ],
+     [
+      "mc",
+      "Was gefällt dem Autor am besten?",
+      "die Ruhe und die Natur",
+      "die Nähe zum Supermarkt",
+      "der Kontakt mit den Nachbarn"
+     ]
+    ],
+    "p": [],
+    "m": []
+   },
+   {
+    "id": "b1l2",
+    "ty": "lesen",
+    "n": {
+     "de": "Ehrenamt im Verein",
+     "tr": "Dernekte gönüllülük",
+     "en": "Volunteering in a club",
+     "ar": "العمل التطوعي في جمعية",
+     "uk": "Волонтерство в об'єднанні"
+    },
+    "t": [
+     "Der Sportverein „Blau-Weiß“ sucht Helferinnen und Helfer für das Kinderfest am 14. Juni. Wir brauchen Unterstützung beim Aufbau ab 8 Uhr, am Kuchenstand und bei den Spielen für die Kleinen.",
+     "Sie müssen kein Vereinsmitglied sein. Wenn Sie nur zwei oder drei Stunden Zeit haben, ist das auch willkommen. Alle Helfer bekommen ein kostenloses Mittagessen und ein T-Shirt. Bitte melden Sie sich bis zum 31. Mai bei Frau Nowak im Vereinsbüro."
+    ],
+    "q": [
+     [
+      "mc",
+      "Wofür sucht der Verein Hilfe?",
+      "für ein Kinderfest",
+      "für ein Fußballturnier",
+      "für einen Umzug"
+     ],
+     [
+      "mc",
+      "Wer kann helfen?",
+      "auch Leute, die nicht im Verein sind",
+      "nur Vereinsmitglieder",
+      "nur Eltern"
+     ],
+     [
+      "mc",
+      "Was bekommen die Helfer?",
+      "Essen und ein T-Shirt",
+      "Geld",
+      "eine kostenlose Mitgliedschaft"
+     ],
+     [
+      "rf",
+      "Man muss den ganzen Tag helfen.",
+      "f"
+     ]
+    ],
+    "p": [],
+    "m": []
+   },
+   {
+    "id": "b1h1",
+    "ty": "hoeren",
+    "n": {
+     "de": "Interview: Gemeinsam statt allein",
+     "tr": "Röportaj: Yalnız değil birlikte",
+     "en": "Interview: together, not alone",
+     "ar": "مقابلة: معًا لا وحدنا",
+     "uk": "Інтерв'ю: разом, а не самі"
+    },
+    "t": [
+     "Frau Keller, Sie organisieren ein Projekt, bei dem Studierende bei älteren Menschen wohnen. Wie funktioniert das? — Ganz einfach: Die Studierenden zahlen keine oder nur wenig Miete. Dafür helfen sie im Haushalt, zum Beispiel beim Einkaufen oder im Garten. Pflege machen sie aber nicht.",
+     "Und wie viel Zeit müssen sie investieren? — Als Faustregel gilt: eine Stunde Hilfe pro Monat für jeden Quadratmeter Wohnraum. Bei einem Zimmer mit zwanzig Quadratmetern sind das also zwanzig Stunden im Monat.",
+     "Was ist für Sie das Wichtigste an dem Projekt? — Dass beide Seiten voneinander lernen. Viele ältere Menschen fühlen sich weniger allein, und die jungen Leute erleben, wie wertvoll Erfahrung ist."
+    ],
+    "q": [
+     [
+      "mc",
+      "Was zahlen die Studierenden?",
+      "keine oder wenig Miete",
+      "die volle Miete",
+      "nur die Nebenkosten"
+     ],
+     [
+      "mc",
+      "Was machen die Studierenden nicht?",
+      "Pflege",
+      "Einkaufen",
+      "Gartenarbeit"
+     ],
+     [
+      "mc",
+      "Wie viele Stunden hilft man bei einem Zimmer mit 20 Quadratmetern?",
+      "20 Stunden im Monat",
+      "20 Stunden pro Woche",
+      "2 Stunden im Monat"
+     ],
+     [
+      "mc",
+      "Was ist für Frau Keller am wichtigsten?",
+      "das Lernen voneinander",
+      "das Geld",
+      "die schönen Wohnungen"
+     ]
+    ],
+    "p": [],
+    "m": []
+   },
+   {
+    "id": "b1h2",
+    "ty": "hoeren",
+    "n": {
+     "de": "Ansage im Museum",
+     "tr": "Müzede anons",
+     "en": "Announcement at the museum",
+     "ar": "إعلان في المتحف",
+     "uk": "Оголошення в музеї"
+    },
+    "t": [
+     "Liebe Besucherinnen und Besucher, in zwanzig Minuten beginnt unsere kostenlose Führung durch die neue Ausstellung „Leben am Fluss“. Treffpunkt ist der Eingang im Erdgeschoss neben der Garderobe.",
+     "Bitte beachten Sie: Fotografieren ist in der Ausstellung nur ohne Blitz erlaubt. Heute schließt das Museum wegen einer Veranstaltung bereits um 17 Uhr. Das Café im ersten Stock bleibt bis 18 Uhr geöffnet."
+    ],
+    "q": [
+     [
+      "rf",
+      "Die Führung kostet extra.",
+      "f"
+     ],
+     [
+      "rf",
+      "Man trifft sich im Erdgeschoss.",
+      "r"
+     ],
+     [
+      "rf",
+      "In der Ausstellung darf man gar nicht fotografieren.",
+      "f"
+     ],
+     [
+      "rf",
+      "Das Museum schließt heute früher als normal.",
+      "r"
+     ]
+    ],
+    "p": [],
+    "m": []
+   },
+   {
+    "id": "b1s1",
+    "ty": "schreiben",
+    "n": {
+     "de": "Beschwerde an den Vermieter",
+     "tr": "Ev sahibine şikâyet",
+     "en": "Complaint to the landlord",
+     "ar": "شكوى إلى المؤجّر",
+     "uk": "Скарга орендодавцеві"
+    },
+    "t": [
+     "Die Heizung in Ihrer Wohnung funktioniert seit einer Woche nicht. Sie haben den Hausmeister schon angerufen, aber nichts ist passiert. Schreiben Sie Ihrem Vermieter eine E-Mail (circa 80 Wörter)."
+    ],
+    "q": [],
+    "p": [
+     "Beschreiben Sie das Problem.",
+     "Was haben Sie schon unternommen?",
+     "Welche Folgen hat das Problem für Sie?",
+     "Was erwarten Sie jetzt vom Vermieter?"
+    ],
+    "m": [
+     "Sehr geehrter Herr Wagner,",
+     "leider muss ich mich über die Heizung in meiner Wohnung beschweren. Seit letztem Montag funktioniert sie nicht mehr, und die Zimmer sind sehr kalt. Ich habe den Hausmeister schon zweimal angerufen, aber bis heute ist niemand gekommen. Meine kleine Tochter ist inzwischen erkältet. Ich bitte Sie deshalb, das Problem bis Ende dieser Woche reparieren zu lassen. Andernfalls muss ich die Miete mindern.",
+     "Mit freundlichen Grüßen",
+     "Elena Popescu"
+    ]
+   },
+   {
+    "id": "b1k1",
+    "ty": "sprechen",
+    "n": {
+     "de": "Präsentation: Arbeiten von zu Hause",
+     "tr": "Sunum: Evden çalışmak",
+     "en": "Presentation: working from home",
+     "ar": "عرض: العمل من المنزل",
+     "uk": "Презентація: робота з дому"
+    },
+    "t": [
+     "Halten Sie eine kurze Präsentation (circa drei Minuten) zum Thema „Homeoffice“. Gliedern Sie Ihren Vortrag nach den Stichpunkten."
+    ],
+    "q": [],
+    "p": [
+     "Ihre persönlichen Erfahrungen",
+     "Die Situation in Ihrem Heimatland",
+     "Vorteile und Nachteile",
+     "Ihre Meinung und ein Abschluss"
+    ],
+    "m": [
+     "Ich möchte heute über das Thema Homeoffice sprechen. Zuerst erzähle ich von meinen Erfahrungen, dann berichte ich über die Situation in meinem Heimatland, danach nenne ich Vor- und Nachteile und am Ende sage ich meine Meinung.",
+     "Seit einem Jahr arbeite ich zwei Tage pro Woche zu Hause. In meinem Heimatland ist das noch nicht so verbreitet, vor allem kleine Firmen sind skeptisch.",
+     "Ein großer Vorteil ist, dass man keine Zeit im Verkehr verliert. Ein Nachteil ist, dass der Kontakt zu den Kollegen fehlt.",
+     "Meiner Meinung nach ist eine Mischung aus Büro und Homeoffice ideal. Vielen Dank für Ihre Aufmerksamkeit. Haben Sie noch Fragen?"
+    ]
+   }
+  ],
+  "B2": [
+   {
+    "id": "b2l1",
+    "ty": "lesen",
+    "n": {
+     "de": "Gemüse zwischen Hochhäusern",
+     "tr": "Gökdelenler arasında sebze",
+     "en": "Vegetables between tower blocks",
+     "ar": "خضار بين الأبراج",
+     "uk": "Овочі між багатоповерхівками"
+    },
+    "t": [
+     "Wo früher ein ungenutzter Parkplatz lag, wachsen heute Tomaten, Kürbisse und Kräuter. Der Gemeinschaftsgarten im Stadtteil Nordend wird von rund sechzig Nachbarinnen und Nachbarn gepflegt. Eine Gärtnerin aus dem Viertel hat das Projekt vor vier Jahren gestartet, nachdem die Stadt die Fläche zur Zwischennutzung freigegeben hatte.",
+     "Dass sich mit dem Garten die Lebensmittelversorgung der Stadt verändern ließe, glaubt allerdings niemand. Der Ertrag reicht allenfalls, um ab und zu einen Salat zu ernten. Wichtiger ist den Beteiligten etwas anderes: Menschen, die jahrelang im selben Haus wohnten, ohne sich zu grüßen, arbeiten nun gemeinsam an den Beeten. Gerade ältere Bewohner berichten, dass sie seitdem weniger einsam seien.",
+     "Ganz ohne Konflikte geht es jedoch nicht. Wer gießt im Urlaub? Wer darf ernten, was andere gepflanzt haben? Inzwischen gibt es feste Regeln und einen Gießplan. Die größte Sorge bleibt aber die Zukunft: Der Vertrag mit der Stadt läuft in zwei Jahren aus, und für das Grundstück gibt es bereits Baupläne."
+    ],
+    "q": [
+     [
+      "mc",
+      "Wie ist der Garten entstanden?",
+      "Eine Anwohnerin durfte eine freie Fläche nutzen.",
+      "Die Stadt hat einen Park umgebaut.",
+      "Ein Supermarkt hat das Projekt finanziert."
+     ],
+     [
+      "mc",
+      "Welche Rolle spielt der Garten für die Versorgung mit Lebensmitteln?",
+      "Er spielt kaum eine Rolle.",
+      "Er versorgt das ganze Viertel.",
+      "Er ersetzt den Wochenmarkt."
+     ],
+     [
+      "mc",
+      "Was ist den Beteiligten besonders wichtig?",
+      "der Kontakt zwischen den Nachbarn",
+      "eine möglichst große Ernte",
+      "die Förderung durch die Stadt"
+     ],
+     [
+      "mc",
+      "Wie wurden die Konflikte gelöst?",
+      "durch klare Regeln",
+      "durch einen Gärtner der Stadt",
+      "durch eine kleinere Zahl von Mitgliedern"
+     ],
+     [
+      "mc",
+      "Was ist das größte Problem für die Zukunft?",
+      "Die Fläche könnte bebaut werden.",
+      "Es gibt zu wenig Wasser.",
+      "Die Mitglieder verlieren das Interesse."
+     ]
+    ],
+    "p": [],
+    "m": []
+   },
+   {
+    "id": "b2l2",
+    "ty": "lesen",
+    "n": {
+     "de": "Meinungen: Ein Tag ohne Smartphone",
+     "tr": "Görüşler: Akıllı telefonsuz bir gün",
+     "en": "Opinions: a day without a smartphone",
+     "ar": "آراء: يوم بلا هاتف ذكي",
+     "uk": "Думки: день без смартфона"
+    },
+    "t": [
+     "Jonas, 24: Ich habe es einen ganzen Sonntag ausprobiert. Am Vormittag war ich ständig unruhig, weil ich dachte, ich verpasse etwas. Am Nachmittag habe ich dann seit Langem wieder ein Buch zu Ende gelesen. Ich werde das jetzt einmal im Monat machen.",
+     "Sabine, 47: Für mich wäre so ein Tag Unsinn. Ich pflege meine Mutter, und sie muss mich jederzeit erreichen können. Statt das Handy wegzulegen, habe ich alle Benachrichtigungen außer Anrufen ausgeschaltet. Das hilft mir mehr.",
+     "Mehmet, 35: In unserer Familie gilt beim Abendessen eine Regel: Alle Handys liegen in einem Korb im Flur. Am Anfang haben die Kinder protestiert, inzwischen erinnern sie uns Eltern daran, wenn wir es vergessen."
+    ],
+    "q": [
+     [
+      "rf",
+      "Jonas fiel der Verzicht am Anfang schwer.",
+      "r"
+     ],
+     [
+      "rf",
+      "Sabine hält einen Tag ohne Handy für eine gute Idee.",
+      "f"
+     ],
+     [
+      "rf",
+      "Sabine hat ihr Handy so eingestellt, dass sie nur noch Anrufe bemerkt.",
+      "r"
+     ],
+     [
+      "rf",
+      "Mehmets Kinder lehnen die Regel bis heute ab.",
+      "f"
+     ]
+    ],
+    "p": [],
+    "m": []
+   },
+   {
+    "id": "b2h1",
+    "ty": "hoeren",
+    "n": {
+     "de": "Radiogespräch: Konzentration im Alltag",
+     "tr": "Radyo söyleşisi: Günlük hayatta konsantrasyon",
+     "en": "Radio talk: concentration in everyday life",
+     "ar": "حوار إذاعي: التركيز في الحياة اليومية",
+     "uk": "Радіорозмова: зосередженість щодня"
+    },
+    "t": [
+     "Herr Dr. Albers, viele Menschen klagen, dass sie sich schlechter konzentrieren können als früher. Ist das nur ein Gefühl? — Nicht nur. Wer bei der Arbeit alle paar Minuten durch Nachrichten unterbrochen wird, braucht jedes Mal eine Weile, bis er wieder voll bei der Sache ist. Diese Zeit summiert sich über den Tag.",
+     "Viele glauben, sie könnten mehrere Dinge gleichzeitig erledigen. — Das ist ein Irrtum. Das Gehirn schaltet nur sehr schnell zwischen den Aufgaben hin und her, und dabei passieren mehr Fehler. Sinnvoller ist es, feste Zeitblöcke einzuplanen, in denen man nur eine Sache macht.",
+     "Und was raten Sie bei einem Nachmittagstief? — Auf keinen Fall noch einen Kaffee nach dem anderen. Besser sind zehn Minuten Bewegung an der frischen Luft. Und ganz wichtig: ausreichend Schlaf. Wer dauerhaft zu wenig schläft, kann das mit keiner Technik ausgleichen."
+    ],
+    "q": [
+     [
+      "mc",
+      "Was passiert nach jeder Unterbrechung?",
+      "Man braucht Zeit, um sich wieder zu konzentrieren.",
+      "Man arbeitet danach schneller.",
+      "Man vergisst die Aufgabe ganz."
+     ],
+     [
+      "mc",
+      "Was sagt Dr. Albers über Multitasking?",
+      "Es führt zu mehr Fehlern.",
+      "Es spart viel Zeit.",
+      "Nur junge Menschen können es."
+     ],
+     [
+      "mc",
+      "Was empfiehlt er gegen ein Tief am Nachmittag?",
+      "kurze Bewegung draußen",
+      "mehr Kaffee",
+      "einen langen Mittagsschlaf"
+     ],
+     [
+      "mc",
+      "Was kann man laut Dr. Albers nicht ausgleichen?",
+      "dauerhaften Schlafmangel",
+      "zu viele Pausen",
+      "ein lautes Büro"
+     ]
+    ],
+    "p": [],
+    "m": []
+   },
+   {
+    "id": "b2h2",
+    "ty": "hoeren",
+    "n": {
+     "de": "Kurzvortrag: Die Geschichte des Fahrrads",
+     "tr": "Kısa konuşma: Bisikletin tarihi",
+     "en": "Short talk: the history of the bicycle",
+     "ar": "محاضرة قصيرة: تاريخ الدرّاجة",
+     "uk": "Коротка доповідь: історія велосипеда"
+    },
+    "t": [
+     "Wussten Sie, dass das erste Fahrrad keine Pedale hatte? Die sogenannte Laufmaschine aus dem Jahr 1817 bewegte man, indem man sich mit den Füßen vom Boden abstieß. Erfunden wurde sie in einer Zeit, in der Pferde nach mehreren Missernten knapp und teuer geworden waren.",
+     "Später kamen Pedale am Vorderrad hinzu. Damit man schneller fahren konnte, wurde dieses Rad immer größer, was das Fahren allerdings gefährlich machte. Erst das Niederrad mit Kettenantrieb und zwei gleich großen Rädern brachte gegen Ende des 19. Jahrhunderts den Durchbruch.",
+     "Für viele Frauen bedeutete das Fahrrad damals ein großes Stück Unabhängigkeit: Sie konnten sich ohne Begleitung fortbewegen. Heute erlebt das Rad in den Städten eine Renaissance, vor allem als Lastenrad und mit Elektromotor."
+    ],
+    "q": [
+     [
+      "mc",
+      "Wie bewegte man die Laufmaschine?",
+      "mit den Füßen am Boden",
+      "mit Pedalen",
+      "mit einer Kette"
+     ],
+     [
+      "mc",
+      "Warum wurde die Laufmaschine damals entwickelt?",
+      "Pferde waren knapp geworden.",
+      "Die Straßen waren besser geworden.",
+      "Die Bahn war zu teuer."
+     ],
+     [
+      "mc",
+      "Warum war das große Vorderrad ein Problem?",
+      "Das Fahren war gefährlich.",
+      "Es war zu langsam.",
+      "Es passte in keine Wohnung."
+     ],
+     [
+      "mc",
+      "Was bedeutete das Fahrrad für viele Frauen?",
+      "mehr Unabhängigkeit",
+      "einen neuen Beruf",
+      "einen Sport für Wettkämpfe"
+     ]
+    ],
+    "p": [],
+    "m": []
+   },
+   {
+    "id": "b2s1",
+    "ty": "schreiben",
+    "n": {
+     "de": "Forumsbeitrag: Autofreie Innenstadt?",
+     "tr": "Forum yazısı: Arabasız şehir merkezi?",
+     "en": "Forum post: a car-free city centre?",
+     "ar": "مشاركة في منتدى: وسط مدينة بلا سيارات؟",
+     "uk": "Допис на форумі: центр міста без авто?"
+    },
+    "t": [
+     "In einem Online-Forum wird diskutiert, ob Autos in der Innenstadt verboten werden sollten. Schreiben Sie einen Beitrag (circa 150 Wörter)."
+    ],
+    "q": [],
+    "p": [
+     "Äußern Sie Ihre Meinung zum Thema.",
+     "Nennen Sie Vorteile einer autofreien Innenstadt.",
+     "Nennen Sie mögliche Probleme.",
+     "Machen Sie einen Vorschlag für einen Kompromiss."
+    ],
+    "m": [
+     "Ich verfolge diese Diskussion mit großem Interesse, weil ich selbst im Zentrum wohne. Grundsätzlich befürworte ich eine Innenstadt ohne Autos, allerdings nicht ohne Bedingungen.",
+     "Die Vorteile liegen auf der Hand: Die Luft wäre sauberer, es wäre deutlich leiser, und auf den frei gewordenen Flächen könnte man Bäume pflanzen oder Cafés einrichten. Außerdem wären Fußgänger und Radfahrer sicherer unterwegs.",
+     "Man darf jedoch nicht vergessen, dass ältere oder kranke Menschen auf das Auto angewiesen sein können. Auch Geschäfte müssen beliefert werden, und Handwerker brauchen Zugang zu ihren Kunden.",
+     "Meines Erachtens wäre ein schrittweiser Weg sinnvoll: Zuerst könnte man einzelne Straßen sperren und den Nahverkehr ausbauen. Für Lieferverkehr und Menschen mit Behinderung sollte es Ausnahmen geben. So könnten alle Beteiligten die Vorteile erleben, bevor man weitere Entscheidungen trifft."
+    ]
+   },
+   {
+    "id": "b2k1",
+    "ty": "sprechen",
+    "n": {
+     "de": "Diskussion: Handys in der Schule?",
+     "tr": "Tartışma: Okulda cep telefonu?",
+     "en": "Discussion: phones at school?",
+     "ar": "نقاش: الهواتف في المدرسة؟",
+     "uk": "Дискусія: телефони в школі?"
+    },
+    "t": [
+     "Diskutieren Sie die Frage: „Sollten Handys an Schulen verboten werden?“ Begründen Sie Ihre Meinung, reagieren Sie auf Gegenargumente und versuchen Sie, zu einem Ergebnis zu kommen."
+    ],
+    "q": [],
+    "p": [
+     "Ihre Position mit Begründung",
+     "Ein mögliches Gegenargument und Ihre Reaktion",
+     "Beispiele aus Ihrer Erfahrung",
+     "Ein Kompromiss oder Fazit"
+    ],
+    "m": [
+     "Ich bin der Meinung, dass Handys im Unterricht nichts zu suchen haben. Sie lenken ab, und viele Schüler können sich kaum noch eine Stunde lang konzentrieren.",
+     "Man könnte natürlich einwenden, dass Eltern ihre Kinder im Notfall erreichen müssen. Das stimmt, aber dafür reicht es, wenn das Handy in der Tasche bleibt und nur in den Pausen benutzt wird.",
+     "An der Schule meiner Nichte gibt es diese Regel seit einem Jahr, und die Lehrer berichten, dass die Schüler in den Pausen wieder mehr miteinander reden.",
+     "Ein vollständiges Verbot halte ich trotzdem nicht für sinnvoll, weil man Handys im Unterricht auch gezielt zum Lernen einsetzen kann. Mein Fazit: Handys ja, aber nur nach klaren Regeln und wenn die Lehrkraft es erlaubt."
+    ]
+   }
+  ]
+ }
 }
