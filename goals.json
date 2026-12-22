@@ -1846,6 +1846,2089 @@
      "Restaurant Olive: Mittagsmenü für 9,50 Euro, Montag bis Freitag"
     ],
     "ex": "telc,telcab"
+   },
+   {
+    "id": "ga1l1",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 1 · Zeitungsartikel",
+     "tr": "Okuma 1 · Gazete makalesi",
+     "en": "Reading 1 · Newspaper article",
+     "ar": "القراءة 1 · مقال صحفي",
+     "uk": "Читання 1 · Газетна стаття"
+    },
+    "t": [
+     "Lesen Sie den Text und die Aufgaben 1 bis 5. Wählen Sie die richtige Lösung.",
+     "Jeden Tag 40 Kilometer mit dem Rad. Markus Weber (52) aus Freiburg fährt seit zehn Jahren jeden Tag mit dem Fahrrad zu seiner Arbeit in Offenburg. Hin und zurück sind das 40 Kilometer. „Am Anfang war ich nach der Fahrt sehr müde“, sagt er. „Aber nach zwei Monaten ging es schon viel besser.“ Nur bei Schnee nimmt er den Zug.",
+     "Sein Auto hat er vor fünf Jahren verkauft. „Ich spare viel Geld und brauche kein Fitnessstudio“, lacht er. Seine Kollegen fanden die Idee zuerst komisch. Inzwischen fahren drei von ihnen auch mit dem Rad – aber nur im Sommer. Im nächsten Jahr möchte Markus mit seiner Frau eine lange Radtour machen: von Freiburg bis nach Hamburg."
+    ],
+    "q": [
+     [
+      "mc",
+      "Markus fährt mit dem Rad …",
+      "jeden Tag zur Arbeit.",
+      "nur im Sommer.",
+      "nur am Wochenende."
+     ],
+     [
+      "mc",
+      "Am Anfang war Markus nach der Fahrt …",
+      "sehr müde.",
+      "oft krank.",
+      "zu spät bei der Arbeit."
+     ],
+     [
+      "mc",
+      "Wann fährt Markus mit dem Zug?",
+      "bei Schnee",
+      "bei Regen",
+      "im Sommer"
+     ],
+     [
+      "mc",
+      "Was machen einige Kollegen heute?",
+      "Sie fahren im Sommer auch mit dem Rad.",
+      "Sie finden die Idee immer noch komisch.",
+      "Sie fahren mit Markus im Auto."
+     ],
+     [
+      "mc",
+      "Was plant Markus?",
+      "eine Radtour bis nach Hamburg",
+      "ein neues Auto zu kaufen",
+      "in einem Fitnessstudio zu trainieren"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "ga1l2",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 2 · Informationstafel",
+     "tr": "Okuma 2 · Bilgi panosu",
+     "en": "Reading 2 · Information board",
+     "ar": "القراءة 2 · لوحة معلومات",
+     "uk": "Читання 2 · Інформаційна дошка"
+    },
+    "t": [
+     "Sie sind in der Volkshochschule. Lesen Sie die Aufgaben 6 bis 10 und die Informationstafel. Wohin gehen Sie?",
+     "Erdgeschoss: Anmeldung, Kasse, Cafeteria. 1. Stock: Sprachkurse (Räume 101 bis 110), Bibliothek. 2. Stock: Computerräume, Kurse Beruf und EDV. 3. Stock: Kochstudio, Kunst und Malen. 4. Stock: Gymnastik, Yoga, Tanz."
+    ],
+    "q": [
+     [
+      "mc",
+      "Sie möchten einen Kurs bezahlen.",
+      "Erdgeschoss",
+      "1. Stock",
+      "anderes Stockwerk"
+     ],
+     [
+      "mc",
+      "Sie möchten Spanisch lernen.",
+      "1. Stock",
+      "2. Stock",
+      "anderes Stockwerk"
+     ],
+     [
+      "mc",
+      "Sie möchten tanzen lernen.",
+      "anderes Stockwerk",
+      "2. Stock",
+      "3. Stock"
+     ],
+     [
+      "mc",
+      "Sie möchten lernen, wie man mit einer Tabelle am Computer arbeitet.",
+      "2. Stock",
+      "1. Stock",
+      "anderes Stockwerk"
+     ],
+     [
+      "mc",
+      "Sie möchten in der Pause etwas trinken.",
+      "Erdgeschoss",
+      "3. Stock",
+      "anderes Stockwerk"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "ga1l3",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 3 · E-Mail",
+     "tr": "Okuma 3 · E-posta",
+     "en": "Reading 3 · Email",
+     "ar": "القراءة 3 · رسالة إلكترونية",
+     "uk": "Читання 3 · Лист"
+    },
+    "t": [
+     "Lesen Sie die E-Mail und die Aufgaben 11 bis 15. Wählen Sie die richtige Lösung.",
+     "Liebe Carla, vielen Dank für deine Nachricht! Ja, wir sind gut in unserer neuen Wohnung angekommen. Sie ist größer als die alte und hat einen schönen Balkon. Leider ist sie im vierten Stock, und es gibt keinen Aufzug. Die Kinder finden das nicht schlimm, aber für meine Mutter ist es schwer, wenn sie uns besucht. Zur Arbeit fahre ich jetzt mit der U-Bahn, das dauert nur fünfzehn Minuten.",
+     "Am Samstag, den 20. Mai, machen wir eine kleine Einweihungsparty. Kannst du kommen? Bring bitte keinen Wein mit, wir haben genug Getränke. Aber vielleicht hast du Lust, einen Kuchen zu backen? Deiner ist immer so lecker! Liebe Grüße, Petra"
+    ],
+    "q": [
+     [
+      "mc",
+      "Die neue Wohnung ist …",
+      "größer als die alte.",
+      "im Erdgeschoss.",
+      "ohne Balkon."
+     ],
+     [
+      "mc",
+      "Für wen ist die Treppe ein Problem?",
+      "für Petras Mutter",
+      "für die Kinder",
+      "für Petra"
+     ],
+     [
+      "mc",
+      "Wie fährt Petra zur Arbeit?",
+      "mit der U-Bahn",
+      "mit dem Auto",
+      "mit dem Fahrrad"
+     ],
+     [
+      "mc",
+      "Warum schreibt Petra?",
+      "Sie lädt Carla zu einer Party ein.",
+      "Sie sucht eine neue Wohnung.",
+      "Sie möchte Wein kaufen."
+     ],
+     [
+      "mc",
+      "Was soll Carla mitbringen?",
+      "einen Kuchen",
+      "Wein",
+      "Getränke"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "ga1l4",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 4 · Anzeigen",
+     "tr": "Okuma 4 · İlanlar",
+     "en": "Reading 4 · Adverts",
+     "ar": "القراءة 4 · إعلانات",
+     "uk": "Читання 4 · Оголошення"
+    },
+    "t": [
+     "Sechs Personen suchen im Internet nach Sportangeboten. Lesen Sie die Aufgaben 16 bis 20 und die Anzeigen a bis f. Welche Anzeige passt zu welcher Person? Für eine Person gibt es keine passende Anzeige; wählen Sie dann X."
+    ],
+    "q": [
+     [
+      "zu",
+      "Frau Klein ist 68 Jahre alt und hat oft Rückenschmerzen.",
+      "Rückengymnastik für Senioren, vormittags, die Krankenkasse zahlt mit"
+     ],
+     [
+      "zu",
+      "Lena ist 15 und möchte nach der Schule mit anderen Jugendlichen Sport machen.",
+      "Tischtennis im Jugendzentrum für Jugendliche von 12 bis 18 Jahren"
+     ],
+     [
+      "zu",
+      "Herr Yilmaz möchte vor der Arbeit Sport machen.",
+      "Laufgruppe „Fit am Morgen“: jeden Tag um 6:30 Uhr im Stadtpark, kostenlos"
+     ],
+     [
+      "zu",
+      "Familie Braun sucht einen Schwimmkurs für ihren Sohn. Er ist zehn Jahre alt.",
+      "X – keine passende Anzeige"
+     ],
+     [
+      "zu",
+      "Sandra möchte am Freitagabend mit ihrem Freund etwas Neues lernen.",
+      "Tanzkurs für Paare: Walzer und Tango, freitags um 20 Uhr"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Laufgruppe „Fit am Morgen“: jeden Tag um 6:30 Uhr im Stadtpark, kostenlos",
+     "Schwimmkurs für Kinder von 5 bis 8 Jahren, samstags",
+     "Fußballverein sucht Spielerinnen für die Damenmannschaft",
+     "Tanzkurs für Paare: Walzer und Tango, freitags um 20 Uhr",
+     "Rückengymnastik für Senioren, vormittags, die Krankenkasse zahlt mit",
+     "Tischtennis im Jugendzentrum für Jugendliche von 12 bis 18 Jahren",
+     "X – keine passende Anzeige"
+    ],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "ga1h1",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 1 · Kurze Texte",
+     "tr": "Dinleme 1 · Kısa metinler",
+     "en": "Listening 1 · Short texts",
+     "ar": "الاستماع 1 · نصوص قصيرة",
+     "uk": "Слухання 1 · Короткі тексти"
+    },
+    "t": [
+     "Nummer 1. Hallo Anna, hier ist Tim. Unser Treffen morgen ist nicht um drei, sondern um vier Uhr. Bis morgen!",
+     "Nummer 2. Liebe Kundinnen und Kunden, heute im Angebot: Bananen, ein Kilo nur neunundneunzig Cent.",
+     "Nummer 3. Achtung an Gleis 2: Der Zug nach Bonn hat heute zehn Minuten Verspätung.",
+     "Nummer 4. Praxis Doktor Ahmadi, guten Tag. Wir haben bis zum 3. Januar Urlaub. Ab dem 4. Januar sind wir wieder für Sie da.",
+     "Nummer 5. Das Wetter für morgen: Im Süden ist es sonnig und warm, im Norden regnet es."
+    ],
+    "q": [
+     [
+      "mc",
+      "Nummer 1: Wann treffen sich Anna und Tim?",
+      "um vier Uhr",
+      "um drei Uhr",
+      "um zwei Uhr"
+     ],
+     [
+      "mc",
+      "Nummer 2: Was ist heute im Angebot?",
+      "Bananen",
+      "Äpfel",
+      "Orangen"
+     ],
+     [
+      "mc",
+      "Nummer 3: Wie viel Verspätung hat der Zug?",
+      "zehn Minuten",
+      "zwei Minuten",
+      "zwanzig Minuten"
+     ],
+     [
+      "mc",
+      "Nummer 4: Ab wann ist die Praxis wieder offen?",
+      "ab dem 4. Januar",
+      "ab dem 3. Januar",
+      "ab dem 1. Januar"
+     ],
+     [
+      "mc",
+      "Nummer 5: Wie ist das Wetter morgen im Norden?",
+      "Es regnet.",
+      "Es ist sonnig.",
+      "Es schneit."
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "ga1h2",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 2 · Gespräch",
+     "tr": "Dinleme 2 · Konuşma",
+     "en": "Listening 2 · Conversation",
+     "ar": "الاستماع 2 · محادثة",
+     "uk": "Слухання 2 · Розмова"
+    },
+    "t": [
+     "Max, hast du schon alle Weihnachtsgeschenke? — Fast. Für meine Mutter habe ich einen Schal gekauft, sie friert immer. — Und dein Vater? — Der bekommt ein Buch über Fußball. Meine Schwester wollte eigentlich Kopfhörer, aber die waren zu teuer. Sie bekommt jetzt einen Kalender mit Pferdefotos.",
+     "Süß. Und deine Oma? — Für Oma backe ich Plätzchen, das freut sie am meisten. Nur für meinen Bruder habe ich noch nichts. Vielleicht kaufe ich ihm ein Computerspiel. — Gute Idee!"
+    ],
+    "q": [
+     [
+      "zu",
+      "Was schenkt Max wem? Mutter",
+      "Schal"
+     ],
+     [
+      "zu",
+      "Vater",
+      "Buch"
+     ],
+     [
+      "zu",
+      "Schwester",
+      "Kalender"
+     ],
+     [
+      "zu",
+      "Oma",
+      "Plätzchen"
+     ],
+     [
+      "zu",
+      "Bruder",
+      "Computerspiel"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Schal",
+     "Buch",
+     "Kalender",
+     "Plätzchen",
+     "Computerspiel",
+     "Kopfhörer",
+     "Handschuhe",
+     "Blumen",
+     "Parfüm"
+    ],
+    "ex": "goethe,probe,einmal"
+   },
+   {
+    "id": "ga1h3",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 3 · Kurze Gespräche",
+     "tr": "Dinleme 3 · Kısa konuşmalar",
+     "en": "Listening 3 · Short conversations",
+     "ar": "الاستماع 3 · محادثات قصيرة",
+     "uk": "Слухання 3 · Короткі розмови"
+    },
+    "t": [
+     "Nummer 1. Wo treffen wir uns morgen? — Vor dem Kino? — Nein, lieber im Café neben dem Kino, da ist es warm.",
+     "Nummer 2. Was möchten Sie trinken? — Einen Kaffee, bitte. Ach nein, lieber einen Tee mit Zitrone.",
+     "Nummer 3. Wie bist du heute zur Arbeit gekommen? Dein Auto ist doch kaputt. — Mit dem Fahrrad. Der Bus fährt heute nicht, es gibt einen Streik.",
+     "Nummer 4. Was kostet die Jacke? — Normalerweise 80 Euro, aber heute bekommen Sie 20 Euro Rabatt.",
+     "Nummer 5. Wann hast du Geburtstag? — Am 12. März. Aber ich feiere erst am Samstag danach, am 15."
+    ],
+    "q": [
+     [
+      "mc",
+      "Nummer 1: Wo treffen sie sich?",
+      "im Café",
+      "vor dem Kino",
+      "im Kino"
+     ],
+     [
+      "mc",
+      "Nummer 2: Was trinkt die Frau?",
+      "Tee",
+      "Kaffee",
+      "Wasser"
+     ],
+     [
+      "mc",
+      "Nummer 3: Wie ist der Mann zur Arbeit gekommen?",
+      "mit dem Fahrrad",
+      "mit dem Bus",
+      "mit dem Auto"
+     ],
+     [
+      "mc",
+      "Nummer 4: Wie viel kostet die Jacke heute?",
+      "60 Euro",
+      "80 Euro",
+      "20 Euro"
+     ],
+     [
+      "mc",
+      "Nummer 5: Wann feiert die Frau ihren Geburtstag?",
+      "am 15. März",
+      "am 12. März",
+      "am 21. März"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "ga1h4",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 4 · Interview",
+     "tr": "Dinleme 4 · Röportaj",
+     "en": "Listening 4 · Interview",
+     "ar": "الاستماع 4 · مقابلة",
+     "uk": "Слухання 4 · Інтерв'ю"
+    },
+    "t": [
+     "Heute ist Sofia bei uns im Studio. Sofia, du kommst aus Kolumbien und bist Au-pair in Deutschland. Wie lange bist du schon hier? — Seit acht Monaten. Ich wohne bei einer Familie in Leipzig mit zwei Kindern, sie sind drei und sechs Jahre alt.",
+     "Was machst du den ganzen Tag? — Morgens bringe ich den Großen in die Schule. Danach habe ich frei und gehe in meinen Deutschkurs. Am Nachmittag spiele ich mit den Kindern und koche manchmal das Abendessen.",
+     "Und was war am Anfang schwierig? — Das Wetter! Im Winter war es so kalt und dunkel. Aber die Familie ist sehr nett, sie hat mir gezeigt, wo man warme Kleidung billig kaufen kann. — Was machst du nach deinem Au-pair-Jahr? — Ich möchte in Deutschland eine Ausbildung als Krankenpflegerin machen."
+    ],
+    "q": [
+     [
+      "jn",
+      "Sofia ist seit einem Jahr in Deutschland.",
+      "n"
+     ],
+     [
+      "jn",
+      "In der Familie gibt es zwei Kinder.",
+      "j"
+     ],
+     [
+      "jn",
+      "Sofia besucht vormittags einen Deutschkurs.",
+      "j"
+     ],
+     [
+      "jn",
+      "Am Anfang fand Sofia das Wetter schwierig.",
+      "j"
+     ],
+     [
+      "jn",
+      "Sofia möchte nach dem Au-pair-Jahr studieren.",
+      "n"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "ga1s1",
+    "ty": "schreiben",
+    "n": {
+     "de": "Schreiben Teil 1 · SMS",
+     "tr": "Yazma 1 · Kısa mesaj",
+     "en": "Writing 1 · Text message",
+     "ar": "الكتابة 1 · رسالة نصية",
+     "uk": "Письмо 1 · SMS"
+    },
+    "t": [
+     "Sie sind mit Ihrer Freundin Anja verabredet, aber Ihr Bus hat Verspätung. Schreiben Sie Anja eine SMS (circa 25 Wörter)."
+    ],
+    "q": [],
+    "p": [
+     "Entschuldigen Sie sich.",
+     "Wann kommen Sie an?",
+     "Wo kann Anja warten?"
+    ],
+    "m": [
+     "Hallo Anja, es tut mir leid, mein Bus hat Verspätung! Ich bin erst um halb sieben da. Kannst du im Café am Bahnhof warten? Bis gleich, Elena"
+    ],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "ga1s2",
+    "ty": "schreiben",
+    "n": {
+     "de": "Schreiben Teil 2 · E-Mail",
+     "tr": "Yazma 2 · E-posta",
+     "en": "Writing 2 · Email",
+     "ar": "الكتابة 2 · رسالة إلكترونية",
+     "uk": "Письмо 2 · Лист"
+    },
+    "t": [
+     "Ihr Kursleiter, Herr Schmidt, hat alle Teilnehmenden zu einem Ausflug am Samstag eingeladen. Schreiben Sie Herrn Schmidt eine E-Mail (circa 40 Wörter)."
+    ],
+    "q": [],
+    "p": [
+     "Bedanken Sie sich für die Einladung.",
+     "Sie können nicht kommen. Warum?",
+     "Fragen Sie nach einem anderen Ausflug."
+    ],
+    "m": [
+     "Lieber Herr Schmidt,",
+     "vielen Dank für die Einladung zum Ausflug! Leider kann ich am Samstag nicht mitkommen, weil meine Schwester heiratet. Das ist sehr schade. Machen Sie vielleicht im nächsten Monat noch einmal einen Ausflug? Dann komme ich sehr gern mit.",
+     "Viele Grüße",
+     "Amina"
+    ],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "ga1k1",
+    "ty": "sprechen",
+    "n": {
+     "de": "Sprechen Teil 1 · Fragen zur Person",
+     "tr": "Konuşma 1 · Kişisel sorular",
+     "en": "Speaking 1 · Personal questions",
+     "ar": "المحادثة 1 · أسئلة شخصية",
+     "uk": "Говоріння 1 · Запитання про себе"
+    },
+    "t": [
+     "Sie bekommen vier Karten mit Themen. Stellen Sie Ihrem Partner zu jedem Thema eine Frage und beantworten Sie seine Fragen."
+    ],
+    "q": [],
+    "p": [
+     "Geburtstag?",
+     "Wohnort?",
+     "Hobby?",
+     "Lieblingsessen?"
+    ],
+    "m": [
+     "Wann hast du Geburtstag? — Am 5. Juli. Und du?",
+     "Wo wohnst du? — Ich wohne in Hannover, in der Nähe vom Bahnhof.",
+     "Was ist dein Hobby? — Ich fotografiere gern, vor allem in der Natur.",
+     "Was isst du am liebsten? — Am liebsten esse ich Pizza mit Gemüse."
+    ],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "ga1k2",
+    "ty": "sprechen",
+    "n": {
+     "de": "Sprechen Teil 2 · Über das eigene Leben erzählen",
+     "tr": "Konuşma 2 · Kendi hayatın hakkında anlatmak",
+     "en": "Speaking 2 · Talking about your life",
+     "ar": "المحادثة 2 · الحديث عن حياتك",
+     "uk": "Говоріння 2 · Розповідь про своє життя"
+    },
+    "t": [
+     "Erzählen Sie: Was machen Sie in Ihrer Freizeit? Die Stichpunkte helfen Ihnen."
+    ],
+    "q": [],
+    "p": [
+     "Mit wem?",
+     "Wo?",
+     "Wann?",
+     "Was machen Sie gern und was nicht gern?"
+    ],
+    "m": [
+     "In meiner Freizeit gehe ich gern mit meinem Mann und meinen Kindern spazieren, meistens am Sonntag im Park oder am Fluss.",
+     "Unter der Woche habe ich wenig Zeit, aber am Mittwochabend spiele ich mit Freundinnen Volleyball in der Halle.",
+     "Ich lese auch gern, am liebsten abends im Bett. Nicht so gern mache ich Hausarbeit, aber das muss ja leider auch sein."
+    ],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "ga1k3",
+    "ty": "sprechen",
+    "n": {
+     "de": "Sprechen Teil 3 · Gemeinsam etwas planen",
+     "tr": "Konuşma 3 · Birlikte planlamak",
+     "en": "Speaking 3 · Planning together",
+     "ar": "المحادثة 3 · التخطيط معًا",
+     "uk": "Говоріння 3 · Спільне планування"
+    },
+    "t": [
+     "Sie möchten am Samstag mit Ihrem Partner zusammen einkaufen gehen. Finden Sie einen Termin. Ihr Kalender: 9 bis 11 Uhr Deutschkurs, 13 Uhr Mittagessen bei den Eltern, ab 18 Uhr Kino. Der Kalender Ihres Partners: 10 bis 12 Uhr arbeiten, 14 bis 15 Uhr Zahnarzt."
+    ],
+    "q": [],
+    "p": [
+     "Wann haben Sie beide Zeit?",
+     "Machen Sie Vorschläge.",
+     "Reagieren Sie auf die Vorschläge Ihres Partners."
+    ],
+    "m": [
+     "Wollen wir am Samstag zusammen einkaufen gehen? Hast du um elf Uhr Zeit? — Nein, da arbeite ich noch. Wie ist es um eins? — Um eins esse ich bei meinen Eltern zu Mittag.",
+     "Und um zwei? — Um zwei muss ich zum Zahnarzt, das dauert bis drei. Aber danach habe ich Zeit. — Prima, dann treffen wir uns um halb vier vor dem Supermarkt. Um sechs muss ich los, ich gehe ins Kino.",
+     "Super, dann haben wir zwei Stunden. Bis Samstag!"
+    ],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "ga2l1",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 1 · Zeitungsartikel",
+     "tr": "Okuma 1 · Gazete makalesi",
+     "en": "Reading 1 · Newspaper article",
+     "ar": "القراءة 1 · مقال صحفي",
+     "uk": "Читання 1 · Газетна стаття"
+    },
+    "t": [
+     "Lesen Sie den Text und die Aufgaben 1 bis 5. Wählen Sie die richtige Lösung.",
+     "Eine Bäckerei für Hunde. In der Altstadt von Lübeck gibt es seit drei Monaten eine besondere Bäckerei: Hier gibt es Kuchen und Kekse nur für Hunde. Die Besitzerin Julia Meyer hat früher in einer normalen Bäckerei gearbeitet. „Mein Hund Bruno durfte nie etwas von meinen Kuchen essen, weil Zucker für Hunde nicht gesund ist“, erzählt sie. Deshalb hat sie eigene Rezepte ohne Zucker gemacht.",
+     "Die Kekse kosten zwischen einem und drei Euro. Am Wochenende kommen viele Touristen, die ein Foto machen möchten. Am meisten verkauft Julia ihre Geburtstagskuchen: Manche Leute feiern sogar eine Party für ihren Hund."
+    ],
+    "q": [
+     [
+      "mc",
+      "Was verkauft die Bäckerei?",
+      "Kuchen und Kekse für Hunde",
+      "Brot für Touristen",
+      "Hundefutter aus dem Supermarkt"
+     ],
+     [
+      "mc",
+      "Was hat Julia früher gemacht?",
+      "Sie hat in einer Bäckerei gearbeitet.",
+      "Sie war Tierärztin.",
+      "Sie hatte eine Hundeschule."
+     ],
+     [
+      "mc",
+      "Warum hat Julia eigene Rezepte gemacht?",
+      "Zucker ist für Hunde nicht gesund.",
+      "Ihr Hund mochte keinen Kuchen.",
+      "Die alten Rezepte waren zu teuer."
+     ],
+     [
+      "mc",
+      "Wer kommt am Wochenende?",
+      "viele Touristen",
+      "nur Hundebesitzer aus Lübeck",
+      "Schulklassen"
+     ],
+     [
+      "mc",
+      "Was verkauft Julia am meisten?",
+      "Geburtstagskuchen",
+      "Kekse für einen Euro",
+      "Fotos von Hunden"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "ga2l2",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 2 · Informationstafel",
+     "tr": "Okuma 2 · Bilgi panosu",
+     "en": "Reading 2 · Information board",
+     "ar": "القراءة 2 · لوحة معلومات",
+     "uk": "Читання 2 · Інформаційна дошка"
+    },
+    "t": [
+     "Sie sind im Krankenhaus. Lesen Sie die Aufgaben 6 bis 10 und die Informationstafel. Wohin gehen Sie?",
+     "Erdgeschoss: Information, Notaufnahme, Cafeteria, Kiosk. 1. Stock: Röntgen, Labor. 2. Stock: Kinderstation. 3. Stock: Frauenklinik, Geburtsstation. 4. Stock: Chirurgie."
+    ],
+    "q": [
+     [
+      "mc",
+      "Sie möchten eine Zeitung kaufen.",
+      "Erdgeschoss",
+      "1. Stock",
+      "anderes Stockwerk"
+     ],
+     [
+      "mc",
+      "Ihre Schwester hat ein Baby bekommen. Sie möchten sie besuchen.",
+      "3. Stock",
+      "2. Stock",
+      "anderes Stockwerk"
+     ],
+     [
+      "mc",
+      "Ihr Sohn ist krank und liegt im Krankenhaus.",
+      "2. Stock",
+      "1. Stock",
+      "anderes Stockwerk"
+     ],
+     [
+      "mc",
+      "Der Arzt möchte ein Röntgenbild von Ihrem Bein machen.",
+      "1. Stock",
+      "Erdgeschoss",
+      "anderes Stockwerk"
+     ],
+     [
+      "mc",
+      "Ihr Vater hatte eine Operation am Knie. Sie möchten ihn besuchen.",
+      "anderes Stockwerk",
+      "1. Stock",
+      "2. Stock"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "ga2l3",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 3 · E-Mail",
+     "tr": "Okuma 3 · E-posta",
+     "en": "Reading 3 · Email",
+     "ar": "القراءة 3 · رسالة إلكترونية",
+     "uk": "Читання 3 · Лист"
+    },
+    "t": [
+     "Lesen Sie die E-Mail und die Aufgaben 11 bis 15. Wählen Sie die richtige Lösung.",
+     "Hallo Jan, wie geht's? Ich bin jetzt schon zwei Wochen in Wien und mache hier ein Praktikum in einem Hotel. Die Arbeit gefällt mir gut, aber ich muss früh aufstehen, schon um fünf Uhr! Ich arbeite meistens beim Frühstück. Am Nachmittag habe ich frei und sehe mir die Stadt an. Gestern war ich im Prater und bin Riesenrad gefahren.",
+     "Ich wohne in einem kleinen Zimmer bei einer alten Dame, Frau Huber. Sie kocht jeden Sonntag für mich – leider viel zu viel! In drei Wochen komme ich zurück. Hast du dann Zeit? Ich möchte dir meine Fotos zeigen. Viele Grüße, Tobias"
+    ],
+    "q": [
+     [
+      "mc",
+      "Wie lange ist Tobias schon in Wien?",
+      "zwei Wochen",
+      "drei Wochen",
+      "fünf Wochen"
+     ],
+     [
+      "mc",
+      "Wann beginnt seine Arbeit?",
+      "sehr früh am Morgen",
+      "am Nachmittag",
+      "am Abend"
+     ],
+     [
+      "mc",
+      "Was hat Tobias gestern gemacht?",
+      "Er ist Riesenrad gefahren.",
+      "Er hat gekocht.",
+      "Er hat ein Museum besucht."
+     ],
+     [
+      "mc",
+      "Wo wohnt Tobias?",
+      "bei einer älteren Frau",
+      "im Hotel",
+      "bei Freunden"
+     ],
+     [
+      "mc",
+      "Was möchte Tobias nach seiner Rückkehr machen?",
+      "Jan seine Fotos zeigen",
+      "wieder nach Wien fahren",
+      "ein neues Praktikum suchen"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "ga2l4",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 4 · Anzeigen",
+     "tr": "Okuma 4 · İlanlar",
+     "en": "Reading 4 · Adverts",
+     "ar": "القراءة 4 · إعلانات",
+     "uk": "Читання 4 · Оголошення"
+    },
+    "t": [
+     "Lesen Sie die Aufgaben 16 bis 20 und die Anzeigen a bis f. Welche Anzeige passt zu welcher Person? Für eine Person gibt es keine passende Anzeige; wählen Sie dann X."
+    ],
+    "q": [
+     [
+      "zu",
+      "Herr Lange ist 72 und möchte seinen Enkeln E-Mails schreiben.",
+      "Computerkurs für Senioren: E-Mails schreiben und Fotos verschicken"
+     ],
+     [
+      "zu",
+      "Maria arbeitet bis 17 Uhr und möchte besser Deutsch sprechen.",
+      "Deutschkurs am Abend für Berufstätige, zweimal pro Woche"
+     ],
+     [
+      "zu",
+      "Ahmed isst kein Fleisch mehr und möchte neue Rezepte lernen.",
+      "Kochkurs „Vegetarisch kochen“ für Anfänger, samstags"
+     ],
+     [
+      "zu",
+      "Familie Rossi sucht einen Klavierkurs für ihre Tochter.",
+      "X – keine passende Anzeige"
+     ],
+     [
+      "zu",
+      "Jonas möchte am Wochenende mit anderen Leuten Rad fahren.",
+      "Fahrradtour am Sonntag: 40 Kilometer an der Elbe, Treffpunkt am Bahnhof"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Deutschkurs am Abend für Berufstätige, zweimal pro Woche",
+     "Kinderbetreuung im Fitnessstudio, Montag bis Freitag vormittags",
+     "Kochkurs „Vegetarisch kochen“ für Anfänger, samstags",
+     "Gitarrenkurs für Kinder ab 7 Jahren",
+     "Computerkurs für Senioren: E-Mails schreiben und Fotos verschicken",
+     "Fahrradtour am Sonntag: 40 Kilometer an der Elbe, Treffpunkt am Bahnhof",
+     "X – keine passende Anzeige"
+    ],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "ga2h1",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 1 · Kurze Texte",
+     "tr": "Dinleme 1 · Kısa metinler",
+     "en": "Listening 1 · Short texts",
+     "ar": "الاستماع 1 · نصوص قصيرة",
+     "uk": "Слухання 1 · Короткі тексти"
+    },
+    "t": [
+     "Nummer 1. Hallo Herr Weber, hier ist die Autowerkstatt. Ihr Auto ist fertig. Sie können es ab 16 Uhr abholen.",
+     "Nummer 2. Liebe Fahrgäste, der Bus Nummer 8 fährt heute nur bis zum Rathaus.",
+     "Nummer 3. Achtung: Im dritten Stock gibt es heute alle Schuhe zum halben Preis.",
+     "Nummer 4. Hallo Mama, ich bin's, Lisa. Ich komme heute später nach Hause, wir haben noch Fußballtraining. Ich bin um sieben da.",
+     "Nummer 5. Und jetzt das Wetter: Heute Nachmittag gibt es überall Gewitter. Am Wochenende wird es wieder sonnig."
+    ],
+    "q": [
+     [
+      "mc",
+      "Nummer 1: Ab wann kann Herr Weber sein Auto abholen?",
+      "ab 16 Uhr",
+      "ab 6 Uhr",
+      "ab 14 Uhr"
+     ],
+     [
+      "mc",
+      "Nummer 2: Wohin fährt der Bus heute?",
+      "nur bis zum Rathaus",
+      "bis zum Bahnhof",
+      "zum Krankenhaus"
+     ],
+     [
+      "mc",
+      "Nummer 3: Was ist heute billiger?",
+      "Schuhe",
+      "Jacken",
+      "Taschen"
+     ],
+     [
+      "mc",
+      "Nummer 4: Wann kommt Lisa nach Hause?",
+      "um sieben",
+      "um sechs",
+      "um acht"
+     ],
+     [
+      "mc",
+      "Nummer 5: Wie wird das Wetter am Wochenende?",
+      "sonnig",
+      "gewittrig",
+      "regnerisch"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "ga2h2",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 2 · Gespräch",
+     "tr": "Dinleme 2 · Konuşma",
+     "en": "Listening 2 · Conversation",
+     "ar": "الاستماع 2 · محادثة",
+     "uk": "Слухання 2 · Розмова"
+    },
+    "t": [
+     "Herzlich willkommen, Herr Lopez! Ich zeige Ihnen kurz, wer wo arbeitet. Frau Schulz sitzt hier vorne am Empfang. — Ah, guten Tag. — Herr Kaya arbeitet im Lager, ganz hinten im Gebäude. Frau Berger ist unsere Chefin, ihr Büro ist im ersten Stock.",
+     "Und die Kantine? — Die ist im Erdgeschoss, da arbeitet Herr Novak, unser Koch. Und Frau Ito finden Sie in der Buchhaltung, gleich neben dem Büro der Chefin. — Vielen Dank!"
+    ],
+    "q": [
+     [
+      "zu",
+      "Wo arbeiten die Personen? Frau Schulz",
+      "Empfang"
+     ],
+     [
+      "zu",
+      "Herr Kaya",
+      "Lager"
+     ],
+     [
+      "zu",
+      "Frau Berger",
+      "Büro der Chefin"
+     ],
+     [
+      "zu",
+      "Herr Novak",
+      "Kantine"
+     ],
+     [
+      "zu",
+      "Frau Ito",
+      "Buchhaltung"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Empfang",
+     "Lager",
+     "Büro der Chefin",
+     "Kantine",
+     "Buchhaltung",
+     "Parkplatz",
+     "Werkstatt",
+     "Besprechungsraum",
+     "Kopierraum"
+    ],
+    "ex": "goethe,probe,einmal"
+   },
+   {
+    "id": "ga2h3",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 3 · Kurze Gespräche",
+     "tr": "Dinleme 3 · Kısa konuşmalar",
+     "en": "Listening 3 · Short conversations",
+     "ar": "الاستماع 3 · محادثات قصيرة",
+     "uk": "Слухання 3 · Короткі розмови"
+    },
+    "t": [
+     "Nummer 1. Kommst du mit ins Schwimmbad? — Heute nicht, ich muss lernen. Morgen habe ich eine Prüfung.",
+     "Nummer 2. Was hast du am Wochenende gemacht? — Ich war bei meiner Tante in Köln. Wir sind zusammen in den Zoo gegangen.",
+     "Nummer 3. Ich hätte gern ein Brot und vier Brötchen. — Tut mir leid, Brötchen haben wir keine mehr. — Dann nehme ich zwei Croissants.",
+     "Nummer 4. Entschuldigung, wie komme ich zur Post? — Gehen Sie hier geradeaus bis zur Ampel und dann links. Die Post ist neben der Apotheke.",
+     "Nummer 5. Wann fährt der nächste Zug nach Berlin? — Um 14 Uhr 20. Der Zug um 13 Uhr 50 fällt heute leider aus."
+    ],
+    "q": [
+     [
+      "mc",
+      "Nummer 1: Warum geht der Mann nicht mit?",
+      "Er hat morgen eine Prüfung.",
+      "Er ist krank.",
+      "Er muss arbeiten."
+     ],
+     [
+      "mc",
+      "Nummer 2: Wo war die Frau am Wochenende?",
+      "bei ihrer Tante",
+      "im Kino",
+      "in einem Hotel"
+     ],
+     [
+      "mc",
+      "Nummer 3: Was kauft die Frau?",
+      "ein Brot und zwei Croissants",
+      "ein Brot und vier Brötchen",
+      "vier Croissants"
+     ],
+     [
+      "mc",
+      "Nummer 4: Wo ist die Post?",
+      "neben der Apotheke",
+      "an der Ampel",
+      "gegenüber der Bank"
+     ],
+     [
+      "mc",
+      "Nummer 5: Wann fährt der nächste Zug?",
+      "um 14:20 Uhr",
+      "um 13:50 Uhr",
+      "um 14:50 Uhr"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "ga2h4",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 4 · Interview",
+     "tr": "Dinleme 4 · Röportaj",
+     "en": "Listening 4 · Interview",
+     "ar": "الاستماع 4 · مقابلة",
+     "uk": "Слухання 4 · Інтерв'ю"
+    },
+    "t": [
+     "Bei uns im Studio ist heute Herr Okafor. Herr Okafor, Sie haben vor einem Jahr ein Restaurant eröffnet. — Ja, ein kleines nigerianisches Restaurant in Kassel. Vorher habe ich zehn Jahre als Koch in einem Hotel gearbeitet. — Wer kommt zu Ihnen? — Viele Studenten, weil wir nicht teuer sind. Und am Wochenende kommen oft Familien.",
+     "Ist die Arbeit anstrengend? — Sehr! Ich arbeite sechs Tage pro Woche, nur am Montag ist geschlossen. Aber meine Frau hilft mir, sie macht die Buchhaltung. — Was ist Ihr Lieblingsgericht auf der Karte? — Jollof-Reis mit Hähnchen. Das Rezept ist von meiner Mutter. — Und Ihre Pläne? — Im Sommer möchten wir auch draußen Tische haben."
+    ],
+    "q": [
+     [
+      "jn",
+      "Herr Okafor hat sein Restaurant vor einem Jahr eröffnet.",
+      "j"
+     ],
+     [
+      "jn",
+      "Vorher hat er in einem Restaurant in Nigeria gearbeitet.",
+      "n"
+     ],
+     [
+      "jn",
+      "Am Montag ist das Restaurant geschlossen.",
+      "j"
+     ],
+     [
+      "jn",
+      "Seine Frau kocht im Restaurant.",
+      "n"
+     ],
+     [
+      "jn",
+      "Das Rezept für sein Lieblingsgericht ist von seiner Mutter.",
+      "j"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "ga2s1",
+    "ty": "schreiben",
+    "n": {
+     "de": "Schreiben Teil 1 · SMS",
+     "tr": "Yazma 1 · Kısa mesaj",
+     "en": "Writing 1 · Text message",
+     "ar": "الكتابة 1 · رسالة نصية",
+     "uk": "Письмо 1 · SMS"
+    },
+    "t": [
+     "Sie sind krank und können heute nicht zum Deutschkurs gehen. Schreiben Sie Ihrer Freundin Daria eine SMS (circa 25 Wörter)."
+    ],
+    "q": [],
+    "p": [
+     "Sie kommen heute nicht. Warum?",
+     "Bitten Sie Daria, Ihnen die Hausaufgaben zu schicken.",
+     "Wann können Sie zusammen lernen?"
+    ],
+    "m": [
+     "Hallo Daria, ich komme heute nicht zum Kurs, ich habe Fieber. Kannst du mir bitte die Hausaufgaben schicken? Wollen wir am Samstag zusammen lernen? Liebe Grüße, Hana"
+    ],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "ga2s2",
+    "ty": "schreiben",
+    "n": {
+     "de": "Schreiben Teil 2 · E-Mail",
+     "tr": "Yazma 2 · E-posta",
+     "en": "Writing 2 · Email",
+     "ar": "الكتابة 2 · رسالة إلكترونية",
+     "uk": "Письмо 2 · Лист"
+    },
+    "t": [
+     "Ihre Nachbarin, Frau Lorenz, hat Sie gefragt, ob Sie am Wochenende auf ihre Katze aufpassen können. Schreiben Sie Frau Lorenz eine E-Mail (circa 40 Wörter)."
+    ],
+    "q": [],
+    "p": [
+     "Sie helfen gern.",
+     "Fragen Sie, was die Katze frisst.",
+     "Wann bekommen Sie den Schlüssel?"
+    ],
+    "m": [
+     "Liebe Frau Lorenz,",
+     "natürlich passe ich gern auf Ihre Katze auf! Was frisst sie denn, und wie oft muss ich sie füttern? Wann kann ich den Schlüssel bei Ihnen abholen? Am Freitagabend bin ich ab 18 Uhr zu Hause.",
+     "Viele Grüße",
+     "Kemal Aydın"
+    ],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "ga2k1",
+    "ty": "sprechen",
+    "n": {
+     "de": "Sprechen Teil 1 · Fragen zur Person",
+     "tr": "Konuşma 1 · Kişisel sorular",
+     "en": "Speaking 1 · Personal questions",
+     "ar": "المحادثة 1 · أسئلة شخصية",
+     "uk": "Говоріння 1 · Запитання про себе"
+    },
+    "t": [
+     "Sie bekommen vier Karten mit Themen. Stellen Sie Ihrem Partner zu jedem Thema eine Frage und beantworten Sie seine Fragen."
+    ],
+    "q": [],
+    "p": [
+     "Wohnung?",
+     "Familie?",
+     "Arbeit?",
+     "Urlaub?"
+    ],
+    "m": [
+     "Wie groß ist deine Wohnung? — Sie hat zwei Zimmer und einen kleinen Balkon.",
+     "Hast du Geschwister? — Ja, ich habe zwei Brüder. Sie wohnen in Polen.",
+     "Wo arbeitest du? — Ich arbeite in einem Supermarkt an der Kasse.",
+     "Wohin fährst du gern in den Urlaub? — Am liebsten ans Meer, zum Beispiel nach Kroatien."
+    ],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "ga2k2",
+    "ty": "sprechen",
+    "n": {
+     "de": "Sprechen Teil 2 · Über das eigene Leben erzählen",
+     "tr": "Konuşma 2 · Kendi hayatın hakkında anlatmak",
+     "en": "Speaking 2 · Talking about your life",
+     "ar": "المحادثة 2 · الحديث عن حياتك",
+     "uk": "Говоріння 2 · Розповідь про своє життя"
+    },
+    "t": [
+     "Erzählen Sie: Wie war Ihr letzter Urlaub? Die Stichpunkte helfen Ihnen."
+    ],
+    "q": [],
+    "p": [
+     "Wohin?",
+     "Mit wem?",
+     "Was haben Sie gemacht?",
+     "Was hat Ihnen gefallen, was nicht?"
+    ],
+    "m": [
+     "Letzten Sommer bin ich mit meiner Familie an die Ostsee gefahren. Wir waren eine Woche in einer Ferienwohnung in der Nähe vom Strand.",
+     "Jeden Tag waren wir am Meer und haben gebadet. Einmal haben wir eine Schifffahrt gemacht, das hat den Kindern sehr gefallen.",
+     "Nicht so schön war das Wetter am Ende: Es hat drei Tage geregnet. Dann haben wir Spiele gespielt und sind ins Schwimmbad gegangen."
+    ],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "ga2k3",
+    "ty": "sprechen",
+    "n": {
+     "de": "Sprechen Teil 3 · Gemeinsam etwas planen",
+     "tr": "Konuşma 3 · Birlikte planlamak",
+     "en": "Speaking 3 · Planning together",
+     "ar": "المحادثة 3 · التخطيط معًا",
+     "uk": "Говоріння 3 · Спільне планування"
+    },
+    "t": [
+     "Sie möchten am Sonntag mit Ihrem Partner ins Kino gehen. Finden Sie eine Uhrzeit. Ihr Kalender: bis 10 Uhr schlafen, 12 bis 14 Uhr Fußball mit dem Sohn, ab 20 Uhr Besuch von Freunden. Der Kalender Ihres Partners: 11 bis 13 Uhr Frühstück mit der Familie, 15 bis 17 Uhr Hausaufgaben mit der Tochter."
+    ],
+    "q": [],
+    "p": [
+     "Wann haben Sie beide Zeit?",
+     "Machen Sie Vorschläge.",
+     "Reagieren Sie auf die Vorschläge Ihres Partners."
+    ],
+    "m": [
+     "Wollen wir am Sonntag ins Kino gehen? Hast du um elf Uhr Zeit? — Leider nicht, da frühstücke ich mit meiner Familie. Und um eins? — Um eins spiele ich noch Fußball mit meinem Sohn.",
+     "Wie ist es um drei? — Da mache ich Hausaufgaben mit meiner Tochter, bis fünf. — Dann gehen wir doch um halb sechs. Um acht bekomme ich Besuch, das passt also gut.",
+     "Prima, um halb sechs. Ich kaufe die Karten online."
+    ],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "ta1h1",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 1 · Telefonnotizen",
+     "tr": "Dinleme 1 · Telefon notları",
+     "en": "Listening 1 · Phone notes",
+     "ar": "الاستماع 1 · ملاحظات هاتفية",
+     "uk": "Слухання 1 · Телефонні нотатки"
+    },
+    "t": [
+     "Nachricht 1. Hallo, hier ist Bettina. Wir treffen uns morgen nicht um acht, sondern um halb neun vor dem Kino.",
+     "Nachricht 2. Guten Tag, hier ist die Praxis Doktor Lehmann. Bitte bringen Sie morgen Ihre Versichertenkarte mit.",
+     "Nachricht 3. Hallo Herr Pohl, hier ist Frau Graf von der Sprachschule. Ihr Kurs ist ab nächster Woche in Raum 17.",
+     "Nachricht 4. Hi, ich bin's, Kemal. Kannst du mich bitte zurückrufen? Meine Nummer ist 0 1 7 6 – 5 5 4 3 2 1.",
+     "Nachricht 5. Hallo, hier ist das Reisebüro Meer. Ihre Reise nach Spanien kostet 680 Euro."
+    ],
+    "q": [
+     [
+      "nt",
+      "Treffen mit Bettina – Uhrzeit:",
+      "830;halb neun"
+     ],
+     [
+      "nt",
+      "Praxis Dr. Lehmann – mitbringen:",
+      "Versichertenkarte;Karte"
+     ],
+     [
+      "nt",
+      "Sprachschule – Raum:",
+      "17"
+     ],
+     [
+      "nt",
+      "Kemal – Telefonnummer:",
+      "554321"
+     ],
+     [
+      "nt",
+      "Reisebüro – Preis der Reise:",
+      "680"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "ta1h2",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 2 · Radio",
+     "tr": "Dinleme 2 · Radyo",
+     "en": "Listening 2 · Radio",
+     "ar": "الاستماع 2 · الراديو",
+     "uk": "Слухання 2 · Радіо"
+    },
+    "t": [
+     "Nummer 1. Es ist jetzt acht Uhr. Hier sind die Nachrichten.",
+     "Nummer 2. Und jetzt unser Programm: Nach den Nachrichten hören Sie Musik aus den Siebzigerjahren.",
+     "Nummer 3. Das Wetter: Heute bleibt es kalt, in der Nacht gibt es Schnee.",
+     "Nummer 4. Achtung, Autofahrer: Auf der A3 gibt es nach einem Unfall zwölf Kilometer Stau.",
+     "Nummer 5. Wir gratulieren Frau Erika Hahn aus Essen: Sie ist heute neunzig Jahre alt geworden!"
+    ],
+    "q": [
+     [
+      "mc",
+      "Nummer 1: Wie spät ist es?",
+      "acht Uhr",
+      "sieben Uhr",
+      "neun Uhr"
+     ],
+     [
+      "mc",
+      "Nummer 2: Was kommt nach den Nachrichten?",
+      "Musik",
+      "das Wetter",
+      "ein Interview"
+     ],
+     [
+      "mc",
+      "Nummer 3: Was gibt es heute Nacht?",
+      "Schnee",
+      "Regen",
+      "Gewitter"
+     ],
+     [
+      "mc",
+      "Nummer 4: Wie lang ist der Stau?",
+      "zwölf Kilometer",
+      "zwei Kilometer",
+      "zwanzig Kilometer"
+     ],
+     [
+      "mc",
+      "Nummer 5: Wie alt ist Frau Hahn geworden?",
+      "neunzig Jahre",
+      "neunzehn Jahre",
+      "neunundneunzig Jahre"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telc,probe,einmal"
+   },
+   {
+    "id": "ta1h3",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 3 · Gespräch",
+     "tr": "Dinleme 3 · Konuşma",
+     "en": "Listening 3 · Conversation",
+     "ar": "الاستماع 3 · محادثة",
+     "uk": "Слухання 3 · Розмова"
+    },
+    "t": [
+     "Wo sind denn alle? Das Büro ist ja so leer! — Herr Braun ist heute beim Arzt. Frau Klein macht Urlaub am Meer. — Und Thomas? — Der ist auf einer Messe in München.",
+     "Und Anja hat heute frei, sie ist mit ihren Kindern im Zoo. — Und unser Chef? — Herr Wolf ist in der Kantine und isst gerade zu Mittag."
+    ],
+    "q": [
+     [
+      "zu",
+      "Wo sind die Personen heute? Herr Braun",
+      "beim Arzt"
+     ],
+     [
+      "zu",
+      "Frau Klein",
+      "am Meer"
+     ],
+     [
+      "zu",
+      "Thomas",
+      "auf einer Messe"
+     ],
+     [
+      "zu",
+      "Anja",
+      "im Zoo"
+     ],
+     [
+      "zu",
+      "Herr Wolf",
+      "in der Kantine"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "beim Arzt",
+     "am Meer",
+     "auf einer Messe",
+     "im Zoo",
+     "in der Kantine",
+     "zu Hause",
+     "im Kino",
+     "in der Bank",
+     "am Flughafen"
+    ],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "ta1l1",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 1 · Wegweiser",
+     "tr": "Okuma 1 · Kat rehberi",
+     "en": "Reading 1 · Store directory",
+     "ar": "القراءة 1 · دليل الطوابق",
+     "uk": "Читання 1 · Покажчик поверхів"
+    },
+    "t": [
+     "Lesen Sie die Situationen und den Wegweiser im Kaufhaus. In welches Stockwerk gehen Sie?",
+     "Kaufhaus Zentral. Untergeschoss: Supermarkt, Getränke. Erdgeschoss: Kosmetik, Uhren, Schmuck. 1. Stock: Damenmode. 2. Stock: Herrenmode, Sport. 3. Stock: Kinderabteilung, Spielwaren. 4. Stock: Elektro, Möbel, Restaurant."
+    ],
+    "q": [
+     [
+      "mc",
+      "Sie möchten ein Parfüm kaufen.",
+      "Erdgeschoss",
+      "1. Stock",
+      "anderes Stockwerk"
+     ],
+     [
+      "mc",
+      "Sie suchen ein Spiel für Ihre Tochter.",
+      "3. Stock",
+      "2. Stock",
+      "anderes Stockwerk"
+     ],
+     [
+      "mc",
+      "Sie brauchen einen neuen Fernseher.",
+      "anderes Stockwerk",
+      "Erdgeschoss",
+      "3. Stock"
+     ],
+     [
+      "mc",
+      "Sie möchten Milch und Brot kaufen.",
+      "anderes Stockwerk",
+      "Erdgeschoss",
+      "1. Stock"
+     ],
+     [
+      "mc",
+      "Sie suchen ein Hemd für Ihren Mann.",
+      "2. Stock",
+      "1. Stock",
+      "anderes Stockwerk"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "ta1l2",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 2 · Zeitungsartikel",
+     "tr": "Okuma 2 · Gazete makalesi",
+     "en": "Reading 2 · Newspaper article",
+     "ar": "القراءة 2 · مقال صحفي",
+     "uk": "Читання 2 · Газетна стаття"
+    },
+    "t": [
+     "Lesen Sie den Text. Sind die Aussagen richtig oder falsch?",
+     "Wer Deutsch lernt, findet in Hannover jetzt einen neuen Treffpunkt: Im Café „Wortwechsel“ können Menschen aus aller Welt jeden Mittwochabend Deutsch sprechen. Ehrenamtliche Helferinnen und Helfer aus der Stadt sitzen an den Tischen und unterhalten sich mit den Gästen über Alltagsthemen wie Arbeit, Familie oder Freizeit.",
+     "Das Angebot ist kostenlos, nur die Getränke muss man selbst bezahlen. Eine Anmeldung ist nicht nötig. Seit dem Start im Januar kommen jede Woche etwa vierzig Menschen. Die Organisatoren suchen noch weitere Helferinnen und Helfer."
+    ],
+    "q": [
+     [
+      "rf",
+      "Das Café ist ein Treffpunkt für Menschen, die Deutsch lernen.",
+      "r"
+     ],
+     [
+      "rf",
+      "Man trifft sich jeden Montag.",
+      "f"
+     ],
+     [
+      "rf",
+      "Die Getränke sind kostenlos.",
+      "f"
+     ],
+     [
+      "rf",
+      "Man muss sich vorher anmelden.",
+      "f"
+     ],
+     [
+      "rf",
+      "Die Organisatoren suchen mehr Helfer.",
+      "r"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "ta1l3",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 3 · Anzeigen",
+     "tr": "Okuma 3 · İlanlar",
+     "en": "Reading 3 · Adverts",
+     "ar": "القراءة 3 · إعلانات",
+     "uk": "Читання 3 · Оголошення"
+    },
+    "t": [
+     "Lesen Sie die Situationen und die Anzeigen a–h. Welche Anzeige passt? Für eine Situation gibt es keine passende Anzeige; wählen Sie dann x."
+    ],
+    "q": [
+     [
+      "zu",
+      "Sie bekommen bald ein Baby und haben wenig Geld.",
+      "Gebrauchte Kinderwagen und Babykleidung, günstig"
+     ],
+     [
+      "zu",
+      "Sie suchen eine Arbeit.",
+      "Putzhilfe gesucht: zweimal pro Woche, gute Bezahlung"
+     ],
+     [
+      "zu",
+      "Ihr Sohn ist neun und hat Probleme in Mathe.",
+      "Nachhilfe in Mathematik für Schüler der Klassen 1 bis 6"
+     ],
+     [
+      "zu",
+      "Sie suchen eine Wohnung mit drei Zimmern.",
+      "x – keine passende Anzeige"
+     ],
+     [
+      "zu",
+      "Sie möchten am Wochenende mit der Familie etwas machen, das nichts kostet.",
+      "Sommerfest im Stadtpark: Samstag ab 14 Uhr, Eintritt frei"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Sprachschule: Englisch für Kinder, nachmittags",
+     "Gebrauchte Kinderwagen und Babykleidung, günstig",
+     "Wohnung: 2 Zimmer, Küche, Bad, 450 € warm, ab sofort frei",
+     "Nachhilfe in Mathematik für Schüler der Klassen 1 bis 6",
+     "Friseur Schnitt: Haarschnitt für Kinder 10 €",
+     "Putzhilfe gesucht: zweimal pro Woche, gute Bezahlung",
+     "Sommerfest im Stadtpark: Samstag ab 14 Uhr, Eintritt frei",
+     "Tanzschule: Kurse für Jugendliche ab 14 Jahren",
+     "x – keine passende Anzeige"
+    ],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "ta1f1",
+    "ty": "lesen",
+    "n": {
+     "de": "Schreiben Teil 1 · Formular",
+     "tr": "Yazma 1 · Form",
+     "en": "Writing 1 · Form",
+     "ar": "الكتابة 1 · استمارة",
+     "uk": "Письмо 1 · Формуляр"
+    },
+    "t": [
+     "Ihre Freundin Samira möchte sich für einen Schwimmkurs anmelden. Sie helfen ihr beim Formular. Lesen Sie die Informationen und ergänzen Sie die fünf fehlenden Angaben.",
+     "Samira Haddad ist am 14. März 1992 in Damaskus geboren. Sie wohnt in der Lindenstraße 8 in 28195 Bremen. Sie ist verheiratet und hat zwei Kinder. Sie möchte den Kurs am Dienstagabend besuchen und bar bezahlen. Ihre Telefonnummer ist 0421 778899."
+    ],
+    "q": [
+     [
+      "nt",
+      "Geburtsort:",
+      "Damaskus"
+     ],
+     [
+      "nt",
+      "Postleitzahl:",
+      "28195"
+     ],
+     [
+      "nt",
+      "Familienstand:",
+      "verheiratet"
+     ],
+     [
+      "nt",
+      "Kurstag:",
+      "Dienstag"
+     ],
+     [
+      "nt",
+      "Zahlungsart:",
+      "bar"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "ta1s2",
+    "ty": "schreiben",
+    "n": {
+     "de": "Schreiben Teil 2 · Antwort auf eine Einladung",
+     "tr": "Yazma 2 · Davete cevap",
+     "en": "Writing 2 · Replying to an invitation",
+     "ar": "الكتابة 2 · الرد على دعوة",
+     "uk": "Письмо 2 · Відповідь на запрошення"
+    },
+    "t": [
+     "Ihr Sportverein lädt alle Mitglieder zu einem Grillfest am Samstag um 17 Uhr auf dem Sportplatz ein. Schreiben Sie eine Antwort an den Trainer, Herrn Brandt (circa 40 Wörter). Wählen Sie drei der vier Punkte. Schreiben Sie zu jedem Punkt ein bis zwei Sätze und vergessen Sie Anrede und Gruß nicht."
+    ],
+    "q": [],
+    "p": [
+     "Dank für die Einladung",
+     "Sie kommen – mit wem?",
+     "Was bringen Sie mit?",
+     "Fragen Sie, ob Sie helfen können."
+    ],
+    "m": [
+     "Lieber Herr Brandt,",
+     "vielen Dank für die Einladung zum Grillfest! Ich komme gern und bringe meinen Mann und meine Tochter mit. Ich kann einen Kartoffelsalat mitbringen. Soll ich auch beim Aufbau helfen? Dann komme ich schon um 16 Uhr.",
+     "Viele Grüße",
+     "Nadia"
+    ],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "ta1k1",
+    "ty": "sprechen",
+    "n": {
+     "de": "Sprechen Teil 1 · Sich vorstellen",
+     "tr": "Konuşma 1 · Kendini tanıtmak",
+     "en": "Speaking 1 · Introducing yourself",
+     "ar": "المحادثة 1 · التعريف بالنفس",
+     "uk": "Говоріння 1 · Розповідь про себе"
+    },
+    "t": [
+     "Stellen Sie sich vor. Die Stichworte helfen Ihnen. Danach stellen Ihnen die Prüfenden noch zwei Fragen."
+    ],
+    "q": [],
+    "p": [
+     "Name, Alter",
+     "Land, Wohnort",
+     "Sprachen",
+     "Beruf",
+     "Hobby"
+    ],
+    "m": [
+     "Ich heiße Luis Moreno und bin 29 Jahre alt. Ich komme aus Peru und wohne seit einem Jahr in Mannheim.",
+     "Ich spreche Spanisch, Englisch und ein bisschen Deutsch. In Peru war ich Koch, hier arbeite ich jetzt in einem Hotelrestaurant.",
+     "Mein Hobby ist Fußball. Am Wochenende spiele ich mit Freunden im Park."
+    ],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "ta1k2",
+    "ty": "sprechen",
+    "n": {
+     "de": "Sprechen Teil 2 · Alltagsgespräch",
+     "tr": "Konuşma 2 · Gündelik konuşma",
+     "en": "Speaking 2 · Everyday conversation",
+     "ar": "المحادثة 2 · حديث يومي",
+     "uk": "Говоріння 2 · Повсякденна розмова"
+    },
+    "t": [
+     "Thema: Einkaufen. Sie und Ihr Partner haben Karten mit Fragewörtern: Was? Wo? Wann? Wie oft? Stellen Sie abwechselnd Fragen zum Thema und beantworten Sie die Fragen Ihres Partners."
+    ],
+    "q": [],
+    "p": [
+     "Was?",
+     "Wo?",
+     "Wann?",
+     "Wie oft?"
+    ],
+    "m": [
+     "Was kaufst du jede Woche ein? — Obst, Gemüse, Brot und Milch. Und du? — Ich kaufe viel Reis und Joghurt für meine Kinder.",
+     "Wo kaufst du am liebsten ein? — Im Supermarkt neben meiner Wohnung, der ist billig.",
+     "Wann gehst du einkaufen? — Meistens am Freitag nach der Arbeit. Und wie oft gehst du einkaufen? — Zweimal pro Woche, am Montag und am Donnerstag."
+    ],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "ta1k3",
+    "ty": "sprechen",
+    "n": {
+     "de": "Sprechen Teil 3 · Etwas aushandeln",
+     "tr": "Konuşma 3 · Bir konuda anlaşmak",
+     "en": "Speaking 3 · Negotiating",
+     "ar": "المحادثة 3 · الاتفاق على شيء",
+     "uk": "Говоріння 3 · Домовитися"
+    },
+    "t": [
+     "Ihr Deutschkurs macht einen Projekttag. Sie und Ihr Partner sollen zwei Aktivitäten auswählen. Ideen: zusammen kochen, Fußball spielen, ins Museum gehen, ein Picknick machen – oder eine eigene Idee. Sprechen Sie darüber: Wann? Warum? Warum nicht?"
+    ],
+    "q": [],
+    "p": [
+     "Machen Sie Vorschläge.",
+     "Begründen Sie Ihre Meinung.",
+     "Einigen Sie sich auf zwei Aktivitäten."
+    ],
+    "m": [
+     "Ich möchte gern zusammen kochen. Dann können alle etwas aus ihrem Land zeigen. — Gute Idee. Fußball finde ich nicht so gut, nicht alle spielen gern Fußball.",
+     "Stimmt. Und das Museum? — Das ist teuer, und wir müssen mit dem Bus fahren. Ein Picknick im Park finde ich besser, das kostet nichts. — Einverstanden, aber nur bei gutem Wetter.",
+     "Also kochen wir am Vormittag und machen am Nachmittag ein Picknick im Park. — Ja, so machen wir es."
+    ],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "ta2h1",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 1 · Telefonnotizen",
+     "tr": "Dinleme 1 · Telefon notları",
+     "en": "Listening 1 · Phone notes",
+     "ar": "الاستماع 1 · ملاحظات هاتفية",
+     "uk": "Слухання 1 · Телефонні нотатки"
+    },
+    "t": [
+     "Nachricht 1. Hallo, hier ist Familie Schröder. Die Party ist am Samstag bei uns in der Gartenstraße 25.",
+     "Nachricht 2. Guten Tag, hier ist das Bürgeramt. Ihr Termin ist am Donnerstag um 9 Uhr 15.",
+     "Nachricht 3. Hallo Paula, hier ist Moritz. Bring bitte morgen deinen Laptop mit.",
+     "Nachricht 4. Guten Tag, hier ist die Zahnarztpraxis. Ihr neuer Termin ist am 21. Oktober.",
+     "Nachricht 5. Hallo, ich bin's, Oma. Ich komme am Wochenende mit dem Zug. Ich bin um 17 Uhr 40 am Bahnhof."
+    ],
+    "q": [
+     [
+      "nt",
+      "Party bei Schröders – Hausnummer:",
+      "25"
+     ],
+     [
+      "nt",
+      "Bürgeramt – Uhrzeit:",
+      "915;viertel nach neun"
+     ],
+     [
+      "nt",
+      "Moritz – mitbringen:",
+      "Laptop;Computer"
+     ],
+     [
+      "nt",
+      "Zahnarzt – Datum:",
+      "21;einundzwanzig"
+     ],
+     [
+      "nt",
+      "Oma – Ankunft am Bahnhof:",
+      "1740"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "ta2h2",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 2 · Radio",
+     "tr": "Dinleme 2 · Radyo",
+     "en": "Listening 2 · Radio",
+     "ar": "الاستماع 2 · الراديو",
+     "uk": "Слухання 2 · Радіо"
+    },
+    "t": [
+     "Nummer 1. Hier ist Radio Nordsee, es ist zwölf Uhr.",
+     "Nummer 2. Nach den Nachrichten sprechen wir mit einer Köchin über gesundes Essen.",
+     "Nummer 3. Das Wetter: Morgen wird es warm, bis 28 Grad, und es bleibt trocken.",
+     "Nummer 4. Die Brücke in der Innenstadt ist wegen Bauarbeiten bis Freitag gesperrt.",
+     "Nummer 5. Unser Gewinnspiel: Rufen Sie jetzt an und gewinnen Sie zwei Karten für das Fußballspiel am Sonntag!"
+    ],
+    "q": [
+     [
+      "mc",
+      "Nummer 1: Wie spät ist es?",
+      "zwölf Uhr",
+      "zwei Uhr",
+      "elf Uhr"
+     ],
+     [
+      "mc",
+      "Nummer 2: Was kommt nach den Nachrichten?",
+      "ein Gespräch über Essen",
+      "Musik",
+      "Sport"
+     ],
+     [
+      "mc",
+      "Nummer 3: Wie wird das Wetter morgen?",
+      "warm und trocken",
+      "kalt und regnerisch",
+      "windig"
+     ],
+     [
+      "mc",
+      "Nummer 4: Bis wann ist die Brücke gesperrt?",
+      "bis Freitag",
+      "bis Montag",
+      "bis morgen"
+     ],
+     [
+      "mc",
+      "Nummer 5: Was kann man gewinnen?",
+      "Karten für ein Fußballspiel",
+      "Kinokarten",
+      "ein Fußballtrikot"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telc,probe,einmal"
+   },
+   {
+    "id": "ta2h3",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 3 · Gespräch",
+     "tr": "Dinleme 3 · Konuşma",
+     "en": "Listening 3 · Conversation",
+     "ar": "الاستماع 3 · محادثة",
+     "uk": "Слухання 3 · Розмова"
+    },
+    "t": [
+     "Na, Katja, wie war der Urlaub bei euch? Erzähl mal! — Also, ich war mit meinem Mann und den Kindern in Italien am Gardasee. Mein Bruder Paul ist in die Berge gefahren, nach Österreich. — Und deine Eltern?",
+     "Die waren in Hamburg bei meiner Tante. Meine Freundin Sara war zwei Wochen in Spanien, in Barcelona. Und Daniel ist zu Hause geblieben, er musste arbeiten."
+    ],
+    "q": [
+     [
+      "zu",
+      "Wo waren die Personen im Urlaub? Katja",
+      "am Gardasee"
+     ],
+     [
+      "zu",
+      "Paul",
+      "in den Bergen"
+     ],
+     [
+      "zu",
+      "Katjas Eltern",
+      "in Hamburg"
+     ],
+     [
+      "zu",
+      "Sara",
+      "in Barcelona"
+     ],
+     [
+      "zu",
+      "Daniel",
+      "zu Hause"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "am Gardasee",
+     "in den Bergen",
+     "in Hamburg",
+     "in Barcelona",
+     "zu Hause",
+     "an der Nordsee",
+     "in Paris",
+     "auf einem Campingplatz",
+     "in der Türkei"
+    ],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "ta2l1",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 1 · Wegweiser",
+     "tr": "Okuma 1 · Kat rehberi",
+     "en": "Reading 1 · Directory",
+     "ar": "القراءة 1 · دليل الطوابق",
+     "uk": "Читання 1 · Покажчик поверхів"
+    },
+    "t": [
+     "Lesen Sie die Situationen und den Wegweiser im Rathaus. In welches Stockwerk gehen Sie?",
+     "Rathaus. Erdgeschoss: Bürgerbüro (Ausweise, Anmeldung), Information. 1. Stock: Standesamt. 2. Stock: Sozialamt, Wohngeld. 3. Stock: Bauamt. 4. Stock: Kantine."
+    ],
+    "q": [
+     [
+      "mc",
+      "Sie brauchen einen neuen Personalausweis.",
+      "Erdgeschoss",
+      "2. Stock",
+      "anderes Stockwerk"
+     ],
+     [
+      "mc",
+      "Sie möchten heiraten.",
+      "anderes Stockwerk",
+      "Erdgeschoss",
+      "3. Stock"
+     ],
+     [
+      "mc",
+      "Sie möchten Wohngeld beantragen.",
+      "2. Stock",
+      "Erdgeschoss",
+      "anderes Stockwerk"
+     ],
+     [
+      "mc",
+      "Sie möchten mittags etwas essen.",
+      "anderes Stockwerk",
+      "2. Stock",
+      "Erdgeschoss"
+     ],
+     [
+      "mc",
+      "Sie möchten eine Garage bauen und brauchen eine Erlaubnis.",
+      "3. Stock",
+      "Erdgeschoss",
+      "anderes Stockwerk"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "ta2l2",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 2 · Zeitungsartikel",
+     "tr": "Okuma 2 · Gazete makalesi",
+     "en": "Reading 2 · Newspaper article",
+     "ar": "القراءة 2 · مقال صحفي",
+     "uk": "Читання 2 · Газетна стаття"
+    },
+    "t": [
+     "Lesen Sie den Text. Sind die Aussagen richtig oder falsch?",
+     "Seit Montag gibt es in Mainz einen neuen Bus, der ohne Fahrer fährt. Der kleine Elektrobus fährt zwischen dem Bahnhof und der Universität und hat Platz für zwölf Personen. Zur Sicherheit ist in den ersten Monaten noch ein Mitarbeiter im Bus.",
+     "Die Fahrt ist kostenlos. Der Bus fährt von Montag bis Freitag zwischen 7 und 19 Uhr. Wenn der Test gut läuft, soll es nächstes Jahr fünf solche Busse geben."
+    ],
+    "q": [
+     [
+      "rf",
+      "Der neue Bus hat keinen Fahrer.",
+      "r"
+     ],
+     [
+      "rf",
+      "Im Bus haben zwanzig Personen Platz.",
+      "f"
+     ],
+     [
+      "rf",
+      "Am Anfang fährt ein Mitarbeiter mit.",
+      "r"
+     ],
+     [
+      "rf",
+      "Man muss für die Fahrt bezahlen.",
+      "f"
+     ],
+     [
+      "rf",
+      "Der Bus fährt auch am Wochenende.",
+      "f"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "ta2l3",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 3 · Anzeigen",
+     "tr": "Okuma 3 · İlanlar",
+     "en": "Reading 3 · Adverts",
+     "ar": "القراءة 3 · إعلانات",
+     "uk": "Читання 3 · Оголошення"
+    },
+    "t": [
+     "Lesen Sie die Situationen und die Anzeigen a–h. Welche Anzeige passt? Für eine Situation gibt es keine passende Anzeige; wählen Sie dann x."
+    ],
+    "q": [
+     [
+      "zu",
+      "Sie möchten am Samstagabend ausgehen und suchen jemanden für Ihre Kinder.",
+      "Studentin sucht Arbeit als Babysitterin, hat abends Zeit"
+     ],
+     [
+      "zu",
+      "Ihr Fahrrad ist kaputt.",
+      "Fahrradwerkstatt: Reparaturen schnell und günstig"
+     ],
+     [
+      "zu",
+      "Sie studieren und suchen ein günstiges Zimmer.",
+      "Zimmer frei in Wohngemeinschaft, 300 € warm"
+     ],
+     [
+      "zu",
+      "Sie möchten die Deutschprüfung machen und haben vormittags Zeit.",
+      "Deutschkurs B1 mit Prüfungsvorbereitung, vormittags"
+     ],
+     [
+      "zu",
+      "Sie möchten mit Ihrem Hund in den Urlaub fahren und suchen ein Hotel.",
+      "x – keine passende Anzeige"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Fahrradwerkstatt: Reparaturen schnell und günstig",
+     "Gebrauchte Möbel: Tische, Stühle, Schränke – Abholung im Lager",
+     "Studentin sucht Arbeit als Babysitterin, hat abends Zeit",
+     "Deutschkurs B1 mit Prüfungsvorbereitung, vormittags",
+     "Hundeschule: Kurse für junge Hunde",
+     "Elektriker: Notdienst 24 Stunden",
+     "Kinderturnen für 3- bis 6-Jährige, montags",
+     "Zimmer frei in Wohngemeinschaft, 300 € warm",
+     "x – keine passende Anzeige"
+    ],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "ta2f1",
+    "ty": "lesen",
+    "n": {
+     "de": "Schreiben Teil 1 · Formular",
+     "tr": "Yazma 1 · Form",
+     "en": "Writing 1 · Form",
+     "ar": "الكتابة 1 · استمارة",
+     "uk": "Письмо 1 · Формуляр"
+    },
+    "t": [
+     "Ihr Nachbar Viktor möchte Mitglied im Sportverein werden. Lesen Sie die Informationen und ergänzen Sie die fünf fehlenden Angaben im Formular.",
+     "Viktor Ivanov ist 35 Jahre alt und kommt aus der Ukraine. Er wohnt mit seiner Frau in der Bergstraße 4 in 70173 Stuttgart. Er arbeitet als Elektriker. Im Verein möchte er Volleyball spielen. Den Beitrag möchte er jeden Monat von seinem Konto abbuchen lassen."
+    ],
+    "q": [
+     [
+      "nt",
+      "Herkunftsland:",
+      "Ukraine"
+     ],
+     [
+      "nt",
+      "Straße und Hausnummer:",
+      "Bergstraße 4;Bergstrasse 4"
+     ],
+     [
+      "nt",
+      "Beruf:",
+      "Elektriker"
+     ],
+     [
+      "nt",
+      "Sportart:",
+      "Volleyball"
+     ],
+     [
+      "nt",
+      "Zahlung (monatlich bar oder vom Konto):",
+      "Konto;Abbuchung;Lastschrift"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "ta2s2",
+    "ty": "schreiben",
+    "n": {
+     "de": "Schreiben Teil 2 · Antwort auf eine Einladung",
+     "tr": "Yazma 2 · Davete cevap",
+     "en": "Writing 2 · Replying to an invitation",
+     "ar": "الكتابة 2 · الرد على دعوة",
+     "uk": "Письмо 2 · Відповідь на запрошення"
+    },
+    "t": [
+     "Ihre Nachbarin, Frau Jansen, lädt alle Familien im Haus zu einem Kinderflohmarkt im Hof ein (Sonntag, 10 bis 14 Uhr). Schreiben Sie Frau Jansen eine Antwort (circa 40 Wörter). Wählen Sie drei der vier Punkte. Schreiben Sie zu jedem Punkt ein bis zwei Sätze und vergessen Sie Anrede und Gruß nicht."
+    ],
+    "q": [],
+    "p": [
+     "Dank für die Einladung",
+     "Kommen Sie? Wann?",
+     "Was möchten Sie verkaufen?",
+     "Fragen Sie, ob Sie einen Tisch mitbringen sollen."
+    ],
+    "m": [
+     "Liebe Frau Jansen,",
+     "vielen Dank für die Einladung! Wir kommen gern, aber erst um elf, weil wir vorher beim Bäcker frühstücken. Meine Kinder möchten alte Spielsachen und Bücher verkaufen. Soll ich einen Tisch mitbringen oder gibt es Tische im Hof?",
+     "Viele Grüße",
+     "Familie Nguyen"
+    ],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "ta2k1",
+    "ty": "sprechen",
+    "n": {
+     "de": "Sprechen Teil 1 · Sich vorstellen",
+     "tr": "Konuşma 1 · Kendini tanıtmak",
+     "en": "Speaking 1 · Introducing yourself",
+     "ar": "المحادثة 1 · التعريف بالنفس",
+     "uk": "Говоріння 1 · Розповідь про себе"
+    },
+    "t": [
+     "Stellen Sie sich vor. Die Stichworte helfen Ihnen. Danach stellen Ihnen die Prüfenden noch zwei Fragen."
+    ],
+    "q": [],
+    "p": [
+     "Name, Alter",
+     "Land, Wohnort",
+     "Sprachen",
+     "Beruf",
+     "Hobby"
+    ],
+    "m": [
+     "Mein Name ist Aylin Demir, ich bin 41 Jahre alt. Ich komme aus der Türkei, aus Izmir, und wohne jetzt in Wuppertal.",
+     "Ich spreche Türkisch, Englisch und Deutsch. Ich arbeite als Verkäuferin in einer Bäckerei.",
+     "In meiner Freizeit nähe ich gern Kleidung für meine Enkelin."
+    ],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "ta2k2",
+    "ty": "sprechen",
+    "n": {
+     "de": "Sprechen Teil 2 · Alltagsgespräch",
+     "tr": "Konuşma 2 · Gündelik konuşma",
+     "en": "Speaking 2 · Everyday conversation",
+     "ar": "المحادثة 2 · حديث يومي",
+     "uk": "Говоріння 2 · Повсякденна розмова"
+    },
+    "t": [
+     "Thema: Wohnen. Sie und Ihr Partner haben Karten mit Fragewörtern: Wo? Wie groß? Mit wem? Wie lange? Stellen Sie abwechselnd Fragen zum Thema und beantworten Sie die Fragen Ihres Partners."
+    ],
+    "q": [],
+    "p": [
+     "Wo?",
+     "Wie groß?",
+     "Mit wem?",
+     "Wie lange?"
+    ],
+    "m": [
+     "Wo wohnst du? — In der Innenstadt, in der Nähe vom Bahnhof. Und du? — Ich wohne am Stadtrand, da ist es ruhiger.",
+     "Wie groß ist deine Wohnung? — Sie hat drei Zimmer, eine Küche und einen Balkon.",
+     "Mit wem wohnst du zusammen? — Mit meiner Frau und unserem Sohn. Wie lange wohnst du schon dort? — Seit zwei Jahren."
+    ],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "ta2k3",
+    "ty": "sprechen",
+    "n": {
+     "de": "Sprechen Teil 3 · Etwas aushandeln",
+     "tr": "Konuşma 3 · Bir konuda anlaşmak",
+     "en": "Speaking 3 · Negotiating",
+     "ar": "المحادثة 3 · الاتفاق على شيء",
+     "uk": "Говоріння 3 · Домовитися"
+    },
+    "t": [
+     "Ihr Deutschkurs möchte einen Ausflug machen. Sie und Ihr Partner sollen zwei Ideen auswählen: in den Zoo gehen, ins Schwimmbad gehen, wandern, eine Stadtführung machen – oder eine eigene Idee. Sprechen Sie darüber: Wann? Warum? Warum nicht?"
+    ],
+    "q": [],
+    "p": [
+     "Machen Sie Vorschläge.",
+     "Begründen Sie Ihre Meinung.",
+     "Einigen Sie sich auf zwei Ideen."
+    ],
+    "m": [
+     "Ich finde eine Stadtführung gut, dann lernen wir unsere Stadt besser kennen. — Ja, das ist interessant. Aber das Schwimmbad finde ich nicht so gut, nicht alle können schwimmen.",
+     "Stimmt. Und der Zoo? Der ist schön, aber ziemlich teuer. — Dann lieber wandern, das kostet nichts. Wir können am Samstagvormittag gehen.",
+     "Gut, dann machen wir am Samstag eine Wanderung und im nächsten Monat eine Stadtführung. — Einverstanden!"
+    ],
+    "ex": "telc,probe"
    }
   ],
   "B1": [
@@ -10005,6 +12088,194 @@
     ],
     "ex": "telcab",
     "tl": "B1"
+   },
+   {
+    "id": "ga2m1",
+    "n": {
+     "de": "Goethe-Zertifikat A2 · Übungssatz 1",
+     "tr": "Goethe A2 · Deneme seti 1",
+     "en": "Goethe A2 · Practice set 1",
+     "ar": "Goethe A2 · المجموعة التجريبية 1",
+     "uk": "Goethe A2 · Пробний комплект 1"
+    },
+    "s": [
+     {
+      "ty": "lesen",
+      "min": 30,
+      "ids": [
+       "ga1l1",
+       "ga1l2",
+       "ga1l3",
+       "ga1l4"
+      ]
+     },
+     {
+      "ty": "hoeren",
+      "min": 30,
+      "ids": [
+       "ga1h1",
+       "ga1h2",
+       "ga1h3",
+       "ga1h4"
+      ]
+     },
+     {
+      "ty": "schreiben",
+      "min": 30,
+      "ids": [
+       "ga1s1",
+       "ga1s2"
+      ]
+     },
+     {
+      "ty": "sprechen",
+      "min": 15,
+      "ids": [
+       "ga1k1",
+       "ga1k2",
+       "ga1k3"
+      ]
+     }
+    ],
+    "ex": "goethe",
+    "tl": "A2"
+   },
+   {
+    "id": "ga2m2",
+    "n": {
+     "de": "Goethe-Zertifikat A2 · Übungssatz 2",
+     "tr": "Goethe A2 · Deneme seti 2",
+     "en": "Goethe A2 · Practice set 2",
+     "ar": "Goethe A2 · المجموعة التجريبية 2",
+     "uk": "Goethe A2 · Пробний комплект 2"
+    },
+    "s": [
+     {
+      "ty": "lesen",
+      "min": 30,
+      "ids": [
+       "ga2l1",
+       "ga2l2",
+       "ga2l3",
+       "ga2l4"
+      ]
+     },
+     {
+      "ty": "hoeren",
+      "min": 30,
+      "ids": [
+       "ga2h1",
+       "ga2h2",
+       "ga2h3",
+       "ga2h4"
+      ]
+     },
+     {
+      "ty": "schreiben",
+      "min": 30,
+      "ids": [
+       "ga2s1",
+       "ga2s2"
+      ]
+     },
+     {
+      "ty": "sprechen",
+      "min": 15,
+      "ids": [
+       "ga2k1",
+       "ga2k2",
+       "ga2k3"
+      ]
+     }
+    ],
+    "ex": "goethe",
+    "tl": "A2"
+   },
+   {
+    "id": "ta2m1",
+    "n": {
+     "de": "telc Deutsch A2 · Übungssatz 1",
+     "tr": "telc A2 · Deneme seti 1",
+     "en": "telc A2 · Practice set 1",
+     "ar": "telc A2 · المجموعة التجريبية 1",
+     "uk": "telc A2 · Пробний комплект 1"
+    },
+    "s": [
+     {
+      "ty": "hoeren",
+      "min": 20,
+      "ids": [
+       "ta1h1",
+       "ta1h2",
+       "ta1h3"
+      ]
+     },
+     {
+      "ty": "lesen",
+      "min": 50,
+      "ids": [
+       "ta1l1",
+       "ta1l2",
+       "ta1l3",
+       "ta1f1",
+       "ta1s2"
+      ]
+     },
+     {
+      "ty": "sprechen",
+      "min": 15,
+      "ids": [
+       "ta1k1",
+       "ta1k2",
+       "ta1k3"
+      ]
+     }
+    ],
+    "ex": "telc",
+    "tl": "A2"
+   },
+   {
+    "id": "ta2m2",
+    "n": {
+     "de": "telc Deutsch A2 · Übungssatz 2",
+     "tr": "telc A2 · Deneme seti 2",
+     "en": "telc A2 · Practice set 2",
+     "ar": "telc A2 · المجموعة التجريبية 2",
+     "uk": "telc A2 · Пробний комплект 2"
+    },
+    "s": [
+     {
+      "ty": "hoeren",
+      "min": 20,
+      "ids": [
+       "ta2h1",
+       "ta2h2",
+       "ta2h3"
+      ]
+     },
+     {
+      "ty": "lesen",
+      "min": 50,
+      "ids": [
+       "ta2l1",
+       "ta2l2",
+       "ta2l3",
+       "ta2f1",
+       "ta2s2"
+      ]
+     },
+     {
+      "ty": "sprechen",
+      "min": 15,
+      "ids": [
+       "ta2k1",
+       "ta2k2",
+       "ta2k3"
+      ]
+     }
+    ],
+    "ex": "telc",
+    "tl": "A2"
    }
   ],
   "B1": [
