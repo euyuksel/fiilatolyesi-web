@@ -261,7 +261,11 @@ mark{background:none;color:var(--red);font-weight:700;box-shadow:inset 0 -.3em 0
 .skback{min-height:36px;border-radius:99px;padding:4px 14px;margin-bottom:10px}
 .sktext{background:var(--card);border-radius:var(--rc);padding:14px 16px;margin:12px 0;line-height:1.6;font-size:17px}.sktext p{margin:0 0 10px}.sktext p:last-child{margin:0}
 .skq{padding-inline-start:22px;margin:14px 0}.skq li{margin-bottom:14px}.skq li p{margin:0 0 8px;font-weight:600}
-.sko{display:grid;gap:8px}.sko:has(>button:nth-child(2):last-child){grid-template-columns:1fr 1fr}.sko button[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}.sko button:disabled{cursor:default;opacity:1}
+.sko{display:grid;gap:8px}.sko:has(>button:nth-child(2):last-child){grid-template-columns:1fr 1fr}.skv .sko button[aria-pressed=true]:not(.ok):not(.no){border-color:var(--red)!important;box-shadow:0 3px 0 var(--red)!important;background:color-mix(in srgb,var(--red) 12%,var(--bg))!important;color:var(--ink)!important}
+.skv .sko button[aria-pressed=true]:not(.ok):not(.no)::after{content:'✓';margin-inline-start:auto;font-weight:800;color:var(--red)}
+.skv .rbl button[aria-pressed=true]{background:var(--ink)!important;color:var(--bg)!important;border-color:var(--ink)!important}
+.skwarn{color:var(--bad);font-weight:600;margin:10px 0}.rbc.need{outline:2px solid var(--bad);outline-offset:6px;border-radius:8px}
+.skv button:disabled{opacity:.45}.sko button:disabled{cursor:default;opacity:1}
 .skp{list-style:none;padding:0;margin:6px 0 12px}.skp li{margin:6px 0}.skp label{display:flex;gap:10px;align-items:flex-start}.skp input{margin-top:4px;width:18px;height:18px;flex:none}
 #skw{width:100%;box-sizing:border-box;font:inherit;font-size:16px;line-height:1.5;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:inherit;resize:vertical}
 .xlow{min-height:36px;font-size:14px;border-radius:99px;padding:6px 14px;margin:2px 0 4px;display:inline-flex;gap:6px;align-items:center}
@@ -1016,6 +1020,10 @@ Object.assign(L.uk,{mkH:'Пробний іспит',mkLead:'Як справжн�
  rbH:'Оцініть себе',rbLead:'Оцініть свій текст або мовлення за критеріями іспитів.',rbL:['Слабко','Частково','Добре'],rbPts:(a,n)=>`${a}/${n} балів`,rbWords:(n,tg)=>`${n} слів · мета приблизно ${tg}`,rbCon:k=>`Сполучники, які ви вжили: ${k}`,rbNoCon:'Сполучників не знайдено. Слова на кшталт weil, deshalb, außerdem підвищують бал.',
  rbC:{erf:'Виконання завдання',koh:'Зв\'язність',wor:'Лексика',gra:'Граматика',flu:'Плавність і взаємодія',aus:'Вимова'},
  rbD:{erf:'Чи охопили ви всі пункти? Чи звертання, вступ і завершення відповідають типу тексту?',koh:'Чи речення пов\'язані сполучниками, а порядок логічний?',wor:'Чи лексика достатня й різноманітна, без повторів?',gra:'Чи правильні конструкції та закінчення? Чи помилки заважають розумінню?',flu:'Чи говорили ви без довгих пауз і реагували на співрозмовника?',aus:'Чи були вимова й наголос зрозумілими?'}});
+Object.assign(L.tr,{mkNeedRate:n=>`Sonucu görmek için önce tüm ölçütleri puanla (${n} eksik).`,skNeedAll:n=>`Kontrol etmek için tüm soruları cevapla (${n} soru eksik).`});
+Object.assign(L.en,{mkNeedRate:n=>`Rate every criterion first to see the result (${n} missing).`,skNeedAll:n=>`Answer every question to check (${n} missing).`});
+Object.assign(L.ar,{mkNeedRate:n=>`قيّم كل المعايير أولًا لعرض النتيجة (ناقص ${n}).`,skNeedAll:n=>`أجب عن كل الأسئلة للتحقق (ناقص ${n}).`});
+Object.assign(L.uk,{mkNeedRate:n=>`Щоб побачити результат, спершу оцініть усі критерії (бракує ${n}).`,skNeedAll:n=>`Щоб перевірити, дайте відповідь на всі запитання (бракує ${n}).`});
 
 </script>
 <script>
@@ -1656,7 +1664,7 @@ const skAns=q=>q[0]==='rf'?(q[2]==='r'?'richtig':'falsch'):q[0]==='jn'?(q[2]==='
 const skOpts=(X,q)=>q[0]==='rf'?['richtig','falsch']:q[0]==='jn'?['Ja','Nein']:q[0]==='zu'?X.o:shuf(q.slice(2));
 const skFind=id=>SKL().find(x=>x.id===id)||(P.mock&&skX(P.mock.tl||P.mock.L,id));
 const skLet=i=>String.fromCharCode(97+i);
-function skOpen(id){const X=SKL().find(x=>x.id===id);if(!X)return;S.sk=id;S.ska={};S.skc=false;S.skShow=X.ty!=='hoeren';S.skm=false;S.skp={};S.skr={};S.mkRev=false;
+function skOpen(id){const X=SKL().find(x=>x.id===id);if(!X)return;S.sk=id;S.ska={};S.skc=false;S.skWarn=false;S.skShow=X.ty!=='hoeren';S.skm=false;S.skp={};S.skr={};S.mkRev=false;
   S.sko=X.q.map(q=>skOpts(X,q));render();const h=$('hubBody');if(h)h.scrollIntoView({block:'start'})}
 function skBody(){const t=T(),M=mkCur();if(M&&M.ph==='run')return mkRun(M);const X=S.sk&&skFind(S.sk);if(X)return skView(X);
   if(M)return M.ph==='rate'?mkRate(M):mkDone(M);
@@ -1678,7 +1686,7 @@ function skView(X,mk){const t=T(),a=S.ska||{},done=S.skc,MA=mk&&P.mock.ans[X.id]
       return`<li><p lang="de" dir="ltr">${esc(q[1])}</p><div class="opts sko">${S.sko[i].map((o,j)=>{const cl=done?(o===ans?'ok':(a[i]===o?'no':'')):'';
       return`<button data-act="skans" data-v="${i}:${j}" aria-pressed="${a[i]===o}" class="${cl}" ${done?'disabled':''} lang="de" dir="ltr">${esc(o)}</button>`}).join('')}</div></li>`}).join('')}</ol>`;
     if(!mk)h+=done?`<div class="fb"><p><strong class="${ok===X.q.length?'y':'n'}">${esc(t.skScore(ok,X.q.length))}</strong></p><div class="acts">${S.mkRev?'':`<button class="go" data-act="skopen" data-v="${X.id}">${esc(t.skAgain)}</button>`}<button data-act="skback">${esc(S.mkRev?t.mkBackRes:t.skBack)}</button></div></div>`
-      :`<div class="acts"><button class="go" data-act="skcheck" ${all?'':'disabled'}>${esc(t.skCheck)}</button></div>`}
+      :`${S.skWarn&&!all?`<p class="skwarn" role="alert">${esc(t.skNeedAll(X.q.filter((q,i)=>a[i]==null).length))}</p>`:''}<div class="acts"><button class="go" data-act="skcheck">${esc(t.skCheck)}</button></div>`}
   else{const pts=X.p.map((p,i)=>`<li><label><input type="checkbox" data-skp="${i}" ${S.skp[i]?'checked':''}><span lang="de" dir="ltr">${esc(p)}</span></label></li>`).join('');
     h+=`<h4>${esc(t.skPts)}</h4><ul class="skp" dir="ltr">${pts}</ul>`;
     if(X.ty==='schreiben'){const v=mk?(MA.w||''):((P.skw||{})[skKey(X.id)])||'',tg=skTarget(X);h+=`<textarea id="skw" lang="de" dir="ltr" rows="8" spellcheck="${mk?'false':'true'}" aria-label="${esc(t.skWrite)}" placeholder="${esc(t.skWrite)}">${esc(v)}</textarea><p class="note" id="skwc">${esc(tg?t.rbWords(wc(v),tg):t.skWords(wc(v)))}</p>`}
@@ -1726,7 +1734,7 @@ function mkRate(M){const t=T(),ids=mkProd(M),ok=ids.every(i=>rbAll(skX(M.tl||M.L
     ${X.ty==='schreiben'?`<p class="note">${esc(t.mkYourText)}</p><div class="sktext" lang="de" dir="ltr">${w.trim()?w.trim().split(/\n+/).map(p=>`<p>${esc(p)}</p>`).join(''):`<p>${esc(t.mkNoText)}</p>`}</div>`:''}
     <details class="mkm"><summary>${esc(t.skShowM)}</summary><div class="sktext" lang="de" dir="ltr">${X.m.map(p=>`<p>${esc(p)}</p>`).join('')}</div></details>
     ${rbHtml(X,'m',M.rub[i],X.ty==='schreiben'?w:null)}</section>`}).join('')}
-    <div class="acts"><button class="go" data-act="mkres" ${ok?'':'disabled'}>${esc(t.mkResult)}</button></div><p class="mkquit"><button data-act="mkquit">${esc(S.mkq?t.mkQuitSure:t.mkQuit)}</button></p></div>`}
+    ${S.mkWarn&&!ok?`<p class="skwarn" role="alert">${esc(t.mkNeedRate(ids.reduce((a,i)=>a+RBC[skX(M.tl||M.L,i).ty].filter(c=>(M.rub[i]||{})[c]==null).length,0)))}</p>`:''}<div class="acts"><button class="go" data-act="mkres">${esc(t.mkResult)}</button></div><p class="mkquit"><button data-act="mkquit">${esc(S.mkq?t.mkQuitSure:t.mkQuit)}</button></p></div>`}
 function mkScores(M){const D=mkDef(M);return D.s.map(sec=>{let a=0,n=0;sec.ids.forEach(i=>{const X=skX(M.tl||M.L,i);
     if(X.q.length){n+=X.q.length;a+=X.q.filter((q,j)=>M.ans[i].a[j]===skAns(q)).length}else{n+=rbMax(X);a+=rbSum(X,M.rub[i]||{})}});
   return{ty:sec.ty,a,n,pct:n?Math.round(a/n*100):0}})}
@@ -1897,7 +1905,9 @@ document.addEventListener('click',e=>{
   else if(a==='mknext'){const M=P.mock;speechStop();const sec=mkDef(M).s[M.si];S.mkq=false;if(M.ti<sec.ids.length-1)M.ti++;else mkNextSec();saveP();render();scrollTo(0,0)}
   else if(a==='mkprev'){const M=P.mock;speechStop();if(M.ti>0)M.ti--;S.mkq=false;saveP();render();scrollTo(0,0)}
   else if(a==='mkquit'){if(!S.mkq){S.mkq=true;render();return}S.mkq=false;speechStop();P.mock=null;S.sk=null;saveP();render();scrollTo(0,0)}
-  else if(a==='mkres'){mkFinish();saveP();render();scrollTo(0,0)}
+  else if(a==='mkres'){const M=P.mock,ids=mkProd(M),miss=ids.find(i=>!rbAll(skX(M.tl||M.L,i),M.rub[i]||{}));
+    if(miss){S.mkWarn=true;render();const el=[...document.querySelectorAll('.rbc')].find(d=>!d.querySelector('[aria-pressed=true]'));if(el){el.scrollIntoView({block:'center'});el.classList.add('need')}return}
+    S.mkWarn=false;mkFinish();saveP();render();scrollTo(0,0)}
   else if(a==='mkrev'){const M=P.mock,X=skX(M.tl||M.L,v);S.sk=v;S.ska=M.ans[v].a;S.sko=M.ans[v].o;S.skc=true;S.skShow=true;S.mkRev=true;render();scrollTo(0,0)}
   else if(a==='mkclose'){P.mock=null;S.sk=null;S.mkRev=false;saveP();render();scrollTo(0,0)}
   else if(a==='rb'){const[sc,id,c,val]=v.split('|');let r;if(sc==='m'){const M=P.mock;if(!M)return;r=M.rub[id]=M.rub[id]||{}}else r=S.skr=S.skr||{};r[c]=+val;saveP();
@@ -1908,7 +1918,7 @@ document.addEventListener('click',e=>{
   else if(a==='skshow'){S.skShow=true;render()}
   else if(a==='skmodel'){S.skm=!S.skm;render()}
   else if(a==='skans'){const[i,j]=v.split(':').map(Number);if(S.skc)return;S.ska[i]=S.sko[i][j];if(mkCur())saveP();render()}
-  else if(a==='skcheck'){const X=skFind(S.sk);if(!X)return;const ok=X.q.filter((q,i)=>S.ska[i]===skAns(q)).length;S.skc=true;S.skShow=true;
+  else if(a==='skcheck'){const X=skFind(S.sk);if(!X)return;if(X.q.some((q,i)=>S.ska[i]==null)){S.skWarn=true;render();const li=[...document.querySelectorAll('.skq > li')].find((l,i)=>S.ska[i]==null);if(li)li.scrollIntoView({block:'center'});return}S.skWarn=false;const ok=X.q.filter((q,i)=>S.ska[i]===skAns(q)).length;S.skc=true;S.skShow=true;
     P.sk=P.sk||{};const k=skKey(X.id),o=P.sk[k];if(!Array.isArray(o)||ok>=o[0])P.sk[k]=[ok,X.q.length];if(ok)gain(5*ok);else saveP();render()}
   else if(a==='skdone'){const X=skFind(S.sk);if(!X)return;P.sk=P.sk||{};const first=P.sk[skKey(X.id)]==null;P.sk[skKey(X.id)]=rbAll(X,S.skr||{})?[rbSum(X,S.skr),rbMax(X),'r']:1;if(first)gain(20);else saveP();S.sk=null;speechStop();render()}
   else if(a==='vmore'){S.vAll=S.vAll||{};S.vAll[v]=!S.vAll[v];render()}
