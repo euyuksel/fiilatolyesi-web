@@ -1055,6 +1055,248 @@
     "m": [
      "Ich heiße Ana Silva. Ich bin 34 Jahre alt. Ich komme aus Portugal und wohne jetzt in Köln. Ich spreche Portugiesisch, Englisch und ein bisschen Deutsch. Ich bin Krankenschwester. Mein Hobby ist Schwimmen."
     ]
+   },
+   {
+    "id": "a1l3",
+    "ty": "lesen",
+    "n": {
+     "de": "Eine Wohnungsanzeige",
+     "tr": "Bir ev ilanı",
+     "en": "A flat advert",
+     "ar": "إعلان شقة",
+     "uk": "Оголошення про квартиру"
+    },
+    "t": [
+     "Schöne 2-Zimmer-Wohnung in der Nähe vom Bahnhof, 55 Quadratmeter, mit Balkon und neuer Küche. Die Miete ist 650 Euro, Nebenkosten 150 Euro. Die Wohnung ist frei ab 1. April.",
+     "Haustiere sind leider nicht erlaubt. Besichtigung am Samstag von 10 bis 12 Uhr. Telefon: 0211 45 67 89 (abends)."
+    ],
+    "q": [
+     [
+      "mc",
+      "Wie viele Zimmer hat die Wohnung?",
+      "zwei",
+      "drei",
+      "vier"
+     ],
+     [
+      "mc",
+      "Was ist neu?",
+      "die Küche",
+      "der Balkon",
+      "das Bad"
+     ],
+     [
+      "mc",
+      "Wann kann man anrufen?",
+      "am Abend",
+      "am Morgen",
+      "am Mittag"
+     ],
+     [
+      "rf",
+      "Man darf eine Katze mitbringen.",
+      "f"
+     ]
+    ],
+    "p": [],
+    "m": []
+   },
+   {
+    "id": "a1l4",
+    "ty": "lesen",
+    "n": {
+     "de": "Schilder in der Stadt",
+     "tr": "Şehirdeki tabelalar",
+     "en": "Signs in town",
+     "ar": "لافتات في المدينة",
+     "uk": "Вивіски в місті"
+    },
+    "t": [
+     "Apotheke: Montag bis Freitag 8 bis 18 Uhr, Samstag 9 bis 13 Uhr.",
+     "Bäckerei Krause: Heute geschlossen. Morgen sind wir wieder für Sie da.",
+     "Bibliothek: Bitte hier nicht essen und nicht telefonieren.",
+     "Parkplatz nur für Kunden. Maximal zwei Stunden."
+    ],
+    "q": [
+     [
+      "rf",
+      "Die Apotheke ist am Samstagnachmittag geöffnet.",
+      "f"
+     ],
+     [
+      "rf",
+      "Die Bäckerei ist heute zu.",
+      "r"
+     ],
+     [
+      "rf",
+      "In der Bibliothek darf man telefonieren.",
+      "f"
+     ],
+     [
+      "rf",
+      "Kunden können zwei Stunden parken.",
+      "r"
+     ]
+    ],
+    "p": [],
+    "m": []
+   },
+   {
+    "id": "a1h3",
+    "ty": "hoeren",
+    "n": {
+     "de": "Im Café",
+     "tr": "Kafede",
+     "en": "At the café",
+     "ar": "في المقهى",
+     "uk": "У кафе"
+    },
+    "t": [
+     "Guten Tag, was möchten Sie? — Einen Kaffee mit Milch, bitte. Und haben Sie Kuchen? — Ja, wir haben Apfelkuchen und Käsekuchen. — Dann nehme ich einen Apfelkuchen.",
+     "Möchten Sie noch etwas trinken? — Nein, danke. Was kostet das? — Der Kaffee kostet 3 Euro, der Kuchen 4 Euro. Zusammen 7 Euro."
+    ],
+    "q": [
+     [
+      "mc",
+      "Was trinkt die Frau?",
+      "Kaffee mit Milch",
+      "Tee",
+      "Wasser"
+     ],
+     [
+      "mc",
+      "Welchen Kuchen nimmt sie?",
+      "Apfelkuchen",
+      "Käsekuchen",
+      "Schokoladenkuchen"
+     ],
+     [
+      "mc",
+      "Wie viel bezahlt sie zusammen?",
+      "7 Euro",
+      "4 Euro",
+      "3 Euro"
+     ]
+    ],
+    "p": [],
+    "m": []
+   },
+   {
+    "id": "a1h4",
+    "ty": "hoeren",
+    "n": {
+     "de": "Eine Nachricht auf der Mailbox",
+     "tr": "Telesekreterde bir mesaj",
+     "en": "A voicemail",
+     "ar": "رسالة صوتية",
+     "uk": "Повідомлення на автовідповідачі"
+    },
+    "t": [
+     "Hallo Sara, hier ist Ben. Wir wollten heute um sieben ins Kino gehen. Leider muss ich bis acht arbeiten. Können wir morgen gehen? Ruf mich bitte zurück. Tschüss!"
+    ],
+    "q": [
+     [
+      "rf",
+      "Ben und Sara wollten heute ins Kino gehen.",
+      "r"
+     ],
+     [
+      "rf",
+      "Ben muss heute bis sieben Uhr arbeiten.",
+      "f"
+     ],
+     [
+      "rf",
+      "Ben möchte morgen ins Kino gehen.",
+      "r"
+     ],
+     [
+      "rf",
+      "Sara soll Ben eine E-Mail schreiben.",
+      "f"
+     ]
+    ],
+    "p": [],
+    "m": []
+   },
+   {
+    "id": "a1s2",
+    "ty": "schreiben",
+    "n": {
+     "de": "Ein Formular ausfüllen",
+     "tr": "Bir form doldurmak",
+     "en": "Filling in a form",
+     "ar": "ملء استمارة",
+     "uk": "Заповнення формуляра"
+    },
+    "t": [
+     "Sie melden sich in der Bibliothek an. Schreiben Sie Ihre Angaben für das Formular."
+    ],
+    "q": [],
+    "p": [
+     "Vorname und Familienname",
+     "Straße, Hausnummer, Postleitzahl, Stadt",
+     "Geburtsdatum",
+     "Telefonnummer oder E-Mail"
+    ],
+    "m": [
+     "Vorname: Ana · Familienname: Silva",
+     "Adresse: Lindenweg 8, 50667 Köln",
+     "Geburtsdatum: 12.05.1990",
+     "E-Mail: ana.silva@beispiel.de"
+    ]
+   },
+   {
+    "id": "a1s3",
+    "ty": "schreiben",
+    "n": {
+     "de": "Eine Postkarte aus dem Urlaub",
+     "tr": "Tatilden bir kartpostal",
+     "en": "A holiday postcard",
+     "ar": "بطاقة بريدية من العطلة",
+     "uk": "Листівка з відпустки"
+    },
+    "t": [
+     "Sie sind im Urlaub. Schreiben Sie einer Freundin eine Postkarte (circa 30 Wörter)."
+    ],
+    "q": [],
+    "p": [
+     "Wo sind Sie?",
+     "Wie ist das Wetter?",
+     "Was machen Sie jeden Tag?",
+     "Wann kommen Sie zurück?"
+    ],
+    "m": [
+     "Liebe Eva, viele Grüße aus Italien! Ich bin mit meiner Familie in Rimini. Das Wetter ist super, es ist sonnig und warm. Jeden Tag schwimmen wir im Meer und essen Eis. Am Sonntag fahren wir zurück. Bis bald, Lisa"
+    ]
+   },
+   {
+    "id": "a1k2",
+    "ty": "sprechen",
+    "n": {
+     "de": "Um etwas bitten",
+     "tr": "Bir şey rica etmek",
+     "en": "Asking for something",
+     "ar": "طلب شيء",
+     "uk": "Попросити про щось"
+    },
+    "t": [
+     "Sie sind im Alltag. Bitten Sie höflich um etwas. Sagen Sie zu jeder Situation einen Satz."
+    ],
+    "q": [],
+    "p": [
+     "Im Kurs: Sie haben keinen Stift.",
+     "Im Restaurant: Sie möchten bezahlen.",
+     "Im Zug: Das Fenster ist offen und es ist kalt.",
+     "Auf der Straße: Sie suchen den Bahnhof."
+    ],
+    "m": [
+     "Entschuldigung, kannst du mir bitte einen Stift geben?",
+     "Die Rechnung, bitte. Ich möchte bezahlen.",
+     "Entschuldigung, können Sie bitte das Fenster schließen? Mir ist kalt.",
+     "Entschuldigung, wo ist der Bahnhof, bitte?"
+    ]
    }
   ],
   "A2": [
@@ -1256,6 +1498,243 @@
     "m": [
      "Am Samstag habe ich lange geschlafen. Danach bin ich mit meiner Freundin auf den Markt gegangen und wir haben Obst und Käse gekauft. Am Abend haben wir zusammen gekocht. Am Sonntag war das Wetter schön, deshalb sind wir mit dem Fahrrad an den Rhein gefahren. Das hat mir sehr gut gefallen."
     ]
+   },
+   {
+    "id": "a2l3",
+    "ty": "lesen",
+    "n": {
+     "de": "Aus der Hausordnung",
+     "tr": "Bina yönetmeliğinden",
+     "en": "From the house rules",
+     "ar": "من نظام العمارة",
+     "uk": "З правил будинку"
+    },
+    "t": [
+     "Liebe Mieterinnen und Mieter, bitte beachten Sie: Von 22 bis 6 Uhr ist Nachtruhe. In dieser Zeit bitte keine laute Musik und keine Waschmaschine.",
+     "Fahrräder dürfen nicht im Treppenhaus stehen. Bitte benutzen Sie den Fahrradkeller. Der Müll wird getrennt: Papier in die blaue Tonne, Plastik in die gelbe Tonne. Die Treppe putzen die Mieter abwechselnd, der Plan hängt im Eingang."
+    ],
+    "q": [
+     [
+      "rf",
+      "Um 23 Uhr darf man die Waschmaschine benutzen.",
+      "f"
+     ],
+     [
+      "rf",
+      "Fahrräder sollen in den Keller.",
+      "r"
+     ],
+     [
+      "rf",
+      "Papier kommt in die gelbe Tonne.",
+      "f"
+     ],
+     [
+      "rf",
+      "Im Eingang steht, wer die Treppe putzen muss.",
+      "r"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "dtz"
+   },
+   {
+    "id": "a2l4",
+    "ty": "lesen",
+    "n": {
+     "de": "Programm im Familienzentrum",
+     "tr": "Aile merkezinin programı",
+     "en": "Family centre programme",
+     "ar": "برنامج مركز العائلة",
+     "uk": "Програма сімейного центру"
+    },
+    "t": [
+     "Familienzentrum Süd – Angebote im Herbst. Montag: Eltern-Kind-Turnen für Kinder ab zwei Jahren, 15 bis 16 Uhr. Mittwoch: Nähkurs für Anfänger, 18 bis 20 Uhr, Material bitte selbst mitbringen.",
+     "Freitag: Hausaufgabenhilfe für Schulkinder, 14 bis 16 Uhr, kostenlos. Samstag: internationales Frühstück, jeder bringt etwas aus seinem Land mit. Für die Kurse am Montag und Mittwoch ist eine Anmeldung nötig."
+    ],
+    "q": [
+     [
+      "mc",
+      "Wann können Schulkinder Hilfe bei den Hausaufgaben bekommen?",
+      "am Freitag",
+      "am Montag",
+      "am Samstag"
+     ],
+     [
+      "mc",
+      "Was muss man zum Nähkurs mitbringen?",
+      "das Material",
+      "Essen",
+      "ein Kind"
+     ],
+     [
+      "mc",
+      "Für welches Angebot braucht man keine Anmeldung?",
+      "für das Frühstück",
+      "für den Nähkurs",
+      "für das Turnen"
+     ]
+    ],
+    "p": [],
+    "m": []
+   },
+   {
+    "id": "a2h3",
+    "ty": "hoeren",
+    "n": {
+     "de": "Durchsage im Supermarkt",
+     "tr": "Süpermarkette anons",
+     "en": "Supermarket announcement",
+     "ar": "إعلان في السوبرماركت",
+     "uk": "Оголошення в супермаркеті"
+    },
+    "t": [
+     "Liebe Kundinnen und Kunden, heute im Angebot: frische Erdbeeren aus der Region, die Schale nur 1 Euro 99. Und an unserer Fleischtheke bekommen Sie bis 14 Uhr zwanzig Prozent auf alle Würste. Bitte beachten Sie außerdem: Kasse 3 ist heute geschlossen. Vielen Dank für Ihren Einkauf."
+    ],
+    "q": [
+     [
+      "mc",
+      "Was ist heute im Angebot?",
+      "Erdbeeren",
+      "Äpfel",
+      "Kartoffeln"
+     ],
+     [
+      "mc",
+      "Bis wann gibt es Rabatt auf Wurst?",
+      "bis 14 Uhr",
+      "bis 20 Uhr",
+      "den ganzen Tag"
+     ],
+     [
+      "mc",
+      "Was ist mit Kasse 3?",
+      "Sie ist geschlossen.",
+      "Sie ist nur für Kartenzahlung.",
+      "Sie ist neu."
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "dtz"
+   },
+   {
+    "id": "a2h4",
+    "ty": "hoeren",
+    "n": {
+     "de": "Gespräch mit einer Kollegin",
+     "tr": "Bir iş arkadaşıyla konuşma",
+     "en": "Talking to a colleague",
+     "ar": "حديث مع زميلة",
+     "uk": "Розмова з колегою"
+    },
+    "t": [
+     "Hallo Tim, hast du kurz Zeit? Ich muss am Donnerstag zum Zahnarzt. Kannst du meine Schicht übernehmen? — Am Donnerstag? Da habe ich eigentlich frei. Wann fängt die Schicht an? — Um sechs Uhr morgens, sie geht bis zwei.",
+     "Hm, okay, ich mache das. Aber dann übernimmst du nächsten Samstag meine Schicht, ja? — Klar, kein Problem. Danke, du hilfst mir sehr!"
+    ],
+    "q": [
+     [
+      "rf",
+      "Die Kollegin muss zum Arzt.",
+      "r"
+     ],
+     [
+      "rf",
+      "Tim arbeitet am Donnerstag sowieso.",
+      "f"
+     ],
+     [
+      "rf",
+      "Die Schicht beginnt am Morgen.",
+      "r"
+     ],
+     [
+      "rf",
+      "Die Kollegin arbeitet dafür am Sonntag für Tim.",
+      "f"
+     ]
+    ],
+    "p": [],
+    "m": []
+   },
+   {
+    "id": "a2s2",
+    "ty": "schreiben",
+    "n": {
+     "de": "Brief an die Hausverwaltung",
+     "tr": "Site yönetimine mektup",
+     "en": "Letter to the property management",
+     "ar": "رسالة إلى إدارة العمارة",
+     "uk": "Лист до управителя будинку"
+    },
+    "t": [
+     "In Ihrer Wohnung tropft seit einer Woche der Wasserhahn im Bad. Schreiben Sie an die Hausverwaltung. Schreiben Sie zu allen vier Punkten etwas (circa 50 Wörter)."
+    ],
+    "q": [],
+    "p": [
+     "Grund für Ihr Schreiben",
+     "Seit wann gibt es das Problem?",
+     "Wann sind Sie zu Hause?",
+     "Bitte um schnelle Reparatur"
+    ],
+    "m": [
+     "Sehr geehrte Damen und Herren,",
+     "ich wohne in der Ringstraße 5 im dritten Stock. Leider tropft der Wasserhahn in meinem Bad. Das Problem gibt es schon seit einer Woche. Ich bin jeden Tag ab 15 Uhr zu Hause. Bitte schicken Sie schnell einen Handwerker.",
+     "Mit freundlichen Grüßen",
+     "Ahmad Karimi"
+    ],
+    "ex": "dtz"
+   },
+   {
+    "id": "a2s3",
+    "ty": "schreiben",
+    "n": {
+     "de": "Antwort auf eine Anzeige",
+     "tr": "Bir ilana cevap",
+     "en": "Replying to an advert",
+     "ar": "الرد على إعلان",
+     "uk": "Відповідь на оголошення"
+    },
+    "t": [
+     "Sie haben diese Anzeige gelesen: „Verkaufe gut erhaltenes Kinderfahrrad, 40 Euro.“ Schreiben Sie dem Verkäufer eine E-Mail (circa 40 Wörter)."
+    ],
+    "q": [],
+    "p": [
+     "Sie interessieren sich für das Fahrrad.",
+     "Fragen Sie nach Farbe und Alter.",
+     "Wann können Sie es ansehen?"
+    ],
+    "m": [
+     "Guten Tag, ich habe Ihre Anzeige gelesen und interessiere mich für das Kinderfahrrad. Welche Farbe hat es und wie alt ist es? Ich könnte es am Samstagvormittag ansehen. Passt Ihnen das? Viele Grüße, Olga Petrenko"
+    ]
+   },
+   {
+    "id": "a2k2",
+    "ty": "sprechen",
+    "n": {
+     "de": "Gemeinsam etwas planen",
+     "tr": "Birlikte bir şey planlamak",
+     "en": "Planning something together",
+     "ar": "التخطيط لشيء معًا",
+     "uk": "Планування разом"
+    },
+    "t": [
+     "Eine Kollegin hat Geburtstag. Sie und Ihr Partner möchten ein Geschenk kaufen. Planen Sie zusammen. Machen Sie Vorschläge und reagieren Sie auf die Vorschläge."
+    ],
+    "q": [],
+    "p": [
+     "Was schenken wir?",
+     "Wie viel Geld geben wir aus?",
+     "Wer kauft das Geschenk und wann?",
+     "Wer schreibt die Karte?"
+    ],
+    "m": [
+     "Was meinst du, was schenken wir Lea? Vielleicht ein Buch? — Gute Idee, sie liest sehr gern.",
+     "Wie viel Geld wollen wir ausgeben? Ich finde, zehn Euro pro Person sind genug. — Einverstanden.",
+     "Ich kann das Buch am Mittwoch nach der Arbeit kaufen. Und schreibst du die Karte? — Ja, das mache ich gern."
+    ],
+    "ex": "dtz"
    }
   ],
   "B1": [
@@ -1493,6 +1972,251 @@
      "Ein großer Vorteil ist, dass man keine Zeit im Verkehr verliert. Ein Nachteil ist, dass der Kontakt zu den Kollegen fehlt.",
      "Meiner Meinung nach ist eine Mischung aus Büro und Homeoffice ideal. Vielen Dank für Ihre Aufmerksamkeit. Haben Sie noch Fragen?"
     ]
+   },
+   {
+    "id": "b1l3",
+    "ty": "lesen",
+    "n": {
+     "de": "Ein Schreiben der Krankenkasse",
+     "tr": "Sağlık sigortasından bir yazı",
+     "en": "A letter from the health insurer",
+     "ar": "رسالة من شركة التأمين الصحي",
+     "uk": "Лист від медичної каси"
+    },
+    "t": [
+     "Sehr geehrte Frau Nguyen, Ihre elektronische Gesundheitskarte ist nur noch bis zum 30. September gültig. Damit wir Ihnen rechtzeitig eine neue Karte schicken können, benötigen wir ein aktuelles Foto von Ihnen.",
+     "Sie können das Foto ganz einfach über unsere App hochladen oder per Post an die unten genannte Adresse schicken. Bitte schreiben Sie auf die Rückseite Ihre Versichertennummer. Bis Sie die neue Karte erhalten, können Sie die alte weiter benutzen. Bei Fragen erreichen Sie uns montags bis freitags von 8 bis 18 Uhr."
+    ],
+    "q": [
+     [
+      "mc",
+      "Warum schreibt die Krankenkasse?",
+      "Frau Nguyen braucht eine neue Karte.",
+      "Frau Nguyen hat nicht bezahlt.",
+      "Die Adresse hat sich geändert."
+     ],
+     [
+      "mc",
+      "Was soll Frau Nguyen schicken?",
+      "ein Foto",
+      "ihre alte Karte",
+      "eine Rechnung"
+     ],
+     [
+      "mc",
+      "Was soll auf der Rückseite stehen?",
+      "die Versichertennummer",
+      "das Geburtsdatum",
+      "die Unterschrift"
+     ],
+     [
+      "rf",
+      "Frau Nguyen darf die alte Karte bis zur neuen Karte benutzen.",
+      "r"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "dtz"
+   },
+   {
+    "id": "b1l4",
+    "ty": "lesen",
+    "n": {
+     "de": "Leserbriefe: Tempo 30 in der Stadt?",
+     "tr": "Okur mektupları: Şehirde 30 km/s?",
+     "en": "Letters: 30 km/h in town?",
+     "ar": "رسائل القرّاء: سرعة 30 في المدينة؟",
+     "uk": "Листи читачів: 30 км/год у місті?"
+    },
+    "t": [
+     "Karin, 52: Seit in unserer Straße Tempo 30 gilt, ist es viel ruhiger geworden. Meine Kinder können endlich allein zur Schule gehen. Für mich ist das ein großer Gewinn.",
+     "Dirk, 38: Ich bin Taxifahrer und verstehe die Idee, aber auf großen Straßen ist Tempo 30 übertrieben. Dort stehen jetzt alle länger im Stau, und die Luft wird dadurch nicht besser.",
+     "Ayşe, 29: Ich fahre jeden Tag mit dem Rad zur Arbeit. Seit die Autos langsamer fahren, fühle ich mich viel sicherer. Ich wünsche mir aber auch mehr Kontrollen, denn viele halten sich nicht daran."
+    ],
+    "q": [
+     [
+      "mc",
+      "Was hat sich für Karins Kinder verändert?",
+      "Sie können allein zur Schule gehen.",
+      "Sie fahren jetzt mit dem Rad.",
+      "Sie gehen auf eine neue Schule."
+     ],
+     [
+      "mc",
+      "Was kritisiert Dirk?",
+      "Tempo 30 auf großen Straßen",
+      "Tempo 30 vor Schulen",
+      "die vielen Radfahrer"
+     ],
+     [
+      "mc",
+      "Was wünscht sich Ayşe?",
+      "mehr Kontrollen",
+      "mehr Parkplätze",
+      "breitere Straßen"
+     ]
+    ],
+    "p": [],
+    "m": []
+   },
+   {
+    "id": "b1h3",
+    "ty": "hoeren",
+    "n": {
+     "de": "Ansage der Stadtverwaltung",
+     "tr": "Belediyenin telefon anonsu",
+     "en": "City council phone message",
+     "ar": "رسالة هاتفية من البلدية",
+     "uk": "Голосове повідомлення міської адміністрації"
+    },
+    "t": [
+     "Sie sind verbunden mit dem Bürgerbüro der Stadt Neustadt. Leider rufen Sie außerhalb unserer Öffnungszeiten an. Wir sind montags, dienstags und donnerstags von 8 bis 16 Uhr und mittwochs von 8 bis 12 Uhr für Sie da. Freitags ist das Bürgerbüro geschlossen.",
+     "Für einen neuen Personalausweis oder Reisepass brauchen Sie einen Termin. Termine können Sie rund um die Uhr auf unserer Internetseite buchen. Für eine Anmeldung der Wohnung ist kein Termin nötig."
+    ],
+    "q": [
+     [
+      "mc",
+      "Wann ist das Bürgerbüro geschlossen?",
+      "am Freitag",
+      "am Mittwoch",
+      "am Montag"
+     ],
+     [
+      "mc",
+      "Wofür braucht man einen Termin?",
+      "für einen neuen Ausweis",
+      "für die Anmeldung der Wohnung",
+      "für jede Frage"
+     ],
+     [
+      "mc",
+      "Wie bekommt man einen Termin?",
+      "im Internet",
+      "nur am Telefon",
+      "nur persönlich"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "dtz"
+   },
+   {
+    "id": "b1h4",
+    "ty": "hoeren",
+    "n": {
+     "de": "Gespräch über eine Weiterbildung",
+     "tr": "Bir mesleki eğitim üzerine konuşma",
+     "en": "A talk about further training",
+     "ar": "حديث عن دورة تدريبية",
+     "uk": "Розмова про підвищення кваліфікації"
+    },
+    "t": [
+     "Sag mal, Jana, du machst doch gerade diese Weiterbildung zur Buchhalterin. Wie ist das? — Ehrlich gesagt anstrengend. Der Kurs ist zweimal pro Woche abends, und am Wochenende muss ich lernen. Aber es lohnt sich.",
+     "Bezahlst du das selbst? — Nein, zum Glück übernimmt mein Arbeitgeber die Hälfte, den Rest bekomme ich über ein Förderprogramm. — Und danach? — Wenn ich die Prüfung im Juni bestehe, bekomme ich in der Firma eine neue Stelle mit mehr Verantwortung."
+    ],
+    "q": [
+     [
+      "rf",
+      "Jana findet die Weiterbildung leicht.",
+      "f"
+     ],
+     [
+      "rf",
+      "Der Kurs findet am Abend statt.",
+      "r"
+     ],
+     [
+      "rf",
+      "Jana bezahlt alles selbst.",
+      "f"
+     ],
+     [
+      "rf",
+      "Nach der Prüfung kann Jana in ihrer Firma aufsteigen.",
+      "r"
+     ]
+    ],
+    "p": [],
+    "m": []
+   },
+   {
+    "id": "b1s2",
+    "ty": "schreiben",
+    "n": {
+     "de": "Bitte um einen neuen Termin",
+     "tr": "Yeni randevu talebi",
+     "en": "Asking for a new appointment",
+     "ar": "طلب موعد جديد",
+     "uk": "Прохання про нову зустріч"
+    },
+    "t": [
+     "Sie haben einen Termin bei der Ausländerbehörde am Dienstag um 9 Uhr. An diesem Tag haben Sie eine wichtige Prüfung. Schreiben Sie eine E-Mail an die Behörde (circa 80 Wörter)."
+    ],
+    "q": [],
+    "p": [
+     "Grund für Ihr Schreiben",
+     "Warum können Sie nicht kommen?",
+     "Bitte um einen neuen Termin mit Vorschlag",
+     "Was müssen Sie mitbringen?"
+    ],
+    "m": [
+     "Sehr geehrte Damen und Herren,",
+     "ich habe am Dienstag, den 14. März, um 9 Uhr einen Termin bei Ihnen. Leider kann ich diesen Termin nicht wahrnehmen, weil ich an diesem Tag meine Abschlussprüfung im Deutschkurs schreibe. Deshalb möchte ich Sie bitten, mir einen neuen Termin zu geben. Am besten passt es mir in der folgenden Woche am Vormittag. Könnten Sie mir außerdem mitteilen, welche Unterlagen ich mitbringen muss?",
+     "Vielen Dank im Voraus und freundliche Grüße",
+     "Samir Haddad"
+    ],
+    "ex": "dtz"
+   },
+   {
+    "id": "b1s3",
+    "ty": "schreiben",
+    "n": {
+     "de": "Forumsbeitrag: Sport im Alltag",
+     "tr": "Forum yazısı: Günlük hayatta spor",
+     "en": "Forum post: sport in everyday life",
+     "ar": "مشاركة في منتدى: الرياضة في الحياة اليومية",
+     "uk": "Допис на форумі: спорт щодня"
+    },
+    "t": [
+     "In einem Online-Forum diskutieren Leute darüber, wie man im Alltag mehr Sport machen kann. Schreiben Sie Ihre Meinung (circa 80 Wörter)."
+    ],
+    "q": [],
+    "p": [
+     "Welche Rolle spielt Sport in Ihrem Leben?",
+     "Was hilft Ihnen, aktiv zu bleiben?",
+     "Was ist schwierig?"
+    ],
+    "m": [
+     "Für mich ist Sport ein wichtiger Ausgleich zur Arbeit im Büro. Leider habe ich wenig Zeit, deshalb versuche ich, Bewegung in meinen Alltag einzubauen. Ich fahre zum Beispiel mit dem Fahrrad zur Arbeit und nehme immer die Treppe statt den Aufzug. Am Wochenende gehe ich mit Freunden joggen, denn zusammen macht es mehr Spaß. Schwierig finde ich den Winter: Wenn es früh dunkel ist, fehlt mir oft die Motivation. Dann hilft mir ein fester Termin im Fitnessstudio."
+    ]
+   },
+   {
+    "id": "b1k2",
+    "ty": "sprechen",
+    "n": {
+     "de": "Über Erfahrungen sprechen: Wohnen",
+     "tr": "Deneyimler hakkında konuşmak: Konut",
+     "en": "Talking about experiences: housing",
+     "ar": "الحديث عن التجارب: السكن",
+     "uk": "Розповідь про досвід: житло"
+    },
+    "t": [
+     "Sprechen Sie über das Thema „Wohnen“. Beschreiben Sie Ihre Situation und erzählen Sie von Ihren Erfahrungen. Reagieren Sie danach auf eine Frage Ihres Partners."
+    ],
+    "q": [],
+    "p": [
+     "Wo und wie wohnen Sie?",
+     "Wie war die Wohnungssuche?",
+     "Wie ist es in Ihrem Heimatland?",
+     "Was ist Ihnen beim Wohnen wichtig?"
+    ],
+    "m": [
+     "Ich wohne mit meinem Mann und unseren zwei Kindern in einer Dreizimmerwohnung am Stadtrand. Die Wohnungssuche war sehr schwierig: Wir haben fast ein Jahr gesucht und viele Besichtigungen gemacht.",
+     "In meinem Heimatland wohnen oft mehrere Generationen zusammen, hier leben die meisten Familien allein. Das war am Anfang ungewohnt für mich.",
+     "Wichtig ist mir, dass die Schule in der Nähe ist und dass wir nette Nachbarn haben. Ein Balkon wäre auch schön, aber das ist kein Muss."
+    ],
+    "ex": "dtz"
    }
   ],
   "B2": [
@@ -1739,6 +2463,273 @@
      "Man könnte natürlich einwenden, dass Eltern ihre Kinder im Notfall erreichen müssen. Das stimmt, aber dafür reicht es, wenn das Handy in der Tasche bleibt und nur in den Pausen benutzt wird.",
      "An der Schule meiner Nichte gibt es diese Regel seit einem Jahr, und die Lehrer berichten, dass die Schüler in den Pausen wieder mehr miteinander reden.",
      "Ein vollständiges Verbot halte ich trotzdem nicht für sinnvoll, weil man Handys im Unterricht auch gezielt zum Lernen einsetzen kann. Mein Fazit: Handys ja, aber nur nach klaren Regeln und wenn die Lehrkraft es erlaubt."
+    ]
+   },
+   {
+    "id": "b2l3",
+    "ty": "lesen",
+    "n": {
+     "de": "Die Vier-Tage-Woche auf dem Prüfstand",
+     "tr": "Dört günlük çalışma haftası mercek altında",
+     "en": "The four-day week put to the test",
+     "ar": "أسبوع العمل من أربعة أيام تحت الاختبار",
+     "uk": "Чотириденний тиждень під лупою"
+    },
+    "t": [
+     "Ein mittelständischer Maschinenbauer aus Schwaben hat vor einem Jahr ein Experiment gewagt: Alle Beschäftigten arbeiten nur noch vier Tage pro Woche – bei vollem Lohn. Die wöchentliche Arbeitszeit wurde dabei von 40 auf 36 Stunden gesenkt.",
+     "Die Bilanz der Geschäftsführung fällt überwiegend positiv aus. Die Zahl der Krankmeldungen ist deutlich gesunken, und auf ausgeschriebene Stellen bewerben sich plötzlich doppelt so viele Menschen wie zuvor. Die Produktivität sei nahezu gleich geblieben, weil Besprechungen gekürzt und Abläufe gestrafft worden seien.",
+     "Doch nicht alle sind begeistert. Einige Mitarbeitende berichten, dass die verbleibenden Tage nun deutlich dichter und anstrengender seien. Und im Kundendienst musste man ein Schichtsystem einführen, damit das Unternehmen weiterhin an fünf Tagen erreichbar ist."
+    ],
+    "q": [
+     [
+      "mc",
+      "Was hat sich beim Lohn geändert?",
+      "nichts",
+      "Er ist um zehn Prozent gesunken.",
+      "Er ist gestiegen."
+     ],
+     [
+      "mc",
+      "Welche Folge nennt die Geschäftsführung?",
+      "mehr Bewerbungen",
+      "mehr Überstunden",
+      "weniger Kunden"
+     ],
+     [
+      "mc",
+      "Warum blieb die Produktivität stabil?",
+      "Die Arbeit wurde effizienter organisiert.",
+      "Es wurden neue Leute eingestellt.",
+      "Man arbeitet jetzt samstags."
+     ],
+     [
+      "mc",
+      "Was kritisieren einige Beschäftigte?",
+      "Die Arbeitstage sind intensiver geworden.",
+      "Das Gehalt ist zu niedrig.",
+      "Es gibt zu viele Besprechungen."
+     ],
+     [
+      "mc",
+      "Wie löst man das Problem im Kundendienst?",
+      "mit Schichten",
+      "mit einer Hotline im Ausland",
+      "mit kürzeren Öffnungszeiten"
+     ]
+    ],
+    "p": [],
+    "m": []
+   },
+   {
+    "id": "b2l4",
+    "ty": "lesen",
+    "n": {
+     "de": "Regeln im Studentenwohnheim",
+     "tr": "Öğrenci yurdunda kurallar",
+     "en": "Rules in the student residence",
+     "ar": "قواعد السكن الجامعي",
+     "uk": "Правила в гуртожитку"
+    },
+    "t": [
+     "§ 3 Untervermietung: Eine Untervermietung des Zimmers ist nur mit schriftlicher Zustimmung der Verwaltung zulässig, höchstens jedoch für die Dauer eines Auslandssemesters.",
+     "§ 5 Gemeinschaftsräume: Die Küchen sind nach der Benutzung von den Bewohnerinnen und Bewohnern selbst zu reinigen. Für die Grundreinigung einmal pro Woche ist ein Reinigungsdienst zuständig.",
+     "§ 7 Besuch: Gäste dürfen höchstens drei Nächte in Folge übernachten. Längere Aufenthalte sind bei der Hausverwaltung zu beantragen."
+    ],
+    "q": [
+     [
+      "rf",
+      "Man darf sein Zimmer ohne Erlaubnis untervermieten.",
+      "f"
+     ],
+     [
+      "rf",
+      "Eine Untervermietung ist auf ein Auslandssemester begrenzt.",
+      "r"
+     ],
+     [
+      "rf",
+      "Die Bewohner müssen die Küche einmal pro Woche gründlich putzen.",
+      "f"
+     ],
+     [
+      "rf",
+      "Wenn ein Gast länger als drei Nächte bleiben soll, muss man einen Antrag stellen.",
+      "r"
+     ]
+    ],
+    "p": [],
+    "m": []
+   },
+   {
+    "id": "b2h3",
+    "ty": "hoeren",
+    "n": {
+     "de": "Interview: Ehrenamt neben dem Beruf",
+     "tr": "Röportaj: İşin yanında gönüllülük",
+     "en": "Interview: volunteering alongside work",
+     "ar": "مقابلة: التطوع إلى جانب العمل",
+     "uk": "Інтерв'ю: волонтерство поряд з роботою"
+    },
+    "t": [
+     "Herr Brandt, Sie sind Bauingenieur und engagieren sich zusätzlich bei der freiwilligen Feuerwehr. Wie passt das zusammen? — Das funktioniert nur, weil mein Arbeitgeber mitspielt. Bei einem Einsatz während der Arbeitszeit darf ich sofort los, und die Firma bekommt den Lohnausfall von der Gemeinde erstattet.",
+     "Viele Wehren klagen über Nachwuchsmangel. Woran liegt das? — Zum einen pendeln viele Menschen weit zur Arbeit und sind tagsüber gar nicht im Ort. Zum anderen schreckt die Ausbildung ab, die einige Wochenenden in Anspruch nimmt.",
+     "Was würden Sie jemandem sagen, der zögert? — Dass man unglaublich viel zurückbekommt. Man lernt, unter Druck ruhige Entscheidungen zu treffen – das hilft mir übrigens auch im Beruf."
+    ],
+    "q": [
+     [
+      "mc",
+      "Warum kann Herr Brandt während der Arbeit zu Einsätzen?",
+      "Sein Arbeitgeber unterstützt das.",
+      "Er arbeitet nur Teilzeit.",
+      "Er ist selbstständig."
+     ],
+     [
+      "mc",
+      "Wer bezahlt den Arbeitsausfall?",
+      "die Gemeinde",
+      "Herr Brandt selbst",
+      "die Versicherung"
+     ],
+     [
+      "mc",
+      "Welchen Grund für den Nachwuchsmangel nennt er?",
+      "Viele Menschen arbeiten weit weg vom Wohnort.",
+      "Die Feuerwehr zahlt zu wenig.",
+      "Junge Leute haben kein Interesse an Technik."
+     ],
+     [
+      "mc",
+      "Was hat Herr Brandt durch das Ehrenamt gelernt?",
+      "unter Druck ruhig zu entscheiden",
+      "besser zu planen",
+      "mit Kunden zu verhandeln"
+     ]
+    ],
+    "p": [],
+    "m": []
+   },
+   {
+    "id": "b2h4",
+    "ty": "hoeren",
+    "n": {
+     "de": "Radionachricht: Wasser wird knapp",
+     "tr": "Radyo haberi: Su azalıyor",
+     "en": "Radio news: water is running short",
+     "ar": "خبر إذاعي: المياه تشحّ",
+     "uk": "Радіоновина: води бракує"
+    },
+    "t": [
+     "Nach dem dritten trockenen Sommer in Folge hat der Landkreis heute ein Verbot erlassen: Ab sofort ist es tagsüber untersagt, Gärten zu bewässern oder Wasser aus Bächen und Flüssen zu entnehmen. Ausgenommen sind landwirtschaftliche Betriebe mit einer Sondergenehmigung.",
+     "Das Verbot gilt zunächst bis Ende September. Wer dagegen verstößt, muss mit einem Bußgeld von bis zu 50.000 Euro rechnen. Die Behörden betonen jedoch, dass das Trinkwasser für die Haushalte nicht gefährdet sei."
+    ],
+    "q": [
+     [
+      "rf",
+      "Es ist der erste trockene Sommer in der Region.",
+      "f"
+     ],
+     [
+      "rf",
+      "Landwirte mit Sondergenehmigung dürfen weiter Wasser entnehmen.",
+      "r"
+     ],
+     [
+      "rf",
+      "Das Verbot gilt unbefristet.",
+      "f"
+     ],
+     [
+      "rf",
+      "Laut Behörden ist das Trinkwasser nicht in Gefahr.",
+      "r"
+     ]
+    ],
+    "p": [],
+    "m": []
+   },
+   {
+    "id": "b2s2",
+    "ty": "schreiben",
+    "n": {
+     "de": "Nachricht an die Vorgesetzte",
+     "tr": "Yöneticiye mesaj",
+     "en": "Message to your manager",
+     "ar": "رسالة إلى المديرة",
+     "uk": "Повідомлення керівниці"
+    },
+    "t": [
+     "Sie arbeiten in einem Projektteam. Ihre Vorgesetzte, Frau Dr. Lorenz, möchte, dass Sie die Präsentation für den Kunden übernehmen, der in zwei Tagen kommt. Sie fühlen sich dafür zu wenig vorbereitet. Schreiben Sie eine Nachricht (circa 100 Wörter)."
+    ],
+    "q": [],
+    "p": [
+     "Bedanken Sie sich für das Vertrauen.",
+     "Erklären Sie höflich Ihre Bedenken.",
+     "Machen Sie einen Vorschlag.",
+     "Bieten Sie ein kurzes Gespräch an."
+    ],
+    "m": [
+     "Sehr geehrte Frau Dr. Lorenz,",
+     "vielen Dank, dass Sie mir die Präsentation für Herrn Becker zutrauen. Darüber habe ich mich sehr gefreut. Allerdings habe ich Bedenken, ob ich mich in zwei Tagen ausreichend in die technischen Details einarbeiten kann, da ich erst seit Kurzem im Projekt bin.",
+     "Ich möchte daher vorschlagen, die Präsentation gemeinsam mit Herrn Yıldız zu halten: Er könnte den technischen Teil übernehmen, ich den Zeitplan und die Kosten. So würde ich Erfahrung sammeln, ohne dass das Projekt ein Risiko eingeht.",
+     "Gern bespreche ich das morgen kurz mit Ihnen.",
+     "Mit freundlichen Grüßen",
+     "Nina Kovač"
+    ]
+   },
+   {
+    "id": "b2s3",
+    "ty": "schreiben",
+    "n": {
+     "de": "Beschwerde bei einem Online-Händler",
+     "tr": "Bir online satıcıya şikâyet",
+     "en": "Complaint to an online shop",
+     "ar": "شكوى إلى متجر إلكتروني",
+     "uk": "Скарга інтернет-магазину"
+    },
+    "t": [
+     "Sie haben online einen Staubsauger bestellt. Er kam zwei Wochen zu spät, und nach drei Tagen ist er kaputtgegangen. Der Kundenservice antwortet nicht. Schreiben Sie eine Beschwerde (circa 150 Wörter)."
+    ],
+    "q": [],
+    "p": [
+     "Schildern Sie, was passiert ist.",
+     "Erklären Sie, welche Folgen das für Sie hatte.",
+     "Nennen Sie Ihre Forderung.",
+     "Setzen Sie eine Frist."
+    ],
+    "m": [
+     "Sehr geehrte Damen und Herren,",
+     "am 2. Oktober habe ich bei Ihnen einen Akku-Staubsauger bestellt (Bestellnummer 48213). Obwohl eine Lieferung innerhalb von drei Tagen zugesagt war, ist das Gerät erst nach über zwei Wochen bei mir angekommen. Damit nicht genug: Bereits nach drei Tagen ließ sich der Akku nicht mehr aufladen.",
+     "Ich habe mich daraufhin zweimal per E-Mail an Ihren Kundenservice gewandt, aber bis heute keine Antwort erhalten. Das finde ich ausgesprochen ärgerlich, zumal ich das Gerät dringend brauche.",
+     "Ich fordere Sie daher auf, mir bis zum 31. Oktober entweder ein neues, funktionsfähiges Gerät zu schicken oder den Kaufpreis vollständig zu erstatten. Sollte ich bis dahin nichts von Ihnen hören, werde ich mich an die Verbraucherzentrale wenden.",
+     "Mit freundlichen Grüßen",
+     "Tobias Weber"
+    ]
+   },
+   {
+    "id": "b2k2",
+    "ty": "sprechen",
+    "n": {
+     "de": "Kurzvortrag: Fremdsprachen lernen",
+     "tr": "Kısa sunum: Yabancı dil öğrenmek",
+     "en": "Short talk: learning foreign languages",
+     "ar": "عرض قصير: تعلّم اللغات الأجنبية",
+     "uk": "Коротка доповідь: вивчення іноземних мов"
+    },
+    "t": [
+     "Halten Sie einen Kurzvortrag (circa vier Minuten) zum Thema „Fremdsprachen lernen – in der Schule oder im Ausland?“. Beantworten Sie danach Fragen."
+    ],
+    "q": [],
+    "p": [
+     "Beschreiben Sie mehrere Möglichkeiten, eine Sprache zu lernen.",
+     "Erläutern Sie eine Möglichkeit genauer.",
+     "Nennen Sie Vor- und Nachteile.",
+     "Bewerten Sie die Möglichkeiten und schließen Sie ab."
+    ],
+    "m": [
+     "In meinem Vortrag geht es um die Frage, wie man eine Fremdsprache am besten lernt. Zunächst stelle ich verschiedene Wege vor, dann gehe ich genauer auf einen Auslandsaufenthalt ein, und zum Schluss sage ich, was ich persönlich für sinnvoll halte.",
+     "Man kann eine Sprache im Schulunterricht lernen, in einem Abendkurs, mit Apps oder eben im Ausland. Gerade ein Auslandsaufenthalt hat den großen Vorteil, dass man die Sprache ständig hört und im Alltag anwenden muss.",
+     "Allerdings ist er teuer, und ohne Grundkenntnisse ist man schnell überfordert. Der Unterricht bietet dagegen eine solide grammatische Grundlage, aber oft zu wenig Gelegenheit zum Sprechen.",
+     "Meiner Ansicht nach ist eine Kombination ideal: zuerst eine Grundlage im Kurs und dann ein Aufenthalt im Land. Vielen Dank fürs Zuhören – ich freue mich auf Ihre Fragen."
     ]
    }
   ]

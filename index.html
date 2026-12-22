@@ -244,6 +244,7 @@ mark{background:none;color:var(--red);font-weight:700;box-shadow:inset 0 -.3em 0
 .grp button[aria-pressed=true] small{color:inherit;opacity:.75}
 .vmore{display:block;margin:8px auto 0;background:none;border:1px dashed var(--line,#ccc);border-radius:999px;padding:6px 14px;font:inherit;font-size:.9em;cursor:pointer;color:inherit}
 .skv h3{margin:4px 0 0}.skv .kick{margin:0;font-size:13px;color:var(--mut);text-transform:none}
+.skex{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.04em;padding:1px 6px;border-radius:6px;background:var(--red);color:var(--onred);vertical-align:middle}
 .skback{min-height:36px;border-radius:99px;padding:4px 14px;margin-bottom:10px}
 .sktext{background:var(--card);border-radius:var(--rc);padding:14px 16px;margin:12px 0;line-height:1.6;font-size:17px}.sktext p{margin:0 0 10px}.sktext p:last-child{margin:0}
 .skq{padding-inline-start:22px;margin:14px 0}.skq li{margin-bottom:14px}.skq li p{margin:0 0 8px;font-weight:600}
@@ -1605,13 +1606,13 @@ const skAns=q=>q[0]==='rf'?(q[2]==='r'?'richtig':'falsch'):q[2];
 function skOpen(id){const X=SKL().find(x=>x.id===id);if(!X)return;S.sk=id;S.ska={};S.skc=false;S.skShow=X.ty!=='hoeren';S.skm=false;S.skp={};
   S.sko=X.q.map(q=>q[0]==='rf'?['richtig','falsch']:shuf(q.slice(2)));render();const h=$('hubBody');if(h)h.scrollIntoView({block:'start'})}
 function skBody(){const t=T(),X=S.sk&&SKL().find(x=>x.id===S.sk);if(X)return skView(X);
-  return`<p class="note">${esc(t.skLead)}</p>`+SKTY.map(y=>{const xs=SKL().filter(x=>x.ty===y);if(!xs.length)return'';
+  return`<p class="note">${esc(t.skLead)}</p>`+SKTY.map(y=>{const ex=(EX()||{}).id,xs=SKL().filter(x=>x.ty===y).sort((a,b)=>(b.ex===ex)-(a.ex===ex));if(!xs.length)return'';
     return`<h3><span aria-hidden="true">${SKIC[y]}</span> <span lang="de">${SKDE[y]}</span> · ${esc(t.skTy[y])}</h3><ul class="xl">${xs.map(x=>{const r=skRes(x.id);
-      return`<li class="xi"><div class="xm"><b lang="de">${esc(x.n.de)}</b><span class="xt"><bdi>${esc(x.n[P.lang]||x.n.en)}</bdi></span>${r!=null?`<small>✓ ${esc(Array.isArray(r)?t.skScore(r[0],r[1]):t.skDoneL)}</small>`:''}</div><div class="xb"><button class="${r!=null?'':'go'}" data-act="skopen" data-v="${x.id}">${esc(r!=null?t.skAgain:t.skStart)}</button></div></li>`}).join('')}</ul>`}).join('')}
+      return`<li class="xi"><div class="xm"><b lang="de">${esc(x.n.de)}${x.ex?` <span class="skex">${esc(x.ex.toUpperCase())}</span>`:''}</b><span class="xt"><bdi>${esc(x.n[P.lang]||x.n.en)}</bdi></span>${r!=null?`<small>✓ ${esc(Array.isArray(r)?t.skScore(r[0],r[1]):t.skDoneL)}</small>`:''}</div><div class="xb"><button class="${r!=null?'':'go'}" data-act="skopen" data-v="${x.id}">${esc(r!=null?t.skAgain:t.skStart)}</button></div></li>`}).join('')}</ul>`}).join('')}
 function skView(X){const t=T(),a=S.ska||{},done=S.skc;
   const de=arr=>`<div class="sktext" lang="de" dir="ltr">${arr.map(p=>`<p>${esc(p)}</p>`).join('')}</div>`;
   let h=`<div class="skv"><button class="skback" data-act="skback">${esc(t.skBack)}</button>
-    <p class="kick"><span aria-hidden="true">${SKIC[X.ty]}</span> <span lang="de">${SKDE[X.ty]}</span> · ${esc(t.skTy[X.ty])}</p><h3 lang="de">${esc(X.n.de)}</h3><p class="note">${esc(t.skHow[X.ty])}</p>`;
+    <p class="kick"><span aria-hidden="true">${SKIC[X.ty]}</span> <span lang="de">${SKDE[X.ty]}</span> · ${esc(t.skTy[X.ty])}</p><h3 lang="de">${esc(X.n.de)}${X.ex?` <span class="skex">${esc(X.ex.toUpperCase())}</span>`:''}</h3><p class="note">${esc(t.skHow[X.ty])}</p>`;
   if(X.ty==='hoeren')h+=`<div class="acts"><button class="go" data-act="skplay">🔊 ${esc(t.skPlay)}</button>${S.skShow?'':`<button data-act="skshow">${esc(t.skShowT)}</button>`}</div>${S.skShow?de(X.t):''}`;
   else h+=de(X.t);
   if(X.q.length){const ok=X.q.filter((q,i)=>a[i]===skAns(q)).length,all=X.q.every((q,i)=>a[i]!=null);
