@@ -14070,6 +14070,2917 @@
     "p": [],
     "m": [],
     "ex": "telc"
+   },
+   {
+    "id": "gz1l1",
+    "ty": "bausteine",
+    "n": {
+     "de": "Lesen Teil 1 · Lückentext",
+     "tr": "Okuma 1 · Boşluklu metin",
+     "en": "Reading 1 · Gapped text",
+     "ar": "القراءة 1 · نص بفراغات",
+     "uk": "Читання 1 · Текст із пропусками"
+    },
+    "t": [
+     "Sie lesen in einer Zeitschrift einen Artikel über ein Unternehmen, das alte Möbel aufarbeitet. Wählen Sie für jede Lücke die richtige Lösung.",
+     "Als Clara Weidner vor acht Jahren ihre erste Kommode vom Sperrmüll rettete, (1) ______ sie nicht, dass daraus einmal ein Betrieb mit vierzehn Beschäftigten werden würde. Heute arbeitet ihre Werkstatt in Kassel jährlich mehrere hundert Möbelstücke auf, die sonst (2) ______ Müll gelandet wären.",
+     "Das Geschäftsmodell ist einfach: Haushaltsauflösungen, Hotels und Büros geben ausrangierte Stücke ab, die Werkstatt repariert sie und verkauft sie (3) ______ über einen Onlineshop. Dabei legt Weidner großen Wert (4) ______, dass der Charakter der Möbel erhalten bleibt.",
+     "Dass sich das Unternehmen trägt, ist (5) ______ selbstverständlich. Die Aufarbeitung ist arbeitsintensiv, und viele Kundinnen und Kunden sind nicht bereit, für ein gebrauchtes Möbelstück mehr zu bezahlen als für ein neues aus dem Möbelhaus. Weidner (6) ______ deshalb auf Transparenz: Zu jedem Stück erfährt man, woher es stammt und welche Arbeitsschritte nötig waren.",
+     "Inzwischen kooperiert die Werkstatt auch mit einer Berufsschule. Auszubildende lernen dort Techniken, die in der industriellen Fertigung (7) ______ noch vorkommen. Für Weidner ist das mehr als eine Nebensache: „Wenn dieses Wissen verloren geht, (8) ______ es sich nicht einfach zurückholen.“"
+    ],
+    "q": [
+     [
+      "mc",
+      "Lücke 1",
+      "ahnte",
+      "vermutete",
+      "bemerkte",
+      "erfuhr"
+     ],
+     [
+      "mc",
+      "Lücke 2",
+      "im",
+      "auf dem",
+      "am",
+      "zum"
+     ],
+     [
+      "mc",
+      "Lücke 3",
+      "anschließend",
+      "vorher",
+      "stattdessen",
+      "inzwischen"
+     ],
+     [
+      "mc",
+      "Lücke 4",
+      "darauf",
+      "dafür",
+      "daran",
+      "davon"
+     ],
+     [
+      "mc",
+      "Lücke 5",
+      "keineswegs",
+      "weitgehend",
+      "ohnehin",
+      "zweifellos"
+     ],
+     [
+      "mc",
+      "Lücke 6",
+      "setzt",
+      "legt",
+      "stellt",
+      "baut"
+     ],
+     [
+      "mc",
+      "Lücke 7",
+      "kaum",
+      "schwerlich",
+      "minder",
+      "knapp"
+     ],
+     [
+      "mc",
+      "Lücke 8",
+      "lässt",
+      "kann",
+      "macht",
+      "wird"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "gz1l2",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 2 · Zeitschriftenartikel",
+     "tr": "Okuma 2 · Dergi makalesi",
+     "en": "Reading 2 · Magazine article",
+     "ar": "القراءة 2 · مقال في مجلة",
+     "uk": "Читання 2 · Журнальна стаття"
+    },
+    "t": [
+     "Sie lesen in einer Zeitschrift einen Artikel über Langeweile. Wählen Sie bei jeder Aufgabe die richtige Lösung.",
+     "Kaum ein Gefühl hat einen so schlechten Ruf wie die Langeweile. Wer sich langweilt, gilt schnell als einfallslos oder antriebsarm, und die meisten Menschen tun viel dafür, diesen Zustand gar nicht erst aufkommen zu lassen. Das Smartphone hat diese Strategie perfektioniert: Jede Wartezeit an der Bushaltestelle, jede Pause im Gespräch lässt sich mühelos füllen.",
+     "Psychologinnen und Psychologen beurteilen die Langeweile inzwischen differenzierter. Sie verstehen sie als Signal, das uns darauf hinweist, dass die aktuelle Tätigkeit nicht zu unseren Bedürfnissen passt. Insofern sei sie, so die Bielefelder Psychologin Anke Siebert, vergleichbar mit Hunger: unangenehm, aber nützlich, weil sie zum Handeln auffordere. Problematisch werde sie erst, wenn Menschen dauerhaft in Situationen feststeckten, die sie nicht verändern könnten, etwa in einem monotonen Job ohne Aufstiegschancen.",
+     "Für Aufsehen sorgte vor einigen Jahren ein Experiment, in dem Versuchspersonen fünfzehn Minuten allein in einem leeren Raum verbringen sollten. Sie hatten lediglich die Möglichkeit, sich selbst einen leichten elektrischen Schlag zu versetzen. Erstaunlich viele nutzten diese Gelegenheit – offenbar war ihnen ein unangenehmer Reiz lieber als gar keiner. Die Forscher deuteten das als Hinweis darauf, wie schwer es vielen fällt, sich ausschließlich mit den eigenen Gedanken zu beschäftigen.",
+     "Andere Studien legen nahe, dass Langeweile die Kreativität fördern kann. In einem Versuch mussten Teilnehmende zunächst eine äußerst eintönige Aufgabe erledigen, nämlich Nummern aus einem Telefonbuch abschreiben. Anschließend sollten sie sich möglichst viele Verwendungsmöglichkeiten für zwei Plastikbecher ausdenken. Die gelangweilte Gruppe war dabei einfallsreicher als eine Vergleichsgruppe, die vorher nichts getan hatte. Allerdings warnen Fachleute davor, diesen Befund zu überschätzen: Die Effekte seien klein, und nicht jede Form von Langeweile wirke anregend.",
+     "Was folgt daraus für den Alltag? Siebert rät nicht dazu, sich gezielt zu langweilen. Sie empfiehlt jedoch, Phasen ohne äußere Reize nicht sofort zu unterbrechen, sondern zu beobachten, welche Gedanken auftauchen. Gerade Eltern sollten nicht jede freie Minute ihrer Kinder verplanen. Wer nie lerne, mit Leerlauf umzugehen, sei später schlechter darin, eigene Interessen zu entwickeln."
+    ],
+    "q": [
+     [
+      "mc",
+      "Wie wird Langeweile im Alltag häufig bewertet?",
+      "Sie gilt als Zeichen mangelnder Ideen.",
+      "Sie gilt als notwendige Erholung.",
+      "Sie wird kaum wahrgenommen."
+     ],
+     [
+      "mc",
+      "Welche Rolle spielt das Smartphone laut Text?",
+      "Es hilft, Leerlauf zu vermeiden.",
+      "Es verursacht Langeweile.",
+      "Es macht Wartezeiten unangenehmer."
+     ],
+     [
+      "mc",
+      "Warum vergleicht Siebert Langeweile mit Hunger?",
+      "Beide sind lästig, aber sinnvolle Hinweise.",
+      "Beide treten zu festen Zeiten auf.",
+      "Beide lassen sich leicht unterdrücken."
+     ],
+     [
+      "mc",
+      "Wann wird Langeweile laut Siebert zum Problem?",
+      "wenn man eine Situation dauerhaft nicht ändern kann",
+      "wenn man sie im Urlaub erlebt",
+      "wenn Kinder sie häufig empfinden"
+     ],
+     [
+      "mc",
+      "Was zeigte das Experiment im leeren Raum?",
+      "Viele ertragen es schlecht, nur mit ihren Gedanken allein zu sein.",
+      "Die meisten Menschen genießen Ruhe.",
+      "Elektrische Reize steigern die Konzentration."
+     ],
+     [
+      "mc",
+      "Wie wird das Ergebnis der Becher-Studie eingeordnet?",
+      "Es sollte nicht überbewertet werden.",
+      "Es beweist, dass Langeweile immer kreativ macht.",
+      "Es wurde inzwischen widerlegt."
+     ],
+     [
+      "mc",
+      "Was rät Siebert Eltern?",
+      "Kindern freie, ungeplante Zeit zu lassen",
+      "Kinder vor Langeweile zu schützen",
+      "Kindern früh ein Smartphone zu geben"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "gz1l3",
+    "ty": "bausteine",
+    "n": {
+     "de": "Lesen Teil 3 · Sätze einfügen",
+     "tr": "Okuma 3 · Cümle yerleştirme",
+     "en": "Reading 3 · Inserting sentences",
+     "ar": "القراءة 3 · إدراج جمل",
+     "uk": "Читання 3 · Вставлення речень"
+    },
+    "t": [
+     "Sie lesen einen Kommentar aus einer Tageszeitung. Welche Sätze a bis j passen in die Lücken 1 bis 8? Zwei Sätze passen nicht.",
+     "Kaum eine Stadt verzichtet heute auf eine Bürgerbeteiligung, wenn ein Platz umgestaltet oder ein Radweg geplant wird. (1) ______ Das ist grundsätzlich zu begrüßen. Doch wer sich die Verfahren genauer ansieht, bemerkt ein Problem.",
+     "An den Veranstaltungen nehmen meist dieselben Gruppen teil: gut ausgebildete, ältere Menschen mit Zeit und Erfahrung im Umgang mit Behörden. (2) ______ Die Ergebnisse spiegeln deshalb nur einen Ausschnitt der Stadtgesellschaft wider.",
+     "Hinzu kommt, dass viele Beteiligte enttäuscht werden. (3) ______ Wer das zwei- oder dreimal erlebt hat, kommt kein weiteres Mal.",
+     "Einige Kommunen versuchen inzwischen, diesen Mechanismen entgegenzuwirken. (4) ______ So sitzen am Tisch plötzlich Menschen, die sich sonst nie zu Wort gemeldet hätten. (5) ______",
+     "Allerdings darf man auch hier nicht zu viel erwarten. (6) ______ Das ist demokratisch richtig, muss aber von Anfang an offen kommuniziert werden.",
+     "Entscheidend ist letztlich, dass Verwaltungen klar sagen, worüber überhaupt noch mitbestimmt werden kann. (7) ______ Nur dann entsteht das Vertrauen, ohne das jede Form der Mitwirkung ins Leere läuft. (8) ______"
+    ],
+    "q": [
+     [
+      "zu",
+      "Lücke 1",
+      "Online-Umfragen, Workshops und Infoabende gehören längst zum Standardrepertoire der Verwaltungen."
+     ],
+     [
+      "zu",
+      "Lücke 2",
+      "Junge Familien, Schichtarbeiter oder Menschen mit geringen Deutschkenntnissen sind dagegen kaum vertreten."
+     ],
+     [
+      "zu",
+      "Lücke 3",
+      "Sie investieren Abende in Diskussionen und erfahren später, dass ihre Vorschläge aus Kostengründen nicht umgesetzt werden."
+     ],
+     [
+      "zu",
+      "Lücke 4",
+      "Sie losen die Teilnehmenden von Bürgerräten aus, ähnlich wie Schöffen bei Gericht."
+     ],
+     [
+      "zu",
+      "Lücke 5",
+      "Die bisherigen Erfahrungen damit sind ermutigend."
+     ],
+     [
+      "zu",
+      "Lücke 6",
+      "Ein Bürgerrat kann Empfehlungen geben, entscheiden muss am Ende der gewählte Gemeinderat."
+     ],
+     [
+      "zu",
+      "Lücke 7",
+      "Wenn die Planung im Grunde abgeschlossen ist, sollte man ehrlicherweise von Information sprechen und nicht von Beteiligung."
+     ],
+     [
+      "zu",
+      "Lücke 8",
+      "Beteiligung ist kein Ritual, sondern ein Versprechen."
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Online-Umfragen, Workshops und Infoabende gehören längst zum Standardrepertoire der Verwaltungen.",
+     "Junge Familien, Schichtarbeiter oder Menschen mit geringen Deutschkenntnissen sind dagegen kaum vertreten.",
+     "Sie investieren Abende in Diskussionen und erfahren später, dass ihre Vorschläge aus Kostengründen nicht umgesetzt werden.",
+     "Sie losen die Teilnehmenden von Bürgerräten aus, ähnlich wie Schöffen bei Gericht.",
+     "Die bisherigen Erfahrungen damit sind ermutigend.",
+     "Ein Bürgerrat kann Empfehlungen geben, entscheiden muss am Ende der gewählte Gemeinderat.",
+     "Wenn die Planung im Grunde abgeschlossen ist, sollte man ehrlicherweise von Information sprechen und nicht von Beteiligung.",
+     "Beteiligung ist kein Ritual, sondern ein Versprechen.",
+     "Deshalb haben die meisten Städte ihre Beteiligungsverfahren wieder abgeschafft.",
+     "Vor allem Jugendliche engagieren sich überdurchschnittlich häufig."
+    ],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "gz1l4",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 4 · Drei Positionen",
+     "tr": "Okuma 4 · Üç görüş",
+     "en": "Reading 4 · Three positions",
+     "ar": "القراءة 4 · ثلاثة مواقف",
+     "uk": "Читання 4 · Три позиції"
+    },
+    "t": [
+     "Sie lesen in einer Fachzeitschrift Beiträge von drei Fachleuten zum Thema „Künstliche Intelligenz im Übersetzen“. Welche Aussage passt zu welcher Person? Wenn eine Aussage zu keiner Person passt, wählen Sie „keine Person“.",
+     "Person A, Dr. Miriam Kraus, Übersetzungswissenschaftlerin: Maschinelle Übersetzung ist für viele Textsorten inzwischen erstaunlich gut. Für Bedienungsanleitungen oder interne Mitteilungen wird kaum noch ein Mensch gebraucht. Unterschätzt wird aber, dass die Systeme Fehler sehr überzeugend formulieren. Gerade weil der Text flüssig klingt, fällt eine falsche Zahl oder ein vertauschter Begriff nicht auf. Ich halte es daher für unverzichtbar, dass Fachleute die Ergebnisse prüfen – und dass diese Prüfung angemessen bezahlt wird.",
+     "Person B, Jonas Feld, literarischer Übersetzer: In der Literatur geht es nicht um die Übertragung von Informationen, sondern um Rhythmus, Ton und Anspielungen. Natürlich nutze ich Programme, etwa um schnell Synonyme zu finden. Einen Roman lasse ich aber nicht von einer Maschine vorübersetzen, weil mich das in eine bestimmte Richtung drängt. Ich fürchte allerdings, dass Verlage aus Kostengründen genau das verlangen werden.",
+     "Person C, Sabine Oyelaran, Leiterin eines Übersetzungsbüros: Unsere Aufträge haben sich verändert. Früher haben wir Texte von Grund auf übersetzt, heute überarbeiten wir maschinelle Entwürfe. Das hat Vorteile, denn wir können mehr Kunden bedienen. Für den Nachwuchs sehe ich aber ein Problem: Wer nie selbst übersetzt hat, entwickelt kaum das Gespür, das man für eine gute Überarbeitung braucht. Wir haben deshalb ein eigenes Ausbildungsprogramm aufgebaut."
+    ],
+    "q": [
+     [
+      "zu",
+      "Fehler in maschinellen Texten sind wegen der guten Sprache schwer zu erkennen.",
+      "Person A"
+     ],
+     [
+      "zu",
+      "Hilfsprogramme werden nur für einzelne Aufgaben genutzt.",
+      "Person B"
+     ],
+     [
+      "zu",
+      "Die Arbeit hat sich von der Übersetzung zur Korrektur verschoben.",
+      "Person C"
+     ],
+     [
+      "zu",
+      "Maschinelle Übersetzung wird bald alle Übersetzer ersetzen.",
+      "keine Person"
+     ],
+     [
+      "zu",
+      "Es besteht die Sorge, dass Auftraggeber Vorübersetzungen verlangen.",
+      "Person B"
+     ],
+     [
+      "zu",
+      "Die Kontrolle durch Menschen muss fair vergütet werden.",
+      "Person A"
+     ],
+     [
+      "zu",
+      "Junge Fachkräfte brauchen besondere Förderung.",
+      "Person C"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Person A",
+     "Person B",
+     "Person C",
+     "keine Person"
+    ],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "gz1h1",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 1 · Podcast",
+     "tr": "Dinleme 1 · Podcast",
+     "en": "Listening 1 · Podcast",
+     "ar": "الاستماع 1 · بودكاست",
+     "uk": "Слухання 1 · Подкаст"
+    },
+    "t": [
+     "Sie hören einen Podcast, in dem drei neue Sachbücher vorgestellt werden. Welche Aussage passt zu welchem Buch? Sie hören den Text einmal.",
+     "Willkommen zu „Zwischen den Zeilen“. Heute stelle ich Ihnen drei Sachbücher vor. Beginnen wir mit „Die stille Ressource“ von Henrik Bauer. Bauer, selbst Hydrologe, beschreibt, wie knapp Grundwasser in Mitteleuropa geworden ist. Das Buch ist voller Zahlen, aber Bauer erklärt sie anschaulich. Etwas ermüdend sind die vielen Wiederholungen im Mittelteil. Am Ende formuliert er konkrete Forderungen an die Landwirtschaft.",
+     "Ganz anders ist „Zuhause im Ungewissen“ von Lale Demir. Die Journalistin hat drei Jahre lang Familien begleitet, die nach Deutschland eingewandert sind, und lässt sie ausführlich selbst zu Wort kommen. Analysen findet man kaum, dafür sehr bewegende Porträts. Wer politische Lösungen sucht, wird enttäuscht, wer Menschen verstehen will, kommt auf seine Kosten.",
+     "Schließlich „Das Gedächtnis der Dinge“ von Paula Reinhardt. Die Kunsthistorikerin erzählt die Geschichte Europas anhand von zwölf Alltagsgegenständen – vom Löffel bis zum Reisepass. Das Konzept ist nicht neu, aber Reinhardt setzt es mit viel Humor um. Besonders gefallen haben mir die vielen Abbildungen. Ein kleiner Kritikpunkt: Das Register am Ende ist lückenhaft."
+    ],
+    "q": [
+     [
+      "zu",
+      "Der Autor hat beruflich mit dem Thema zu tun.",
+      "Buch a: Die stille Ressource"
+     ],
+     [
+      "zu",
+      "Die Betroffenen kommen selbst ausführlich zu Wort.",
+      "Buch b: Zuhause im Ungewissen"
+     ],
+     [
+      "zu",
+      "Die Grundidee des Buches gab es schon vorher.",
+      "Buch c: Das Gedächtnis der Dinge"
+     ],
+     [
+      "zu",
+      "Ein Teil des Buches ist zu langatmig.",
+      "Buch a: Die stille Ressource"
+     ],
+     [
+      "zu",
+      "Das Buch bietet keine Vorschläge zur Lösung von Problemen.",
+      "Buch b: Zuhause im Ungewissen"
+     ],
+     [
+      "zu",
+      "Das Buch enthält viele Bilder.",
+      "Buch c: Das Gedächtnis der Dinge"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Buch a: Die stille Ressource",
+     "Buch b: Zuhause im Ungewissen",
+     "Buch c: Das Gedächtnis der Dinge"
+    ],
+    "ex": "goethe,probe,einmal"
+   },
+   {
+    "id": "gz1h2",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 2 · Interview mit einer Expertin",
+     "tr": "Dinleme 2 · Uzman röportajı",
+     "en": "Listening 2 · Expert interview",
+     "ar": "الاستماع 2 · مقابلة مع خبيرة",
+     "uk": "Слухання 2 · Інтерв'ю з експерткою"
+    },
+    "t": [
+     "Sie hören ein Interview mit einer Schlafforscherin. Entscheiden Sie: Stimmt die Aussage, stimmt sie nicht, oder wird dazu nichts gesagt? Sie hören den Text zweimal.",
+     "Frau Professor Lindemann, schlafen die Deutschen zu wenig? — Im Durchschnitt schlafen Erwachsene knapp sieben Stunden, das ist an sich nicht dramatisch. Problematisch ist eher, dass viele unregelmäßig schlafen: unter der Woche zu kurz, am Wochenende sehr lang. Wir sprechen dann von „sozialem Jetlag“.",
+     "Was bedeutet das? — Der Körper hat eine innere Uhr, die sich nach Licht richtet. Wer am Samstag bis Mittag schläft, verschiebt diese Uhr, als würde er in eine andere Zeitzone fliegen. Der Montag fühlt sich dann tatsächlich an wie nach einem Langstreckenflug.",
+     "Hilft es denn, Schlaf am Wochenende nachzuholen? — Bis zu einem gewissen Grad ja. Aber man kann ein Defizit nicht beliebig ansammeln und dann ausgleichen. Besser sind regelmäßige Zeiten – auch wenn das unpopulär klingt.",
+     "Welche Rolle spielen Bildschirme? — Das wird oft überschätzt. Das blaue Licht spielt eine gewisse Rolle, wichtiger ist aber der Inhalt. Wer vor dem Einschlafen berufliche E-Mails liest, ist innerlich aufgewühlt – das stört den Schlaf mehr als das Licht.",
+     "Sie plädieren dafür, dass Schulen später beginnen. — Ja. Jugendliche haben biologisch bedingt eine spätere innere Uhr. Wenn der Unterricht um acht beginnt, sitzen viele im Klassenzimmer, deren Körper eigentlich noch schläft. Schulen, die auf neun Uhr umgestellt haben, berichten von besserer Konzentration.",
+     "Und was raten Sie Menschen mit Schlafproblemen? — Nicht stundenlang wach im Bett zu liegen. Wer nach zwanzig Minuten nicht eingeschlafen ist, sollte aufstehen, etwas Ruhiges tun und erst zurückgehen, wenn er müde ist. Schlaftabletten sind für mich nur eine kurzfristige Notlösung."
+    ],
+    "q": [
+     [
+      "zu",
+      "Die durchschnittliche Schlafdauer hält Lindemann für das größte Problem.",
+      "stimmt nicht"
+     ],
+     [
+      "zu",
+      "Langes Ausschlafen am Wochenende verstellt die innere Uhr.",
+      "stimmt"
+     ],
+     [
+      "zu",
+      "Frauen leiden häufiger unter sozialem Jetlag als Männer.",
+      "dazu wird nichts gesagt"
+     ],
+     [
+      "zu",
+      "Fehlender Schlaf lässt sich unbegrenzt nachholen.",
+      "stimmt nicht"
+     ],
+     [
+      "zu",
+      "Lindemann hält den Inhalt am Bildschirm für wichtiger als das Licht.",
+      "stimmt"
+     ],
+     [
+      "zu",
+      "Jugendliche werden abends aus biologischen Gründen später müde.",
+      "stimmt"
+     ],
+     [
+      "zu",
+      "Ein späterer Schulbeginn wurde bundesweit beschlossen.",
+      "dazu wird nichts gesagt"
+     ],
+     [
+      "zu",
+      "Bei Einschlafproblemen sollte man im Bett liegen bleiben.",
+      "stimmt nicht"
+     ],
+     [
+      "zu",
+      "Lindemann empfiehlt Schlaftabletten nur für kurze Zeit.",
+      "stimmt"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "stimmt",
+     "stimmt nicht",
+     "dazu wird nichts gesagt"
+    ],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "gz1h3",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 3 · Radiodiskussion",
+     "tr": "Dinleme 3 · Radyo tartışması",
+     "en": "Listening 3 · Radio discussion",
+     "ar": "الاستماع 3 · نقاش إذاعي",
+     "uk": "Слухання 3 · Радіодискусія"
+    },
+    "t": [
+     "Sie hören eine Radiodiskussion über Städtepartnerschaften in vier Abschnitten. Wählen Sie die richtige Lösung. Sie hören jeden Abschnitt einmal.",
+     "Abschnitt 1. Moderator: Städtepartnerschaften entstanden nach dem Zweiten Weltkrieg, um Versöhnung zu stiften. Frau Martens, sind sie heute noch zeitgemäß? — Martens: Mehr denn je. Allerdings haben sie sich verändert. Früher standen Besuche von Delegationen im Vordergrund, heute geht es eher um gemeinsame Projekte, etwa beim Klimaschutz.",
+     "Abschnitt 2. Herr Ruiz: Ich sehe das etwas nüchterner. In meiner Stadt gibt es fünf Partnerschaften, aber nur eine wird wirklich gelebt. Die anderen existieren vor allem auf den Ortsschildern. Ohne engagierte Vereine vor Ort bleibt eine Partnerschaft ein leeres Versprechen.",
+     "Abschnitt 3. Moderator: Und was ist mit jungen Menschen? — Martens: Der Schüleraustausch ist nach wie vor das Herzstück. Viele, die mit sechzehn in der Partnerstadt waren, halten jahrzehntelang Kontakt. — Ruiz: Nur leider können sich nicht alle Familien die Reisen leisten. Da müssten die Kommunen mehr fördern.",
+     "Abschnitt 4. Moderator: Zum Schluss: Was wünschen Sie sich? — Ruiz: Dass man ehrlich prüft, welche Partnerschaften noch Sinn ergeben, und die Kräfte bündelt. — Martens: Und dass auch Städte außerhalb Europas stärker einbezogen werden. Gerade dort können wir viel voneinander lernen."
+    ],
+    "q": [
+     [
+      "mc",
+      "Abschnitt 1: Wie haben sich Partnerschaften laut Martens verändert?",
+      "Gemeinsame Projekte sind wichtiger geworden.",
+      "Es gibt weniger Partnerschaften.",
+      "Sie dienen vor allem dem Tourismus."
+     ],
+     [
+      "mc",
+      "Abschnitt 1: Was war der ursprüngliche Zweck?",
+      "Versöhnung nach dem Krieg",
+      "wirtschaftliche Zusammenarbeit",
+      "kultureller Austausch von Künstlern"
+     ],
+     [
+      "mc",
+      "Abschnitt 2: Wie beurteilt Ruiz die Partnerschaften seiner Stadt?",
+      "Die meisten sind kaum aktiv.",
+      "Alle funktionieren gut.",
+      "Sie sind zu teuer."
+     ],
+     [
+      "mc",
+      "Abschnitt 2: Wovon hängt eine lebendige Partnerschaft laut Ruiz ab?",
+      "vom Engagement lokaler Vereine",
+      "von der Größe der Städte",
+      "von der Unterstützung der EU"
+     ],
+     [
+      "mc",
+      "Abschnitt 3: Was sagt Martens über den Schüleraustausch?",
+      "Er schafft oft dauerhafte Kontakte.",
+      "Er hat an Bedeutung verloren.",
+      "Er sollte abgeschafft werden."
+     ],
+     [
+      "mc",
+      "Abschnitt 3: Welches Problem nennt Ruiz?",
+      "Nicht alle können sich die Teilnahme leisten.",
+      "Die Schulen haben kein Interesse.",
+      "Es fehlt an Gastfamilien."
+     ],
+     [
+      "mc",
+      "Abschnitt 4: Was wünscht sich Ruiz?",
+      "eine kritische Überprüfung der Partnerschaften",
+      "mehr neue Partnerschaften",
+      "weniger Austausch mit dem Ausland"
+     ],
+     [
+      "mc",
+      "Abschnitt 4: Was wünscht sich Martens?",
+      "mehr Partnerschaften mit Städten außerhalb Europas",
+      "mehr Geld für Delegationsreisen",
+      "eine zentrale Koordination durch den Bund"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "goethe,probe,einmal"
+   },
+   {
+    "id": "gz1h4",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 4 · Vortrag",
+     "tr": "Dinleme 4 · Konferans",
+     "en": "Listening 4 · Lecture",
+     "ar": "الاستماع 4 · محاضرة",
+     "uk": "Слухання 4 · Лекція"
+    },
+    "t": [
+     "Sie hören einen Vortrag über die Geschichte des Kaffees in Europa. Wählen Sie die richtige Lösung. Sie hören den Text zweimal.",
+     "Meine sehr geehrten Damen und Herren, wenn wir heute morgens unseren Kaffee trinken, denken wir kaum darüber nach, dass dieses Getränk in Europa einst als gefährlich galt. Als der Kaffee im 17. Jahrhundert über die Handelshäfen Venedigs und Londons nach Europa kam, begegneten ihm viele mit Misstrauen. Ärzte stritten darüber, ob er gesund oder schädlich sei.",
+     "Die ersten Kaffeehäuser entwickelten sich rasch zu Orten, an denen man Zeitungen las und über Politik diskutierte. Genau das machte sie den Obrigkeiten verdächtig. In London versuchte der König sogar, die Kaffeehäuser zu verbieten – allerdings ohne Erfolg: Der Protest war so groß, dass das Verbot nach wenigen Tagen zurückgenommen wurde.",
+     "In Preußen wiederum hatte man im 18. Jahrhundert ein wirtschaftliches Problem mit dem Kaffee. Weil er importiert werden musste, floss viel Geld ins Ausland. Friedrich der Große führte deshalb ein staatliches Monopol ein und ließ sogar sogenannte Kaffeeriecher durch die Straßen schicken, die illegales Rösten aufspüren sollten.",
+     "Die Folge war, dass sich ärmere Bevölkerungsschichten mit Ersatzprodukten behalfen, etwa aus Zichorie oder Gerste. Dieser „Muckefuck“ blieb in Deutschland bis weit ins 20. Jahrhundert verbreitet, besonders in Krisenzeiten.",
+     "Heute ist Kaffee ein Massenprodukt, doch die Frage nach seinem Preis ist geblieben – nur aus einer anderen Perspektive. Die Kleinbauern, die ihn anbauen, erhalten häufig nur einen Bruchteil des Ladenpreises. Initiativen für fairen Handel versuchen das zu ändern. Ob sie langfristig erfolgreich sind, hängt nicht zuletzt davon ab, ob wir als Verbraucher bereit sind, mehr zu bezahlen."
+    ],
+    "q": [
+     [
+      "mc",
+      "Wie reagierten viele Europäer zunächst auf Kaffee?",
+      "skeptisch",
+      "begeistert",
+      "gleichgültig"
+     ],
+     [
+      "mc",
+      "Warum waren Kaffeehäuser den Herrschenden verdächtig?",
+      "Dort wurde über Politik gesprochen.",
+      "Dort wurde Alkohol ausgeschenkt.",
+      "Sie waren sehr teuer."
+     ],
+     [
+      "mc",
+      "Was geschah mit dem Verbot in London?",
+      "Es wurde schnell wieder aufgehoben.",
+      "Es galt mehrere Jahrzehnte.",
+      "Es wurde nie offiziell beschlossen."
+     ],
+     [
+      "mc",
+      "Warum griff der preußische Staat ein?",
+      "weil viel Geld ins Ausland ging",
+      "weil Kaffee als ungesund galt",
+      "weil es zu wenig Kaffeehäuser gab"
+     ],
+     [
+      "mc",
+      "Was war die Aufgabe der „Kaffeeriecher“?",
+      "unerlaubtes Rösten zu entdecken",
+      "die Qualität des Kaffees zu prüfen",
+      "neue Kaffeesorten zu entwickeln"
+     ],
+     [
+      "mc",
+      "Was tranken ärmere Menschen stattdessen?",
+      "Getränke aus Ersatzstoffen",
+      "Tee aus Asien",
+      "Kakao"
+     ],
+     [
+      "mc",
+      "Wovon hängt laut Redner der Erfolg des fairen Handels ab?",
+      "von der Zahlungsbereitschaft der Kunden",
+      "von staatlichen Gesetzen",
+      "von der Größe der Plantagen"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "gz1s1",
+    "ty": "schreiben",
+    "n": {
+     "de": "Schreiben Teil 1 · Forumsbeitrag",
+     "tr": "Yazma 1 · Forum yazısı",
+     "en": "Writing 1 · Forum post",
+     "ar": "الكتابة 1 · مشاركة في منتدى",
+     "uk": "Письмо 1 · Допис на форумі"
+    },
+    "t": [
+     "In einem Online-Forum wird diskutiert, ob Städte an Bürgerbeteiligung durch ausgeloste Bürgerräte festhalten sollten. Schreiben Sie einen Diskussionsbeitrag (circa 230 Wörter)."
+    ],
+    "q": [],
+    "p": [
+     "Beschreiben Sie, welche Formen der Bürgerbeteiligung es gibt.",
+     "Nennen Sie Gründe, warum sich viele Menschen nicht beteiligen.",
+     "Erläutern Sie Vor- und Nachteile ausgeloster Bürgerräte.",
+     "Formulieren Sie Ihre eigene Position und begründen Sie sie."
+    ],
+    "m": [
+     "In der Diskussion über Bürgerbeteiligung wird oft übersehen, wie vielfältig die Möglichkeiten inzwischen sind. Neben klassischen Informationsabenden gibt es Online-Umfragen, Planungswerkstätten und in manchen Städten auch Bürgerräte, deren Mitglieder ausgelost werden.",
+     "Dass sich dennoch nur ein kleiner Teil der Bevölkerung beteiligt, hat mehrere Ursachen. Viele Menschen haben schlicht keine Zeit, weil sie abends arbeiten oder Kinder betreuen. Andere trauen sich nicht, vor fremden Menschen zu sprechen, oder haben schlechte Erfahrungen gemacht, weil ihre Vorschläge folgenlos blieben.",
+     "Genau hier setzen ausgeloste Bürgerräte an. Ihr größter Vorzug besteht darin, dass sie Menschen erreichen, die sonst nie an einem Beteiligungsverfahren teilnehmen würden. Dadurch werden die Ergebnisse repräsentativer. Andererseits sind solche Räte aufwendig und teuer, und ihre Empfehlungen sind rechtlich nicht bindend. Werden sie vom Gemeinderat ignoriert, wächst die Politikverdrossenheit eher, als dass sie abnimmt.",
+     "Ich persönlich halte Bürgerräte dennoch für einen wichtigen Fortschritt. Voraussetzung ist allerdings, dass die Verwaltung von Anfang an offenlegt, welchen Spielraum es gibt, und später begründet, warum sie einzelne Empfehlungen nicht umsetzt. Nur so kann Beteiligung Vertrauen schaffen, statt es zu zerstören."
+    ],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "gz1s2",
+    "ty": "schreiben",
+    "n": {
+     "de": "Schreiben Teil 2 · Beschwerde an die Vorgesetzte",
+     "tr": "Yazma 2 · Amire şikâyet",
+     "en": "Writing 2 · Complaint to a manager",
+     "ar": "الكتابة 2 · شكوى إلى المديرة",
+     "uk": "Письмо 2 · Скарга керівниці"
+    },
+    "t": [
+     "Sie arbeiten in einem Unternehmen. Seit dem Umzug in ein neues Großraumbüro können Sie sich kaum noch konzentrieren. Schreiben Sie Ihrer Vorgesetzten, Frau Dr. Hollweg, eine E-Mail (circa 120 Wörter)."
+    ],
+    "q": [],
+    "p": [
+     "Beschreiben Sie das Problem.",
+     "Erläutern Sie die Folgen für Ihre Arbeit.",
+     "Machen Sie einen konkreten Lösungsvorschlag.",
+     "Bitten Sie um ein Gespräch."
+    ],
+    "m": [
+     "Sehr geehrte Frau Dr. Hollweg,",
+     "seit unserem Umzug in das neue Großraumbüro fällt es mir zunehmend schwer, konzentriert zu arbeiten. Durch die vielen Telefonate und Gespräche in unmittelbarer Nähe meines Schreibtischs werde ich ständig unterbrochen.",
+     "Das wirkt sich inzwischen spürbar auf meine Arbeit aus: Für die Analyse der Quartalszahlen habe ich in diesem Monat deutlich länger gebraucht als üblich, und mir sind Flüchtigkeitsfehler unterlaufen, die mir sonst nicht passieren.",
+     "Ich möchte daher vorschlagen, einen der kleinen Besprechungsräume als Ruheraum einzurichten, den man stundenweise für konzentrierte Arbeit buchen kann. Alternativ wären zwei Homeoffice-Tage pro Woche eine Lösung.",
+     "Hätten Sie in den nächsten Tagen Zeit für ein kurzes Gespräch?",
+     "Mit freundlichen Grüßen",
+     "Elif Arslan"
+    ],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "gz1k1",
+    "ty": "sprechen",
+    "n": {
+     "de": "Sprechen Teil 1 · Vortrag",
+     "tr": "Konuşma 1 · Sunum",
+     "en": "Speaking 1 · Talk",
+     "ar": "المحادثة 1 · عرض",
+     "uk": "Говоріння 1 · Доповідь"
+    },
+    "t": [
+     "Halten Sie einen Vortrag im Seminarstil (circa fünf Minuten) zum Thema „Langeweile – ein unterschätztes Gefühl?“. Beantworten Sie danach Fragen Ihres Partners (circa zwei Minuten)."
+    ],
+    "q": [],
+    "p": [
+     "Beschreiben Sie, wie Langeweile im Alltag wahrgenommen wird.",
+     "Erläutern Sie mögliche positive und negative Folgen.",
+     "Vergleichen Sie mit der Situation in Ihrem Herkunftsland.",
+     "Nehmen Sie begründet Stellung."
+    ],
+    "m": [
+     "In meinem Vortrag möchte ich der Frage nachgehen, ob Langeweile zu Unrecht einen so schlechten Ruf hat. Ich gehe dabei in drei Schritten vor: Zunächst beschreibe ich, wie wir Langeweile erleben, anschließend erläutere ich ihre Folgen, und zum Schluss nehme ich Stellung.",
+     "Im Alltag versuchen die meisten Menschen, Langeweile um jeden Preis zu vermeiden. Jede Wartezeit wird mit dem Smartphone überbrückt. Dabei weisen Studien darauf hin, dass Phasen ohne äußere Reize die Kreativität fördern können, weil das Gehirn Zeit hat, Gedanken neu zu verknüpfen. Andererseits kann chronische Langeweile, etwa in einem monotonen Beruf, krank machen.",
+     "In meinem Herkunftsland gilt es eher als unhöflich, sich zu langweilen, besonders in Gesellschaft. Kinder werden aber traditionell weniger verplant als hier, was ihnen mehr Freiraum lässt.",
+     "Abschließend möchte ich festhalten: Langeweile ist weder gut noch schlecht, sie ist ein Signal. Entscheidend ist, wie wir darauf reagieren. Ich danke Ihnen für Ihre Aufmerksamkeit und freue mich auf Ihre Fragen."
+    ],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "gz1k2",
+    "ty": "sprechen",
+    "n": {
+     "de": "Sprechen Teil 2 · Diskussion",
+     "tr": "Konuşma 2 · Tartışma",
+     "en": "Speaking 2 · Discussion",
+     "ar": "المحادثة 2 · نقاش",
+     "uk": "Говоріння 2 · Дискусія"
+    },
+    "t": [
+     "Diskutieren Sie mit Ihrem Partner die Frage: „Sollten Übersetzungen in Behörden künftig vollständig von KI erstellt werden?“ Berücksichtigen Sie: Kosten, Qualität und Haftung, Zugang für Menschen ohne Deutschkenntnisse, Arbeitsplätze."
+    ],
+    "q": [],
+    "p": [
+     "Eigene Position darlegen und begründen",
+     "Auf Argumente des Partners eingehen und widersprechen",
+     "Die vier Gesichtspunkte einbeziehen",
+     "Zu einem Ergebnis kommen oder Unterschiede festhalten"
+    ],
+    "m": [
+     "Ich halte es für problematisch, Behördenübersetzungen vollständig Maschinen zu überlassen. Wenn es um Aufenthaltsrecht oder Sozialleistungen geht, kann ein Übersetzungsfehler gravierende Folgen haben – und dann stellt sich die Frage, wer haftet.",
+     "Du hast natürlich recht, dass KI enorme Kosten sparen und Wartezeiten verkürzen würde. Gerade Menschen, die eine seltene Sprache sprechen, bekämen schneller Zugang zu Informationen. Das ist ein starkes Argument.",
+     "Wie wäre es mit einem Kompromiss: Standardschreiben werden maschinell übersetzt, aber Bescheide mit rechtlicher Wirkung prüft eine Fachkraft? Dann blieben auch qualifizierte Arbeitsplätze erhalten.",
+     "Wir sind uns also einig, dass KI eingesetzt werden sollte, unterscheiden uns aber darin, wie weit die menschliche Kontrolle gehen muss."
+    ],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "gz2l1",
+    "ty": "bausteine",
+    "n": {
+     "de": "Lesen Teil 1 · Lückentext",
+     "tr": "Okuma 1 · Boşluklu metin",
+     "en": "Reading 1 · Gapped text",
+     "ar": "القراءة 1 · نص بفراغات",
+     "uk": "Читання 1 · Текст із пропусками"
+    },
+    "t": [
+     "Sie lesen in einer Zeitschrift einen Artikel über ein Theater, das in Dörfern spielt. Wählen Sie für jede Lücke die richtige Lösung.",
+     "Seit zehn Jahren tourt das „Theater auf Rädern“ durch die ländlichen Regionen Mecklenburgs. Gespielt wird in Scheunen, Gemeindesälen und Turnhallen – überall dort, wo es (1) ______ kein Theater gibt. Das Ensemble besteht aus sechs Schauspielerinnen und Schauspielern, die nicht nur auf der Bühne stehen, sondern auch die Kulissen (2) ______ und den Bus fahren.",
+     "Die Idee stammt von der Regisseurin Katrin Moll, die selbst in einem kleinen Dorf aufgewachsen ist. „Kultur darf kein Privileg der Großstädte sein“, sagt sie. (3) ______ kamen oft nur eine Handvoll Zuschauer, inzwischen sind viele Vorstellungen ausverkauft.",
+     "Das liegt auch daran, dass das Ensemble die Menschen vor Ort (4) ______: Vor jeder neuen Produktion führen die Schauspieler Gespräche mit Bewohnerinnen und Bewohnern, deren Geschichten später (5) ______ die Stücke einfließen.",
+     "Finanziell steht das Projekt (6) ______. Die Förderung durch das Land ist jeweils nur für zwei Jahre gesichert, und die Eintrittspreise sind bewusst niedrig gehalten. Moll hofft deshalb auf Stiftungen, (7) ______ Interesse an kultureller Teilhabe auf dem Land wächst.",
+     "„Wenn wir aufhören müssten“, sagt sie, „wäre das nicht nur für uns ein Verlust, sondern für Orte, in denen (8) ______ kaum noch etwas stattfindet.“"
+    ],
+    "q": [
+     [
+      "mc",
+      "Lücke 1",
+      "weit und breit",
+      "nah und fern",
+      "hin und her",
+      "ab und zu"
+     ],
+     [
+      "mc",
+      "Lücke 2",
+      "aufbauen",
+      "aufheben",
+      "aufnehmen",
+      "aufgeben"
+     ],
+     [
+      "mc",
+      "Lücke 3",
+      "Anfangs",
+      "Zuletzt",
+      "Ehemals",
+      "Neulich"
+     ],
+     [
+      "mc",
+      "Lücke 4",
+      "einbezieht",
+      "einsieht",
+      "einräumt",
+      "einwendet"
+     ],
+     [
+      "mc",
+      "Lücke 5",
+      "in",
+      "an",
+      "auf",
+      "über"
+     ],
+     [
+      "mc",
+      "Lücke 6",
+      "auf wackligen Beinen",
+      "auf großem Fuß",
+      "unter einem guten Stern",
+      "in den Startlöchern"
+     ],
+     [
+      "mc",
+      "Lücke 7",
+      "deren",
+      "die",
+      "denen",
+      "dessen"
+     ],
+     [
+      "mc",
+      "Lücke 8",
+      "sonst",
+      "somit",
+      "sogar",
+      "sowieso"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "gz2l2",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 2 · Zeitschriftenartikel",
+     "tr": "Okuma 2 · Dergi makalesi",
+     "en": "Reading 2 · Magazine article",
+     "ar": "القراءة 2 · مقال في مجلة",
+     "uk": "Читання 2 · Журнальна стаття"
+    },
+    "t": [
+     "Sie lesen in einer Zeitschrift einen Artikel über Mehrsprachigkeit in Familien. Wählen Sie bei jeder Aufgabe die richtige Lösung.",
+     "Lange Zeit galt es als Risiko, Kinder mit mehreren Sprachen aufwachsen zu lassen. Eltern wurde geraten, sich auf die Landessprache zu konzentrieren, damit das Kind in der Schule nicht benachteiligt werde. Diese Empfehlung beruhte allerdings weniger auf wissenschaftlichen Erkenntnissen als auf der Sorge, die Kinder könnten die Sprachen vermischen und keine richtig beherrschen.",
+     "Heute weiß man, dass das Vermischen von Sprachen ein normaler Teil der Entwicklung ist. Kinder, die in einem Satz von einer Sprache in die andere wechseln, sind nicht verwirrt; sie nutzen vielmehr alle Mittel, die ihnen zur Verfügung stehen. Erwachsene Mehrsprachige tun übrigens oft dasselbe, wenn sie sich mit Menschen unterhalten, die ebenfalls beide Sprachen sprechen.",
+     "Dass mehrsprachige Kinder in einer einzelnen Sprache anfangs einen kleineren Wortschatz haben können, bestreitet niemand. Zählt man jedoch die Wörter in allen Sprachen zusammen, liegen sie meist gleichauf mit einsprachigen Gleichaltrigen. Häufig gleichen sich die Unterschiede bis zum Ende der Grundschulzeit aus, vorausgesetzt, die Kinder erhalten ausreichend Kontakt mit beiden Sprachen.",
+     "Genau hier liegt allerdings die Schwierigkeit. Die Familiensprache wird oft nur zu Hause gesprochen und verliert an Bedeutung, sobald das Kind in die Kita kommt. Viele Jugendliche verstehen die Sprache ihrer Eltern zwar noch, sprechen sie aber kaum. Fachleute empfehlen deshalb, die Familiensprache bewusst zu pflegen, etwa durch Bücher, Kontakte zu Verwandten oder herkunftssprachlichen Unterricht.",
+     "Die viel zitierten kognitiven Vorteile der Mehrsprachigkeit – etwa eine bessere Konzentrationsfähigkeit – sind in der Forschung inzwischen umstritten. Neuere Studien konnten sie nicht immer bestätigen. Für viele Familien ist das aber auch nicht der entscheidende Punkt. Ihnen geht es darum, dass die Kinder mit Großeltern sprechen können und einen Zugang zu ihrer Herkunft behalten."
+    ],
+    "q": [
+     [
+      "mc",
+      "Worauf beruhte die frühere Empfehlung, nur die Landessprache zu sprechen?",
+      "vor allem auf Befürchtungen",
+      "auf eindeutigen Forschungsergebnissen",
+      "auf Erfahrungen von Lehrkräften"
+     ],
+     [
+      "mc",
+      "Wie wird das Wechseln zwischen Sprachen heute bewertet?",
+      "als normale Strategie",
+      "als Zeichen von Überforderung",
+      "als Hinweis auf eine Störung"
+     ],
+     [
+      "mc",
+      "Was sagt der Text über den Wortschatz mehrsprachiger Kinder?",
+      "Insgesamt ist er meist nicht kleiner.",
+      "Er ist in jeder Sprache größer.",
+      "Er bleibt dauerhaft kleiner."
+     ],
+     [
+      "mc",
+      "Unter welcher Bedingung gleichen sich Unterschiede aus?",
+      "wenn die Kinder genug Kontakt mit beiden Sprachen haben",
+      "wenn die Kinder früh eingeschult werden",
+      "wenn die Eltern nur Deutsch sprechen"
+     ],
+     [
+      "mc",
+      "Welches Problem entsteht häufig ab der Kita?",
+      "Die Familiensprache wird weniger wichtig.",
+      "Die Kinder lernen kein Deutsch.",
+      "Die Eltern sprechen nicht mehr mit dem Kind."
+     ],
+     [
+      "mc",
+      "Was gilt für die kognitiven Vorteile der Mehrsprachigkeit?",
+      "Sie sind wissenschaftlich nicht eindeutig belegt.",
+      "Sie sind eindeutig nachgewiesen.",
+      "Sie betreffen nur Erwachsene."
+     ],
+     [
+      "mc",
+      "Was ist vielen Familien am wichtigsten?",
+      "die Verbindung zu Verwandten und zur Herkunft",
+      "bessere Schulnoten",
+      "Vorteile im späteren Beruf"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "gz2l3",
+    "ty": "bausteine",
+    "n": {
+     "de": "Lesen Teil 3 · Sätze einfügen",
+     "tr": "Okuma 3 · Cümle yerleştirme",
+     "en": "Reading 3 · Inserting sentences",
+     "ar": "القراءة 3 · إدراج جمل",
+     "uk": "Читання 3 · Вставлення речень"
+    },
+    "t": [
+     "Sie lesen eine Reportage aus einer Wochenzeitung. Welche Sätze a bis j passen in die Lücken 1 bis 8? Zwei Sätze passen nicht.",
+     "Um halb fünf morgens ist es auf dem Großmarkt in München schon laut. Gabelstapler rangieren zwischen Paletten mit Salat, Äpfeln und Spargel. (1) ______ Mittendrin steht Ludwig Brenner, der seit 31 Jahren Obst verkauft.",
+     "Brenner hat den Wandel des Marktes miterlebt. (2) ______ Viele Restaurants bestellen inzwischen online bei großen Lieferdiensten.",
+     "Trotzdem denkt er nicht ans Aufhören. (3) ______ Manche Kunden kennt er seit Jahrzehnten, mit einigen ist er befreundet. (4) ______",
+     "Seit einigen Jahren kommen auch neue Kunden: junge Köchinnen und Köche, die Wert auf regionale Ware legen. (5) ______ Brenner freut das, auch wenn die Gespräche länger dauern als früher.",
+     "Die Stadt plant, den Markt in den nächsten Jahren zu modernisieren. (6) ______ Brenner sieht es gelassen. (7) ______",
+     "Um zehn Uhr ist der Markt fast leer. Brenner fegt seinen Stand und setzt sich für einen Kaffee auf eine Kiste. (8) ______"
+    ],
+    "q": [
+     [
+      "zu",
+      "Lücke 1",
+      "Hier kaufen die Händler ein, die später die Wochenmärkte und Restaurants der Stadt beliefern."
+     ],
+     [
+      "zu",
+      "Lücke 2",
+      "Früher gab es hier über hundert Familienbetriebe, heute sind es kaum noch vierzig."
+     ],
+     [
+      "zu",
+      "Lücke 3",
+      "Was ihn hält, sind vor allem die Menschen."
+     ],
+     [
+      "zu",
+      "Lücke 4",
+      "Wenn einer von ihnen einmal fehlt, ruft er an und fragt, ob alles in Ordnung ist."
+     ],
+     [
+      "zu",
+      "Lücke 5",
+      "Sie wollen wissen, von welchem Hof die Tomaten stammen und wie sie angebaut wurden."
+     ],
+     [
+      "zu",
+      "Lücke 6",
+      "Die Händler befürchten, dass die Standmieten danach deutlich steigen."
+     ],
+     [
+      "zu",
+      "Lücke 7",
+      "Er hat schon zwei Umbauten erlebt und weiß, dass am Ende meist alles halb so schlimm wird."
+     ],
+     [
+      "zu",
+      "Lücke 8",
+      "Für ihn beginnt jetzt der Feierabend, für die meisten Münchner gerade erst der Arbeitstag."
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Hier kaufen die Händler ein, die später die Wochenmärkte und Restaurants der Stadt beliefern.",
+     "Früher gab es hier über hundert Familienbetriebe, heute sind es kaum noch vierzig.",
+     "Was ihn hält, sind vor allem die Menschen.",
+     "Wenn einer von ihnen einmal fehlt, ruft er an und fragt, ob alles in Ordnung ist.",
+     "Sie wollen wissen, von welchem Hof die Tomaten stammen und wie sie angebaut wurden.",
+     "Die Händler befürchten, dass die Standmieten danach deutlich steigen.",
+     "Er hat schon zwei Umbauten erlebt und weiß, dass am Ende meist alles halb so schlimm wird.",
+     "Für ihn beginnt jetzt der Feierabend, für die meisten Münchner gerade erst der Arbeitstag.",
+     "Sein Sohn wird den Stand im nächsten Jahr übernehmen.",
+     "Der Markt ist deshalb nur noch an zwei Tagen pro Woche geöffnet."
+    ],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "gz2l4",
+    "ty": "lesen",
+    "n": {
+     "de": "Lesen Teil 4 · Drei Positionen",
+     "tr": "Okuma 4 · Üç görüş",
+     "en": "Reading 4 · Three positions",
+     "ar": "القراءة 4 · ثلاثة مواقف",
+     "uk": "Читання 4 · Три позиції"
+    },
+    "t": [
+     "Sie lesen in einem Wissenschaftsmagazin Beiträge von drei Fachleuten zum Thema „Sollten Hausaufgaben abgeschafft werden?“. Welche Aussage passt zu welcher Person? Wenn eine Aussage zu keiner Person passt, wählen Sie „keine Person“.",
+     "Person A, Prof. Dr. Ulrich Sand, Bildungsforscher: Die Forschungslage ist eindeutiger, als viele denken: In der Grundschule haben Hausaufgaben kaum einen messbaren Effekt auf die Leistung. In höheren Klassen sieht es anders aus, allerdings nur, wenn die Aufgaben gut auf den Unterricht abgestimmt sind und von der Lehrkraft besprochen werden. Ein pauschales Verbot halte ich deshalb für ebenso falsch wie das gedankenlose Verteilen von Arbeitsblättern.",
+     "Person B, Helga Doğan, Schulleiterin: Wir haben an unserer Gesamtschule vor fünf Jahren die klassischen Hausaufgaben durch Lernzeiten im Ganztag ersetzt. Die Kinder arbeiten in der Schule, und Lehrkräfte stehen für Fragen bereit. Seitdem gibt es zu Hause deutlich weniger Streit. Manche Eltern vermissen allerdings den Einblick in das, was ihr Kind gerade lernt.",
+     "Person C, Marco Engel, Vater von drei Kindern: Hausaufgaben verstärken die soziale Ungleichheit. Wer Eltern hat, die helfen können oder Nachhilfe bezahlen, ist im Vorteil. Meine Frau und ich arbeiten beide Vollzeit, abends sind alle müde. Dass unser Familienleben sich nach dem Stundenplan richten muss, finde ich nicht in Ordnung."
+    ],
+    "q": [
+     [
+      "zu",
+      "Die Wirkung hängt vom Alter der Schüler ab.",
+      "Person A"
+     ],
+     [
+      "zu",
+      "Hausaufgaben belasten den Alltag berufstätiger Eltern.",
+      "Person C"
+     ],
+     [
+      "zu",
+      "Die Schule hat ein alternatives Modell eingeführt.",
+      "Person B"
+     ],
+     [
+      "zu",
+      "Hausaufgaben sollten in allen Klassenstufen verdoppelt werden.",
+      "keine Person"
+     ],
+     [
+      "zu",
+      "Kinder aus wohlhabenden Familien profitieren besonders.",
+      "Person C"
+     ],
+     [
+      "zu",
+      "Ein generelles Verbot ist nicht sinnvoll.",
+      "Person A"
+     ],
+     [
+      "zu",
+      "Einige Eltern wünschen sich mehr Informationen über den Lernstand.",
+      "Person B"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Person A",
+     "Person B",
+     "Person C",
+     "keine Person"
+    ],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "gz2h1",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 1 · Podcast",
+     "tr": "Dinleme 1 · Podcast",
+     "en": "Listening 1 · Podcast",
+     "ar": "الاستماع 1 · بودكاست",
+     "uk": "Слухання 1 · Подкаст"
+    },
+    "t": [
+     "Sie hören einen Podcast, in dem drei Ausstellungen vorgestellt werden. Welche Aussage passt zu welcher Ausstellung? Sie hören den Text einmal.",
+     "Hallo und willkommen bei „Kulturfenster“. Heute empfehle ich Ihnen drei Ausstellungen. Die erste, „Lichtspiele“, ist im Kunstmuseum Bonn zu sehen und zeigt Installationen von jungen Künstlerinnen und Künstlern, die mit Licht und Schatten arbeiten. Man darf vieles anfassen und ausprobieren, deshalb ist die Ausstellung auch für Kinder ideal. Am Wochenende ist es allerdings sehr voll – kommen Sie lieber unter der Woche.",
+     "Die zweite Ausstellung, „Arbeit am Fluss“, findet im Industriemuseum Duisburg statt. Sie erzählt die Geschichte der Hafenarbeiter im 20. Jahrhundert, vor allem mit Fotografien und Tonaufnahmen von Zeitzeugen. Die Ausstellung ist eher klein, aber sehr sorgfältig gemacht. Besonders berührend fand ich die Interviews mit Witwen von Arbeitern. Der Eintritt ist übrigens frei.",
+     "Zum Schluss „Fremde Gärten“ im Botanischen Garten Leipzig. Hier geht es um Pflanzen, die von Einwanderern nach Europa gebracht wurden – vom Koriander bis zur Tomate. Neben den Gewächshäusern gibt es eine kleine Schau mit Rezepten und Familiengeschichten. Wer im Sommer kommt, kann außerdem an Führungen teilnehmen, die von Gärtnerinnen geleitet werden."
+    ],
+    "q": [
+     [
+      "zu",
+      "Besucher können die Kunstwerke berühren.",
+      "Ausstellung a: Lichtspiele"
+     ],
+     [
+      "zu",
+      "Man muss nichts bezahlen.",
+      "Ausstellung b: Arbeit am Fluss"
+     ],
+     [
+      "zu",
+      "In bestimmten Monaten gibt es zusätzliche Angebote.",
+      "Ausstellung c: Fremde Gärten"
+     ],
+     [
+      "zu",
+      "Zu bestimmten Zeiten ist der Andrang groß.",
+      "Ausstellung a: Lichtspiele"
+     ],
+     [
+      "zu",
+      "Es kommen Menschen zu Wort, die die Zeit selbst erlebt haben.",
+      "Ausstellung b: Arbeit am Fluss"
+     ],
+     [
+      "zu",
+      "Es geht auch um Kochen und Essen.",
+      "Ausstellung c: Fremde Gärten"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Ausstellung a: Lichtspiele",
+     "Ausstellung b: Arbeit am Fluss",
+     "Ausstellung c: Fremde Gärten"
+    ],
+    "ex": "goethe,probe,einmal"
+   },
+   {
+    "id": "gz2h2",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 2 · Interview mit einem Experten",
+     "tr": "Dinleme 2 · Uzman röportajı",
+     "en": "Listening 2 · Expert interview",
+     "ar": "الاستماع 2 · مقابلة مع خبير",
+     "uk": "Слухання 2 · Інтерв'ю з експертом"
+    },
+    "t": [
+     "Sie hören ein Interview mit einem Verkehrsforscher. Entscheiden Sie: Stimmt die Aussage, stimmt sie nicht, oder wird dazu nichts gesagt? Sie hören den Text zweimal.",
+     "Herr Dr. Kühne, Sie untersuchen, warum Menschen das Auto nehmen, obwohl es Alternativen gibt. Was haben Sie herausgefunden? — Die meisten Entscheidungen sind keine Entscheidungen, sondern Gewohnheiten. Wer einmal mit dem Auto zur Arbeit fährt, denkt darüber kaum noch nach. Interessant wird es bei Umbrüchen: Umzug, neuer Job, Geburt eines Kindes. Dann werden Gewohnheiten neu gebildet.",
+     "Kann man das nutzen? — Durchaus. Einige Städte schenken Neubürgern ein Monatsticket für den Nahverkehr. Die Auswertung zeigt, dass ein beachtlicher Teil danach dabeibleibt. Das ist deutlich wirksamer als jede Werbekampagne.",
+     "Wie wichtig ist der Preis? — Weniger, als man meint. Menschen überschätzen die Kosten des Nahverkehrs und unterschätzen die des Autos, weil sie Versicherung, Wertverlust und Reparaturen nicht mitrechnen. Entscheidender sind Verlässlichkeit und Taktung. Ein Bus, der nur jede Stunde fährt, ist für viele keine Alternative.",
+     "Und auf dem Land? — Da ist das Auto oft tatsächlich unverzichtbar. Aber auch dort gibt es Ansätze, etwa Rufbusse, die man per App bestellt. Die funktionieren erstaunlich gut, wenn sie zuverlässig kommen.",
+     "Was halten Sie von Fahrverboten in Innenstädten? — Verbote allein erzeugen vor allem Widerstand. Wirksamer ist es, wenn sich der Straßenraum sichtbar verändert, wenn also aus Parkplätzen Sitzbänke und Radwege werden. Dann merken die Leute, was sie gewinnen, nicht nur, was sie verlieren.",
+     "Fahren Sie selbst Auto? — Ich besitze keines mehr, nutze aber ab und zu Carsharing. Und ich gebe zu: Manchmal vermisse ich es."
+    ],
+    "q": [
+     [
+      "zu",
+      "Viele fahren aus Gewohnheit mit dem Auto.",
+      "stimmt"
+     ],
+     [
+      "zu",
+      "Bei Lebensveränderungen ändern Menschen ihr Verkehrsverhalten leichter.",
+      "stimmt"
+     ],
+     [
+      "zu",
+      "Werbekampagnen sind wirksamer als kostenlose Tickets.",
+      "stimmt nicht"
+     ],
+     [
+      "zu",
+      "Die kostenlosen Tickets werden von der Bundesregierung finanziert.",
+      "dazu wird nichts gesagt"
+     ],
+     [
+      "zu",
+      "Viele unterschätzen, was ein Auto tatsächlich kostet.",
+      "stimmt"
+     ],
+     [
+      "zu",
+      "Rufbusse auf dem Land haben sich nicht bewährt.",
+      "stimmt nicht"
+     ],
+     [
+      "zu",
+      "Junge Menschen nutzen Rufbusse häufiger als ältere.",
+      "dazu wird nichts gesagt"
+     ],
+     [
+      "zu",
+      "Kühne hält Fahrverbote für die beste Lösung.",
+      "stimmt nicht"
+     ],
+     [
+      "zu",
+      "Kühne hat kein eigenes Auto mehr.",
+      "stimmt"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "stimmt",
+     "stimmt nicht",
+     "dazu wird nichts gesagt"
+    ],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "gz2h3",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 3 · Radiodiskussion",
+     "tr": "Dinleme 3 · Radyo tartışması",
+     "en": "Listening 3 · Radio discussion",
+     "ar": "الاستماع 3 · نقاش إذاعي",
+     "uk": "Слухання 3 · Радіодискусія"
+    },
+    "t": [
+     "Sie hören eine Radiodiskussion über das Arbeiten im Ruhestand in vier Abschnitten. Wählen Sie die richtige Lösung. Sie hören jeden Abschnitt einmal.",
+     "Abschnitt 1. Moderatorin: Immer mehr Menschen arbeiten nach dem Renteneintritt weiter. Herr Stahl, Sie sind 71 und beraten noch Unternehmen. Warum? — Stahl: Ehrlich gesagt nicht wegen des Geldes. Ich habe gemerkt, dass mir nach drei Monaten Ruhestand die Struktur fehlte. Und ich möchte meine Erfahrung weitergeben.",
+     "Abschnitt 2. Frau Behrens: Bei Herrn Stahl ist das eine freie Entscheidung. In meiner Beratungsstelle erlebe ich aber viele, die weiterarbeiten müssen, weil die Rente nicht reicht – Reinigungskräfte, Paketboten. Für sie ist das keine Selbstverwirklichung, sondern Notwendigkeit, oft unter körperlich harten Bedingungen.",
+     "Abschnitt 3. Moderatorin: Die Politik möchte Arbeit im Alter steuerlich attraktiver machen. — Behrens: Das hilft vor allem denen, die ohnehin gut verdienen. — Stahl: Da muss ich widersprechen. Auch wer einen Minijob hat, profitiert, wenn weniger abgezogen wird. Aber ich gebe zu, dass das Grundproblem niedriger Renten damit nicht gelöst ist.",
+     "Abschnitt 4. Moderatorin: Was müsste sich ändern? — Behrens: Wir brauchen eine Rente, die zum Leben reicht, damit Arbeit im Alter wirklich freiwillig ist. — Stahl: Und Arbeitgeber müssten flexibler werden. Viele Ältere würden gern zwei Tage pro Woche arbeiten, aber solche Modelle gibt es kaum."
+    ],
+    "q": [
+     [
+      "mc",
+      "Abschnitt 1: Warum arbeitet Herr Stahl weiter?",
+      "Ihm fehlte ein geregelter Alltag.",
+      "Er braucht das Einkommen.",
+      "Sein früherer Arbeitgeber hat ihn gebeten."
+     ],
+     [
+      "mc",
+      "Abschnitt 1: Was ist Stahl außerdem wichtig?",
+      "sein Wissen weiterzugeben",
+      "neue Kontakte zu knüpfen",
+      "im Ausland zu arbeiten"
+     ],
+     [
+      "mc",
+      "Abschnitt 2: Was erlebt Frau Behrens in ihrer Beratungsstelle?",
+      "Viele arbeiten im Alter aus finanzieller Not.",
+      "Viele Rentner langweilen sich.",
+      "Viele finden keine Arbeit mehr."
+     ],
+     [
+      "mc",
+      "Abschnitt 2: Wie beschreibt sie die Arbeit dieser Menschen?",
+      "oft körperlich belastend",
+      "meist gut bezahlt",
+      "überwiegend im Büro"
+     ],
+     [
+      "mc",
+      "Abschnitt 3: Wie bewertet Behrens die steuerlichen Pläne?",
+      "Sie nutzen vor allem Gutverdienenden.",
+      "Sie lösen das Problem der Altersarmut.",
+      "Sie sind zu kompliziert."
+     ],
+     [
+      "mc",
+      "Abschnitt 3: Was räumt Stahl ein?",
+      "Niedrige Renten werden dadurch nicht behoben.",
+      "Minijobber haben keinen Vorteil.",
+      "Die Pläne sind zu teuer."
+     ],
+     [
+      "mc",
+      "Abschnitt 4: Was fordert Behrens?",
+      "ausreichende Renten",
+      "ein höheres Rentenalter",
+      "mehr Minijobs"
+     ],
+     [
+      "mc",
+      "Abschnitt 4: Was wünscht sich Stahl von Arbeitgebern?",
+      "mehr Teilzeitangebote für Ältere",
+      "höhere Löhne",
+      "mehr Weiterbildung"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "goethe,probe,einmal"
+   },
+   {
+    "id": "gz2h4",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hören Teil 4 · Vortrag",
+     "tr": "Dinleme 4 · Konferans",
+     "en": "Listening 4 · Lecture",
+     "ar": "الاستماع 4 · محاضرة",
+     "uk": "Слухання 4 · Лекція"
+    },
+    "t": [
+     "Sie hören einen Vortrag über Vertrauen in der Wissenschaft. Wählen Sie die richtige Lösung. Sie hören den Text zweimal.",
+     "Meine Damen und Herren, Umfragen zeigen, dass die Mehrheit der Menschen in Deutschland der Wissenschaft grundsätzlich vertraut. Gleichzeitig ist eine lautstarke Minderheit entstanden, die wissenschaftlichen Aussagen pauschal misstraut. Ich möchte heute der Frage nachgehen, woher dieses Misstrauen kommt und was die Wissenschaft selbst dazu beiträgt.",
+     "Ein erster Grund liegt in einem Missverständnis darüber, wie Wissenschaft funktioniert. Viele erwarten von ihr endgültige Wahrheiten. Wissenschaftliches Wissen ist aber immer vorläufig, es wird überprüft und gegebenenfalls korrigiert. Wenn sich eine Empfehlung ändert, wirkt das auf manche wie ein Eingeständnis von Unfähigkeit – dabei ist es gerade ein Zeichen dafür, dass das System funktioniert.",
+     "Zweitens kommunizieren Forschende oft schlecht. Sie sprechen in Fachsprache, vermeiden klare Aussagen aus Angst vor Kritik von Kollegen oder – das andere Extrem – lassen sich in Talkshows zu zugespitzten Formulierungen hinreißen. Beides schadet der Glaubwürdigkeit.",
+     "Drittens spielt die Finanzierung eine Rolle. Wenn Studien von Unternehmen bezahlt werden, fragen sich Menschen zu Recht, ob die Ergebnisse unabhängig sind. Transparenz über Geldgeber ist daher unverzichtbar.",
+     "Was kann man tun? Ich halte wenig davon, Zweifelnde als dumm abzustempeln. Wirksamer ist es, Forschungsprozesse offenzulegen und auch Unsicherheiten ehrlich zu benennen. Studien zeigen, dass das Vertrauen dadurch nicht sinkt, sondern eher steigt. Und schließlich: Wissenschaft muss dort präsent sein, wo die Menschen sind – nicht nur in Fachzeitschriften, sondern in Schulen, Bibliotheken und auf dem Marktplatz."
+    ],
+    "q": [
+     [
+      "mc",
+      "Wie steht die Mehrheit der Bevölkerung zur Wissenschaft?",
+      "Sie vertraut ihr im Großen und Ganzen.",
+      "Sie misstraut ihr zunehmend.",
+      "Sie interessiert sich nicht für sie."
+     ],
+     [
+      "mc",
+      "Welches Missverständnis beschreibt der Redner?",
+      "dass Wissenschaft endgültige Gewissheiten liefert",
+      "dass Forschung zu teuer ist",
+      "dass nur Universitäten forschen"
+     ],
+     [
+      "mc",
+      "Wie bewertet der Redner geänderte Empfehlungen?",
+      "als Beweis für ein funktionierendes System",
+      "als Zeichen von Unfähigkeit",
+      "als Folge politischen Drucks"
+     ],
+     [
+      "mc",
+      "Welche Kommunikationsprobleme nennt er?",
+      "zu vorsichtige oder zu zugespitzte Aussagen",
+      "zu wenige Veröffentlichungen",
+      "fehlende Englischkenntnisse"
+     ],
+     [
+      "mc",
+      "Was fordert er bei der Finanzierung?",
+      "Offenlegung der Geldgeber",
+      "ein Verbot von Industrieförderung",
+      "höhere staatliche Mittel"
+     ],
+     [
+      "mc",
+      "Wie sollte man mit Zweifelnden umgehen?",
+      "sie nicht herabsetzen",
+      "sie ignorieren",
+      "sie von Diskussionen ausschließen"
+     ],
+     [
+      "mc",
+      "Was passiert laut Studien, wenn Unsicherheiten offen benannt werden?",
+      "Das Vertrauen nimmt eher zu.",
+      "Das Vertrauen sinkt deutlich.",
+      "Es ändert sich nichts."
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "gz2s1",
+    "ty": "schreiben",
+    "n": {
+     "de": "Schreiben Teil 1 · Forumsbeitrag",
+     "tr": "Yazma 1 · Forum yazısı",
+     "en": "Writing 1 · Forum post",
+     "ar": "الكتابة 1 · مشاركة في منتدى",
+     "uk": "Письмо 1 · Допис на форумі"
+    },
+    "t": [
+     "In einem Online-Forum wird diskutiert, ob Kinder von Anfang an mehrsprachig erzogen werden sollten. Schreiben Sie einen Diskussionsbeitrag (circa 230 Wörter)."
+    ],
+    "q": [],
+    "p": [
+     "Beschreiben Sie, in welchen Situationen Kinder mehrsprachig aufwachsen.",
+     "Nennen Sie Gründe, warum manche Eltern davon abraten.",
+     "Erläutern Sie, wie Familien Mehrsprachigkeit unterstützen können.",
+     "Formulieren Sie Ihre eigene Position und begründen Sie sie."
+    ],
+    "m": [
+     "Mehrsprachigkeit ist längst kein Ausnahmefall mehr. Kinder wachsen mit mehreren Sprachen auf, wenn ihre Eltern aus verschiedenen Ländern stammen, wenn die Familie eingewandert ist oder wenn sie eine internationale Kita besuchen.",
+     "Trotzdem hören Eltern immer wieder den Rat, sich auf eine Sprache zu beschränken. Dahinter steht meist die Sorge, das Kind könne die Sprachen durcheinanderbringen oder in der Schule zurückfallen. Manche fürchten auch, ihr eigenes Deutsch sei nicht gut genug, oder sie wollen, dass sich das Kind möglichst schnell anpasst.",
+     "Die Forschung zeigt allerdings, dass solche Sorgen meist unbegründet sind, sofern die Kinder ausreichend Kontakt mit allen Sprachen haben. Familien können viel dazu beitragen: Jedes Elternteil kann konsequent in seiner Sprache sprechen, man kann gemeinsam Bücher lesen, regelmäßig mit Verwandten telefonieren oder das Kind zum herkunftssprachlichen Unterricht schicken.",
+     "Ich persönlich bin überzeugt, dass Mehrsprachigkeit ein großes Geschenk ist. Sie verbindet Kinder mit ihrer Herkunft und eröffnet ihnen später berufliche Chancen. Wichtig erscheint mir aber, dass Eltern keinen übertriebenen Druck aufbauen. Wenn ein Kind eine Sprache vorübergehend verweigert, sollte man gelassen bleiben – Sprachen kommen oft wieder, wenn sie mit positiven Erlebnissen verbunden sind."
+    ],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "gz2s2",
+    "ty": "schreiben",
+    "n": {
+     "de": "Schreiben Teil 2 · Halbformelle Nachricht",
+     "tr": "Yazma 2 · Yarı resmî mesaj",
+     "en": "Writing 2 · Semi-formal message",
+     "ar": "الكتابة 2 · رسالة شبه رسمية",
+     "uk": "Письмо 2 · Напівофіційне повідомлення"
+    },
+    "t": [
+     "Sie haben an einer Weiterbildung Ihrer Firma teilgenommen, die nicht Ihren Erwartungen entsprach. Der Leiter der Personalentwicklung, Herr Seidel, bittet um Rückmeldung. Schreiben Sie ihm eine E-Mail (circa 120 Wörter)."
+    ],
+    "q": [],
+    "p": [
+     "Bedanken Sie sich für die Möglichkeit.",
+     "Beschreiben Sie, was nicht Ihren Erwartungen entsprach.",
+     "Nennen Sie, was gut war.",
+     "Machen Sie einen Verbesserungsvorschlag."
+    ],
+    "m": [
+     "Sehr geehrter Herr Seidel,",
+     "vielen Dank, dass ich am Seminar „Projektmanagement kompakt“ teilnehmen konnte, und für Ihre Bitte um Rückmeldung.",
+     "Offen gesagt hatte ich mir von der Weiterbildung mehr praktische Anteile erhofft. Ein Großteil der zwei Tage bestand aus Vorträgen zu Grundbegriffen, die den meisten Teilnehmenden bereits vertraut waren. Für Übungen an eigenen Projekten blieb kaum Zeit.",
+     "Positiv hervorheben möchte ich die Trainerin, die sehr kompetent auf Fragen eingegangen ist, sowie die gut aufbereiteten Unterlagen.",
+     "Für künftige Durchgänge würde ich vorschlagen, vorab den Kenntnisstand der Teilnehmenden abzufragen und zwei Niveaustufen anzubieten. Gern stehe ich für ein Gespräch zur Verfügung.",
+     "Mit freundlichen Grüßen",
+     "Tobias Wendt"
+    ],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "gz2k1",
+    "ty": "sprechen",
+    "n": {
+     "de": "Sprechen Teil 1 · Vortrag",
+     "tr": "Konuşma 1 · Sunum",
+     "en": "Speaking 1 · Talk",
+     "ar": "المحادثة 1 · عرض",
+     "uk": "Говоріння 1 · Доповідь"
+    },
+    "t": [
+     "Halten Sie einen Vortrag im Seminarstil (circa fünf Minuten) zum Thema „Kultur auf dem Land – Luxus oder Notwendigkeit?“. Beantworten Sie danach Fragen Ihres Partners (circa zwei Minuten)."
+    ],
+    "q": [],
+    "p": [
+     "Beschreiben Sie das kulturelle Angebot in ländlichen Regionen.",
+     "Erläutern Sie Ursachen für Unterschiede zwischen Stadt und Land.",
+     "Stellen Sie Lösungsansätze vor und bewerten Sie sie.",
+     "Nehmen Sie begründet Stellung."
+    ],
+    "m": [
+     "Mein Vortrag beschäftigt sich mit der Frage, ob kulturelle Angebote auf dem Land ein Luxus sind oder zur Grundversorgung gehören. Ich werde zuerst die Lage beschreiben, dann nach Ursachen fragen, Lösungsansätze vorstellen und schließlich Stellung nehmen.",
+     "In vielen ländlichen Regionen gibt es weder Kino noch Theater, und auch Bibliotheken schließen. Die Gründe sind vor allem finanzieller Natur: Kleine Gemeinden haben wenig Geld, und wegen der geringen Bevölkerungsdichte lohnen sich feste Einrichtungen oft nicht.",
+     "Es gibt jedoch vielversprechende Ansätze, etwa Wandertheater, mobile Bibliotheken oder Kulturvereine, die leerstehende Gebäude nutzen. Ihr Vorteil ist die Flexibilität, ihr Nachteil die unsichere Finanzierung, da Fördermittel meist befristet sind.",
+     "Ich bin der Auffassung, dass Kultur kein Luxus ist, sondern den Zusammenhalt stärkt und Regionen lebenswert macht. Deshalb sollte ihre Förderung langfristig gesichert werden. Vielen Dank – ich bin gespannt auf Ihre Fragen."
+    ],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "gz2k2",
+    "ty": "sprechen",
+    "n": {
+     "de": "Sprechen Teil 2 · Diskussion",
+     "tr": "Konuşma 2 · Tartışma",
+     "en": "Speaking 2 · Discussion",
+     "ar": "المحادثة 2 · نقاش",
+     "uk": "Говоріння 2 · Дискусія"
+    },
+    "t": [
+     "Diskutieren Sie mit Ihrem Partner die Frage: „Sollten Hausaufgaben an Schulen abgeschafft werden?“ Berücksichtigen Sie: Lernerfolg, Chancengleichheit, Familienleben, Alternativen wie Lernzeiten in der Schule."
+    ],
+    "q": [],
+    "p": [
+     "Eigene Position darlegen und begründen",
+     "Auf Argumente des Partners eingehen und widersprechen",
+     "Die vier Gesichtspunkte einbeziehen",
+     "Zu einem Ergebnis kommen oder Unterschiede festhalten"
+    ],
+    "m": [
+     "Ich bin dafür, klassische Hausaufgaben abzuschaffen, zumindest in der Grundschule. Sie bringen dort wenig und führen in vielen Familien zu Streit.",
+     "Ich verstehe deinen Einwand, dass Kinder lernen müssen, selbstständig zu arbeiten. Aber das können sie auch in betreuten Lernzeiten in der Schule – sogar besser, weil dann eine Lehrkraft helfen kann.",
+     "Außerdem ist es eine Frage der Gerechtigkeit: Nicht alle Kinder haben Eltern, die bei den Aufgaben helfen können.",
+     "Wir sind uns also einig, dass Übung wichtig ist. Uneinig sind wir darüber, ob sie zu Hause oder in der Schule stattfinden sollte."
+    ],
+    "ex": "goethe,probe"
+   },
+   {
+    "id": "hs1l1",
+    "ty": "bausteine",
+    "n": {
+     "de": "Leseverstehen Teil 1 · Textrekonstruktion",
+     "tr": "Okuma 1 · Metni yeniden kurma",
+     "en": "Reading 1 · Text reconstruction",
+     "ar": "القراءة 1 · إعادة بناء النص",
+     "uk": "Читання 1 · Реконструкція тексту"
+    },
+    "t": [
+     "Lesen Sie den Text und entscheiden Sie, welcher der Sätze a bis h in die Lücken 1 bis 6 passt. Zwei Sätze passen nicht.",
+     "Wer an einer deutschen Universität ein Studium beginnt, wird schnell mit dem Begriff „wissenschaftliches Arbeiten“ konfrontiert. Gemeint ist damit eine Reihe von Techniken und Haltungen, die für Seminararbeiten, Referate und Abschlussarbeiten vorausgesetzt werden. (1) ______",
+     "In der Schule genügt es häufig, den Inhalt eines Lehrbuchs korrekt wiederzugeben. An der Hochschule wird dagegen erwartet, dass Studierende eine eigene Fragestellung entwickeln und diese mithilfe der Fachliteratur bearbeiten. (2) ______ Vielmehr müssen unterschiedliche Ansätze miteinander verglichen und kritisch bewertet werden.",
+     "Eine zentrale Rolle spielt dabei der korrekte Umgang mit Quellen. Jede Aussage, die nicht von einem selbst stammt, muss belegt werden. (3) ______ Die Universitäten setzen inzwischen Software ein, die Texte auf Übereinstimmungen mit anderen Veröffentlichungen überprüft.",
+     "Neue Fragen wirft der Einsatz von KI-Programmen auf, die auf Knopfdruck ganze Absätze formulieren. (4) ______ Einheitliche Regeln gibt es bislang nicht.",
+     "Um Studierenden den Einstieg zu erleichtern, bieten fast alle Hochschulen Kurse und Schreibberatungen an. (5) ______ Fachleute fordern deshalb, wissenschaftliches Schreiben verpflichtend in die Studienordnungen aufzunehmen. (6) ______"
+    ],
+    "q": [
+     [
+      "zu",
+      "Lücke 1",
+      "Viele Erstsemester unterschätzen allerdings, wie sehr sich diese Anforderungen von denen der Schule unterscheiden."
+     ],
+     [
+      "zu",
+      "Lücke 2",
+      "Die bloße Zusammenfassung fremder Positionen reicht dafür nicht aus."
+     ],
+     [
+      "zu",
+      "Lücke 3",
+      "Wer dagegen verstößt, riskiert im schlimmsten Fall die Aberkennung seines Abschlusses."
+     ],
+     [
+      "zu",
+      "Lücke 4",
+      "Einige Hochschulen haben ihre Nutzung zunächst vollständig untersagt, andere erlauben sie unter der Bedingung, dass sie offengelegt wird."
+     ],
+     [
+      "zu",
+      "Lücke 5",
+      "Diese Angebote werden jedoch vor allem von Studierenden genutzt, die ohnehin gut zurechtkommen."
+     ],
+     [
+      "zu",
+      "Lücke 6",
+      "Nur so lasse sich verhindern, dass Herkunft und Vorbildung über den Studienerfolg entscheiden."
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Viele Erstsemester unterschätzen allerdings, wie sehr sich diese Anforderungen von denen der Schule unterscheiden.",
+     "Die bloße Zusammenfassung fremder Positionen reicht dafür nicht aus.",
+     "Wer dagegen verstößt, riskiert im schlimmsten Fall die Aberkennung seines Abschlusses.",
+     "Einige Hochschulen haben ihre Nutzung zunächst vollständig untersagt, andere erlauben sie unter der Bedingung, dass sie offengelegt wird.",
+     "Diese Angebote werden jedoch vor allem von Studierenden genutzt, die ohnehin gut zurechtkommen.",
+     "Nur so lasse sich verhindern, dass Herkunft und Vorbildung über den Studienerfolg entscheiden.",
+     "Deshalb werden Seminararbeiten an vielen Universitäten nicht mehr benotet.",
+     "In den Naturwissenschaften spielt das Schreiben dagegen keine Rolle."
+    ],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "hs1l2",
+    "ty": "lesen",
+    "n": {
+     "de": "Leseverstehen Teil 2 · Selektives Verstehen",
+     "tr": "Okuma 2 · Seçici anlama",
+     "en": "Reading 2 · Selective understanding",
+     "ar": "القراءة 2 · الفهم الانتقائي",
+     "uk": "Читання 2 · Вибіркове розуміння"
+    },
+    "t": [
+     "Lesen Sie den Text, der in fünf Abschnitte (A–E) gegliedert ist. Auf welchen Abschnitt beziehen sich die Aussagen? Ein Abschnitt kann zu mehreren Aussagen passen.",
+     "A. Mikroplastik – also Kunststoffteilchen, die kleiner als fünf Millimeter sind – wurde inzwischen fast überall nachgewiesen: in Flüssen, im arktischen Eis, im Trinkwasser und sogar in menschlichem Blut. Ein Teil wird bewusst hergestellt, etwa als Schleifmittel in Kosmetika. Der weitaus größere Teil entsteht jedoch, wenn größere Plastikgegenstände durch Sonne, Wind und Wellen zerfallen.",
+     "B. Eine der wichtigsten Quellen ist der Straßenverkehr. Beim Fahren reiben sich Reifen ab, und die feinen Partikel gelangen mit dem Regenwasser in Böden und Gewässer. Auch synthetische Kleidung trägt bei: Bei jedem Waschgang lösen sich Tausende Fasern, die von Kläranlagen nur teilweise zurückgehalten werden.",
+     "C. Wie gefährlich Mikroplastik für den Menschen ist, lässt sich bislang nicht abschließend beurteilen. Tierversuche deuten darauf hin, dass besonders kleine Partikel Entzündungen auslösen können. Ob sich diese Ergebnisse übertragen lassen, ist umstritten. Ein Problem für die Forschung besteht darin, dass es keine einheitlichen Messverfahren gibt, sodass sich Studien nur schwer vergleichen lassen.",
+     "D. Die Europäische Union hat erste Maßnahmen ergriffen. So ist der Zusatz von Mikroplastik in vielen Kosmetikprodukten inzwischen verboten, wobei für einige Produktgruppen lange Übergangsfristen gelten. Umweltverbände kritisieren, dass der Reifenabrieb, eine der größten Quellen, bisher kaum reguliert wird.",
+     "E. Auch Verbraucherinnen und Verbraucher können etwas tun, etwa indem sie Kleidung aus Naturfasern bevorzugen, spezielle Waschbeutel verwenden oder häufiger das Rad nehmen. Fachleute betonen jedoch, dass individuelle Maßnahmen nicht ausreichen. Entscheidend seien Vorgaben für Hersteller, etwa für abriebfestere Reifen oder Filter in Waschmaschinen."
+    ],
+    "q": [
+     [
+      "zu",
+      "Der Großteil der Partikel entsteht durch den Zerfall größerer Gegenstände.",
+      "Abschnitt A"
+     ],
+     [
+      "zu",
+      "Kläranlagen können nicht alle Fasern herausfiltern.",
+      "Abschnitt B"
+     ],
+     [
+      "zu",
+      "Unterschiedliche Messmethoden erschweren den Vergleich von Studien.",
+      "Abschnitt C"
+     ],
+     [
+      "zu",
+      "Für bestimmte Verbote gelten Ausnahmen über längere Zeit.",
+      "Abschnitt D"
+     ],
+     [
+      "zu",
+      "Ohne Regeln für die Industrie lässt sich das Problem nicht lösen.",
+      "Abschnitt E"
+     ],
+     [
+      "zu",
+      "Ob Ergebnisse aus Tierversuchen für Menschen gelten, ist unklar.",
+      "Abschnitt C"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Abschnitt A",
+     "Abschnitt B",
+     "Abschnitt C",
+     "Abschnitt D",
+     "Abschnitt E"
+    ],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "hs1l3",
+    "ty": "lesen",
+    "n": {
+     "de": "Leseverstehen Teil 3 · Detail- und Globalverstehen",
+     "tr": "Okuma 3 · Ayrıntılı ve genel anlama",
+     "en": "Reading 3 · Detailed and global understanding",
+     "ar": "القراءة 3 · الفهم التفصيلي والعام",
+     "uk": "Читання 3 · Детальне й загальне розуміння"
+    },
+    "t": [
+     "Lesen Sie den Text. Entscheiden Sie bei den Aussagen 1–11, ob sie richtig oder falsch sind oder ob der Text dazu nichts sagt. Wählen Sie dann die passende Überschrift.",
+     "Seit einigen Jahren wird an deutschen Hochschulen intensiv über die Frage diskutiert, wie viel Präsenz ein Studium braucht. Während der Pandemie hatten nahezu alle Universitäten ihre Lehre innerhalb weniger Wochen auf digitale Formate umgestellt. Was als Notlösung begann, hat die Lehre nachhaltig verändert: Vorlesungsaufzeichnungen, Online-Sprechstunden und digitale Prüfungen sind vielerorts geblieben.",
+     "Befragungen zeigen ein gespaltenes Bild. Viele Studierende schätzen die Flexibilität, insbesondere jene, die neben dem Studium arbeiten, Kinder betreuen oder weit entfernt wohnen. Für sie bedeutet eine aufgezeichnete Vorlesung, dass sie den Stoff dann bearbeiten können, wenn es ihr Alltag zulässt. Gleichzeitig berichten zahlreiche Studierende, dass ihnen während der digitalen Semester der Kontakt zu Kommilitoninnen und Kommilitonen gefehlt habe. Besonders Erstsemester hätten Schwierigkeiten gehabt, Lerngruppen zu bilden und sich an der Hochschule zurechtzufinden.",
+     "Lehrende sehen die Entwicklung ebenfalls ambivalent. Einerseits ermöglichen digitale Formate es, Inhalte anschaulicher aufzubereiten, etwa durch kurze Videos oder interaktive Übungen. Andererseits ist der Aufwand für die Produktion hochwertiger Materialien erheblich, und nicht jede Hochschule verfügt über die nötige technische Unterstützung. Hinzu kommt, dass Lehrende in Online-Seminaren kaum erkennen, ob die Teilnehmenden dem Stoff folgen können, weil viele ihre Kamera ausgeschaltet lassen.",
+     "In der Bildungsforschung hat sich das Konzept des „Blended Learning“ durchgesetzt, also eine Kombination aus Präsenz- und Online-Phasen. Die Idee: Wissensvermittlung, die sich gut im eigenen Tempo bewältigen lässt, findet digital statt, während die gemeinsame Zeit im Seminarraum für Diskussionen, Übungen und Rückfragen genutzt wird. Studien deuten darauf hin, dass dieses Modell dem reinen Präsenzunterricht überlegen sein kann – allerdings nur, wenn die Präsenzphasen tatsächlich anders gestaltet werden und nicht bloß die Inhalte der Videos wiederholen.",
+     "Kritische Stimmen warnen davor, die Präsenz zu sehr zurückzudrängen. Universitäten seien nicht nur Orte der Wissensvermittlung, sondern auch der Begegnung und der Persönlichkeitsbildung. Gerade der zufällige Austausch auf dem Flur oder in der Mensa, aus dem manchmal neue Ideen oder Freundschaften entstehen, lasse sich digital nicht ersetzen. Zudem befürchten manche, dass Hochschulen aus Kostengründen versucht sein könnten, Lehrpersonal einzusparen, wenn Vorlesungen einmal aufgezeichnet sind.",
+     "Einige Hochschulen haben inzwischen klare Leitlinien formuliert. So legt eine Universität in Norddeutschland fest, dass mindestens zwei Drittel der Lehrveranstaltungen eines Studiengangs in Präsenz stattfinden müssen. Andere überlassen die Entscheidung den einzelnen Fachbereichen. Einig sind sich die meisten Beteiligten darin, dass es nicht um ein Entweder-oder geht, sondern darum, für jedes Lernziel das passende Format zu finden."
+    ],
+    "q": [
+     [
+      "zu",
+      "Die Umstellung auf digitale Lehre während der Pandemie erfolgte sehr schnell.",
+      "richtig"
+     ],
+     [
+      "zu",
+      "Nach der Pandemie sind alle digitalen Formate wieder abgeschafft worden.",
+      "falsch"
+     ],
+     [
+      "zu",
+      "Berufstätige Studierende profitieren besonders von aufgezeichneten Vorlesungen.",
+      "richtig"
+     ],
+     [
+      "zu",
+      "Erstsemester fanden in digitalen Semestern leichter Anschluss.",
+      "falsch"
+     ],
+     [
+      "zu",
+      "Studierende der Naturwissenschaften bevorzugen Präsenzveranstaltungen.",
+      "steht nicht im Text"
+     ],
+     [
+      "zu",
+      "Die Herstellung guter digitaler Materialien ist sehr aufwendig.",
+      "richtig"
+     ],
+     [
+      "zu",
+      "Lehrende können in Online-Seminaren leicht beurteilen, ob der Stoff verstanden wird.",
+      "falsch"
+     ],
+     [
+      "zu",
+      "Beim Blended Learning sollen Präsenzzeiten vor allem für Austausch genutzt werden.",
+      "richtig"
+     ],
+     [
+      "zu",
+      "Blended Learning ist in jedem Fall besser als Präsenzunterricht.",
+      "falsch"
+     ],
+     [
+      "zu",
+      "Manche befürchten Stellenabbau beim Lehrpersonal.",
+      "richtig"
+     ],
+     [
+      "zu",
+      "Die Mehrheit der Hochschulen schreibt einen festen Präsenzanteil vor.",
+      "steht nicht im Text"
+     ],
+     [
+      "mc",
+      "Welche Überschrift passt am besten zum Text?",
+      "Präsenz oder digital? Die Suche nach dem richtigen Maß",
+      "Digitale Lehre: das Ende der Universität",
+      "Warum Studierende Vorlesungen meiden"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "richtig",
+     "falsch",
+     "steht nicht im Text"
+    ],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "hs1b1",
+    "ty": "bausteine",
+    "n": {
+     "de": "Sprachbausteine · Lückentext",
+     "tr": "Dil yapıları · Boşluklu metin",
+     "en": "Language elements · Gapped text",
+     "ar": "عناصر لغوية · نص بفراغات",
+     "uk": "Мовні елементи · Текст із пропусками"
+    },
+    "t": [
+     "Lesen Sie den Text und entscheiden Sie, welches Wort in die Lücke passt.",
+     "Das Deutschlandstipendium unterstützt seit 2011 begabte Studierende (1) ______ monatlich 300 Euro. Die Hälfte des Betrags (2) ______ private Förderer wie Unternehmen, Stiftungen (3) ______ Privatpersonen, die andere Hälfte steuert der Bund (4) ______.",
+     "Anders als bei vielen anderen Stipendien spielt das Einkommen der Eltern (5) ______ Rolle. Neben guten Noten werden (6) ______ gesellschaftliches Engagement und besondere Lebensumstände berücksichtigt, etwa die Pflege von Angehörigen oder ein Migrationshintergrund, (7) ______ mit besonderen Hürden verbunden war.",
+     "Kritiker bemängeln, (8) ______ das Programm (9) ______ Beginn hinter den Erwartungen zurückgeblieben ist. Ursprünglich (10) ______ acht Prozent aller Studierenden gefördert werden, tatsächlich (11) ______ der Anteil bei unter einem Prozent. Zudem (12) ______ die Zahl der Stipendien stark davon ab, ob es in der Region finanzkräftige Unternehmen gibt.",
+     "Hochschulen in strukturschwachen Gebieten (13) ______ es daher schwer, ausreichend Förderer zu finden. (14) ______ halten viele Beteiligte das Programm für sinnvoll, weil es Kontakte zwischen Studierenden und Arbeitgebern (15) ______.",
+     "Viele Stipendiatinnen und Stipendiaten (16) ______, dass ihnen neben dem Geld vor allem die Anerkennung wichtig gewesen sei. Einige Förderer bieten zusätzlich Praktika, Mentoring (17) ______ Einladungen zu Veranstaltungen an. Für manche ist (18) ______ später sogar ein Arbeitsvertrag entstanden.",
+     "Ob das Programm langfristig (19) ______ wird, ist offen. Im Gespräch ist, den Anteil des Bundes zu (20) ______, (21) ______ Regionen mit wenigen Förderern zu entlasten. Entschieden (22) ______ darüber voraussichtlich im nächsten Haushaltsjahr."
+    ],
+    "q": [
+     [
+      "mc",
+      "Lücke 1",
+      "mit",
+      "von",
+      "durch",
+      "für"
+     ],
+     [
+      "mc",
+      "Lücke 2",
+      "übernehmen",
+      "überlassen",
+      "übertragen",
+      "überweisen"
+     ],
+     [
+      "mc",
+      "Lücke 3",
+      "oder",
+      "als",
+      "denn",
+      "noch"
+     ],
+     [
+      "mc",
+      "Lücke 4",
+      "bei",
+      "zu",
+      "hin",
+      "mit"
+     ],
+     [
+      "mc",
+      "Lücke 5",
+      "keine",
+      "nicht",
+      "kein",
+      "nichts"
+     ],
+     [
+      "mc",
+      "Lücke 6",
+      "auch",
+      "erst",
+      "kaum",
+      "bloß"
+     ],
+     [
+      "mc",
+      "Lücke 7",
+      "der",
+      "die",
+      "das",
+      "dem"
+     ],
+     [
+      "mc",
+      "Lücke 8",
+      "dass",
+      "ob",
+      "wenn",
+      "weil"
+     ],
+     [
+      "mc",
+      "Lücke 9",
+      "seit",
+      "bis",
+      "ab",
+      "von"
+     ],
+     [
+      "mc",
+      "Lücke 10",
+      "sollten",
+      "wollten",
+      "mussten",
+      "durften"
+     ],
+     [
+      "mc",
+      "Lücke 11",
+      "liegt",
+      "steht",
+      "befindet",
+      "hält"
+     ],
+     [
+      "mc",
+      "Lücke 12",
+      "hängt",
+      "liegt",
+      "steht",
+      "kommt"
+     ],
+     [
+      "mc",
+      "Lücke 13",
+      "haben",
+      "sind",
+      "werden",
+      "hätten"
+     ],
+     [
+      "mc",
+      "Lücke 14",
+      "Dennoch",
+      "Deshalb",
+      "Daher",
+      "Folglich"
+     ],
+     [
+      "mc",
+      "Lücke 15",
+      "herstellt",
+      "vorstellt",
+      "darstellt",
+      "einstellt"
+     ],
+     [
+      "mc",
+      "Lücke 16",
+      "berichten",
+      "teilen",
+      "sprechen",
+      "reden"
+     ],
+     [
+      "mc",
+      "Lücke 17",
+      "oder",
+      "sowie",
+      "als",
+      "denn"
+     ],
+     [
+      "mc",
+      "Lücke 18",
+      "daraus",
+      "darauf",
+      "davon",
+      "dabei"
+     ],
+     [
+      "mc",
+      "Lücke 19",
+      "fortgesetzt",
+      "fortgefahren",
+      "fortgeschritten",
+      "fortgegangen"
+     ],
+     [
+      "mc",
+      "Lücke 20",
+      "erhöhen",
+      "erheben",
+      "erhalten",
+      "erholen"
+     ],
+     [
+      "mc",
+      "Lücke 21",
+      "um",
+      "damit",
+      "ohne",
+      "statt"
+     ],
+     [
+      "mc",
+      "Lücke 22",
+      "wird",
+      "werden",
+      "worden",
+      "wurde"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "hs1h1",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hörverstehen Teil 1 · Globalverstehen",
+     "tr": "Dinleme 1 · Genel anlama",
+     "en": "Listening 1 · Global understanding",
+     "ar": "الاستماع 1 · الفهم العام",
+     "uk": "Слухання 1 · Загальне розуміння"
+    },
+    "t": [
+     "Sie hören acht Personen, die sich zum Thema „Wohnen im Studium“ äußern. Welche Aussage passt zu welcher Person? Zwei Aussagen passen nicht. Sie hören die Texte einmal.",
+     "Person 1: Ich wohne noch bei meinen Eltern und pendle jeden Tag anderthalb Stunden. Klar ist das anstrengend, aber ohne die gesparte Miete müsste ich nebenher viel mehr jobben.",
+     "Person 2: Im Wohnheim habe ich mich anfangs etwas eingeengt gefühlt, das Zimmer ist winzig. Aber gerade im ersten Semester war es Gold wert, dass auf dem Flur immer jemand war, mit dem man reden konnte.",
+     "Person 3: Unsere WG funktioniert nur, weil wir von Anfang an alles schriftlich geregelt haben: Putzplan, Einkaufskasse, Besuch. Das klingt spießig, verhindert aber Streit.",
+     "Person 4: Ich lebe in einem Mehrgenerationenprojekt. Ich zahle weniger Miete und helfe dafür einer älteren Dame beim Einkaufen und im Garten. Das ist manchmal zeitaufwendig, aber ich habe viel gelernt.",
+     "Person 5: Ich habe drei Monate lang gesucht und auf über hundert Anzeigen geschrieben. Am Ende habe ich ein Zimmer genommen, das viel zu teuer ist, einfach weil ich nicht mehr konnte.",
+     "Person 6: Mir war ruhiges Arbeiten wichtiger als Gesellschaft. Deshalb wohne ich allein in einem kleinen Apartment, auch wenn das fast mein ganzes Budget auffrisst.",
+     "Person 7: Ich bin ins Umland gezogen, wo die Mieten günstiger sind, und fahre mit dem Rad zur Uni. Im Winter ist das hart, aber ich bin dadurch fitter als je zuvor.",
+     "Person 8: In meiner WG wechseln die Mitbewohner ständig, weil viele nur ein Semester bleiben. Man gewöhnt sich daran, aber richtige Freundschaften entstehen so kaum."
+    ],
+    "q": [
+     [
+      "zu",
+      "Person 1",
+      "Ich nehme eine lange Fahrt in Kauf, um Kosten zu sparen."
+     ],
+     [
+      "zu",
+      "Person 2",
+      "Die Gemeinschaft hat mir am Studienanfang sehr geholfen."
+     ],
+     [
+      "zu",
+      "Person 3",
+      "Klare Absprachen sind das Geheimnis unseres Zusammenlebens."
+     ],
+     [
+      "zu",
+      "Person 4",
+      "Ich tausche Unterstützung gegen eine günstigere Miete."
+     ],
+     [
+      "zu",
+      "Person 5",
+      "Aus Erschöpfung habe ich eine zu teure Lösung akzeptiert."
+     ],
+     [
+      "zu",
+      "Person 6",
+      "Für Konzentration nehme ich hohe Kosten in Kauf."
+     ],
+     [
+      "zu",
+      "Person 7",
+      "Mein Wohnort hat positive Folgen für meine Gesundheit."
+     ],
+     [
+      "zu",
+      "Person 8",
+      "Häufige Wechsel erschweren enge Beziehungen."
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Ich nehme eine lange Fahrt in Kauf, um Kosten zu sparen.",
+     "Die Gemeinschaft hat mir am Studienanfang sehr geholfen.",
+     "Klare Absprachen sind das Geheimnis unseres Zusammenlebens.",
+     "Ich tausche Unterstützung gegen eine günstigere Miete.",
+     "Aus Erschöpfung habe ich eine zu teure Lösung akzeptiert.",
+     "Für Konzentration nehme ich hohe Kosten in Kauf.",
+     "Mein Wohnort hat positive Folgen für meine Gesundheit.",
+     "Häufige Wechsel erschweren enge Beziehungen.",
+     "Ich bereue, nicht ins Wohnheim gezogen zu sein.",
+     "Meine Eltern bezahlen meine Wohnung vollständig."
+    ],
+    "ex": "telc,probe,einmal"
+   },
+   {
+    "id": "hs1h2",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hörverstehen Teil 2 · Detailverstehen",
+     "tr": "Dinleme 2 · Ayrıntılı anlama",
+     "en": "Listening 2 · Detailed understanding",
+     "ar": "الاستماع 2 · الفهم التفصيلي",
+     "uk": "Слухання 2 · Детальне розуміння"
+    },
+    "t": [
+     "Sie hören ein Radiogespräch mit einer Hochschulpräsidentin und einem Studierendenvertreter über Studiengebühren für internationale Studierende. Wählen Sie die richtige Lösung. Sie hören das Gespräch einmal.",
+     "Moderator: In einigen Bundesländern zahlen Studierende aus Nicht-EU-Staaten inzwischen Gebühren. Frau Professor Wagner, warum? — Wagner: Die Hochschulen sind chronisch unterfinanziert. Die Einnahmen fließen bei uns vollständig in die Betreuung internationaler Studierender, etwa in Sprachkurse und Beratung. Ohne sie könnten wir diese Angebote nicht aufrechterhalten.",
+     "Moderator: Herr Osei, Sie sehen das kritisch. — Osei: Sehr. Seit der Einführung ist die Zahl der Bewerbungen aus Afrika und Südasien deutlich zurückgegangen. Gerade Talente aus ärmeren Ländern werden abgeschreckt. Wer hier gebührenfrei studiert hat, bleibt oft und arbeitet als Fachkraft – das zahlt sich für den Staat langfristig mehr aus.",
+     "Wagner: Den Rückgang bestreite ich nicht, er war allerdings geringer als befürchtet und hat sich inzwischen stabilisiert. Außerdem gibt es Befreiungen, etwa für Geflüchtete und Stipendiaten. Rund ein Viertel der Betroffenen zahlt tatsächlich nichts.",
+     "Osei: Aber die Befreiungen sind kompliziert, und viele wissen gar nicht, dass sie Anspruch haben. Wir haben in unserer Beratung Studierende erlebt, die ihr Studium abgebrochen haben, weil sie die Gebühren nicht mehr zahlen konnten, obwohl sie befreit gewesen wären.",
+     "Moderator: Was wäre eine Lösung? — Wagner: Ich würde mir wünschen, dass der Bund die Betreuung internationaler Studierender finanziert. Dann bräuchten wir keine Gebühren. — Osei: Da sind wir ausnahmsweise einer Meinung. Kurzfristig sollte die Hochschule aber zumindest aktiv über Befreiungen informieren, schon bei der Bewerbung."
+    ],
+    "q": [
+     [
+      "mc",
+      "Wofür werden die Gebühren an Wagners Hochschule verwendet?",
+      "für Angebote für internationale Studierende",
+      "für die Sanierung von Gebäuden",
+      "für Gehälter von Professoren"
+     ],
+     [
+      "mc",
+      "Was ist laut Osei seit Einführung der Gebühren geschehen?",
+      "Es bewerben sich weniger Menschen aus ärmeren Regionen.",
+      "Die Zahl der Studierenden aus Europa ist gesunken.",
+      "Die Qualität der Lehre hat sich verbessert."
+     ],
+     [
+      "mc",
+      "Welches Argument bringt Osei für gebührenfreies Studium?",
+      "Absolventen bleiben oft als Fachkräfte im Land.",
+      "Gebühren verstoßen gegen das Grundgesetz.",
+      "Andere Länder verlangen auch keine Gebühren."
+     ],
+     [
+      "mc",
+      "Wie beurteilt Wagner den Rückgang der Bewerbungen?",
+      "Er ist kleiner ausgefallen als erwartet.",
+      "Er ist dramatisch.",
+      "Es hat keinen Rückgang gegeben."
+     ],
+     [
+      "mc",
+      "Welcher Anteil der Betroffenen zahlt laut Wagner keine Gebühren?",
+      "etwa ein Viertel",
+      "etwa die Hälfte",
+      "nur sehr wenige"
+     ],
+     [
+      "mc",
+      "Was kritisiert Osei an den Befreiungen?",
+      "Sie sind kompliziert und wenig bekannt.",
+      "Sie gelten nur für Geflüchtete.",
+      "Sie sind zu großzügig."
+     ],
+     [
+      "mc",
+      "Was hat Osei in der Beratung erlebt?",
+      "Studierende brachen ab, obwohl sie Anspruch auf Befreiung hatten.",
+      "Studierende zahlten doppelte Gebühren.",
+      "Studierende wechselten an private Hochschulen."
+     ],
+     [
+      "mc",
+      "Was wünscht sich Wagner?",
+      "eine Finanzierung der Betreuung durch den Bund",
+      "höhere Gebühren für alle",
+      "eine Begrenzung der Studienplätze"
+     ],
+     [
+      "mc",
+      "In welchem Punkt sind sich beide einig?",
+      "Der Bund sollte die Betreuung bezahlen.",
+      "Gebühren sind grundsätzlich richtig.",
+      "Die Befreiungen sollten abgeschafft werden."
+     ],
+     [
+      "mc",
+      "Was schlägt Osei als kurzfristige Maßnahme vor?",
+      "frühzeitig über Befreiungen zu informieren",
+      "die Gebühren zu halbieren",
+      "mehr Stipendien zu vergeben"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telc,probe,einmal"
+   },
+   {
+    "id": "hs1h3",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hörverstehen Teil 3 · Vortrag mitschreiben",
+     "tr": "Dinleme 3 · Konferansta not alma",
+     "en": "Listening 3 · Taking lecture notes",
+     "ar": "الاستماع 3 · تدوين ملاحظات محاضرة",
+     "uk": "Слухання 3 · Конспект лекції"
+    },
+    "t": [
+     "Sie hören einen Vortrag über die Geschichte der Universitätsbibliotheken. Ergänzen Sie beim Hören die Notizen. Schreiben Sie nur Stichwörter. Sie hören den Vortrag einmal.",
+     "Liebe Studierende, heute möchte ich Ihnen einen Überblick über die Entwicklung der Universitätsbibliotheken geben. Ich gliedere den Vortrag in drei Teile: die Anfänge, die Zeit der Massenuniversität und die digitale Gegenwart.",
+     "Die ersten Universitäten im Mittelalter besaßen nur wenige Bücher, denn jedes Exemplar musste von Hand abgeschrieben werden. Die Bücher waren so wertvoll, dass sie mit Ketten an den Lesepulten befestigt wurden. Man spricht deshalb von Kettenbüchern. Ausleihen konnte man in der Regel nichts.",
+     "Mit der Erfindung des Buchdrucks im 15. Jahrhundert wuchsen die Bestände rasch. Eine große Herausforderung war nun die Ordnung: Wie findet man in Tausenden Bänden das richtige Buch? So entstanden die ersten Kataloge, zunächst in Buchform, später als Zettelkataloge in Holzschränken.",
+     "Im 20. Jahrhundert, besonders ab den 1960er-Jahren, stiegen die Studierendenzahlen stark an. Die Bibliotheken reagierten mit Freihandbereichen, in denen man die Bücher selbst aus dem Regal nehmen konnte, statt sie am Schalter zu bestellen. Gleichzeitig wurde der Platz knapp, und viele Universitäten bauten große Zentralbibliotheken.",
+     "Die Digitalisierung hat die Rolle der Bibliotheken erneut verändert. Heute werden mehr als die Hälfte der Erwerbungsetats für elektronische Zeitschriften und Datenbanken ausgegeben. Viele fragten deshalb, ob Bibliotheksgebäude überhaupt noch gebraucht würden. Die Antwort ist überraschend eindeutig: Die Besucherzahlen sind sogar gestiegen. Studierende kommen vor allem wegen der Arbeitsplätze und der ruhigen Atmosphäre.",
+     "Ein großes Problem sind heute die Kosten. Die Preise wissenschaftlicher Zeitschriften sind in den letzten Jahrzehnten stark gestiegen. Als Reaktion fördern viele Hochschulen Open Access, also das kostenlose Veröffentlichen im Internet. Zum Schluss: Bibliotheken sind heute weniger Bücherspeicher als Lernorte. Vielen Dank."
+    ],
+    "q": [
+     [
+      "nt",
+      "Mittelalter: Bücher wurden wie hergestellt?",
+      "von Hand;abgeschrieben;handschriftlich;handgeschrieben"
+     ],
+     [
+      "nt",
+      "Mittelalter: Bücher mit was am Pult befestigt?",
+      "Ketten;Kette"
+     ],
+     [
+      "nt",
+      "Ab 15. Jh.: Grund für wachsende Bestände?",
+      "Buchdruck;Druck"
+     ],
+     [
+      "nt",
+      "Neues Problem durch große Bestände?",
+      "Ordnung;finden;Suche"
+     ],
+     [
+      "nt",
+      "Lösung: erste …?",
+      "Kataloge;Katalog;Zettelkatalog"
+     ],
+     [
+      "nt",
+      "Ab 1960er: Bücher selbst aus dem Regal nehmen = …?",
+      "Freihand;Freihandbereich"
+     ],
+     [
+      "nt",
+      "Reaktion auf Platzmangel?",
+      "Zentralbibliothek;Zentralbibliotheken;Neubau"
+     ],
+     [
+      "nt",
+      "Heute: mehr als die Hälfte des Etats für …?",
+      "elektronische;Datenbank;Zeitschrift;digital"
+     ],
+     [
+      "nt",
+      "Entwicklung der Besucherzahlen?",
+      "gestiegen;steigen;mehr;zugenommen"
+     ],
+     [
+      "nt",
+      "Antwort der Hochschulen auf hohe Zeitschriftenpreise?",
+      "Open Access;OpenAccess;kostenlos"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telc,probe,einmal"
+   },
+   {
+    "id": "hs1s1",
+    "ty": "schreiben",
+    "n": {
+     "de": "Schriftlicher Ausdruck · Erörterung",
+     "tr": "Yazma · Tartışmalı yazı",
+     "en": "Writing · Argumentative essay",
+     "ar": "الكتابة · مقال جدلي",
+     "uk": "Письмо · Есе-міркування"
+    },
+    "t": [
+     "Wählen Sie eines der beiden Themen und schreiben Sie einen Text von circa 350 Wörtern.",
+     "Thema A: Für eine Seminarzeitschrift sollen Sie einen Beitrag zur Frage schreiben, ob Hochschulen ein Mindestmaß an Präsenzlehre vorschreiben sollten. Beziehen Sie sich auf die Aussagen „Lernen ist ein sozialer Prozess.“ und „Flexibilität ist der Schlüssel zur Bildungsgerechtigkeit.“",
+     "Thema B: Für den Blog Ihrer Fachschaft sollen Sie erörtern, ob Studiengebühren für internationale Studierende gerechtfertigt sind. Berücksichtigen Sie die Sicht der Hochschulen und der Studierenden."
+    ],
+    "q": [],
+    "p": [
+     "Einleitung: Thema und Bedeutung darstellen",
+     "Argumente beider Seiten ausführlich erläutern",
+     "Beispiele oder eigene Erfahrungen einbeziehen",
+     "Abwägung und begründete eigene Position",
+     "Klarer Aufbau, Textverknüpfung, angemessenes Register"
+    ],
+    "m": [
+     "Thema A – Wie viel Präsenz braucht ein Studium?",
+     "Seit der Pandemie gehört digitale Lehre an Hochschulen zum Alltag. Damit stellt sich eine grundsätzliche Frage: Sollten Universitäten festlegen, dass ein bestimmter Anteil der Lehrveranstaltungen vor Ort stattfinden muss?",
+     "Für eine solche Vorgabe spricht zunächst die Erkenntnis, dass Lernen ein sozialer Prozess ist. In Seminaren entsteht Verständnis häufig erst im Gespräch: durch Nachfragen, Widerspruch und das gemeinsame Ringen um Argumente. Hinzu kommt, dass gerade Studienanfängerinnen und -anfänger auf persönliche Kontakte angewiesen sind, um Lerngruppen zu bilden und sich in der neuen Umgebung zurechtzufinden. Meine eigene Erfahrung bestätigt dies: Im ersten Semester, das fast vollständig online stattfand, fühlte ich mich isoliert und war kurz davor, das Studium abzubrechen.",
+     "Andererseits darf nicht übersehen werden, dass Flexibilität für viele Studierende eine Voraussetzung für Bildungsgerechtigkeit darstellt. Wer neben dem Studium arbeiten muss, Angehörige pflegt oder Kinder betreut, kann nicht jede Vorlesung um acht Uhr morgens besuchen. Für diese Gruppe sind aufgezeichnete Veranstaltungen oft die einzige Möglichkeit, das Studium in angemessener Zeit abzuschließen. Eine starre Präsenzpflicht würde sie benachteiligen.",
+     "Wägt man beide Positionen gegeneinander ab, zeigt sich, dass es weniger um ein Entweder-oder geht als um eine sinnvolle Aufgabenteilung. Reine Wissensvermittlung lässt sich gut digital organisieren, während Diskussionen, Übungen und Laborarbeit in Präsenz stattfinden sollten. Eine Mindestquote halte ich deshalb nur dann für sinnvoll, wenn sie flexibel ausgestaltet ist und Ausnahmen für Studierende in besonderen Lebenslagen zulässt.",
+     "Zusammenfassend bin ich der Ansicht, dass Hochschulen die Präsenz nicht aufgeben dürfen, weil sie Orte der Begegnung sind. Gleichzeitig sollten sie die Chancen digitaler Formate nutzen, um möglichst vielen Menschen ein Studium zu ermöglichen."
+    ],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "hs1k1",
+    "ty": "sprechen",
+    "n": {
+     "de": "Mündlicher Ausdruck Teil 1 · Präsentation und Anschlussfragen",
+     "tr": "Konuşma 1 · Sunum ve sorular",
+     "en": "Speaking 1 · Presentation and follow-up questions",
+     "ar": "المحادثة 1 · عرض وأسئلة",
+     "uk": "Говоріння 1 · Презентація й запитання"
+    },
+    "t": [
+     "Teil 1A: Präsentieren Sie Ihrer Partnerin oder Ihrem Partner (circa drei Minuten) das Thema „Welche Erfindung hat das Studium am stärksten verändert?“. Teil 1B: Ihr Partner fasst Ihre Präsentation kurz zusammen und stellt Ihnen Fragen (circa zwei Minuten)."
+    ],
+    "q": [],
+    "p": [
+     "Thema einleiten und Struktur ankündigen",
+     "Erfindung beschreiben und ihre Bedeutung erläutern",
+     "Vor- und Nachteile abwägen",
+     "Schluss mit eigener Bewertung",
+     "Fragen des Partners präzise beantworten"
+    ],
+    "m": [
+     "Ich möchte dir heute eine Erfindung vorstellen, die das Studium meiner Meinung nach stärker verändert hat als jede andere: die Internetsuchmaschine. Ich erkläre zuerst, wie man früher recherchiert hat, dann, was sich verändert hat, und zum Schluss bewerte ich die Entwicklung.",
+     "Früher verbrachten Studierende Stunden in Bibliotheken, um in Katalogen nach Literatur zu suchen. Heute findet man in Sekunden Tausende Treffer, viele Artikel sind direkt als PDF verfügbar.",
+     "Der Vorteil liegt auf der Hand: Recherche ist schneller und demokratischer geworden. Die Kehrseite ist, dass man lernen muss, Quellen kritisch zu bewerten, denn nicht alles, was oben in der Trefferliste steht, ist wissenschaftlich seriös.",
+     "Insgesamt halte ich die Suchmaschine für einen enormen Gewinn – vorausgesetzt, Hochschulen vermitteln die nötige Informationskompetenz."
+    ],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "hs1k2",
+    "ty": "sprechen",
+    "n": {
+     "de": "Mündlicher Ausdruck Teil 2 · Diskussion",
+     "tr": "Konuşma 2 · Tartışma",
+     "en": "Speaking 2 · Discussion",
+     "ar": "المحادثة 2 · نقاش",
+     "uk": "Говоріння 2 · Дискусія"
+    },
+    "t": [
+     "Diskutieren Sie mit Ihrem Partner (circa sechs Minuten) über das folgende Zitat: „Eine Universität, die nur Wissen vermittelt, hat ihre Aufgabe verfehlt.“ Erklären Sie, wie Sie das Zitat verstehen, ob Sie zustimmen, und begründen Sie Ihre Meinung mit Beispielen."
+    ],
+    "q": [],
+    "p": [
+     "Das Zitat deuten",
+     "Zustimmung oder Ablehnung begründen",
+     "Beispiele anführen",
+     "Auf den Partner eingehen, nachfragen, widersprechen"
+    ],
+    "m": [
+     "Ich verstehe das Zitat so, dass eine Universität mehr leisten soll, als Fakten weiterzugeben – nämlich kritisches Denken und Verantwortung zu fördern.",
+     "Dem stimme ich weitgehend zu. In meinem Studium habe ich am meisten in Projektseminaren gelernt, in denen wir selbst Fragestellungen entwickelt haben.",
+     "Du sagst, dass viele Studierende vor allem einen Abschluss für den Arbeitsmarkt wollen. Das ist richtig, aber gerade Arbeitgeber verlangen heute Kompetenzen wie Teamfähigkeit und Problemlösung.",
+     "Wo ich dir zustimme: Fachwissen bleibt die Grundlage. Ohne solides Wissen ist kritisches Denken nicht möglich."
+    ],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "hs2l1",
+    "ty": "bausteine",
+    "n": {
+     "de": "Leseverstehen Teil 1 · Textrekonstruktion",
+     "tr": "Okuma 1 · Metni yeniden kurma",
+     "en": "Reading 1 · Text reconstruction",
+     "ar": "القراءة 1 · إعادة بناء النص",
+     "uk": "Читання 1 · Реконструкція тексту"
+    },
+    "t": [
+     "Lesen Sie den Text und entscheiden Sie, welcher der Sätze a bis h in die Lücken 1 bis 6 passt. Zwei Sätze passen nicht.",
+     "Der Begriff „Citizen Science“ bezeichnet Forschung, an der sich Bürgerinnen und Bürger ohne wissenschaftliche Ausbildung beteiligen. Die Idee ist nicht neu: Schon im 19. Jahrhundert sammelten Laien Pflanzen, beobachteten Vögel oder notierten Wetterdaten. (1) ______",
+     "Smartphones und Apps erleichtern es enorm, Beobachtungen zu dokumentieren und an Forschungseinrichtungen zu übermitteln. Bei einer bundesweiten Zählaktion melden jedes Jahr Zehntausende Menschen, welche Vögel sie in ihrem Garten sehen. (2) ______",
+     "Kritiker haben lange bezweifelt, dass die Daten von Laien zuverlässig sind. (3) ______ Zudem lassen sich Ausreißer statistisch erkennen, wenn sehr viele Meldungen vorliegen.",
+     "Für die Teilnehmenden geht es oft um mehr als um Daten. (4) ______ Einige Projekte verstehen sich ausdrücklich auch als Bildungsangebot.",
+     "Allerdings gibt es auch Spannungen. Bürgerinnen und Bürger möchten nicht nur Daten liefern, sondern mitbestimmen, welche Fragen erforscht werden. (5) ______ Manche Projekte scheitern deshalb, weil sich die Beteiligten als bloße Hilfskräfte fühlen.",
+     "Fachleute plädieren daher für Formen der Zusammenarbeit, bei denen Laien von Anfang an einbezogen werden. (6) ______"
+    ],
+    "q": [
+     [
+      "zu",
+      "Lücke 1",
+      "Neu ist dagegen, in welchem Umfang solche Projekte heute möglich sind."
+     ],
+     [
+      "zu",
+      "Lücke 2",
+      "Eine solche Datenmenge könnten Fachleute allein niemals erheben."
+     ],
+     [
+      "zu",
+      "Lücke 3",
+      "Untersuchungen zeigen jedoch, dass die Qualität bei guter Anleitung erstaunlich hoch ist."
+     ],
+     [
+      "zu",
+      "Lücke 4",
+      "Viele berichten, dass sie ihre Umgebung seitdem aufmerksamer wahrnehmen."
+     ],
+     [
+      "zu",
+      "Lücke 5",
+      "Dazu sind nicht alle Forschungseinrichtungen bereit."
+     ],
+     [
+      "zu",
+      "Lücke 6",
+      "Das ist aufwendiger, führt aber zu Ergebnissen, die in der Gesellschaft auf größere Akzeptanz stoßen."
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Neu ist dagegen, in welchem Umfang solche Projekte heute möglich sind.",
+     "Eine solche Datenmenge könnten Fachleute allein niemals erheben.",
+     "Untersuchungen zeigen jedoch, dass die Qualität bei guter Anleitung erstaunlich hoch ist.",
+     "Viele berichten, dass sie ihre Umgebung seitdem aufmerksamer wahrnehmen.",
+     "Dazu sind nicht alle Forschungseinrichtungen bereit.",
+     "Das ist aufwendiger, führt aber zu Ergebnissen, die in der Gesellschaft auf größere Akzeptanz stoßen.",
+     "Aus diesem Grund werden die Teilnehmenden für ihre Arbeit bezahlt.",
+     "Vögel lassen sich im Winter besonders schwer beobachten."
+    ],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "hs2l2",
+    "ty": "lesen",
+    "n": {
+     "de": "Leseverstehen Teil 2 · Selektives Verstehen",
+     "tr": "Okuma 2 · Seçici anlama",
+     "en": "Reading 2 · Selective understanding",
+     "ar": "القراءة 2 · الفهم الانتقائي",
+     "uk": "Читання 2 · Вибіркове розуміння"
+    },
+    "t": [
+     "Lesen Sie den Text, der in fünf Abschnitte (A–E) gegliedert ist. Auf welchen Abschnitt beziehen sich die Aussagen? Ein Abschnitt kann zu mehreren Aussagen passen.",
+     "A. Das Bild vom Studium hat sich gewandelt. Immer mehr Studierende sind älter als 30, haben bereits eine Ausbildung abgeschlossen oder mehrere Jahre gearbeitet. Hochschulen sprechen von „nicht-traditionellen Studierenden“. Ihr Anteil ist in den vergangenen zwei Jahrzehnten deutlich gestiegen, vor allem in berufsbegleitenden Studiengängen.",
+     "B. Seit einigen Jahren können Berufstätige auch ohne Abitur studieren, wenn sie eine Ausbildung und Berufserfahrung nachweisen. In manchen Bundesländern genügt ein Meistertitel, in anderen ist zusätzlich eine Eignungsprüfung erforderlich. Diese Unterschiede werden von Bildungsverbänden seit Langem kritisiert.",
+     "C. Die Motive sind vielfältig. Manche wollen sich beruflich weiterentwickeln, andere holen nach, was ihnen früher aus finanziellen oder familiären Gründen verwehrt blieb. Lehrende berichten, dass ältere Studierende oft besonders motiviert sind und wertvolle Praxiserfahrung in die Seminare einbringen.",
+     "D. Gleichzeitig stehen sie vor erheblichen Belastungen. Wer Familie hat und weiter arbeitet, muss das Studium in Abendstunden und an Wochenenden unterbringen. Die Abbruchquote ist in dieser Gruppe höher als bei jüngeren Studierenden, wobei meist zeitliche und nicht fachliche Gründe ausschlaggebend sind.",
+     "E. Hochschulen reagieren mit Teilzeitstudiengängen, Online-Modulen und der Anrechnung beruflicher Kompetenzen. So können etwa Kenntnisse aus der Ausbildung einzelne Lehrveranstaltungen ersetzen. Fachleute fordern zudem eine bessere finanzielle Förderung, da die staatliche Studienförderung an Altersgrenzen gebunden ist."
+    ],
+    "q": [
+     [
+      "zu",
+      "Die Zugangsregeln unterscheiden sich je nach Region.",
+      "Abschnitt B"
+     ],
+     [
+      "zu",
+      "Ein Studienabbruch hat meist mit Zeitmangel zu tun.",
+      "Abschnitt D"
+     ],
+     [
+      "zu",
+      "Ältere Studierende bereichern den Unterricht.",
+      "Abschnitt C"
+     ],
+     [
+      "zu",
+      "Bereits erworbenes Wissen kann angerechnet werden.",
+      "Abschnitt E"
+     ],
+     [
+      "zu",
+      "Die Zahl älterer Studierender hat zugenommen.",
+      "Abschnitt A"
+     ],
+     [
+      "zu",
+      "Manche erfüllen sich einen früher unerreichbaren Wunsch.",
+      "Abschnitt C"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Abschnitt A",
+     "Abschnitt B",
+     "Abschnitt C",
+     "Abschnitt D",
+     "Abschnitt E"
+    ],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "hs2l3",
+    "ty": "lesen",
+    "n": {
+     "de": "Leseverstehen Teil 3 · Detail- und Globalverstehen",
+     "tr": "Okuma 3 · Ayrıntılı ve genel anlama",
+     "en": "Reading 3 · Detailed and global understanding",
+     "ar": "القراءة 3 · الفهم التفصيلي والعام",
+     "uk": "Читання 3 · Детальне й загальне розуміння"
+    },
+    "t": [
+     "Lesen Sie den Text. Entscheiden Sie bei den Aussagen 1–11, ob sie richtig oder falsch sind oder ob der Text dazu nichts sagt. Wählen Sie dann die passende Überschrift.",
+     "Wer in Deutschland wissenschaftlich arbeiten möchte, muss sich auf eine lange Phase der Unsicherheit einstellen. Nach der Promotion folgen in der Regel mehrere befristete Verträge, oft mit Laufzeiten von nur ein oder zwei Jahren. Eine unbefristete Stelle erhalten viele erst mit Anfang vierzig, wenn sie auf eine Professur berufen werden – oder nie.",
+     "Rechtlich geregelt ist diese Praxis im Wissenschaftszeitvertragsgesetz. Es erlaubt Hochschulen, Beschäftigte über deutlich längere Zeiträume befristet anzustellen als in anderen Branchen. Begründet wird das damit, dass jede Generation von Nachwuchsforschenden die Chance erhalten soll, sich zu qualifizieren. Würden alle Stellen dauerhaft besetzt, so das Argument, wäre der Weg für junge Talente versperrt.",
+     "Kritikerinnen und Kritiker halten dem entgegen, dass die Befristung längst nicht mehr nur der Qualifizierung dient. Auch Daueraufgaben wie Lehre, Studienberatung oder die Betreuung von Laboren würden von befristet Beschäftigten erledigt. Unter dem Stichwort „Ich bin Hanna“ machten Tausende Forschende in sozialen Medien auf ihre Situation aufmerksam und schilderten, wie schwer sich Familiengründung und Kettenverträge vereinbaren lassen.",
+     "Die Folgen sind nicht nur für die Betroffenen spürbar. Umfragen zufolge verlassen viele hoch qualifizierte Forschende die Wissenschaft, weil sie in der Wirtschaft oder im Ausland bessere Perspektiven sehen. Besonders häufig betrifft dies Frauen, die in der Phase nach der Promotion überproportional aus dem Wissenschaftssystem ausscheiden. Gleichzeitig fällt es Hochschulen zunehmend schwer, Stellen in bestimmten Fächern zu besetzen.",
+     "Die Politik hat mehrfach Reformen angekündigt. Diskutiert werden unter anderem Mindestlaufzeiten für Verträge und eine Verkürzung der zulässigen Befristungsdauer nach der Promotion. Die Hochschulleitungen stehen solchen Plänen skeptisch gegenüber: Sie befürchten, dass sie ohne ausreichende zusätzliche Finanzierung weniger Stellen anbieten könnten. Denn ein Großteil der Forschung wird über zeitlich begrenzte Drittmittelprojekte finanziert, für die nur befristete Verträge möglich seien.",
+     "Einige Länder gehen neue Wege. So hat ein Bundesland Programme aufgelegt, mit denen zusätzliche Dauerstellen unterhalb der Professur geschaffen werden. Andere Hochschulen setzen auf sogenannte Tenure-Track-Professuren, bei denen nach einer erfolgreichen Bewährungszeit eine Entfristung zugesagt wird. Ob diese Modelle ausreichen, um das Grundproblem zu lösen, bleibt abzuwarten. Klar ist jedoch, dass die Attraktivität des Wissenschaftsstandorts Deutschland auch davon abhängt, ob junge Forschende eine verlässliche Perspektive erhalten."
+    ],
+    "q": [
+     [
+      "zu",
+      "Nach der Promotion folgen häufig mehrere kurze Verträge.",
+      "richtig"
+     ],
+     [
+      "zu",
+      "In anderen Branchen sind längere Befristungen erlaubt als in der Wissenschaft.",
+      "falsch"
+     ],
+     [
+      "zu",
+      "Das Gesetz soll nachfolgenden Generationen Chancen eröffnen.",
+      "richtig"
+     ],
+     [
+      "zu",
+      "Befristet Beschäftigte übernehmen auch dauerhafte Aufgaben.",
+      "richtig"
+     ],
+     [
+      "zu",
+      "Die Initiative „Ich bin Hanna“ wurde von einer Gewerkschaft gegründet.",
+      "steht nicht im Text"
+     ],
+     [
+      "zu",
+      "Frauen verlassen die Wissenschaft nach der Promotion seltener als Männer.",
+      "falsch"
+     ],
+     [
+      "zu",
+      "In einigen Fächern finden Hochschulen schwer Personal.",
+      "richtig"
+     ],
+     [
+      "zu",
+      "Die Hochschulleitungen unterstützen die Reformpläne uneingeschränkt.",
+      "falsch"
+     ],
+     [
+      "zu",
+      "Drittmittelprojekte sind meist zeitlich begrenzt.",
+      "richtig"
+     ],
+     [
+      "zu",
+      "Tenure-Track-Professuren gibt es inzwischen an allen Hochschulen.",
+      "steht nicht im Text"
+     ],
+     [
+      "zu",
+      "Laut Text ist das Problem durch neue Modelle bereits gelöst.",
+      "falsch"
+     ],
+     [
+      "mc",
+      "Welche Überschrift passt am besten zum Text?",
+      "Wissenschaft auf Zeit: Streit um befristete Verträge",
+      "Immer mehr Professuren an deutschen Hochschulen",
+      "Warum Forschende ins Ausland gehen wollen"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "richtig",
+     "falsch",
+     "steht nicht im Text"
+    ],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "hs2b1",
+    "ty": "bausteine",
+    "n": {
+     "de": "Sprachbausteine · Lückentext",
+     "tr": "Dil yapıları · Boşluklu metin",
+     "en": "Language elements · Gapped text",
+     "ar": "عناصر لغوية · نص بفراغات",
+     "uk": "Мовні елементи · Текст із пропусками"
+    },
+    "t": [
+     "Lesen Sie den Text und entscheiden Sie, welches Wort in die Lücke passt.",
+     "Ein Auslandssemester gilt (1) ______ wichtiger Baustein des Studiums. Wer einige Monate (2) ______ einer ausländischen Hochschule verbringt, (3) ______ nicht nur seine Sprachkenntnisse, sondern lernt auch, sich in einem fremden Umfeld (4) ______.",
+     "Trotzdem (5) ______ sich nur etwa ein Drittel der Studierenden für einen Aufenthalt im Ausland. Die Gründe (6) ______ sind vielfältig. An erster Stelle (7) ______ finanzielle Sorgen, gefolgt von der Befürchtung, (8) ______ sich das Studium verlängert.",
+     "Diese Sorge ist nicht (9) ______ unbegründet. Zwar sollen im Ausland erbrachte Leistungen grundsätzlich (10) ______ werden, in der Praxis kommt es jedoch immer wieder (11) ______ Problemen. Manche Prüfungsämter verlangen ausführliche Nachweise, (12) ______ sie Kurse anrechnen.",
+     "Fachleute empfehlen deshalb, (13) ______ der Abreise ein sogenanntes Learning Agreement abzuschließen. (14) ______ wird verbindlich festgelegt, welche Kurse besucht und wie sie angerechnet werden.",
+     "Auch die Finanzierung lässt sich oft leichter (15) ______, als viele denken. Neben dem Erasmus-Programm gibt es zahlreiche Stipendien, (16) ______ sich speziell an Studierende aus Familien ohne akademischen Hintergrund richten. Außerdem kann man unter bestimmten (17) ______ Auslands-BAföG beantragen, (18) ______ wenn man im Inland keinen Anspruch hat.",
+     "Wer zurückkehrt, berichtet häufig, dass sich der Aufwand (19) ______ hat. Viele Arbeitgeber legen (20) ______ auf internationale Erfahrung, und manche Studierende knüpfen Kontakte, (21) ______ denen später berufliche Chancen entstehen. Nicht zuletzt (22) ______ ein Aufenthalt im Ausland oft auch den Blick auf das eigene Land."
+    ],
+    "q": [
+     [
+      "mc",
+      "Lücke 1",
+      "als",
+      "wie",
+      "für",
+      "zu"
+     ],
+     [
+      "mc",
+      "Lücke 2",
+      "an",
+      "zu",
+      "bei",
+      "um"
+     ],
+     [
+      "mc",
+      "Lücke 3",
+      "verbessert",
+      "vergrößert",
+      "verändert",
+      "vermehrt"
+     ],
+     [
+      "mc",
+      "Lücke 4",
+      "zurechtzufinden",
+      "zurückzufinden",
+      "hinzufinden",
+      "abzufinden"
+     ],
+     [
+      "mc",
+      "Lücke 5",
+      "entscheiden",
+      "beschließen",
+      "bestimmen",
+      "wählen"
+     ],
+     [
+      "mc",
+      "Lücke 6",
+      "dafür",
+      "davon",
+      "dabei",
+      "darin"
+     ],
+     [
+      "mc",
+      "Lücke 7",
+      "stehen",
+      "liegen",
+      "sitzen",
+      "stellen"
+     ],
+     [
+      "mc",
+      "Lücke 8",
+      "dass",
+      "ob",
+      "wenn",
+      "als"
+     ],
+     [
+      "mc",
+      "Lücke 9",
+      "ganz",
+      "sehr",
+      "ziemlich",
+      "viel"
+     ],
+     [
+      "mc",
+      "Lücke 10",
+      "anerkannt",
+      "aufgenommen",
+      "angenommen",
+      "angegeben"
+     ],
+     [
+      "mc",
+      "Lücke 11",
+      "zu",
+      "an",
+      "auf",
+      "bei"
+     ],
+     [
+      "mc",
+      "Lücke 12",
+      "bevor",
+      "nachdem",
+      "seitdem",
+      "während"
+     ],
+     [
+      "mc",
+      "Lücke 13",
+      "vor",
+      "vorher",
+      "zuvor",
+      "bevor"
+     ],
+     [
+      "mc",
+      "Lücke 14",
+      "Darin",
+      "Daraus",
+      "Darauf",
+      "Damit"
+     ],
+     [
+      "mc",
+      "Lücke 15",
+      "lösen",
+      "erlösen",
+      "auflösen",
+      "einlösen"
+     ],
+     [
+      "mc",
+      "Lücke 16",
+      "die",
+      "denen",
+      "deren",
+      "welcher"
+     ],
+     [
+      "mc",
+      "Lücke 17",
+      "Voraussetzungen",
+      "Vorschriften",
+      "Vorstellungen",
+      "Vorgängen"
+     ],
+     [
+      "mc",
+      "Lücke 18",
+      "selbst",
+      "allein",
+      "bloß",
+      "nur"
+     ],
+     [
+      "mc",
+      "Lücke 19",
+      "gelohnt",
+      "belohnt",
+      "entlohnt",
+      "verlohnt"
+     ],
+     [
+      "mc",
+      "Lücke 20",
+      "Wert",
+      "Preis",
+      "Achtung",
+      "Sinn"
+     ],
+     [
+      "mc",
+      "Lücke 21",
+      "aus",
+      "von",
+      "mit",
+      "bei"
+     ],
+     [
+      "mc",
+      "Lücke 22",
+      "verändert",
+      "verwandelt",
+      "verwechselt",
+      "vertauscht"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "hs2h1",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hörverstehen Teil 1 · Globalverstehen",
+     "tr": "Dinleme 1 · Genel anlama",
+     "en": "Listening 1 · Global understanding",
+     "ar": "الاستماع 1 · الفهم العام",
+     "uk": "Слухання 1 · Загальне розуміння"
+    },
+    "t": [
+     "Sie hören acht Personen, die sich zum Thema „Nebenjob im Studium“ äußern. Welche Aussage passt zu welcher Person? Zwei Aussagen passen nicht. Sie hören die Texte einmal.",
+     "Person 1: Ich arbeite als Hilfskraft an einem Lehrstuhl. Das Geld ist nicht üppig, aber ich bekomme Einblick in die Forschung und habe dadurch schon das Thema für meine Abschlussarbeit gefunden.",
+     "Person 2: Ich kellnere drei Abende pro Woche. Das ist körperlich anstrengend, und vor Prüfungen wird es eng. Ehrlich gesagt hat sich mein Studium dadurch um zwei Semester verlängert.",
+     "Person 3: Mein Werkstudentenjob in einer Softwarefirma ist eigentlich wie ein Praktikum, nur bezahlt. Die Firma hat mir schon angeboten, nach dem Abschluss dort einzusteigen.",
+     "Person 4: Ich gebe Nachhilfe in Mathe. Das Schöne ist, dass ich mir die Zeiten selbst einteilen kann. In der Prüfungsphase nehme ich einfach weniger Schüler an.",
+     "Person 5: Ich brauche keinen Nebenjob, weil meine Eltern mich unterstützen. Manchmal habe ich deswegen ein schlechtes Gewissen, wenn ich sehe, wie viel meine Kommilitonen arbeiten müssen.",
+     "Person 6: Ich jobbe am Wochenende in einem Supermarkt. Das hat mit meinem Studium nichts zu tun, aber es ist ein guter Ausgleich. Nach einer Woche am Schreibtisch tut es gut, etwas Praktisches zu machen.",
+     "Person 7: Ich habe einen Minijob als Fahrradkurier. Das Problem ist, dass die Einnahmen stark schwanken. Im Winter gibt es viele Aufträge, im Sommer kaum. Planen kann ich damit nicht.",
+     "Person 8: Ich habe zwei Jobs gleichzeitig, weil ein Lohn nicht für Miete und Krankenversicherung reicht. Für Hochschulgruppen oder Freunde bleibt da kaum Zeit."
+    ],
+    "q": [
+     [
+      "zu",
+      "Person 1",
+      "Der Job hat mir bei der Themenfindung im Studium geholfen."
+     ],
+     [
+      "zu",
+      "Person 2",
+      "Meine Studienzeit hat sich wegen der Arbeit verlängert."
+     ],
+     [
+      "zu",
+      "Person 3",
+      "Mir wurde eine feste Stelle in Aussicht gestellt."
+     ],
+     [
+      "zu",
+      "Person 4",
+      "Ich kann meine Arbeitszeit flexibel anpassen."
+     ],
+     [
+      "zu",
+      "Person 5",
+      "Ich fühle mich gegenüber anderen privilegiert."
+     ],
+     [
+      "zu",
+      "Person 6",
+      "Die Arbeit ist ein willkommener Ausgleich zum Lernen."
+     ],
+     [
+      "zu",
+      "Person 7",
+      "Mein Einkommen ist unregelmäßig."
+     ],
+     [
+      "zu",
+      "Person 8",
+      "Mein soziales Leben leidet unter der Arbeit."
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "o": [
+     "Der Job hat mir bei der Themenfindung im Studium geholfen.",
+     "Meine Studienzeit hat sich wegen der Arbeit verlängert.",
+     "Mir wurde eine feste Stelle in Aussicht gestellt.",
+     "Ich kann meine Arbeitszeit flexibel anpassen.",
+     "Ich fühle mich gegenüber anderen privilegiert.",
+     "Die Arbeit ist ein willkommener Ausgleich zum Lernen.",
+     "Mein Einkommen ist unregelmäßig.",
+     "Mein soziales Leben leidet unter der Arbeit.",
+     "Ich verdiene mehr als meine Eltern.",
+     "Mein Job wird von der Hochschule vermittelt."
+    ],
+    "ex": "telc,probe,einmal"
+   },
+   {
+    "id": "hs2h2",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hörverstehen Teil 2 · Detailverstehen",
+     "tr": "Dinleme 2 · Ayrıntılı anlama",
+     "en": "Listening 2 · Detailed understanding",
+     "ar": "الاستماع 2 · الفهم التفصيلي",
+     "uk": "Слухання 2 · Детальне розуміння"
+    },
+    "t": [
+     "Sie hören ein Radiogespräch mit einer Psychologin und einem Studenten über Prüfungsangst. Wählen Sie die richtige Lösung. Sie hören das Gespräch einmal.",
+     "Moderatorin: Frau Dr. Yilmaz, Sie leiten die psychologische Beratungsstelle einer Universität. Wie verbreitet ist Prüfungsangst? — Yilmaz: Ein gewisses Maß an Nervosität ist völlig normal und sogar hilfreich, weil es die Konzentration erhöht. Problematisch wird es, wenn die Angst so stark ist, dass Studierende Prüfungen meiden oder ihr Wissen nicht abrufen können. Das betrifft nach unseren Erfahrungen etwa jeden fünften.",
+     "Moderatorin: Herr Brandt, Sie haben selbst Erfahrungen damit. — Brandt: Ja. In meinem zweiten Semester habe ich eine Klausur dreimal verschoben. Ich hatte gelernt, aber sobald ich an den Prüfungsraum dachte, bekam ich Herzrasen. Erst als ich fast exmatrikuliert worden wäre, habe ich mir Hilfe geholt.",
+     "Yilmaz: Das ist leider typisch. Viele kommen erst, wenn es fast zu spät ist, weil sie sich schämen. Dabei lässt sich Prüfungsangst gut behandeln. Wir arbeiten mit Entspannungstechniken, aber vor allem damit, wie Studierende über Prüfungen denken. Wer glaubt, eine schlechte Note sei eine Katastrophe, setzt sich unter enormen Druck.",
+     "Brandt: Was mir am meisten geholfen hat, waren simulierte Prüfungen. In der Beratungsstelle wurde eine mündliche Prüfung nachgestellt, mit fremden Prüfern. Beim dritten Mal war die Angst deutlich kleiner.",
+     "Moderatorin: Was können Hochschulen tun? — Yilmaz: Mehr Prüfungen über das Semester verteilen, statt alles am Ende zu bündeln. Und die Beratung bekannter machen – viele wissen gar nicht, dass sie kostenlos ist. — Brandt: Ich würde mir wünschen, dass Lehrende offener darüber sprechen. Als mein Professor im Seminar erzählt hat, dass er selbst einmal durch eine Prüfung gefallen ist, war das für viele eine Erleichterung."
+    ],
+    "q": [
+     [
+      "mc",
+      "Wie bewertet Yilmaz leichte Nervosität vor Prüfungen?",
+      "als normal und förderlich",
+      "als erstes Warnsignal",
+      "als Zeichen schlechter Vorbereitung"
+     ],
+     [
+      "mc",
+      "Wie viele Studierende haben laut Yilmaz ernsthafte Probleme?",
+      "etwa jeder fünfte",
+      "etwa die Hälfte",
+      "nur sehr wenige"
+     ],
+     [
+      "mc",
+      "Was hat Brandt im zweiten Semester getan?",
+      "eine Klausur mehrfach verschoben",
+      "das Studienfach gewechselt",
+      "eine Klausur nicht bestanden"
+     ],
+     [
+      "mc",
+      "Wann hat Brandt Hilfe gesucht?",
+      "als ihm die Exmatrikulation drohte",
+      "gleich zu Beginn des Studiums",
+      "nach einem Gespräch mit Freunden"
+     ],
+     [
+      "mc",
+      "Warum suchen viele erst spät Hilfe?",
+      "aus Scham",
+      "weil die Beratung teuer ist",
+      "weil es lange Wartezeiten gibt"
+     ],
+     [
+      "mc",
+      "Worauf legt die Beratung besonderen Wert?",
+      "auf die Einstellung zu Prüfungen",
+      "auf Medikamente",
+      "auf zusätzliche Lernstunden"
+     ],
+     [
+      "mc",
+      "Was hat Brandt am meisten geholfen?",
+      "nachgestellte Prüfungssituationen",
+      "Sport vor der Prüfung",
+      "Lerngruppen"
+     ],
+     [
+      "mc",
+      "Was schlägt Yilmaz den Hochschulen vor?",
+      "Prüfungen stärker über das Semester zu verteilen",
+      "Prüfungen abzuschaffen",
+      "nur noch mündlich zu prüfen"
+     ],
+     [
+      "mc",
+      "Was wissen viele Studierende laut Yilmaz nicht?",
+      "dass die Beratung kostenlos ist",
+      "wo die Prüfungen stattfinden",
+      "wie man sich anmeldet"
+     ],
+     [
+      "mc",
+      "Was wünscht sich Brandt von Lehrenden?",
+      "mehr Offenheit beim Thema Scheitern",
+      "mildere Noten",
+      "kürzere Prüfungen"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telc,probe,einmal"
+   },
+   {
+    "id": "hs2h3",
+    "ty": "hoeren",
+    "n": {
+     "de": "Hörverstehen Teil 3 · Vortrag mitschreiben",
+     "tr": "Dinleme 3 · Konferansta not alma",
+     "en": "Listening 3 · Taking lecture notes",
+     "ar": "الاستماع 3 · تدوين ملاحظات محاضرة",
+     "uk": "Слухання 3 · Конспект лекції"
+    },
+    "t": [
+     "Sie hören einen Vortrag über Stadtbäume und Klimaanpassung. Ergänzen Sie beim Hören die Notizen. Schreiben Sie nur Stichwörter. Sie hören den Vortrag einmal.",
+     "Guten Tag, meine Damen und Herren. In meinem Vortrag geht es um die Rolle von Bäumen in Städten, die sich an den Klimawandel anpassen müssen. Ich spreche über drei Punkte: die Leistungen der Bäume, die Probleme, mit denen sie zu kämpfen haben, und mögliche Lösungen.",
+     "Zunächst zu den Leistungen. Ein großer Stadtbaum kühlt seine Umgebung durch Verdunstung und Schatten. An heißen Tagen kann es unter einer Baumkrone bis zu zehn Grad kühler sein als auf einem offenen Platz. Außerdem filtern Bäume Feinstaub aus der Luft und speichern Regenwasser, was bei Starkregen die Kanalisation entlastet.",
+     "Nun zu den Problemen. Stadtbäume leben unter schwierigen Bedingungen. Die Wurzeln haben wenig Platz, weil der Boden durch Straßen und Leitungen versiegelt ist. Das größte Problem der letzten Jahre war jedoch die Trockenheit. In Berlin sind in einzelnen Sommern Tausende Bäume abgestorben. Hinzu kommt Streusalz im Winter, das den Boden schädigt.",
+     "Was kann man tun? Erstens sollten Städte Baumarten pflanzen, die Hitze und Trockenheit besser vertragen, zum Beispiel Arten aus Südosteuropa. Zweitens braucht es größere Pflanzgruben mit speziellem Substrat, damit die Wurzeln sich ausbreiten können. Drittens setzen einige Städte auf das sogenannte Schwammstadt-Prinzip: Regenwasser wird nicht in die Kanalisation geleitet, sondern im Boden gespeichert und steht den Bäumen zur Verfügung.",
+     "Schließlich spielt auch die Bevölkerung eine Rolle. In vielen Städten gibt es Gießpatenschaften, bei denen Anwohnerinnen und Anwohner Bäume vor ihrer Haustür wässern. Eine App zeigt, welche Bäume gerade Wasser brauchen. Vielen Dank für Ihre Aufmerksamkeit."
+    ],
+    "q": [
+     [
+      "nt",
+      "Wie kühlen Bäume? (zwei Mittel)",
+      "Verdunstung;Schatten"
+     ],
+     [
+      "nt",
+      "Temperaturunterschied unter der Krone: bis zu …?",
+      "10 Grad;zehn Grad;10"
+     ],
+     [
+      "nt",
+      "Was filtern Bäume aus der Luft?",
+      "Feinstaub;Staub"
+     ],
+     [
+      "nt",
+      "Vorteil bei Starkregen: Entlastung der …?",
+      "Kanalisation;Kanal"
+     ],
+     [
+      "nt",
+      "Problem für Wurzeln?",
+      "wenig Platz;Platz;versiegelt;Versiegelung"
+     ],
+     [
+      "nt",
+      "Größtes Problem der letzten Jahre?",
+      "Trockenheit;Dürre;trocken"
+     ],
+     [
+      "nt",
+      "Was schädigt im Winter den Boden?",
+      "Streusalz;Salz"
+     ],
+     [
+      "nt",
+      "Lösung 1: Baumarten aus welcher Region?",
+      "Südosteuropa;Südost"
+     ],
+     [
+      "nt",
+      "Lösung 3: Name des Prinzips?",
+      "Schwammstadt;Schwamm"
+     ],
+     [
+      "nt",
+      "Beitrag der Bevölkerung?",
+      "Gießpatenschaft;Gießpatenschaften;gießen;wässern"
+     ]
+    ],
+    "p": [],
+    "m": [],
+    "ex": "telc,probe,einmal"
+   },
+   {
+    "id": "hs2s1",
+    "ty": "schreiben",
+    "n": {
+     "de": "Schriftlicher Ausdruck · Erörterung",
+     "tr": "Yazma · Tartışmalı yazı",
+     "en": "Writing · Argumentative essay",
+     "ar": "الكتابة · مقال جدلي",
+     "uk": "Письмо · Есе-міркування"
+    },
+    "t": [
+     "Wählen Sie eines der beiden Themen und schreiben Sie einen Text von circa 350 Wörtern.",
+     "Thema A: Für eine Seminarsammlung sollen Sie einen Beitrag zur Frage verfassen, ob befristete Arbeitsverträge in der Wissenschaft notwendig sind. Beziehen Sie sich auf die Aussagen „Wissenschaft braucht Bewegung.“ und „Wer ständig um seinen Vertrag bangt, forscht nicht mutig.“",
+     "Thema B: Für die Zeitschrift Ihres Studierendenwerks sollen Sie erörtern, ob ein Auslandssemester für alle Studierenden verpflichtend sein sollte. Beziehen Sie Vor- und Nachteile sowie eigene Erfahrungen ein."
+    ],
+    "q": [],
+    "p": [
+     "Einleitung: Thema und Bedeutung darstellen",
+     "Argumente beider Seiten ausführlich erläutern",
+     "Beispiele oder eigene Erfahrungen einbeziehen",
+     "Abwägung und begründete eigene Position",
+     "Klarer Aufbau, Textverknüpfung, angemessenes Register"
+    ],
+    "m": [
+     "Thema B – Sollte ein Auslandssemester Pflicht werden?",
+     "Internationale Erfahrung gilt heute als Schlüsselqualifikation. Dennoch verbringt nur ein Teil der Studierenden einen Abschnitt des Studiums im Ausland. Vor diesem Hintergrund wird diskutiert, ob ein Auslandssemester verpflichtend sein sollte.",
+     "Befürworter einer Pflicht verweisen darauf, dass ein Aufenthalt im Ausland die persönliche Entwicklung in besonderem Maße fördert. Wer sich in einer fremden Sprache und einem fremden Hochschulsystem zurechtfinden muss, wird selbstständiger und lernt, Perspektiven zu wechseln. Außerdem würde eine Pflicht verhindern, dass vor allem Studierende aus wohlhabenden Familien diese Erfahrung machen. Wenn alle gehen müssen, so das Argument, müssten auch die Fördermöglichkeiten für alle ausgebaut werden.",
+     "Gegen eine Pflicht spricht jedoch, dass die Lebenssituationen sehr unterschiedlich sind. Studierende mit Kindern, mit pflegebedürftigen Angehörigen oder mit gesundheitlichen Einschränkungen könnten eine solche Vorgabe kaum erfüllen. Hinzu kommt, dass nicht jedes Fach gleichermaßen von einem Auslandsaufenthalt profitiert, und dass die Partnerhochschulen schon heute nicht genügend Plätze anbieten.",
+     "Meine eigenen Erfahrungen sind zwiespältig. Mein Semester in Lissabon war bereichernd, doch die Anrechnung meiner Kurse gestaltete sich so schwierig, dass sich mein Studium um ein Semester verlängerte.",
+     "Wägt man die Argumente ab, erscheint mir eine allgemeine Pflicht nicht sinnvoll. Überzeugender wäre es, die Hürden abzubauen: durch verlässliche Anerkennungsregeln, bessere Finanzierung und Alternativen wie kürzere Aufenthalte oder internationale Projekte an der Heimathochschule. So könnte internationale Erfahrung zur Regel werden, ohne diejenigen auszuschließen, für die ein längerer Auslandsaufenthalt nicht möglich ist."
+    ],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "hs2k1",
+    "ty": "sprechen",
+    "n": {
+     "de": "Mündlicher Ausdruck Teil 1 · Präsentation und Anschlussfragen",
+     "tr": "Konuşma 1 · Sunum ve sorular",
+     "en": "Speaking 1 · Presentation and follow-up questions",
+     "ar": "المحادثة 1 · عرض وأسئلة",
+     "uk": "Говоріння 1 · Презентація й запитання"
+    },
+    "t": [
+     "Teil 1A: Präsentieren Sie Ihrer Partnerin oder Ihrem Partner (circa drei Minuten) das Thema „Welche Fähigkeit sollte jede Hochschule vermitteln?“. Teil 1B: Ihr Partner fasst Ihre Präsentation kurz zusammen und stellt Ihnen Fragen (circa zwei Minuten)."
+    ],
+    "q": [],
+    "p": [
+     "Thema einleiten und Struktur ankündigen",
+     "Fähigkeit beschreiben und ihre Bedeutung erläutern",
+     "Vor- und Nachteile oder Schwierigkeiten abwägen",
+     "Schluss mit eigener Bewertung",
+     "Fragen des Partners präzise beantworten"
+    ],
+    "m": [
+     "Ich möchte heute über eine Fähigkeit sprechen, die meiner Meinung nach jede Hochschule vermitteln sollte: den kritischen Umgang mit Informationen. Zuerst erkläre ich, was ich darunter verstehe, dann, warum sie heute so wichtig ist, und zum Schluss, wie man sie fördern könnte.",
+     "Gemeint ist die Fähigkeit, Quellen zu prüfen, Argumente zu bewerten und zwischen Belegen und Meinungen zu unterscheiden. In einer Zeit, in der jeder in Sekunden Texte erzeugen und verbreiten kann, ist das wichtiger denn je.",
+     "Die Schwierigkeit ist, dass diese Fähigkeit kein eigenes Fach ist. Sie muss in allen Seminaren geübt werden, und das erfordert Zeit, die im Lehrplan oft fehlt.",
+     "Mein Fazit: Fachwissen veraltet, kritisches Denken nicht. Deshalb sollte es im Zentrum jedes Studiums stehen."
+    ],
+    "ex": "telc,probe"
+   },
+   {
+    "id": "hs2k2",
+    "ty": "sprechen",
+    "n": {
+     "de": "Mündlicher Ausdruck Teil 2 · Diskussion",
+     "tr": "Konuşma 2 · Tartışma",
+     "en": "Speaking 2 · Discussion",
+     "ar": "المحادثة 2 · نقاش",
+     "uk": "Говоріння 2 · Дискусія"
+    },
+    "t": [
+     "Diskutieren Sie mit Ihrem Partner (circa sechs Minuten) über das folgende Zitat: „Wer Prüfungen fürchtet, hat nicht zu wenig gelernt, sondern zu viel gehört, was alles schiefgehen kann.“ Erklären Sie, wie Sie das Zitat verstehen, ob Sie zustimmen, und begründen Sie Ihre Meinung mit Beispielen."
+    ],
+    "q": [],
+    "p": [
+     "Das Zitat deuten",
+     "Zustimmung oder Ablehnung begründen",
+     "Beispiele anführen",
+     "Auf den Partner eingehen, nachfragen, widersprechen"
+    ],
+    "m": [
+     "Ich verstehe das Zitat so, dass Prüfungsangst weniger mit mangelndem Wissen zu tun hat als mit dem Druck, der von außen kommt.",
+     "Teilweise stimme ich zu. Eine Freundin von mir war hervorragend vorbereitet, hat aber vor der Prüfung so viele Horrorgeschichten gehört, dass sie völlig blockiert war.",
+     "Du meinst, dass mangelnde Vorbereitung trotzdem der häufigste Grund ist. Da hast du sicher recht – wer wenig gelernt hat, ist natürlich nervös. Aber das ist eher berechtigte Sorge als Angst.",
+     "Vielleicht können wir uns darauf einigen, dass beides eine Rolle spielt: gute Vorbereitung und ein gelassenerer Umgang mit Prüfungen."
+    ],
+    "ex": "telc,probe"
    }
   ],
   "C2": [
@@ -15937,6 +18848,202 @@
       ]
      }
     ],
+    "tl": "C1"
+   },
+   {
+    "id": "gzc1m1",
+    "n": {
+     "de": "Goethe-Zertifikat C1 · Übungssatz 1",
+     "tr": "Goethe C1 · Deneme seti 1",
+     "en": "Goethe C1 · Practice set 1",
+     "ar": "Goethe C1 · المجموعة التجريبية 1",
+     "uk": "Goethe C1 · Пробний комплект 1"
+    },
+    "s": [
+     {
+      "ty": "lesen",
+      "min": 65,
+      "ids": [
+       "gz1l1",
+       "gz1l2",
+       "gz1l3",
+       "gz1l4"
+      ]
+     },
+     {
+      "ty": "hoeren",
+      "min": 40,
+      "ids": [
+       "gz1h1",
+       "gz1h2",
+       "gz1h3",
+       "gz1h4"
+      ]
+     },
+     {
+      "ty": "schreiben",
+      "min": 75,
+      "ids": [
+       "gz1s1",
+       "gz1s2"
+      ]
+     },
+     {
+      "ty": "sprechen",
+      "min": 20,
+      "ids": [
+       "gz1k1",
+       "gz1k2"
+      ]
+     }
+    ],
+    "ex": "goethe",
+    "tl": "C1"
+   },
+   {
+    "id": "gzc1m2",
+    "n": {
+     "de": "Goethe-Zertifikat C1 · Übungssatz 2",
+     "tr": "Goethe C1 · Deneme seti 2",
+     "en": "Goethe C1 · Practice set 2",
+     "ar": "Goethe C1 · المجموعة التجريبية 2",
+     "uk": "Goethe C1 · Пробний комплект 2"
+    },
+    "s": [
+     {
+      "ty": "lesen",
+      "min": 65,
+      "ids": [
+       "gz2l1",
+       "gz2l2",
+       "gz2l3",
+       "gz2l4"
+      ]
+     },
+     {
+      "ty": "hoeren",
+      "min": 40,
+      "ids": [
+       "gz2h1",
+       "gz2h2",
+       "gz2h3",
+       "gz2h4"
+      ]
+     },
+     {
+      "ty": "schreiben",
+      "min": 75,
+      "ids": [
+       "gz2s1",
+       "gz2s2"
+      ]
+     },
+     {
+      "ty": "sprechen",
+      "min": 20,
+      "ids": [
+       "gz2k1",
+       "gz2k2"
+      ]
+     }
+    ],
+    "ex": "goethe",
+    "tl": "C1"
+   },
+   {
+    "id": "hsc1m1",
+    "n": {
+     "de": "telc Deutsch C1 Hochschule · Übungssatz 1",
+     "tr": "telc C1 Hochschule · Deneme seti 1",
+     "en": "telc C1 Hochschule · Practice set 1",
+     "ar": "telc C1 Hochschule · المجموعة التجريبية 1",
+     "uk": "telc C1 Hochschule · Пробний комплект 1"
+    },
+    "s": [
+     {
+      "ty": "lesen",
+      "min": 90,
+      "ids": [
+       "hs1l1",
+       "hs1l2",
+       "hs1l3",
+       "hs1b1"
+      ]
+     },
+     {
+      "ty": "hoeren",
+      "min": 40,
+      "ids": [
+       "hs1h1",
+       "hs1h2",
+       "hs1h3"
+      ]
+     },
+     {
+      "ty": "schreiben",
+      "min": 70,
+      "ids": [
+       "hs1s1"
+      ]
+     },
+     {
+      "ty": "sprechen",
+      "min": 16,
+      "ids": [
+       "hs1k1",
+       "hs1k2"
+      ]
+     }
+    ],
+    "ex": "telc",
+    "tl": "C1"
+   },
+   {
+    "id": "hsc1m2",
+    "n": {
+     "de": "telc Deutsch C1 Hochschule · Übungssatz 2",
+     "tr": "telc C1 Hochschule · Deneme seti 2",
+     "en": "telc C1 Hochschule · Practice set 2",
+     "ar": "telc C1 Hochschule · المجموعة التجريبية 2",
+     "uk": "telc C1 Hochschule · Пробний комплект 2"
+    },
+    "s": [
+     {
+      "ty": "lesen",
+      "min": 90,
+      "ids": [
+       "hs2l1",
+       "hs2l2",
+       "hs2l3",
+       "hs2b1"
+      ]
+     },
+     {
+      "ty": "hoeren",
+      "min": 40,
+      "ids": [
+       "hs2h1",
+       "hs2h2",
+       "hs2h3"
+      ]
+     },
+     {
+      "ty": "schreiben",
+      "min": 70,
+      "ids": [
+       "hs2s1"
+      ]
+     },
+     {
+      "ty": "sprechen",
+      "min": 16,
+      "ids": [
+       "hs2k1",
+       "hs2k2"
+      ]
+     }
+    ],
+    "ex": "telc",
     "tl": "C1"
    }
   ],
